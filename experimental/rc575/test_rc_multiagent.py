@@ -157,10 +157,7 @@ class MultiagentTests(unittest.TestCase):
         words["steps"][0]["arguments"]["query"] = "quantum fixture lagrange"
         text = copy.deepcopy(SCIENCE)
         text["steps"][0]["arguments"]["nodes"] = ["samples"]
-        nodes_as_bounds = copy.deepcopy(SCIENCE)
-        nodes_as_bounds["steps"][0]["arguments"]["bounds"] = [0, 1]
-        for research, science, detail in [(RESEARCH, invented, "bounds not stated"),
-                                          (RESEARCH, nodes_as_bounds, "bounds not stated"),
+        for research, science, detail in [(RESEARCH, invented, "bounds not stated in goal"),
                                           (words, SCIENCE, "search words not in goal"),
                                           (RESEARCH, text, "is not a number")]:
             diagnostics = {}
@@ -172,7 +169,7 @@ class MultiagentTests(unittest.TestCase):
 
     def test_grounding_accepts_equivalent_numbers(self):
         science = copy.deepcopy(SCIENCE)
-        science["steps"][0]["arguments"].update(nodes=["0", "1.0", 2], bounds=["0.0", "4/2"])
+        science["steps"][0]["arguments"].update(nodes=["0", "1.0", 2], bounds=[0, "4/2"])
         with patch("rc_multiagent.request_text", side_effect=encoded(ASSIGN, RESEARCH, science)):
             self.assertIsNotNone(propose_team(GOAL, self.tools, SCOPES))
 
@@ -295,6 +292,25 @@ class MultiagentTests(unittest.TestCase):
             self.assertEqual(completed["events"][-2]["detail"]["value"], "8/3")
             registry.revoke("operator")
             self.assertEqual(call(port, "GET", "/v1/agent/plans/" + identifier, token)[0], 401)
+
+
+class StatedBounds(unittest.TestCase):
+    def _plan(self, bounds):
+        return {"steps": [{"id": "s", "tool": "science_exact", "arguments": {"operation": "integral",
+                "nodes": [0, 1, 2], "values": [0, 1, 4], "bounds": bounds}}]}
+
+    def test_bounds_must_be_stated_as_bounds(self):
+        import rc_multiagent as m
+        goal = "integrate exactly the interpolant with nodes [0,1,2] and values [0,1,4]."
+        self.assertIn("bounds not stated", m.ungrounded(self._plan([0, 1]), goal))
+
+    def test_stated_bounds_in_several_languages(self):
+        import rc_multiagent as m
+        for goal, bounds in (("integral entre 0 e 2 com nós [0,1,2] e valores [0,1,4]", [0, 2]),
+                             ("integrate from 0 to 2 nodes [0,1,2] values [0,1,4]", [0, 2]),
+                             ("l'intégrale de 0 à 2, nœuds [0,1,2], valeurs [0,1,4]", [0, 2]),
+                             ("integral de 0 a 1/2, nós [0,1,2], valores [0,1,4]", ["0", "1/2"])):
+            self.assertIsNone(m.ungrounded(self._plan(bounds), goal), goal)
 
 
 if __name__ == "__main__":

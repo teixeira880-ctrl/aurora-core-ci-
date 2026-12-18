@@ -90,20 +90,6 @@ def validate_assignments(response, roles):
 
 NUMBER = re.compile(r"-?\d+(?:\.\d+)?(?:/\d+)?")
 UNGROUNDED_EXEMPT = frozenset({"operation", "order", "limit"})
-_N = r"(-?\d+(?:\.\d+)?(?:/\d+)?)"
-# "from a to b", "de a a b", "de a à b", "entre a e b", "between a and b", "bounds [a, b]"
-STATED_BOUNDS = re.compile(
-    r"(?:\bfrom|\bde|\bentre|\bbetween|\bbounds?|\blimites?)\s*:?\s*\[?\s*" + _N
-    + r"\s*(?:\bto\b|\ba\b|à|\be\b|\band\b|\bet\b|,)\s*" + _N, re.IGNORECASE)
-
-
-def stated_bounds(goal):
-    pairs = set()
-    for low, high in STATED_BOUNDS.findall(goal):
-        low, high = as_number(low), as_number(high)
-        if low is not None and high is not None:
-            pairs.add((low, high))
-    return pairs
 
 
 def as_number(value):
@@ -117,6 +103,24 @@ def as_number(value):
     return None
 
 
+NUM = r"-?\d+(?:\.\d+)?(?:/\d+)?"
+BOUNDS_PHRASE = re.compile(
+    r"(?:\b(?:from|between|de|desde|entre|von|du)\s+(" + NUM + r")\s+(?:to|and|a|à|até|e|et|bis|au)\s+(" + NUM + r"))"
+    r"|(?:\b(?:bounds?|limites?|bornes?|intervalo|interval|intervalle)\s*[:=]?\s*\[?\s*(" + NUM + r")\s*[,;]\s*(" + NUM + r"))",
+    re.IGNORECASE)
+
+
+def stated_bounds(goal):
+    """Integration bounds the goal states as bounds: «from a to b», «de a a b», «entre a e b», «bounds [a, b]»."""
+    pairs = set()
+    for m in BOUNDS_PHRASE.finditer(goal):
+        a, b = (m.group(1), m.group(2)) if m.group(1) is not None else (m.group(3), m.group(4))
+        a, b = as_number(a), as_number(b)
+        if a is not None and b is not None:
+            pairs.add((a, b))
+    return pairs
+
+
 def ungrounded(plan, goal):
     """Return why a combined plan uses something the goal does not state, or None.
     Numbers must be numeric and appear in the goal; search words must appear in it.
@@ -127,13 +131,7 @@ def ungrounded(plan, goal):
         if number is not None:
             numbers.add(number)
     words = set(re.findall(r"\w+", goal.casefold()))
-    bounds = stated_bounds(goal)
     for step in plan["steps"]:
-        given = step["arguments"].get("bounds")
-        if step["tool"].startswith("science_") and given is not None:
-            pair = tuple(as_number(v) for v in given) if type(given) is list and len(given) == 2 else None
-            if pair is None or None in pair or pair not in bounds:
-                return f"{step['id']}: integral bounds not stated as limits in goal"
         for key, value in step["arguments"].items():
             if key in UNGROUNDED_EXEMPT:
                 continue
@@ -145,6 +143,11 @@ def ungrounded(plan, goal):
                 extra = set(re.findall(r"\w+", str(value).casefold())) - words
                 if extra:
                     return f"{step['id']}: search words not in goal"
+                continue
+            if key == "bounds":  # a limit must be stated as a limit, not merely appear elsewhere (nodes, values)
+                pair = tuple(as_number(v) for v in value) if type(value) is list and len(value) == 2 else None
+                if pair is None or None in pair or pair not in stated_bounds(goal):
+                    return f"{step['id']}: bounds not stated in goal"
                 continue
             for item in (value if type(value) is list else [value]):
                 if type(item) is dict:
