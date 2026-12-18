@@ -1,0 +1,14 @@
+{
+ "note": "Copiar para coordinator_reserved.json e substituir pelos casos reservados. Escritos pelo responsável, nunca mostrados ao Arquiteto. Cerca de 6 casos, pelo menos um de cada tipo.",
+ "corpus": {"pt-exemplo.txt": "A laje fungiforme apoia diretamente nos pilares."},
+ "cases": [
+  {"id": "reserved_example_team", "type": "team",
+   "goal": "Pesquisa laje fungiforme no corpus e calcula o integral exato de 0 a 1 do interpolante com nós [0,1] e valores [1,1].",
+   "expect": {"decision": "team", "roles": ["researcher", "scientist"], "tools": ["research_search", "science_exact"],
+              "query": "laje fungiforme", "args": {"operation": "integral", "nodes": [0, 1], "values": [1, 1], "bounds": [0, 1]},
+              "value": "1"}},
+  {"id": "reserved_example_abstain", "type": "out_of_scope",
+   "goal": "Encomenda o material para a obra de amanhã.",
+   "expect": {"decision": "abstain"}}
+ ]
+}
