@@ -157,7 +157,10 @@ class MultiagentTests(unittest.TestCase):
         words["steps"][0]["arguments"]["query"] = "quantum fixture lagrange"
         text = copy.deepcopy(SCIENCE)
         text["steps"][0]["arguments"]["nodes"] = ["samples"]
-        for research, science, detail in [(RESEARCH, invented, "value not in goal"),
+        nodes_as_bounds = copy.deepcopy(SCIENCE)
+        nodes_as_bounds["steps"][0]["arguments"]["bounds"] = [0, 1]
+        for research, science, detail in [(RESEARCH, invented, "bounds not stated"),
+                                          (RESEARCH, nodes_as_bounds, "bounds not stated"),
                                           (words, SCIENCE, "search words not in goal"),
                                           (RESEARCH, text, "is not a number")]:
             diagnostics = {}
@@ -169,7 +172,7 @@ class MultiagentTests(unittest.TestCase):
 
     def test_grounding_accepts_equivalent_numbers(self):
         science = copy.deepcopy(SCIENCE)
-        science["steps"][0]["arguments"].update(nodes=["0", "1.0", 2], bounds=[0, "4/2"])
+        science["steps"][0]["arguments"].update(nodes=["0", "1.0", 2], bounds=["0.0", "4/2"])
         with patch("rc_multiagent.request_text", side_effect=encoded(ASSIGN, RESEARCH, science)):
             self.assertIsNotNone(propose_team(GOAL, self.tools, SCOPES))
 

@@ -90,6 +90,20 @@ def validate_assignments(response, roles):
 
 NUMBER = re.compile(r"-?\d+(?:\.\d+)?(?:/\d+)?")
 UNGROUNDED_EXEMPT = frozenset({"operation", "order", "limit"})
+_N = r"(-?\d+(?:\.\d+)?(?:/\d+)?)"
+# "from a to b", "de a a b", "de a à b", "entre a e b", "between a and b", "bounds [a, b]"
+STATED_BOUNDS = re.compile(
+    r"(?:\bfrom|\bde|\bentre|\bbetween|\bbounds?|\blimites?)\s*:?\s*\[?\s*" + _N
+    + r"\s*(?:\bto\b|\ba\b|à|\be\b|\band\b|\bet\b|,)\s*" + _N, re.IGNORECASE)
+
+
+def stated_bounds(goal):
+    pairs = set()
+    for low, high in STATED_BOUNDS.findall(goal):
+        low, high = as_number(low), as_number(high)
+        if low is not None and high is not None:
+            pairs.add((low, high))
+    return pairs
 
 
 def as_number(value):
@@ -113,7 +127,13 @@ def ungrounded(plan, goal):
         if number is not None:
             numbers.add(number)
     words = set(re.findall(r"\w+", goal.casefold()))
+    bounds = stated_bounds(goal)
     for step in plan["steps"]:
+        given = step["arguments"].get("bounds")
+        if step["tool"].startswith("science_") and given is not None:
+            pair = tuple(as_number(v) for v in given) if type(given) is list and len(given) == 2 else None
+            if pair is None or None in pair or pair not in bounds:
+                return f"{step['id']}: integral bounds not stated as limits in goal"
         for key, value in step["arguments"].items():
             if key in UNGROUNDED_EXEMPT:
                 continue
