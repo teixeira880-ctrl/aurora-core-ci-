@@ -13,7 +13,7 @@ from unittest.mock import patch
 from rc_agent import PlanExecutor, Tool, validate
 from rc_agent_local import tool_registry
 from rc_identity import IdentityStore
-from rc_multiagent import propose_team
+from rc_multiagent import PROMPTS, propose_team
 from rc59_research import Citation, Corpus
 from rc_studio import WorkspaceStudioServer
 from rc_workspace_backup import restore, snapshot
@@ -110,6 +110,68 @@ class MultiagentTests(unittest.TestCase):
     def test_abstention_does_not_save_partial_plan(self):
         with patch("rc_multiagent.request_text", side_effect=encoded(ASSIGN, RESEARCH, {"steps": []})):
             self.assertIsNone(propose_team(GOAL, self.tools, SCOPES))
+
+    def test_diagnostics_name_abstaining_stage(self):
+        single = {"assignments": [{"role": "scientist", "goal": "Integrate"}]}
+        cases = [
+            (encoded(single), SCOPES, {"stage": "coordinator", "assigned_roles": 1}),
+            (encoded(ASSIGN, RESEARCH, {"steps": []}), SCOPES, {"stage": "specialist", "role": "scientist"}),
+            ([], {"agents", "science"}, {"stage": "scope", "available_roles": ["scientist"]}),
+        ]
+        for responses, scopes, expected in cases:
+            diagnostics = {}
+            with self.subTest(expected=expected["stage"]), patch("rc_multiagent.request_text", side_effect=responses):
+                self.assertIsNone(propose_team(GOAL, self.tools, scopes, diagnostics=diagnostics))
+                self.assertEqual(diagnostics["abstention"], expected)
+
+    def test_diagnostics_record_assignments_on_success(self):
+        diagnostics = {}
+        with patch("rc_multiagent.request_text", side_effect=encoded(ASSIGN, RESEARCH, SCIENCE)):
+            self.assertIsNotNone(propose_team(GOAL, self.tools, SCOPES, diagnostics=diagnostics))
+        self.assertEqual(diagnostics, {"assignments": ASSIGN["assignments"]})
+
+    def test_candidate_prompts_replace_defaults(self):
+        candidate = {"coordinator": "CANDIDATE COORDINATOR ", "specialist": "CANDIDATE SPECIALIST "}
+        with patch("rc_multiagent.request_text", side_effect=encoded(ASSIGN, RESEARCH, SCIENCE)) as inference:
+            propose_team(GOAL, self.tools, SCOPES, prompts=candidate)
+        systems = [c.args[0]["system"] for c in inference.call_args_list]
+        self.assertTrue(systems[0].startswith(candidate["coordinator"]))
+        self.assertTrue(all(text.startswith(candidate["specialist"]) for text in systems[1:]))
+        for invalid in [{"coordinator": "x"}, dict(candidate, specialist=""), dict(candidate, extra="x")]:
+            with self.subTest(invalid=invalid), patch("rc_multiagent.request_text") as inference:
+                with self.assertRaises(ValueError):
+                    propose_team(GOAL, self.tools, SCOPES, prompts=invalid)
+                inference.assert_not_called()
+
+    def test_default_prompts_unchanged(self):
+        with patch("rc_multiagent.request_text", side_effect=encoded(ASSIGN, RESEARCH, SCIENCE)) as inference:
+            propose_team(GOAL, self.tools, SCOPES)
+        self.assertTrue(inference.call_args_list[0].args[0]["system"].startswith(
+            "You are a coordinator, not an executor."))
+        self.assertTrue(PROMPTS["specialist"].startswith("You are a specialist."))
+
+    def test_grounding_rejects_values_not_in_goal(self):
+        invented = copy.deepcopy(SCIENCE)
+        invented["steps"][0]["arguments"]["bounds"] = [0, 3]
+        words = copy.deepcopy(RESEARCH)
+        words["steps"][0]["arguments"]["query"] = "quantum fixture lagrange"
+        text = copy.deepcopy(SCIENCE)
+        text["steps"][0]["arguments"]["nodes"] = ["samples"]
+        for research, science, detail in [(RESEARCH, invented, "bounds not stated in goal"),
+                                          (words, SCIENCE, "search words not in goal"),
+                                          (RESEARCH, text, "is not a number")]:
+            diagnostics = {}
+            with self.subTest(detail=detail), patch("rc_multiagent.request_text",
+                                                    side_effect=encoded(ASSIGN, research, science)):
+                self.assertIsNone(propose_team(GOAL, self.tools, SCOPES, diagnostics=diagnostics))
+                self.assertEqual(diagnostics["abstention"]["stage"], "grounding")
+                self.assertIn(detail, diagnostics["abstention"]["detail"])
+
+    def test_grounding_accepts_equivalent_numbers(self):
+        science = copy.deepcopy(SCIENCE)
+        science["steps"][0]["arguments"].update(nodes=["0", "1.0", 2], bounds=[0, "4/2"])
+        with patch("rc_multiagent.request_text", side_effect=encoded(ASSIGN, RESEARCH, science)):
+            self.assertIsNotNone(propose_team(GOAL, self.tools, SCOPES))
 
     def test_duplicate_json_rejected(self):
         with patch("rc_multiagent.request_text", return_value='{"assignments":[],"assignments":[]}'):
@@ -230,6 +292,25 @@ class MultiagentTests(unittest.TestCase):
             self.assertEqual(completed["events"][-2]["detail"]["value"], "8/3")
             registry.revoke("operator")
             self.assertEqual(call(port, "GET", "/v1/agent/plans/" + identifier, token)[0], 401)
+
+
+class StatedBounds(unittest.TestCase):
+    def _plan(self, bounds):
+        return {"steps": [{"id": "s", "tool": "science_exact", "arguments": {"operation": "integral",
+                "nodes": [0, 1, 2], "values": [0, 1, 4], "bounds": bounds}}]}
+
+    def test_bounds_must_be_stated_as_bounds(self):
+        import rc_multiagent as m
+        goal = "integrate exactly the interpolant with nodes [0,1,2] and values [0,1,4]."
+        self.assertIn("bounds not stated", m.ungrounded(self._plan([0, 1]), goal))
+
+    def test_stated_bounds_in_several_languages(self):
+        import rc_multiagent as m
+        for goal, bounds in (("integral entre 0 e 2 com nós [0,1,2] e valores [0,1,4]", [0, 2]),
+                             ("integrate from 0 to 2 nodes [0,1,2] values [0,1,4]", [0, 2]),
+                             ("l'intégrale de 0 à 2, nœuds [0,1,2], valeurs [0,1,4]", [0, 2]),
+                             ("integral de 0 a 1/2, nós [0,1,2], valores [0,1,4]", ["0", "1/2"])):
+            self.assertIsNone(m.ungrounded(self._plan(bounds), goal), goal)
 
 
 if __name__ == "__main__":

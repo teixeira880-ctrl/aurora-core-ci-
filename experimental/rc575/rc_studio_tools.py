@@ -77,12 +77,17 @@ class StudioTools:
                 raise CredentialChanged
             return True
 
+        diagnostics = {}
         draft = self.with_inference(lambda: propose_team(
             data["goal"], self.tools(), self.identity.scopes, permitted=permitted,
+            diagnostics=diagnostics,
         ))
         if not self.current_credential("agents"):
             raise CredentialChanged
-        return {"status": "proposed" if draft else "abstained", "plan": draft}
+        if draft:
+            return {"status": "proposed", "plan": draft}
+        return {"status": "abstained", "plan": None,
+                "abstention": diagnostics.get("abstention", {}).get("stage")}
 
     def plan_submit(self, data):
         fields(data, {"plan"})
