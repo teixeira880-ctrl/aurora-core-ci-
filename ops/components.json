@@ -1,0 +1,108 @@
+{
+  "_note": "Registo central dos componentes da Aurora oficial. 'declared' e o que se pretende; as 'probes' leem o valor real nos ficheiros. AURORA.ps1 status compara ambos e com o processo em execucao. Nao contem segredos.",
+  "components": [
+    {
+      "id": "core",
+      "role": "Nucleo Aurora v90 (porta 8000)",
+      "owner": "sessao-nucleo",
+      "declared": "0.9.0-rc0.1",
+      "paths": [
+        "server/*.py"
+      ],
+      "probes": [
+        {
+          "label": "v90_inventory",
+          "file": "server/v90_inventory.py",
+          "regex": "'version':'([0-9A-Za-z.\\-]+)'"
+        },
+        {
+          "label": "VERSION file (main.py reads it)",
+          "file": "VERSION",
+          "regex": "([0-9A-Za-z.\\-]+)"
+        }
+      ],
+      "process": {
+        "port": 8000,
+        "match": "server.main:app"
+      }
+    },
+    {
+      "id": "unified",
+      "role": "Aurora Unified API (gateway, porta 8001)",
+      "owner": "sessao-nucleo",
+      "declared": "0.3.0",
+      "paths": [
+        "aurora_unified/*.py"
+      ],
+      "probes": [
+        {
+          "label": "registry.VERSION",
+          "file": "aurora_unified/registry.py",
+          "regex": "VERSION = \"([0-9A-Za-z.\\-]+)\""
+        }
+      ],
+      "process": {
+        "port": 8001,
+        "match": "aurora_unified\\\\run_gateway.py"
+      }
+    },
+    {
+      "id": "unified-worker",
+      "role": "Worker RC5.9 da Unified (.venv-vision, porta 8002, loopback) - em desenvolvimento pela sessao nucleo/Unified",
+      "owner": "sessao-nucleo",
+      "declared": "0.3.0",
+      "paths": [
+        "aurora_unified/*.py"
+      ],
+      "probes": [
+        {
+          "label": "worker.VERSION",
+          "file": "aurora_unified/worker.py",
+          "regex": "VERSION = \"([0-9A-Za-z.\\-]+)\""
+        }
+      ],
+      "process": {
+        "port": 8002,
+        "match": "aurora_unified[\\\\/]worker\\.py"
+      },
+      "integration": "EM DESENVOLVIMENTO (observado 2026-12-02 19:02); capacidades so AVAILABLE com validacao real"
+    },
+    {
+      "id": "rc59-engines",
+      "role": "Motores RC5.x ate RC5.9 (laboratorio, a integrar como workers, porta 8002)",
+      "owner": "sessao-oficial (adaptadores) / sessao-testes (validacao)",
+      "declared": "RC5.9",
+      "paths": [
+        "experimental/rc575/*.py"
+      ],
+      "probes": [],
+      "process": null,
+      "integration": "Importados pelo worker da Unified a partir de experimental/rc575 (sem copiar); validacao real pendente"
+    },
+    {
+      "id": "engines-dwg-ifc",
+      "role": "Leitores DWG (RC4.6) e IFC (RC4.7) em .NET",
+      "owner": "sessao-oficial",
+      "declared": "RC4.6/RC4.7",
+      "paths": [],
+      "probes": [],
+      "process": null,
+      "integration": "UNAVAILABLE - sem rota nem pipeline validado"
+    },
+    {
+      "id": "legacy-gateway",
+      "role": "Gateway de teste antigo (porta 8001) - SUBSTITUIDO pela Unified; arquivar apos paridade",
+      "owner": "sessao-oficial",
+      "declared": "legacy",
+      "paths": [
+        "gateway/*.py"
+      ],
+      "probes": [],
+      "process": {
+        "port": 8001,
+        "match": "gateway\\\\run_gateway.py"
+      },
+      "status": "LEGACY"
+    }
+  ]
+}

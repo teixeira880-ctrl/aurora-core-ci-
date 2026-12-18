@@ -1,0 +1,44 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_p2_engines.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "construction.framing.linear",
+ "label": "Linear framing: members at declared spacing and continuous lines cut from declared stock (studs, tracks, furring, joists, battens)",
+ "implementation": "aurora_unified/framing.py:compute",
+ "validator": "aurora_unified/framing.py:verify",
+ "input": {
+  "required": [
+   "runs",
+   "waste_pct"
+  ],
+  "properties": {
+   "runs": "[{id, length, source, spaced {spacing, end_members, member_length, stock_length, kerf?}?, lines {count, stock_length, joins_allowed}?}]",
+   "waste_pct": "explicit"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "runs",
+   "totals",
+   "evidence_basis",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "straight runs; openings/corners modelled by the caller",
+  "identical pieces per bar"
+ ],
+ "family": "Aurora Measure",
+ "node": "works.gesso_cartonado",
+ "risk_class": "measurement"
+}

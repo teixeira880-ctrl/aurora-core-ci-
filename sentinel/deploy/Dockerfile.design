@@ -1,0 +1,11 @@
+# Agente Design: o mesmo código da Sentinela + um navegador (Chromium) para percorrer o ConstruPilot como utilizador.
+# Base oficial do Playwright: já traz o Chromium e todas as bibliotecas do sistema (o --with-deps falha na base slim).
+FROM docker:27-cli AS dockercli
+FROM mcr.microsoft.com/playwright/python:v1.49.0-noble
+RUN apt-get update && apt-get install -y --no-install-recommends git openssh-client curl ca-certificates procps \
+    && rm -rf /var/lib/apt/lists/*
+COPY --from=dockercli /usr/local/bin/docker /usr/local/bin/docker
+RUN pip install --no-cache-dir --break-system-packages fastapi==0.115.* uvicorn==0.32.* httpx==0.27.* playwright==1.49.0
+WORKDIR /srv
+COPY sentinel /srv/sentinel
+CMD ["python3", "-m", "sentinel"]

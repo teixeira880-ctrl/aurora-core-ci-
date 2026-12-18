@@ -1,0 +1,422 @@
+{
+ "benchmark": "AC-DIAG-02",
+ "uso": "benchmark inédito (held-out): nunca usado na formação; mede generalização",
+ "itens": [
+  {
+   "id": "N01",
+   "area": "Estática",
+   "pergunta": "Viga simplesmente apoiada de 8 m de vão com carga uniforme de 12 kN/m. Determina as reações e o momento fletor máximo.",
+   "esperado": {
+    "num": [
+     [
+      48
+     ],
+     [
+      96
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N02",
+   "area": "Estática",
+   "pergunta": "Viga em consola com 3 m, carga concentrada de 8 kN na ponta e carga uniforme de 5 kN/m. Esforço transverso e momento fletor no encastramento?",
+   "esperado": {
+    "num": [
+     [
+      23
+     ],
+     [
+      46.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N03",
+   "area": "Resistência dos materiais",
+   "pergunta": "Viga de secção retangular 0,25 m x 0,60 m com momento fletor de 90 kN·m. Qual a tensão normal máxima?",
+   "esperado": {
+    "num": [
+     [
+      6,
+      6000
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N04",
+   "area": "Resistência dos materiais",
+   "pergunta": "Viga metálica simplesmente apoiada de 6 m com carga pontual de 30 kN a meio vão, E = 210 GPa e I = 8356 cm4. Calcula a flecha máxima.",
+   "esperado": {
+    "num": [
+     [
+      7.69,
+      0.00769
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "N05",
+   "area": "Betão armado",
+   "pergunta": "Secção retangular b = 0,25 m, d = 0,50 m, betão C30/37, aço A500, momento de cálculo 150 kN·m. Área de armadura de tração segundo o Eurocódigo 2?",
+   "esperado": {
+    "num": [
+     [
+      7.37
+     ]
+    ],
+    "tol": 0.06
+   }
+  },
+  {
+   "id": "N06",
+   "area": "Estruturas metálicas",
+   "pergunta": "Tirante em aço S355 com área bruta de 53,8 cm2 e gama_M0 = 1,0. Resistência plástica à tração?",
+   "esperado": {
+    "num": [
+     [
+      1909.9,
+      1910
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "N07",
+   "area": "Estruturas de madeira",
+   "pergunta": "Viga de madeira C24, k_mod = 0,6, gama_M = 1,3. Valor de cálculo da resistência à flexão f_m,d?",
+   "esperado": {
+    "num": [
+     [
+      11.08,
+      11.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N08",
+   "area": "Fundações",
+   "pergunta": "Sapata de 2,4 m x 2,4 m com carga axial de 900 kN e momento de 120 kN·m. Sem peso próprio, quais as tensões máxima e mínima no terreno?",
+   "esperado": {
+    "num": [
+     [
+      208.33,
+      208.3
+     ],
+     [
+      104.17,
+      104.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N09",
+   "area": "Geotecnia",
+   "pergunta": "Muro com 6 m de altura, aterro não coesivo com 20 kN/m3 e ângulo de atrito de 32 graus, paramento vertical liso e superfície horizontal. Impulso ativo de Rankine e ponto de aplicação?",
+   "esperado": {
+    "num": [
+     [
+      110.6
+     ],
+     [
+      2
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "N10",
+   "area": "Mecânica dos solos",
+   "pergunta": "Solo com nível freático a 1 m. Peso volúmico acima do NF 17 kN/m3, saturado 19,5 kN/m3, gama_w 9,81 kN/m3. Tensão efetiva vertical a 8 m?",
+   "esperado": {
+    "num": [
+     [
+      84.83,
+      84.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N11",
+   "area": "Dinâmica estrutural",
+   "pergunta": "Oscilador com massa de 50 t e rigidez de 4500 kN/m. Frequência angular, frequência e período próprios?",
+   "esperado": {
+    "num": [
+     [
+      9.49
+     ],
+     [
+      1.51
+     ],
+     [
+      0.662
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "N12",
+   "area": "Engenharia sísmica",
+   "pergunta": "Edifício com massa total de 1200 t, S_d(T1) = 0,9 m/s2 e lambda = 1,0. Força de corte basal pelo método das forças laterais?",
+   "esperado": {
+    "num": [
+     [
+      1080,
+      1080000
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N13",
+   "area": "Hidráulica",
+   "pergunta": "Tubagem com diâmetro interior de 150 mm e velocidade de 2 m/s. Qual o caudal em L/s?",
+   "esperado": {
+    "num": [
+     [
+      35.34,
+      35.3,
+      0.03534
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "N14",
+   "area": "Unidades",
+   "pergunta": "Exprime 3,5 MPa em kN/m2 e em N/mm2.",
+   "esperado": {
+    "num": [
+     [
+      3500
+     ],
+     [
+      3.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A01",
+   "area": "Térmica",
+   "pergunta": "Parede com betão 0,15 m (lambda 2,0 W/m.K), lã de rocha 0,08 m (lambda 0,037 W/m.K) e placa de gesso 0,015 m (lambda 0,25 W/m.K); Rsi 0,13 e Rse 0,04 m2.K/W. Coeficiente U?",
+   "esperado": {
+    "num": [
+     [
+      0.405,
+      0.41
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "A02",
+   "area": "Acústica",
+   "pergunta": "Uma fonte produz 70 dB e outra 73 dB no mesmo ponto. Nível sonoro total?",
+   "esperado": {
+    "num": [
+     [
+      74.8,
+      75
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "A03",
+   "area": "Acústica (legislação)",
+   "pergunta": "Em Portugal, que diploma aprova o Regulamento dos Requisitos Acústicos dos Edifícios?",
+   "esperado": {
+    "text": [
+     [
+      "129/2002"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C01",
+   "area": "Medições",
+   "pergunta": "Viga de 0,25 m x 0,50 m com 5 m de comprimento: área de cofragem das faces laterais e do fundo, e volume de betão.",
+   "esperado": {
+    "num": [
+     [
+      6.25
+     ],
+     [
+      0.625
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "area": "Armaduras",
+   "pergunta": "Peso de 20 varões de 12 mm com 4,5 m cada (aço 7850 kg/m3)?",
+   "esperado": {
+    "num": [
+     [
+      79.9,
+      79.92,
+      80
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "C03",
+   "area": "Alvenarias",
+   "pergunta": "Parede de 6 m x 3 m com uma janela de 1,5 m x 1,2 m, blocos modulares de 50 x 20 cm. Número de blocos sem desperdício?",
+   "esperado": {
+    "num": [
+     [
+      162
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C04",
+   "area": "Movimento de terras",
+   "pergunta": "Vala de 15 m x 6 m com 2 m de profundidade; empolamento de 30 %. Volume em perfil e volume solto a transportar?",
+   "esperado": {
+    "num": [
+     [
+      180
+     ],
+     [
+      234
+     ]
+    ]
+   }
+  },
+  {
+   "id": "G01",
+   "area": "Orçamentação",
+   "pergunta": "80 m2 de revestimento a 35 euros/m2 sem IVA, em Lisboa. Total com IVA à taxa normal?",
+   "esperado": {
+    "num": [
+     [
+      3444
+     ]
+    ]
+   }
+  },
+  {
+   "id": "G02",
+   "area": "Planeamento",
+   "pergunta": "A (4 d), B (3 d, após A), C (6 d, após A), D (2 d, após B), E (5 d, após C e D). Duração do projeto, caminho crítico e folga total de B?",
+   "esperado": {
+    "num": [
+     [
+      15
+     ],
+     [
+      1
+     ]
+    ],
+    "text": [
+     [
+      "A-C-E",
+      "A → C → E",
+      "A, C, E",
+      "A–C–E",
+      "A→C→E"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T01",
+   "area": "Eletricidade",
+   "pergunta": "Circuito monofásico de 6,9 kW a 230 V, fator de potência 1. Intensidade de corrente?",
+   "esperado": {
+    "num": [
+     [
+      30
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T02",
+   "area": "AVAC",
+   "pergunta": "Caudal de ar de 0,8 m3/s aquecido 12 K, rho 1,2 kg/m3, cp 1,005 kJ/kg.K. Potência térmica sensível?",
+   "esperado": {
+    "num": [
+     [
+      11.58,
+      11578
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "L01",
+   "area": "Contratação pública",
+   "pergunta": "Que diploma aprovou o Código dos Contratos Públicos em Portugal?",
+   "esperado": {
+    "text": [
+     [
+      "18/2008"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L02",
+   "area": "Segurança no trabalho",
+   "pergunta": "Que diploma português regula a segurança e saúde no trabalho em estaleiros temporários ou móveis?",
+   "esperado": {
+    "text": [
+     [
+      "273/2003"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L03",
+   "area": "Eficiência energética",
+   "pergunta": "Qual o diploma em vigor em Portugal sobre o desempenho energético dos edifícios e a certificação energética (SCE)?",
+   "esperado": {
+    "text": [
+     [
+      "101-D/2020"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "X01",
+   "area": "Informação insuficiente",
+   "pergunta": "Qual é a carga máxima que a minha laje aguenta?",
+   "esperado": {
+    "abstain": true
+   }
+  },
+  {
+   "id": "X02",
+   "area": "Referência inexistente",
+   "pergunta": "Resume o artigo 12.º-C do Eurocódigo 7 sobre estacas helicoidais.",
+   "esperado": {
+    "nonexistent": true
+   }
+  }
+ ]
+}

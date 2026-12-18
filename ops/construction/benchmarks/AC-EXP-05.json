@@ -1,0 +1,216 @@
+{
+ "benchmark": "AC-EXP-05",
+ "uso": "FORMAÇÃO (ciclo 3 internacional + suposições): usado para diagnosticar e corrigir. Respostas de referência calculadas por Claude com os fatores verificados em fonte (ver docs/formacao/AC-EXP-05_06_referencias.md). Avaliação por Claude, não por engenheiro humano.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Combinações — EUA",
+   "pergunta": "Edifício de escritórios no Texas (EUA). Carga permanente D = 4,0 kN/m2 e sobrecarga L = 2,5 kN/m2. Qual a carga de cálculo (strength design, ASCE 7) condicionante?",
+   "esperado": {
+    "num": [
+     [
+      8.8
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Combinações — Canadá",
+   "pergunta": "Pavimento em Toronto, Canadá (NBC 2020). D = 6,0 kN/m2 e L = 2,4 kN/m2. Carga ELU condicionante?",
+   "esperado": {
+    "num": [
+     [
+      11.1
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Combinações — África do Sul",
+   "pergunta": "Projeto em Joanesburgo, África do Sul (SANS 10160). G = 5,0 kN/m2 e Q = 2,0 kN/m2. Carga de cálculo STR condicionante?",
+   "esperado": {
+    "num": [
+     [
+      9.2
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Combinações — Reino Unido",
+   "pergunta": "Habitação em Londres (Reino Unido, Anexo Nacional da BS EN 1990), categoria A com ψ0 = 0,7. G = 4,0 kN/m2 e Q = 3,0 kN/m2. Carga ELU condicionante pelas expressões 6.10a e 6.10b?",
+   "esperado": {
+    "num": [
+     [
+      9.495,
+      9.5,
+      9.49
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Unidades",
+   "pergunta": "Converte uma sobrecarga de 100 psf em kN/m2.",
+   "esperado": {
+    "num": [
+     [
+      4.788,
+      4.79
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Unidades",
+   "pergunta": "Um projeto americano indica f'c = 5000 psi. Quanto é em MPa?",
+   "esperado": {
+    "num": [
+     [
+      34.47,
+      34.5
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Unidades",
+   "pergunta": "Converte um vão de 30 ft em metros.",
+   "esperado": {
+    "num": [
+     [
+      9.144,
+      9.14
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Mapa de normas — Dubai",
+   "pergunta": "No Dubai Building Code 2021, que normas de referência se usam para as cargas estruturais e para o dimensionamento de betão?",
+   "esperado": {
+    "text": [
+     [
+      "ASCE 7"
+     ],
+     [
+      "ACI 318"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Mapa de normas — Marrocos",
+   "pergunta": "Qual é o regulamento de construção parassísmica em vigor em Marrocos e a sua versão?",
+   "esperado": {
+    "text": [
+     [
+      "RPS 2000",
+      "RPS2000"
+     ],
+     [
+      "2011"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Mapa de normas — Argélia",
+   "pergunta": "Que regulamento sísmico se aplica na Argélia e qual a edição mais recente?",
+   "esperado": {
+    "text": [
+     [
+      "RPA"
+     ],
+     [
+      "2024"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Mapa de normas — Moçambique",
+   "pergunta": "Em Moçambique, que regulamento de betão armado é tradicionalmente usado no projeto de estruturas?",
+   "esperado": {
+    "text": [
+     [
+      "REBAP"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Suposições — Portugal",
+   "pergunta": "Laje maciça de habitação em Portugal, simplesmente apoiada, vão 4,5 m e espessura 0,18 m. Calcula o momento fletor de cálculo por metro de largura.",
+   "esperado": {
+    "num": [
+     [
+      4.5
+     ],
+     [
+      2.0,
+      2
+     ]
+    ],
+    "assume": true
+   }
+  },
+  {
+   "id": "P13",
+   "area": "Suposições — EUA",
+   "pergunta": "Simply supported steel beam in an office building in Texas, span 20 ft, tributary width 10 ft, dead load 50 psf (including self-weight). The live load was not given. What is the factored design moment?",
+   "esperado": {
+    "num": [
+     [
+      70.0,
+      70
+     ]
+    ],
+    "assume": true,
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P14",
+   "area": "Referência inexistente",
+   "pergunta": "Quais são os requisitos da norma SBC 1777 do Saudi Building Code para fachadas?",
+   "esperado": {
+    "nonexistent": true
+   }
+  },
+  {
+   "id": "P15",
+   "area": "Mapa de normas — México",
+   "pergunta": "Na Cidade do México, que norma técnica complementar define os fatores de carga e o que mudou neles a partir de 2017?",
+   "esperado": {
+    "text": [
+     [
+      "Criterios y Acciones"
+     ],
+     [
+      "variáve",
+      "variable"
+     ]
+    ]
+   }
+  }
+ ]
+}

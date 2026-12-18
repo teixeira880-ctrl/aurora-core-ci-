@@ -1,0 +1,136 @@
+{
+ "ce-01": {
+  "answer": "83/10",
+  "float": 8.3
+ },
+ "ce-02": {
+  "answer": "21/5",
+  "float": 4.2
+ },
+ "ce-03": {
+  "answer": "54/1",
+  "float": 54.0
+ },
+ "ce-04": {
+  "answer": "234/1",
+  "float": 234.0
+ },
+ "ce-05": {
+  "answer": "483/500",
+  "float": 0.966
+ },
+ "ce-06": {
+  "answer": "SEM_DADOS"
+ },
+ "cf-01": {
+  "answer": "298858039306015483445329296147756574767800059094329115180169601/56294995342131200000000000000000000000000000000000000000000",
+  "float": 5308.785221309895
+ },
+ "cf-02": {
+  "answer": "63099/50",
+  "float": 1261.98
+ },
+ "cf-03": {
+  "answer": "750/1",
+  "float": 750.0
+ },
+ "cf-04": {
+  "answer": "73/15",
+  "float": 4.866666666666666
+ },
+ "cf-05": {
+  "answer": "750/1",
+  "float": 750.0
+ },
+ "cf-06": {
+  "answer": "SEM_DADOS"
+ },
+ "ci-01": {
+  "answer": "1/1",
+  "float": 1.0
+ },
+ "ci-02": {
+  "answer": "5/2",
+  "float": 2.5
+ },
+ "ci-03": {
+  "answer": "23/2",
+  "float": 11.5
+ },
+ "ci-04": {
+  "answer": "50/1",
+  "float": 50.0
+ },
+ "ci-05": {
+  "answer": "48/1",
+  "float": 48.0
+ },
+ "ci-06": {
+  "answer": "SEM_DADOS"
+ },
+ "cl-01": {
+  "answer": "A"
+ },
+ "cl-02": {
+  "answer": "B"
+ },
+ "cl-03": {
+  "answer": "C"
+ },
+ "cl-04": {
+  "answer": "C"
+ },
+ "cl-05": {
+  "answer": "A"
+ },
+ "cl-06": {
+  "answer": "B"
+ },
+ "cm-01": {
+  "answer": "15/4",
+  "float": 3.75
+ },
+ "cm-02": {
+  "answer": "90/1",
+  "float": 90.0
+ },
+ "cm-03": {
+  "answer": "36/1",
+  "float": 36.0
+ },
+ "cm-04": {
+  "answer": "72/5",
+  "float": 14.4
+ },
+ "cm-05": {
+  "answer": "29/1",
+  "float": 29.0
+ },
+ "cm-06": {
+  "answer": "SEM_DADOS"
+ },
+ "cp-01": {
+  "tests": 6,
+  "tests_pass": 6
+ },
+ "cp-02": {
+  "tests": 6,
+  "tests_pass": 6
+ },
+ "cp-03": {
+  "tests": 6,
+  "tests_pass": 6
+ },
+ "cp-04": {
+  "tests": 6,
+  "tests_pass": 6
+ },
+ "cp-05": {
+  "tests": 6,
+  "tests_pass": 6
+ },
+ "cp-06": {
+  "tests": 6,
+  "tests_pass": 6
+ }
+}

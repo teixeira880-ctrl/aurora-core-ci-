@@ -1,0 +1,69 @@
+# Os dois agentes no servidor construpilot-prod-01 (sempre ligado). A GPU da Aurora NÃO aloja nenhum agente,
+# para continuar a desligar-se sozinha quando está parada.
+#   cd /opt/sentinela && docker compose -f docker-compose.sentinela.yml up -d --build
+x-comum: &comum
+  build: { context: ./aurora-core, dockerfile: sentinel/deploy/Dockerfile }
+  image: sentinela:atual
+  restart: unless-stopped
+  env_file: /etc/sentinela/sentinela.env          # segredos: só no servidor (ver sentinela.env.example)
+  networks: [sentinela]
+  volumes:
+    - /var/run/docker.sock:/var/run/docker.sock   # reiniciar/rollback de contentores e testes em contentor
+    - /var/lib/sentinela:/var/lib/sentinela       # MESMO caminho dentro e fora (os testes montam os clones)
+    - /opt/construpilot:/opt/construpilot         # stack e script de deploy com bancada
+    - /data:/data:ro                              # só para medir o espaço livre
+    - /etc/sentinela/aurora_ssh:/run/secrets/aurora_ssh:ro
+
+services:
+  sentinela-construpilot:
+    <<: *comum
+    container_name: sentinela-construpilot
+    pid: host                                     # para ver se há um deploy a correr no servidor (e não mexer)
+    environment:
+      SENTINEL_ROLE: construpilot
+      SENTINEL_PORT: "8890"
+      SENTINEL_DATA: /var/lib/sentinela/construpilot
+      SENTINEL_PEER_URL: http://sentinela-aurora:8890
+    ports: ["127.0.0.1:8890:8890"]                # painel: túnel SSH ou proxy com o token
+
+  sentinela-aurora:
+    <<: *comum
+    container_name: sentinela-aurora
+    environment:
+      SENTINEL_ROLE: aurora
+      SENTINEL_PORT: "8890"
+      SENTINEL_DATA: /var/lib/sentinela/aurora
+      SENTINEL_PEER_URL: http://sentinela-construpilot:8890
+    ports: ["127.0.0.1:8891:8890"]
+
+  sentinela-aurora-dev:                         # desenvolvimento e aprendizagem da Aurora, 24/24h (só com a GPU já ligada)
+    <<: *comum
+    container_name: sentinela-aurora-dev
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    env_file: /etc/sentinela/aurora-dev.env
+    volumes:
+      - /var/lib/sentinela/aurora-dev:/var/lib/sentinela/aurora-dev
+    environment:
+      SENTINEL_ROLE: aurora-dev
+      SENTINEL_PORT: "8890"
+      SENTINEL_DATA: /var/lib/sentinela/aurora-dev
+
+  sentinela-design:                             # design, simplicidade e funções do ConstruPilot, 24/24h
+    <<: *comum
+    build: { context: ./aurora-core, dockerfile: sentinel/deploy/Dockerfile.design }
+    image: sentinela-design:atual
+    container_name: sentinela-design
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    env_file: /etc/sentinela/design.env
+    volumes:
+      - /var/lib/sentinela/design:/var/lib/sentinela/design
+    shm_size: "512m"
+    environment:
+      SENTINEL_ROLE: design
+      SENTINEL_PORT: "8890"
+      SENTINEL_DATA: /var/lib/sentinela/design
+
+networks:
+  sentinela: {}

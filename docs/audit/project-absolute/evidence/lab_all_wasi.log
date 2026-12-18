@@ -1,0 +1,123 @@
+test_early_exit_cannot_satisfy_contract (test_rc575_contracts.ContractTests.test_early_exit_cannot_satisfy_contract) ... ok
+test_guest_detects_mutation (test_rc575_contracts.ContractTests.test_guest_detects_mutation) ... ok
+test_guest_distinguishes_tuple_from_list (test_rc575_contracts.ContractTests.test_guest_distinguishes_tuple_from_list) ... ok
+test_guest_exception_text_stays_out_of_feedback (test_rc575_contracts.ContractTests.test_guest_exception_text_stays_out_of_feedback) ... ok
+test_repair_is_bounded_and_excludes_expected_value (test_rc575_contracts.ContractTests.test_repair_is_bounded_and_excludes_expected_value) ... ok
+test_bad_syntax (test_rc575_generate.GeneratorTests.test_bad_syntax) ... ok
+test_existing_file_survives (test_rc575_generate.GeneratorTests.test_existing_file_survives) ... ok
+test_incomplete (test_rc575_generate.GeneratorTests.test_incomplete) ... ok
+test_invalid_task (test_rc575_generate.GeneratorTests.test_invalid_task) ... ok
+test_request_and_syntax (test_rc575_generate.GeneratorTests.test_request_and_syntax) ... ok
+test_environment_empty (test_rc575_sandbox.SandboxTests.test_environment_empty) ... ok
+test_guest_output (test_rc575_sandbox.SandboxTests.test_guest_output) ... ok
+test_guest_state_is_fresh (test_rc575_sandbox.SandboxTests.test_guest_state_is_fresh) ... ok
+test_host_files_denied (test_rc575_sandbox.SandboxTests.test_host_files_denied) ... ok
+test_instruction_limit (test_rc575_sandbox.SandboxTests.test_instruction_limit) ... ok
+test_memory_limit (test_rc575_sandbox.SandboxTests.test_memory_limit) ... ok
+test_network_denied (test_rc575_sandbox.SandboxTests.test_network_denied) ... ok
+test_output_limit (test_rc575_sandbox.SandboxTests.test_output_limit) ... ok
+test_no_implicit_semantic_rewrite (test_rc575_symbolic.SymbolicRepairTests.test_no_implicit_semantic_rewrite) ... ok
+test_numeric_endpoint_summary_with_empty_iterator (test_rc575_symbolic.SymbolicRepairTests.test_numeric_endpoint_summary_with_empty_iterator) ... ok
+test_transform_leaves_unmatched_algorithm_alone (test_rc575_symbolic.SymbolicRepairTests.test_transform_leaves_unmatched_algorithm_alone) ... ok
+test_unique_filter_avoids_name_collision (test_rc575_symbolic.SymbolicRepairTests.test_unique_filter_avoids_name_collision) ... ok
+test_concurrent_duplicate_writes (test_rc576_memory.SkillMemoryTests.test_concurrent_duplicate_writes) ... ok
+test_evidence_tampering_is_detected (test_rc576_memory.SkillMemoryTests.test_evidence_tampering_is_detected) ... ok
+test_failure_is_not_admitted (test_rc576_memory.SkillMemoryTests.test_failure_is_not_admitted) ... ok
+test_rollback_on_write_error (test_rc576_memory.SkillMemoryTests.test_rollback_on_write_error) ... ok
+test_roundtrip_revalidation_and_revocation (test_rc576_memory.SkillMemoryTests.test_roundtrip_revalidation_and_revocation) ... ok
+test_bounded_science_request_and_abstention (test_rc58_api.LabAPITests.test_bounded_science_request_and_abstention) ... ok
+test_exact_science_request (test_rc58_api.LabAPITests.test_exact_science_request) ... ok
+test_health (test_rc58_api.LabAPITests.test_health) ... ok
+test_memory_permissions_and_read_only_retrieval (test_rc58_api.LabAPITests.test_memory_permissions_and_read_only_retrieval) ... ok
+test_rejects_duplicate_fields (test_rc58_api.LabAPITests.test_rejects_duplicate_fields) ... ok
+test_rejects_invalid_host_and_oversized_bodies (test_rc58_api.LabAPITests.test_rejects_invalid_host_and_oversized_bodies) ... ok
+test_research_rejects_client_supplied_sources (test_rc58_api.LabAPITests.test_research_rejects_client_supplied_sources) ... ok
+test_scoped_research_with_verifiable_citation (test_rc58_api.LabAPITests.test_scoped_research_with_verifiable_citation) ... ok
+test_abstains_when_terms_only_match_across_lines (test_rc59_research.ResearchTests.test_abstains_when_terms_only_match_across_lines) ... ok
+test_citation_roundtrip_and_tamper_detection (test_rc59_research.ResearchTests.test_citation_roundtrip_and_tamper_detection) ... ok
+test_file_bound_and_duplicate_names (test_rc59_research.ResearchTests.test_file_bound_and_duplicate_names) ... ok
+test_text_does_not_change_operation (test_rc59_research.ResearchTests.test_text_does_not_change_operation) ... ok
+test_abstention_stops_following_steps (test_rc_agent.AgentTests.test_abstention_stops_following_steps) ... ok
+test_concurrent_recovery_does_not_duplicate_committed_read (test_rc_agent.AgentTests.test_concurrent_recovery_does_not_duplicate_committed_read) ... ok
+test_interruption_rolls_back_step_and_resumes (test_rc_agent.AgentTests.test_interruption_rolls_back_step_and_resumes) ... ok
+test_planner_abstains_without_execution (test_rc_agent.AgentTests.test_planner_abstains_without_execution) ... ok
+test_planner_cannot_propose_tool_outside_authorized_catalog (test_rc_agent.AgentTests.test_planner_cannot_propose_tool_outside_authorized_catalog) ... ok
+test_rejects_forward_refs_unknown_tools_and_oversized_plans (test_rc_agent.AgentTests.test_rejects_forward_refs_unknown_tools_and_oversized_plans) ... ok
+test_resume_real_research_and_science_with_dependency (test_rc_agent.AgentTests.test_resume_real_research_and_science_with_dependency) ... ok
+test_retry_budget_persists_through_restart (test_rc_agent.AgentTests.test_retry_budget_persists_through_restart) ... ok
+test_scope_and_owner_checked_before_tools (test_rc_agent.AgentTests.test_scope_and_owner_checked_before_tools) ... ok
+test_rejects_unsupported_case_before_generation (test_rc_code_lab.CodeLabTests.test_rejects_unsupported_case_before_generation) ... ok
+test_repair_keeps_original_and_never_prompts_with_test_values (test_rc_code_lab.CodeLabTests.test_repair_keeps_original_and_never_prompts_with_test_values) ... ok
+test_revocation_during_generation_does_not_store_draft (test_rc_code_lab.CodeLabTests.test_revocation_during_generation_does_not_store_draft) ... ok
+test_syntax_error_is_reported_as_model_failure (test_rc_code_lab.CodeLabTests.test_syntax_error_is_reported_as_model_failure) ... ok
+test_changed_credential_cannot_commit_turn (test_rc_conversation.ConversationTests.test_changed_credential_cannot_commit_turn) ... ok
+test_isolated_history_survives_reopen (test_rc_conversation.ConversationTests.test_isolated_history_survives_reopen) ... ok
+test_stale_revision_does_not_invoke_inference (test_rc_conversation.ConversationTests.test_stale_revision_does_not_invoke_inference) ... ok
+test_rc_creative (unittest.loader._FailedTest.test_rc_creative) ... ERROR
+test_expiry_and_token_persisted_only_as_digest (test_rc_identity.IdentityTests.test_expiry_and_token_persisted_only_as_digest) ... ok
+test_rotation_revocation_and_no_token_reuse (test_rc_identity.IdentityTests.test_rotation_revocation_and_no_token_reuse) ... ok
+test_unknown_scope_rejected_and_separate_workspace_locations (test_rc_identity.IdentityTests.test_unknown_scope_rejected_and_separate_workspace_locations) ... ok
+test_abstention_does_not_save_partial_plan (test_rc_multiagent.MultiagentTests.test_abstention_does_not_save_partial_plan) ... ok
+test_budget_rejects_excess_steps (test_rc_multiagent.MultiagentTests.test_budget_rejects_excess_steps) ... ok
+test_credential_revoked_during_inference (test_rc_multiagent.MultiagentTests.test_credential_revoked_during_inference) ... ok
+test_duplicate_json_rejected (test_rc_multiagent.MultiagentTests.test_duplicate_json_rejected) ... ok
+test_http_isolation_backup_and_resume (test_rc_multiagent.MultiagentTests.test_http_isolation_backup_and_resume) ... ok
+test_http_revocation_during_team_proposal (test_rc_multiagent.MultiagentTests.test_http_revocation_during_team_proposal) ... ok
+test_internal_dependency_renamed (test_rc_multiagent.MultiagentTests.test_internal_dependency_renamed) ... ok
+test_librarian_missing_skill_stops_team (test_rc_multiagent.MultiagentTests.test_librarian_missing_skill_stops_team) ... ok
+test_proposal_separate_calls_and_no_tool_execution (test_rc_multiagent.MultiagentTests.test_proposal_separate_calls_and_no_tool_execution) ... ok
+test_real_tools_one_step_and_recovery (test_rc_multiagent.MultiagentTests.test_real_tools_one_step_and_recovery) ... ok
+test_reject_invalid_delegation_metadata (test_rc_multiagent.MultiagentTests.test_reject_invalid_delegation_metadata) ... ok
+test_scope_abstains_without_inference (test_rc_multiagent.MultiagentTests.test_scope_abstains_without_inference) ... ok
+test_separate_capability_schemas (test_rc_multiagent.MultiagentTests.test_separate_capability_schemas) ... ok
+test_specialist_cannot_use_another_roles_tool (test_rc_multiagent.MultiagentTests.test_specialist_cannot_use_another_roles_tool) ... ok
+test_unavailable_or_duplicate_role_rejected (test_rc_multiagent.MultiagentTests.test_unavailable_or_duplicate_role_rejected) ... ok
+test_extracts_only_words_and_retains_geometry (test_rc_ocr.OCRTests.test_extracts_only_words_and_retains_geometry) ... ok
+test_invalid_engine_box_rejected (test_rc_ocr.OCRTests.test_invalid_engine_box_rejected) ... ok
+test_invalid_page_selection_before_worker (test_rc_pdf.PDFTests.test_invalid_page_selection_before_worker) ... ok
+test_native_selection_with_partial_page_coverage (test_rc_pdf.PDFTests.test_native_selection_with_partial_page_coverage) ... ok
+test_page_selection_outside_actual_document (test_rc_pdf.PDFTests.test_page_selection_outside_actual_document) ... ok
+test_rejects_encrypted_document (test_rc_pdf.PDFTests.test_rejects_encrypted_document) ... ok
+test_timeout_is_mapped_to_domain_error (test_rc_pdf.PDFTests.test_timeout_is_mapped_to_domain_error) ... ok
+test_application_cannot_write_unrelated_loan (test_rc_project.ProjectTests.test_application_cannot_write_unrelated_loan) ... ok
+test_competing_database_connections_only_commit_once (test_rc_project.ProjectTests.test_competing_database_connections_only_commit_once) ... ok
+test_error_envelope_adapter_preserves_valid_results (test_rc_project.ProjectTests.test_error_envelope_adapter_preserves_valid_results) ... ok
+test_guest_imports_sibling_and_commit_survives_reopen (test_rc_project.ProjectTests.test_guest_imports_sibling_and_commit_survives_reopen) ... ok
+test_invalid_result_and_mutating_error_roll_back (test_rc_project.ProjectTests.test_invalid_result_and_mutating_error_roll_back) ... ok
+test_project_identity_is_pinned_and_invalid_json_remains_uncommitted (test_rc_project.ProjectTests.test_project_identity_is_pinned_and_invalid_json_remains_uncommitted) ... ok
+test_empty_selection_abstains_for_mean (test_rc_table.TableTests.test_empty_selection_abstains_for_mean) ... ok
+test_exact_filtered_mean_and_row_provenance (test_rc_table.TableTests.test_exact_filtered_mean_and_row_provenance) ... ok
+test_multiline_provenance_and_negative_extremum (test_rc_table.TableTests.test_multiline_provenance_and_negative_extremum) ... ok
+test_rejects_bad_schema_and_invalid_numbers (test_rc_table.TableTests.test_rejects_bad_schema_and_invalid_numbers) ... ok
+test_utf8_bom_and_count (test_rc_table.TableTests.test_utf8_bom_and_count) ... ok
+test_crop_and_strip_metadata (test_rc_vision.VisionTests.test_crop_and_strip_metadata) ... ok
+test_default_uses_text_transport (test_rc_vision.VisionTests.test_default_uses_text_transport) ... ok
+test_empty_observation_rejected (test_rc_vision.VisionTests.test_empty_observation_rejected) ... ok
+test_reject_incorrect_format_outside_crop_and_dimensions (test_rc_vision.VisionTests.test_reject_incorrect_format_outside_crop_and_dimensions) ... ok
+test_request_has_visual_data_and_abstention (test_rc_vision.VisionTests.test_request_has_visual_data_and_abstention) ... ok
+
+======================================================================
+ERROR: test_rc_creative (unittest.loader._FailedTest.test_rc_creative)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_rc_creative
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/home/user/aurora-core/experimental/rc575/test_rc_creative.py", line 12, in <module>
+    from rc_video import frame_at
+  File "/home/user/aurora-core/experimental/rc575/rc_video.py", line 8, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'
+
+
+----------------------------------------------------------------------
+Ran 97 tests in 10.492s
+
+FAILED (errors=1)
+
+real	0m11.153s
+user	0m16.539s
+sys	0m0.636s

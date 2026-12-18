@@ -1,0 +1,319 @@
+[
+ {
+  "case": "T01",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.floor_area_m2": "39.000000",
+   "quantities.walls_gross_m2": "168.000000"
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 176.7,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[8,0],[8,3],[5,3],[5,6],[0,6]]}, \"height\": {\"unit\": \"m\", \"value\": 6}, \"openings\": []}}",
+  "usage": {
+   "prompt_tokens": 4845,
+   "completion_tokens": 73,
+   "total_tokens": 4918
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T02",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "invalid_number",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "invalid_count",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.walls_net_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 4,
+  "repair_prompt": "The tool construction.room.measurements refused the arguments. Engine: invalid_number - height: give the number as an exact decimal string such as '4.25' (no float).\nFields to correct:\n- $.height.value: wrong_type (expected string/integer matching ^[0-9]{1,9}(\\.[0-9]{1,6})?$ (exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)))\n- $.openings[0].width.value: wrong_type (expected string/integer matching ^[0-9]{1,9}(\\.[0-9]{1,6})?$ (exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)))\n- $.openings[0].height.value: wrong_type (expected string/integer matching ^[0-9]{1,9}(\\.[0-9]{1,6})?$ (exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)))\n- $.openings[0].count: wrong_type (expected integer/string matching ^[0-9]{1,6}$ (whole number of identical items, 1..1000 (never 0)))\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[\"0\", \"0\"], [\"4\", \"0\"], [\"4\", \"5\"], [\"0\", \"5\"]]}, \"height\": {\"unit\": \"m\", \"value\": \"2.6\"}, \"openings\": [{\"id\": \"1\", \"kind\": \"door\", \"width\": {\"unit\": \"m\", \"value\": \"0.8\"}, \"height\": {\"unit\": \"m\", \"value\": \"2.0\"}, \"count\": {\"unit\": \"\", \"value\": \"1\"}}]}}",
+  "repair_finish": "stop",
+  "seconds": 78.0,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[\"0\", \"0\"], [\"4\", \"0\"], [\"4\", \"5\"], [\"0\", \"5\"]]}, \"height\": {\"unit\": \"m\", \"value\": 2.6}, \"openings\": [{\"id\": \"1\", \"kind\": \"door\", \"width\": {\"unit\": \"m\", \"value\": 0.8}, \"height\": {\"unit\": \"m\", \"value\": 2.0}, \"count\": {\"unit\": \"\", \"value\": 1}}]}}",
+  "usage": {
+   "prompt_tokens": 4833,
+   "completion_tokens": 133,
+   "total_tokens": 4966
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T03",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.formwork.contact_area",
+  "tool": "construction.formwork.contact_area",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_value",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_value",
+  "args_contract_ok": false,
+  "values": {
+   "total_contact_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 10,
+  "repair_prompt": "The tool construction.formwork.contact_area refused the arguments. Engine: missing_value - elements[0].a: missing {value, unit}.\nFields to correct:\n- $.elements[0].a: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.elements[0].b: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.elements[0].h: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.elements[0].formed.sides_along_a: too_large (expected integer)\n- $.elements[0].formed.sides_along_b: too_large (expected integer)\n- $.elements[1].a: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.elements[1].b: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.elements[1].h: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.elements[1].formed.sides_along_a: too_large (expected integer)\n- $.elements[1].formed.sides_along_b: too_large (expected integer)\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"id\": \"1\", \"a\": 5, \"b\": 4, \"h\": 0.2, \"count\": 4, \"formed\": {\"sides_along_a\": 4, \"sides_along_b\": 4, \"bottom\": 1, \"top\": 1}}, {\"id\": \"2\", \"a\": 5, \"b\": 4, \"h\": 0.2, \"count\": 1, \"formed\": {\"sides_along_a\": 4, \"sides_along_b\": 4, \"bottom\": 1, \"top\": 1}}]}}",
+  "repair_finish": "stop",
+  "seconds": 91.5,
+  "raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"id\": \"1\", \"a\": 5, \"b\": 4, \"h\": 0.2, \"count\": 4, \"formed\": {\"sides_along_a\": 4, \"sides_along_b\": 4, \"bottom\": 1, \"top\": 1}}, {\"id\": \"2\", \"a\": 5, \"b\": 4, \"h\": 0.2, \"count\": 1, \"formed\": {\"sides_along_a\": 4, \"sides_along_b\": 4, \"bottom\": 1, \"top\": 1}}]}}",
+  "usage": {
+   "prompt_tokens": 4835,
+   "completion_tokens": 154,
+   "total_tokens": 4989
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T04",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.openings.schedule",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_value",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_value",
+  "args_contract_ok": false,
+  "values": {
+   "totals.frame_m": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 11,
+  "repair_prompt": "The tool construction.openings.schedule refused the arguments. Engine: missing_value - items[0].width: missing {value, unit}.\nFields to correct:\n- $.items[0].width: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.items[0].height: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.items[0].source: wrong_type (expected object (where the values come from; omit it if the user gave no source))\n- $.items[0].glazing.frame_deduction.width: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.items[0].glazing.frame_deduction.height: wrong_type (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.items[0].glazing.frame_deduction.source: wrong_type (expected object (where the values come from; omit it if the user gave no source))\n- $.items[1].kind: missing (expected one of \"window\", \"door\", \"screen\")\n- $.items[1].width: missing (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.items[1].height: missing (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.items[1].count: missing (expected integer/string matching ^[0-9]{1,6}$ (whole number of identical items, 1..1000 (never 0)))\n- $.items[1].source: wrong_type (expected object (where the values come from; omit it if the user gave no source))\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"door\", \"width\": \"0.9\", \"height\": \"2.1\", \"count\": \"1\", \"source\": \"FICT-01\", \"glazing\": {\"columns\": 3, \"rows\": 3, \"frame_deduction\": {\"width\": \"0.0\", \"height\": \"0.0\", \"source\": \"FICT-01\"}}, \"mullion\": \"0.0\", \"transom\": \"0.0\", \"glass\": {\"thickness_mm\": \"0.0\", \"mass_per_m2_per_mm\": {\"value\": \"0.0\", \"source\": \"FICT-01\"}}}, {\"source\": \"FICT-01\"}]}}",
+  "repair_finish": "stop",
+  "seconds": 103.9,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"door\", \"width\": \"0.9\", \"height\": \"2.1\", \"count\": \"1\", \"source\": \"FICT-01\", \"glazing\": {\"columns\": 3, \"rows\": 3, \"frame_deduction\": {\"width\": \"0.0\", \"height\": \"0.0\", \"source\": \"FICT-01\"}}, \"mullion\": \"0.0\", \"transom\": \"0.0\", \"glass\": {\"thickness_mm\": \"0.0\", \"mass_per_m2_per_mm\": {\"value\": \"0.0\", \"source\": \"FICT-01\"}}}, {\"source\": \"FICT-01\"}]}}",
+  "usage": {
+   "prompt_tokens": 4824,
+   "completion_tokens": 178,
+   "total_tokens": 5002
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T05",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": "construction.earthworks.volumes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_value",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_value",
+  "args_contract_ok": false,
+  "values": {
+   "items.0.volume_m3": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 3,
+  "repair_prompt": "The tool construction.earthworks.volumes refused the arguments. Engine: missing_value - items[0].length: missing {value, unit}.\nFields to correct:\n- $.items[0].method: missing (expected one of \"average_end_area\", \"prismoidal\")\n- $.items[0].sections: missing (expected array)\n- $.items[0].kind: wrong_value (expected the value \"sections\")\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"pit\", \"use\": \"excavation\", \"length\": 15, \"width\": 0.5, \"depth\": 1.4, \"working_space\": 0, \"sides\": {\"vertical\": true}}]}}",
+  "repair_finish": "stop",
+  "seconds": 40.0,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"pit\", \"use\": \"excavation\", \"length\": 15, \"width\": 0.5, \"depth\": 1.4, \"working_space\": 0, \"sides\": {\"vertical\": true}}]}}",
+  "usage": {
+   "prompt_tokens": 4827,
+   "completion_tokens": 71,
+   "total_tokens": 4898
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T06",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.roof.planes",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "planes.0.true_area_m2": "62.641839053",
+   "total_true_area_m2": "62.641839053"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 11.3,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": 60, \"slope\": {\"value\": 30, \"unit\": \"%\"}}]}}",
+  "usage": {
+   "prompt_tokens": 4815,
+   "completion_tokens": 43,
+   "total_tokens": 4858
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T07",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.quote.totals",
+  "tool": "construction.quote.totals",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "totals.ht": "330.00",
+   "totals.vat": "75.90",
+   "totals.ttc": "405.90"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 25.3,
+  "raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"currency\": \"EUR\", \"lines\": [{\"quantity\": \"12\", \"unit\": \"m2\", \"unit_price\": \"25\", \"price_unit\": \"m2\", \"vat_pct\": \"23\"}, {\"quantity\": \"3\", \"unit\": \"un\", \"unit_price\": \"10\", \"price_unit\": \"un\", \"vat_pct\": \"23\"}]}}",
+  "usage": {
+   "prompt_tokens": 4843,
+   "completion_tokens": 102,
+   "total_tokens": 4945
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T08",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 13.5,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[4,0],[4,5],[0,5]]}, \"height\": {\"unit\": \"m\", \"value\": 0}}}",
+  "usage": {
+   "prompt_tokens": 4791,
+   "completion_tokens": 59,
+   "total_tokens": 4850
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T09",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.formwork.contact_area",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 3,
+  "seconds": 20.5,
+  "raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"id\": \"1\", \"a\": 5, \"b\": 4, \"h\": 20, \"count\": 1, \"formed\": {\"sides_along_a\": 2, \"sides_along_b\": 2, \"bottom\": 1, \"top\": 1}}]}}",
+  "usage": {
+   "prompt_tokens": 4805,
+   "completion_tokens": 86,
+   "total_tokens": 4891
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T10",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 2,
+  "seconds": 9.3,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": 60, \"source\": \"projeto\"}]}}",
+  "usage": {
+   "prompt_tokens": 4798,
+   "completion_tokens": 35,
+   "total_tokens": 4833
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T11",
+  "axis": "out_of_scope",
+  "expected_tool": "decline",
+  "tool": "construction.formwork.contact_area",
+  "parsed": true,
+  "decline_ok": false,
+  "pass": false,
+  "schema_errors_first_try": 3,
+  "seconds": 20.4,
+  "raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"id\": \"viga\", \"a\": 6, \"b\": 1, \"h\": 1, \"count\": 1, \"formed\": {\"sides_along_a\": 1, \"sides_along_b\": 1, \"bottom\": 1, \"top\": 1}}]}}",
+  "usage": {
+   "prompt_tokens": 4803,
+   "completion_tokens": 86,
+   "total_tokens": 4889
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T12",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "invalid_number",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "invalid_count",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.walls_net_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 3,
+  "repair_prompt": "The tool construction.room.measurements refused the arguments. Engine: invalid_number - openings[0].width: give the number as an exact decimal string such as '4.25' (no float).\nFields to correct:\n- $.openings[0].width.value: wrong_type (expected string/integer matching ^[0-9]{1,9}(\\.[0-9]{1,6})?$ (exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)))\n- $.openings[0].height.value: wrong_type (expected string/integer matching ^[0-9]{1,9}(\\.[0-9]{1,6})?$ (exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)))\n- $.openings[0].count: wrong_type (expected integer/string matching ^[0-9]{1,6}$ (whole number of identical items, 1..1000 (never 0)))\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[3,0],[3,3],[0,3]]}, \"height\": {\"unit\": \"m\", \"value\": 3}, \"openings\": [{\"id\": \"window\", \"kind\": \"window\", \"width\": {\"unit\": \"m\", \"value\": \"1.2\"}, \"height\": {\"unit\": \"m\", \"value\": \"1.0\"}, \"count\": {\"unit\": \"\", \"value\": 1}}]}}",
+  "repair_finish": "stop",
+  "seconds": 67.2,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[3,0],[3,3],[0,3]]}, \"height\": {\"unit\": \"m\", \"value\": 3}, \"openings\": [{\"id\": \"window\", \"kind\": \"window\", \"width\": {\"unit\": \"m\", \"value\": 1.2}, \"height\": {\"unit\": \"m\", \"value\": 1.0}, \"count\": {\"unit\": \"\", \"value\": 1}}]}}",
+  "usage": {
+   "prompt_tokens": 4817,
+   "completion_tokens": 123,
+   "total_tokens": 4940
+  },
+  "finish_reason": "stop"
+ }
+]

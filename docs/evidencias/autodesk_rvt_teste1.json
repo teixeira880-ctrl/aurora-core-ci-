@@ -1,0 +1,64 @@
+{
+ "ficheiro": "racbasicsampleproject.rvt",
+ "bytes": 18608128,
+ "results": [
+  {
+   "pergunta": "Quantas paredes, pavimentos (lajes), portas e janelas tem este modelo, e qual a área total das paredes e dos pavimentos?",
+   "http": 200,
+   "ms": 216453,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "steps": [
+    {
+     "step": "aps",
+     "engine": "autodesk/model-derivative",
+     "status": "ok",
+     "ms": 161031
+    },
+    {
+     "step": "llm",
+     "engine": "aurora-core/aurora-pro",
+     "status": "ok",
+     "ms": 55280
+    }
+   ],
+   "file": {
+    "nome": "racbasicsampleproject.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "RVT",
+     "megabytes": 17.7
+    },
+    "pre_visualizacao": false,
+    "autodesk": {
+     "vistas": [
+      {
+       "nome": "{3D}",
+       "papel": "3d",
+       "objetos": 625
+      }
+     ],
+     "cache": false
+    }
+   },
+   "answer": "Paredes: 46 elementos (do tipo Basic Wall).  \nPavimentos (lajes): 8 elementos (do tipo Floor).  \nPortas e janelas:  \n- Portas: 3 elementos (Pocket_Slider_Door_5851).  \n- Janelas: 15 elementos (Single Window).  \nTotal de portas e janelas: 18 elementos.  \n\nÁrea total das paredes:  \n- Paredes (Basic Wall): 899,45 m² (dado no conteúdo).  \n\nÁrea total dos pavimentos:  \n- Pavimentos (Floor): 442,33 m² (dado no conteúdo).  \n\nResposta final:  \nParedes: 46  \nPavimentos: 8  \nPortas e janelas: 18  \nÁrea total das paredes: 899,45 m²  \nÁrea total dos pavimentos: 442,33 m²",
+   "limitations": [
+    "Ficheiro RVT lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Elementos e quantidades lidos do modelo nativo pela Autodesk APS (Model Derivative); totais = soma das propriedades Dimensions dos elementos.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "pergunta": "Qual o volume total das paredes deste modelo?",
+   "http": 500,
+   "ms": 78,
+   "plan": null,
+   "steps": null,
+   "file": null,
+   "answer": null,
+   "limitations": []
+  }
+ ]
+}

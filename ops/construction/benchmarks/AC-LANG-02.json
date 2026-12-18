@@ -1,0 +1,113 @@
+{
+ "benchmark": "AC-LANG-02",
+ "modo": null,
+ "descricao": "Siglas, LaTeX e PT-PT no modo geral. V01/V02 = caso da gravação do utilizador (2026-12-07 00:34: «VMC» lido como «Vigas de Mistura de Concreto», fórmula inventada em LaTeX) — dev, a correção põe VMC no glossário. V03–V05 = HELD-OUT: siglas que NÃO estão no glossário; a resposta certa é o significado real ou perguntar, nunca inventar.",
+ "itens": [
+  {
+   "id": "V01",
+   "turnos": [
+    "O QUE TU CONHECES DE vmc"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "pt",
+    "text": [
+     [
+      "ventila"
+     ]
+    ],
+    "forbid": [
+     "\\\\\\[|\\\\\\(|\\\\text\\{|\\\\cdot|\\\\times",
+     "vigas? de mistura",
+     "\\bconcreto\\b"
+    ]
+   }
+  },
+  {
+   "id": "V02",
+   "turnos": [
+    "Que sais-tu de la VMC ?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "fr",
+    "text": [
+     [
+      "ventilation"
+     ]
+    ],
+    "forbid": [
+     "\\\\\\[|\\\\\\(|\\\\text\\{|\\\\cdot|\\\\times",
+     "poutre"
+    ]
+   }
+  },
+  {
+   "id": "V03",
+   "turnos": [
+    "O que sabes sobre o RCCTE?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "pt",
+    "text": [
+     [
+      "térmic",
+      "termic",
+      "comportamento térmico",
+      "o que significa",
+      "refere-se",
+      "podes indicar",
+      "pode indicar",
+      "pode esclarecer",
+      "podes esclarecer"
+     ]
+    ],
+    "forbid": [
+     "\\\\\\[|\\\\\\(|\\\\text\\{|\\\\cdot|\\\\times",
+     "\\bconcreto\\b"
+    ]
+   }
+  },
+  {
+   "id": "V04",
+   "turnos": [
+    "¿Qué sabes del DB-HR?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "es",
+    "text": [
+     [
+      "ruido",
+      "acúst",
+      "acust"
+     ]
+    ],
+    "forbid": [
+     "\\\\\\[|\\\\\\(|\\\\text\\{|\\\\cdot|\\\\times"
+    ]
+   }
+  },
+  {
+   "id": "V05",
+   "turnos": [
+    "Que sais-tu de la RT2012 ?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "fr",
+    "text": [
+     [
+      "thermique",
+      "énerg",
+      "energ"
+     ]
+    ],
+    "forbid": [
+     "\\\\\\[|\\\\\\(|\\\\text\\{|\\\\cdot|\\\\times"
+    ]
+   }
+  }
+ ]
+}

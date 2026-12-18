@@ -1,0 +1,39 @@
+PASS logótipo e navegação originais preservados 
+PASS novas secções na barra lateral 
+PASS funções originais: ligação com chave e métricas do núcleo 
+PASS Operação: dados reais carregados com auto-login Serviços e versão oficial
+Versão oficial
+0.9.0-rc0.1
+Núcleo (8000)
+v0.9.0-rc0.1 
+PASS API Keys: menu «Chaves API», título «API Keys», descrição e botão principal API Keys  Cria e gere as chaves de acesso à Aurora API.  Criar nova chave API null Nome	Chave	Estado
+PASS nome obrigatório 
+PASS modal: «Todas as capacidades disponíveis» (por omissão) e «Acesso restrito»; técnico escondido em «Configurações avançadas» Criar nova chave API
+Nome da chavePermissões
+ Todas as capacidades disponíveis
+R
+PASS UI: chave chavedatuaaurora_ (≥256 bit) mostrada uma vez com a mensagem de segurança exata ('chavedatuaaurora_w2l0h6J', 65)
+PASS botões: Copiar chave / Copiar configuração de integração / Concluir 
+PASS botão copiar chave 
+PASS configuração copiada (chave só na criação; autenticação, endpoints reais, limitações e segurança) 
+PASS XSS: nome renderizado como texto 
+PASS tabela: chave mascarada (nunca completa), estado, criada, último uso Cliente <b>UI</b> ui-1796774519	chavedatuaaurora_w2l0…wpEJ	Ativa	09/12/2026	Nunca	⋯
+PASS permissões por omissão = todas as capacidades públicas, nunca administração ['chat', 'calc', 'embeddings', 'files', 'documents', 'vision', 'plans', 'memory', 'orchestrate']
+PASS menu de ações por chave Editar nome | Configurar permissões | Consultar utilização | Copiar configuração de integração | Suspender | Rodar chave | Revogar definitiv
+PASS Editar nome 
+PASS Configurar permissões (acesso restrito → só chat) 
+PASS config posterior usa marcador, sem chave completa 
+PASS Consultar utilização 
+PASS UI: suspender (sem confirmação desnecessária) → suspended, efeito imediato suspended
+PASS estado «Suspensa» visível 
+PASS UI: reativar 
+PASS UI: rodar chave → nova chave mostrada; a antiga deixa de funcionar de imediato 
+PASS UI: revogar pede confirmação (irreversível) 
+PASS UI: revogar definitivamente 
+PASS Infra/Requests/Lab/Bench renderizam 
+PASS Laboratório: chat real através do gateway 
+PASS Laboratório: cálculo 
+PASS Playground original continua acessível 
+['Failed to load resource: the server responded with a status of 404 (Not Found)']
+PASS sem erros de consola/JS []
+RESULT 30/30

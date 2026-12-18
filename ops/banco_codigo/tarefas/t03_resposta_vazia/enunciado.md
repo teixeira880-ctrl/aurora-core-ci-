@@ -1,0 +1,2 @@
+Em `chat.py`, `responder(cliente, mensagens, max_tokens)` chama o modelo. Quando o modelo gasta todos os tokens a raciocinar, a resposta vem com `content` vazio (ou só espaços, ou `None`) e `finish_reason == "length"`, e o utilizador fica sem resposta.
+Altera `responder` para que, quando o conteúdo vier vazio, repita o pedido UMA vez com o raciocínio desligado (`think=False`) e devolva essa resposta. Se vier conteúdo, não repete. Não mudes a interface do cliente.

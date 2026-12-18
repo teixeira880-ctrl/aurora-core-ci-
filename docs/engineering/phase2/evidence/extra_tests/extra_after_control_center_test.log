@@ -1,0 +1,27 @@
+FAIL Iniciar Aurora: 4 serviços ONLINE {'ollama': 'ONLINE', 'worker': 'ONLINE', 'core': 'DEGRADED', 'gateway': 'ONLINE', 'tunnel': 'OFFLINE'}
+PASS /control/status: leitura em cache (mediana 1 ms, P95 2 ms < 100 ms) com idade informada (1.288873999783391, 1.5639530001863022, 0.0)
+PASS métricas do Core: memória real (árvore de processos), CPU e nº de processos presentes {'memory_mb': 57, 'cpu_pct': 0.0, 'procs': 1, 'vram_mb': None}
+PASS VRAM sem GPU: null (não inventada) None
+FAIL Guardian «Operacional» com tudo ativo {'state': 'degraded', 'label': 'Degradado', 'detail': 'o Guardian responde, mas o servidor de modelos (Ollama) está indisponível: não há inferência', 'age_s': 0, 'active': 0, 'max_active': 1, 'latency_ms': 1}
+PASS Guardian «Degradado» (não «Operacional») quando uma dependência crítica (Ollama do Core) falha {'state': 'degraded', 'label': 'Degradado', 'detail': 'o Guardian responde, mas o servidor de modelos (Ollama) está indisponível: não há inferência', 'age_s': 0, 'active': 0, 'max_active': 1, 'latency_ms': 1}
+PASS falha de dependência não marca o Core como desligado (DEGRADED, processo vivo) DEGRADED
+FAIL Guardian volta a «Operacional» sozinho quando a dependência regressa {'state': 'degraded', 'label': 'Degradado', 'detail': 'o Guardian responde, mas o servidor de modelos (Ollama) está indisponível: não há inferência', 'age_s': 0, 'active': 0, 'max_active': 1, 'latency_ms': 1}
+PASS Ollama pendurado: /control/status continua rápido (mediana 1 ms, P95 2 ms) (1.2677020004048245, 1.554770999973698)
+PASS /admin/api/models com Ollama pendurado: resposta ≤ 2 s (1.º pedido, 0.02s) e imediata a seguir (1 ms) {'_loading': False, '_age_s': 0.0}
+PASS Infraestrutura: resources+guardian+engines sem bloquear mais de ~5 s no total (0.39s) 0.3863538069999777
+PASS memória pela árvore: lançador (13 MiB sozinho) + filho real = 117 MiB, 2 processos, sem dupla contagem {'memory_mb': 117, 'cpu_pct': 0.0, 'procs': 2, 'vram_mb': None, 'pids': [2460, 2461]}
+PASS a partir do filho real (o que escuta a porta) sobe ao lançador: mesma árvore, mesmos 2 processos {'memory_mb': 117, 'cpu_pct': 0.0, 'procs': 2, 'vram_mb': None, 'pids': [2460, 2461]}
+PASS «Ativar acesso externo» devolve de imediato (trabalho em segundo plano) {"ok":true,"result":{"started":true}}
+FAIL ativação concluída com sucesso, 7 passos ok [('services', 'ok', 'Gateway ligado'), ('security', 'ok', '9 verificações críticas aprovadas (gateway protegi'), ('start', 'ok', 'cloudflared iniciado (pid 2480, cloudflared)'), ('follow', 'ok', 'ligação ao Cloudflare ativa'), ('u
+FAIL Base URL termina em /v1 e é o endereço público do túnel ('http://fake-test-aurora.trycloudflare.com', None)
+FAIL /control/tunnel: cache (sem sondas no pedido), com Base URL e modo {'base_url': 'http://fake-test-aurora.trycloudflare.com/v1', 'runtime_mode': 'server', 'preflight_ok': True}
+PASS /control/tunnel responde em cache (P95 16 ms) (4.175606999979209, 15.8133669997369)
+FAIL «Testar ligação» ao endereço público responde {'url': 'http://fake-test-aurora.trycloudflare.com', 'base_url': 'http://fake-test-aurora.trycloudflare.com/v1', 'ok': False, 'detail': 'ConnectError', 'cause': 'Este computador não conseguiu resolver/ligar ao endereço público (DN
+PASS «Desativar acesso externo»: túnel parado e modo local {'state': 'OFFLINE', 'pid': None}
+FAIL Gateway desligado: falha no passo «services» com causa e solução concretas (None, None)
+PASS falha não deixa modo «server» nem cloudflared para trás 
+PASS parar e voltar a iniciar só o Gateway não deixa a bandeira de drenagem: clientes recebem 401 (não 503) 401
+PASS cloudflared em falta: passo «start» falha com causa (ficheiro não encontrado) e solução (winget) ('O ficheiro cloudflared.exe não foi encontrado (procurado em: /nonexistent/dir/cloudflared; /home/user/aurora-core/tools/cloudflared.exe; /home/user/aurora-core/cloudflared.exe; C:\\Program Files (x86)\\cloudflared\\cloudflared.e
+PASS monitor em segundo plano ativo e com idades das sondas {'loops': True, 'probe_ms': {'ollama': 85, 'worker': 83, 'core': 87, 'gateway': 35}, 'probe_age_s': {'ollama': 0.1, 'worker': 0.1, 'core': 0.1, 'gateway': 0.1}}
+
+17/25 aprovados

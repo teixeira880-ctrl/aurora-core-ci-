@@ -1,0 +1,48 @@
+== before 7c3a22d clean
+ f04 gw ms [29053.3, 29023.2, 29023.1] core ms [14011.8, 14016.0, 14013.0] idle p95 0.0034
+ calc 1 1801 0.0 0.0032 360.17 0 ['200||'] {'/v1/compute/concrete-volume': {'n': 1024, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.1}}}
+ calc 5 2212 0.0 0.0151 441.8 0 ['200||'] {'/v1/compute/concrete-volume': {'n': 1024, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.5}}}
+ calc 10 2332 0.349 0.0365 302.69 0 ['503|server_overloaded|gateway-lane:heavy', '200||'] {'/v1/compute/concrete-volume': {'n': 1024, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.8}}}
+ calc 25 3157 0.912 0.1953 55.18 0 ['503|server_overloaded|gateway-lane:heavy', '200||'] {'/v1/compute/concrete-volume': {'n': 278, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.1}}}
+ calc 50 2977 0.962 0.5045 22.04 0 ['503|server_overloaded|gateway-lane:heavy', '200||'] {'/v1/compute/concrete-volume': {'n': 112, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.3}}}
+ calc 100 2672 0.981 1.1198 10.11 0 ['503|server_overloaded|gateway-lane:heavy', '200||'] {'/v1/compute/concrete-volume': {'n': 52, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.1, 'p95': 0.1, 'max': 0.1}}}
+ chat 1 10 0.5 2.0231 1
+ chat 5 14 0.5 10.0676 1
+ chat 10 17 0.5 16.0857 1
+ chat 25 17 0.5 16.0783 1
+ chat 50 17 0.5 16.1248 1
+ chat 100 17 0.5 16.1241 1
+ mixed 1 probes n 202 err 0.649 p95 1.9799 p99 2.0218 0 chats ok 10 1
+ mixed 5 probes n 260 err 0.942 p95 10.0628 p99 10.0628 0 chats ok 13 1
+ mixed 10 probes n 300 err 0.967 p95 14.0057 p99 14.0057 0 chats ok 15 1
+ mixed 25 probes n 341 err 0.977 p95 14.0255 p99 14.0255 0 chats ok 17 1
+ mixed 50 probes n 341 err 0.977 p95 14.0246 p99 14.0246 0 chats ok 17 1
+ mixed 100 probes n 340 err 0.976 p95 14.0213 p99 14.0213 0 chats ok 17 1
+ cancel {'core_cancelled_delta': 1, 'core_active_after': 0, 'calc_after_cancel': {'status': 200, 'ms': 10.6, 'wrong': False}, 'chat_after_cancel': {'status': 200, 's': 2.02}}
+ hung {'calc_probes_1_per_s_during_hang': (1.0, None), 'gateway_ready_status': 401, 'gateway_health_status': 401, 'hung_chats_final_status': [503, 200]}
+ down chat {'status': 502, 'code': 'bad_gateway', 's': 0.021} calcs err 0.0 ready 401 None
+== after_slice1 e6f4f93 clean
+ f04 gw ms [8.8, 4.0, 4.1] core ms [1.9, 8.8, 1.8] idle p95 0.0034
+ calc 1 1725 0.0 0.0034 344.96 0 ['200||'] {'/v1/compute/concrete-volume': {'n': 1024, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.1}}}
+ calc 5 2219 0.0 0.0129 443.13 0 ['200||'] {'/v1/compute/concrete-volume': {'n': 1024, 'max_concurrent_exec': 2, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.8}}}
+ calc 10 1903 0.0 0.0396 379.13 0 ['200||'] {'/v1/compute/concrete-volume': {'n': 1024, 'max_concurrent_exec': 2, 'core_queue_ms': {'p50': 0.0, 'p95': 0.2, 'max': 1.4}}}
+ calc 25 1772 0.0 0.0877 351.31 0 ['200||'] {'/v1/compute/concrete-volume': {'n': 1024, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.9}}}
+ calc 50 1660 0.0 0.178 326.48 0 ['200||'] {'/v1/compute/concrete-volume': {'n': 1024, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.7}}}
+ calc 100 2734 0.897 1.7575 54.43 0 ['200||', '503|server_overloaded|gateway-lane:calc'] {'/v1/compute/concrete-volume': {'n': 281, 'max_concurrent_exec': 1, 'core_queue_ms': {'p50': 0.0, 'p95': 0.1, 'max': 0.2}}}
+ chat 1 10 0.5 2.0195 1
+ chat 5 14 0.5 10.0721 1
+ chat 10 17 0.5 16.0835 1
+ chat 25 17 0.5 16.0882 1
+ chat 50 17 0.5 16.1177 1
+ chat 100 17 0.5 16.0935 1
+ mixed 1 probes n 201 err 0.0 p95 0.009 p99 0.0117 0 chats ok 10 1
+ mixed 5 probes n 280 err 0.0 p95 0.0099 p99 0.0129 0 chats ok 14 1
+ mixed 10 probes n 340 err 0.0 p95 0.0083 p99 0.0107 0 chats ok 17 1
+ mixed 25 probes n 341 err 0.0 p95 0.01 p99 0.0137 0 chats ok 17 1
+ mixed 50 probes n 341 err 0.0 p95 0.01 p99 0.0189 0 chats ok 17 1
+ mixed 100 probes n 341 err 0.0 p95 0.0292 p99 0.1322 0 chats ok 17 1
+ cancel {'core_cancelled_delta': 1, 'core_active_after': 0, 'calc_after_cancel': {'status': 200, 'ms': 10.5, 'wrong': False}, 'chat_after_cancel': {'status': 200, 's': 2.02}}
+ hung {'calc_probes_1_per_s_during_hang': (0.0, 0.0108), 'gateway_ready_status': 503, 'gateway_health_status': 200, 'hung_chats_final_status': [503, 200]}
+ down chat {'status': 502, 'code': 'bad_gateway', 's': 0.021} calcs err 0.0 ready 503 {'calculations': True, 'inference': False}
+
+[exited with code 0]

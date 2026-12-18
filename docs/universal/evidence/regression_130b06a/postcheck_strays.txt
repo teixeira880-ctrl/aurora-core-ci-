@@ -1,0 +1,2 @@
+ 4162 /usr/local/bin/python3 -B -m uvicorn server.main:app --host 127.0.0.1 --port 8100
+ 4163 /usr/local/bin/python3 -B run_gateway.py

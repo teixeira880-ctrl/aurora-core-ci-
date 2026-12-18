@@ -1,0 +1,123 @@
+{
+ "benchmark": "AC-BTP-08",
+ "descricao": "Assistente BTP: CONFIRMAÇÃO da atribuição das medidas da escada (ordem e formas variadas). Escrito depois da correção, mas antes de qualquer execução, e não usado para afinar.",
+ "itens": [
+  {
+   "id": "U01",
+   "turnos": [
+    "Escada com largura de 1,2 m, para vencer 3 m, tenho 5 m de espaço"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 3
+     },
+     "espaco_horizontal_m": {
+      "num": 5
+     },
+     "largura_m": {
+      "num": 1.2
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "U02",
+   "turnos": [
+    "Preciso de dimensionar uma escada; o pé-direito é de 2,75 m e o espaço em planta é de 4,8 m"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 2.75
+     },
+     "espaco_horizontal_m": {
+      "num": 4.8
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "U03",
+   "turnos": [
+    "escada 3,15 m de altura 5,2 m de comprimento 0,9 m de largura"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 3.15
+     },
+     "espaco_horizontal_m": {
+      "num": 5.2
+     },
+     "largura_m": {
+      "num": 0.9
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "U04",
+   "turnos": [
+    "Calcula escada: espaço 3,6 m, desnível 2,7 m"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 2.7
+     },
+     "espaco_horizontal_m": {
+      "num": 3.6
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "U05",
+   "turnos": [
+    "Quero calcular uma escada de 1 m de largura que suba 2,85 m num vão de 4,5 m"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 2.85
+     },
+     "espaco_horizontal_m": {
+      "num": 4.5
+     },
+     "largura_m": {
+      "num": 1
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "U06",
+   "turnos": [
+    "Escada em L, altura total 3,30 m, disponíveis 3,40 m"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 3.3
+     },
+     "espaco_horizontal_m": {
+      "num": 3.4
+     }
+    },
+    "engine_text": true
+   }
+  }
+ ]
+}

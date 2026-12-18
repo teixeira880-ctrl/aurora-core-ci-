@@ -1,0 +1,13 @@
+{
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "modules": {
+    "primitives": "91208313e18eae88161232bedd8b41d7004d8cdc6208a311f9c64b3c545eab57",
+    "policy": "b86e65b5c6b23f72714cc7c36fbebf97753f8b4beb5c2c5ad786c8f110486670",
+    "app": "770606b4f2a0d55c3d345c99a1e3dda6a9b31079721a15b3561fbe24943deda1"
+  },
+  "source_roles": {
+    "primitives": "trusted validation helper",
+    "policy": "focused model-generated code",
+    "app": "initial model-generated facade with normalized error envelope"
+  }
+}

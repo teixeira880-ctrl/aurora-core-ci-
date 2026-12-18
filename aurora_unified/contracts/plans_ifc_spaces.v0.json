@@ -1,0 +1,67 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_plans_ifc.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "plans.ifc.spaces",
+ "label": "IFC (STEP text) -> every IfcSpace read (outline, height candidate, area/perimeter/volume by the room engine) or abstained with a reason; declared quantities compared, never used to correct",
+ "implementation": "aurora_unified/plans_ifc.py:compute",
+ "validator": "aurora_unified/plans_ifc.py:verify",
+ "input": {
+  "required": [
+   "ifc_text"
+  ],
+  "properties": {
+   "ifc_text": "IFC STEP Part 21 text (<= 64 MiB, <= 1,000,000 entities)",
+   "reference": "document reference (model name, revision)"
+  }
+ },
+ "input_schema": {
+  "type": "object",
+  "required": [
+   "ifc_text"
+  ],
+  "additionalProperties": false,
+  "properties": {
+   "ifc_text": {
+    "type": "string",
+    "minLength": 1,
+    "description": "IFC STEP Part 21 text (IFC2X3, IFC4 or IFC4X3_ADD2)"
+   },
+   "reference": {
+    "type": "string",
+    "maxLength": 200,
+    "description": "document reference (model name, revision)"
+   }
+  }
+ },
+ "output": {
+  "ok_true": [
+   "schema",
+   "units",
+   "summary",
+   "spaces",
+   "file_sha256",
+   "validation",
+   "limitations",
+   "not_read"
+  ]
+ },
+ "limitations": [
+  "IfcSpace only; one vertical IfcExtrudedAreaSolid, rectangle or straight-edged profile; others abstain per space",
+  "SI length units only; imperial/conversion-based units abstain for the whole file",
+  "extrusion depth is a height candidate requiring confirmation",
+  "declared quantities are flagged on disagreement, never used to correct"
+ ],
+ "family": "Aurora BIM",
+ "node": "digital.ifc",
+ "risk_class": "measurement"
+}

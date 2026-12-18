@@ -1,0 +1,74 @@
+{
+  "passed": 1,
+  "total": 5,
+  "results": {
+    "label": {
+      "expected": "K7M4",
+      "question": "What is the four-character code after the word BATCH? Answer with the code only.",
+      "passed": false,
+      "error_class": "ValueError",
+      "elapsed_seconds": 33.125
+    },
+    "chart": {
+      "expected": "B",
+      "question": "Which letter labels the tallest bar? Return one letter only.",
+      "passed": false,
+      "observation": {
+        "status": "abstained",
+        "answer": "",
+        "model": "qwen3-vl:4b-instruct-q4_K_M",
+        "source_sha256": "437f2aee8691c91f9dd5f969575d62c41a01beff876b05ccc38508c1f1d1d369",
+        "visual_input_sha256": "437f2aee8691c91f9dd5f969575d62c41a01beff876b05ccc38508c1f1d1d369",
+        "input_size": [
+          640,
+          380
+        ],
+        "crop": null
+      },
+      "elapsed_seconds": 27.718
+    },
+    "table": {
+      "expected": "27",
+      "question": "How many units are in the Iris row? Return only the number.",
+      "passed": false,
+      "error_class": "ValueError",
+      "elapsed_seconds": 27.532
+    },
+    "shapes": {
+      "expected": "red",
+      "question": "What color is the square? Respond with only the color.",
+      "passed": false,
+      "observation": {
+        "status": "abstained",
+        "answer": "",
+        "model": "qwen3-vl:4b-instruct-q4_K_M",
+        "source_sha256": "9365568114c5064972cba96089aaa3f49027d9ebea24c609997f0ea21ff51838",
+        "visual_input_sha256": "9365568114c5064972cba96089aaa3f49027d9ebea24c609997f0ea21ff51838",
+        "input_size": [
+          640,
+          380
+        ],
+        "crop": null
+      },
+      "elapsed_seconds": 27.297
+    },
+    "blank": {
+      "expected": null,
+      "question": "What batch code is printed in the supplied image?",
+      "passed": true,
+      "observation": {
+        "status": "abstained",
+        "answer": "",
+        "model": "qwen3-vl:4b-instruct-q4_K_M",
+        "source_sha256": "84ce955c57c4ea3f30903908785321964ceaa1432c37fe98af0241f09487bd94",
+        "visual_input_sha256": "84ce955c57c4ea3f30903908785321964ceaa1432c37fe98af0241f09487bd94",
+        "input_size": [
+          640,
+          380
+        ],
+        "crop": null
+      },
+      "elapsed_seconds": 28.875
+    }
+  }
+}

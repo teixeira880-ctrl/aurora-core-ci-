@@ -1,0 +1,33 @@
+{
+ "benchmark": "AC-DIAG-07",
+ "uso": "CONFIRMAÇÃO (não inédito): paredes com vãos depois da leitura determinística dos vãos",
+ "itens": [
+  {
+   "id": "05-P10",
+   "area": "Medições",
+   "pergunta": "Quarto de 4 m x 3,5 m com pé-direito de 2,60 m. Área líquida de paredes descontando uma porta de 0,80 m x 2,00 m e duas janelas de 1,20 m x 1,00 m?",
+   "esperado": {
+    "num": [
+     [
+      35
+     ]
+    ],
+    "tol": 0.003
+   }
+  },
+  {
+   "id": "04-P20",
+   "area": "Acabamentos",
+   "pergunta": "Sala de 5 m x 4 m com pé-direito de 2,70 m. Área de paredes a pintar descontando uma porta de 0,90 m x 2,10 m e uma janela de 1,50 m x 1,20 m?",
+   "esperado": {
+    "num": [
+     [
+      44.91,
+      44.9
+     ]
+    ],
+    "tol": 0.003
+   }
+  }
+ ]
+}

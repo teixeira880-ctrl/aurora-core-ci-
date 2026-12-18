@@ -1,0 +1,225 @@
+{
+ "benchmark": "AC-BTP-02",
+ "descricao": "Assistente BTP — CONFIRMAÇÃO (reserva). Escrito antes do treino e não usado para afinar; só corre no fim.",
+ "itens": [
+  {
+   "id": "H01",
+   "pergunta": "Mostra-me o estimador",
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "estimador"
+     }
+    }
+   }
+  },
+  {
+   "id": "H02",
+   "pergunta": "Orçamento para a Sra. Ana Costa — 'Muro de vedação Leiria': 25 m de muro em bloco a 45 €/m e 3 m³ de betão a 110 €/m³",
+   "esperado": {
+    "tool": "criar_orcamento",
+    "confirm": true,
+    "args": {
+     "cliente_nome": {
+      "contains": "ana costa"
+     },
+     "titulo": {
+      "contains": "muro de vedação"
+     },
+     "items": {
+      "pairs": [
+       [
+        25,
+        45
+       ],
+       [
+        3,
+        110
+       ]
+      ]
+     }
+    },
+    "text": [
+     [
+      "1789,65",
+      "1789.65",
+      "1 789,65",
+      "1.789,65"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "H03",
+   "pergunta": "Estimativa para reabilitar 90 m² no Porto, acabamento económico",
+   "esperado": {
+    "tool": "estimar_custo",
+    "args": {
+     "tipo_projecto": {
+      "in": [
+       "reabilitacao",
+       "renovation"
+      ]
+     },
+     "surface_m2": {
+      "num": 90
+     },
+     "regiao_pt": {
+      "contains": "porto"
+     },
+     "acabamento": {
+      "eq": "economico"
+     }
+    }
+   }
+  },
+  {
+   "id": "H04",
+   "pergunta": "Qual o preço do cimento CEM II 32,5 em saco de 25 kg?",
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "contains": "cimento"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "H05",
+   "pergunta": "Exporta o excel do orçamento",
+   "esperado": {
+    "tool": "pedir_precisao",
+    "args": {
+     "campo": {
+      "in": [
+       "orcamento_id"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "H06",
+   "pergunta": "Dimensiona uma escada recta: desnível de 3,06 m, largura 0,90 m, espaço disponível 4,5 m",
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 3.06
+     },
+     "espaco_horizontal_m": {
+      "num": 4.5
+     },
+     "largura_m": {
+      "num": 0.9
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "H07",
+   "pergunta": "Faz o metrado da planta",
+   "esperado": {
+    "tool": "pedir_precisao",
+    "args": {
+     "campo": {
+      "in": [
+       "plan_id"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "H08",
+   "pergunta": "Que diz o REH sobre os coeficientes de transmissão térmica máximos?",
+   "esperado": {
+    "tool": "pesquisar_norma",
+    "args": {
+     "tipo": {
+      "eq": "REH"
+     }
+    }
+   }
+  },
+  {
+   "id": "H09",
+   "pergunta": "Adiciona 2 portas interiores a 250 € cada ao orçamento orc_0011aabbccdd",
+   "esperado": {
+    "tool": "adicionar_item_orcamento",
+    "confirm": true,
+    "args": {
+     "orcamento_id": {
+      "eq": "orc_0011aabbccdd"
+     },
+     "qtd": {
+      "num": 2
+     },
+     "preco_unit_eur": {
+      "num": 250
+     }
+    }
+   }
+  },
+  {
+   "id": "H10",
+   "pergunta": "O que é o betão C30/37?",
+   "esperado": {
+    "tool": "conversa",
+    "text": [
+     [
+      "30"
+     ],
+     [
+      "37"
+     ],
+     [
+      "mpa"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "H11",
+   "pergunta": "Abre o Plans Pro",
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "plans-pro"
+     }
+    }
+   }
+  },
+  {
+   "id": "H12",
+   "pergunta": "Quanto custa construir uma casa de 200 m² em Faro, gama premium?",
+   "esperado": {
+    "tool": "estimar_custo",
+    "args": {
+     "tipo_projecto": {
+      "eq": "maison_neuve"
+     },
+     "surface_m2": {
+      "num": 200
+     },
+     "regiao_pt": {
+      "contains": "faro"
+     },
+     "acabamento": {
+      "eq": "premium"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .]*(€|eur)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Aurora Intelligence Lab: EXPERIMENTAL only. Never installed in the commercial installation.
+# wasmtime: rc575_sandbox (code lab); opencv-contrib-python: rc_video / benchmark_creative only (LEGAL_REVIEW_REQUIRED:
+# the wheels bundle LGPL Qt5/FFmpeg); playwright: browser benchmark; reportlab: PDF fixture builder.
+-r workers.txt
+wasmtime==51.0.0
+playwright==1.65.3
+reportlab==5.1.3
+opencv-contrib-python==4.10.0.84

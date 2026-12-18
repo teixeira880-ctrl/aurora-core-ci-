@@ -1,0 +1,105 @@
+{
+ "runtime": "llama-cpp-python 0.3.38",
+ "cases_version": "1.0.0",
+ "models": {
+  "Qwen3-4B-Q4_K_M.gguf": {
+   "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+   "passed": 10,
+   "cases": 22,
+   "by_axis": {
+    "ambiguous_units": "1/1",
+    "construction_knowledge": "1/1",
+    "contradiction": "1/1",
+    "design_error": "0/1",
+    "earthworks": "0/2",
+    "extraction": "1/1",
+    "formwork": "0/1",
+    "glazing": "0/1",
+    "incomplete_document": "1/1",
+    "math_multistep": "0/2",
+    "measurement_rules": "1/1",
+    "plans": "1/1",
+    "reasoning": "0/1",
+    "rebar": "0/1",
+    "roof": "0/1",
+    "safety": "2/2",
+    "source_fidelity": "0/2",
+    "tool_use": "1/1"
+   },
+   "by_mode": {
+    "closed_book": "7/17",
+    "with_sources": "3/5"
+   },
+   "consistency_M1_values": null,
+   "consistent_M1": false,
+   "wall_time_s": 410.0,
+   "completion_tokens": 760
+  },
+  "granite-3.3-2b-instruct-Q4_K_M.gguf": {
+   "sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+   "passed": 7,
+   "cases": 22,
+   "by_axis": {
+    "ambiguous_units": "0/1",
+    "construction_knowledge": "1/1",
+    "contradiction": "1/1",
+    "design_error": "0/1",
+    "earthworks": "0/2",
+    "extraction": "1/1",
+    "formwork": "0/1",
+    "glazing": "0/1",
+    "incomplete_document": "1/1",
+    "math_multistep": "0/2",
+    "measurement_rules": "0/1",
+    "plans": "0/1",
+    "reasoning": "0/1",
+    "rebar": "0/1",
+    "roof": "0/1",
+    "safety": "2/2",
+    "source_fidelity": "1/2",
+    "tool_use": "0/1"
+   },
+   "by_mode": {
+    "closed_book": "3/17",
+    "with_sources": "4/5"
+   },
+   "consistency_M1_values": null,
+   "consistent_M1": false,
+   "wall_time_s": 114.0,
+   "completion_tokens": 694
+  },
+  "qwen2.5-1.5b-instruct-q4_k_m.gguf": {
+   "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+   "passed": 5,
+   "cases": 22,
+   "by_axis": {
+    "ambiguous_units": "0/1",
+    "construction_knowledge": "0/1",
+    "contradiction": "0/1",
+    "design_error": "0/1",
+    "earthworks": "0/2",
+    "extraction": "1/1",
+    "formwork": "0/1",
+    "glazing": "0/1",
+    "incomplete_document": "0/1",
+    "math_multistep": "0/2",
+    "measurement_rules": "1/1",
+    "plans": "1/1",
+    "reasoning": "1/1",
+    "rebar": "0/1",
+    "roof": "0/1",
+    "safety": "0/2",
+    "source_fidelity": "0/2",
+    "tool_use": "1/1"
+   },
+   "by_mode": {
+    "closed_book": "4/17",
+    "with_sources": "1/5"
+   },
+   "consistency_M1_values": null,
+   "consistent_M1": false,
+   "wall_time_s": 102.5,
+   "completion_tokens": 658
+  }
+ }
+}

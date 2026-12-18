@@ -1,0 +1,15 @@
+{
+  "_note": "Configuracao de arranque oficial sem chaves. Os caminhos relativos sao para um checkout com .venv na raiz.",
+  "host": "127.0.0.1",
+  "core_python": ".venv\\Scripts\\python.exe",
+  "core_module": "server.main:app",
+  "ports": {
+    "core": 8000,
+    "gateway": 8001,
+    "worker": 8002,
+    "ollama": 11434
+  },
+  "unified_control": "aurora_unified\\control.py",
+  "control_python": ".venv\\Scripts\\python.exe",
+  "health_timeout_seconds": 40
+}

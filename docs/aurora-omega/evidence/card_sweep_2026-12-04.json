@@ -1,0 +1,751 @@
+{
+ "retrieved_utc": "2026-12-04T09:23:25Z",
+ "models": {
+  "bge-m3": {
+   "repo": "BAAI/bge-m3",
+   "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "granite-3.3-2b-instruct": {
+   "repo": "ibm-granite/granite-3.3-2b-instruct",
+   "revision": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+   "readme_status": 200,
+   "family_mentions": [
+    "Llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "granite-3.3-8b-instruct": {
+   "repo": "ibm-granite/granite-3.3-8b-instruct",
+   "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+   "readme_status": 200,
+   "family_mentions": [
+    "Llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "mistral-7b-instruct-v0.3": {
+   "repo": "mistralai/Mistral-7B-Instruct-v0.3",
+   "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen2.5-7b-instruct": {
+   "repo": "Qwen/Qwen2.5-7B-Instruct",
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen2.5-coder-7b-instruct": {
+   "repo": "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3-4b": {
+   "repo": "Qwen/Qwen3-4B",
+   "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+   "readme_status": 200,
+   "family_mentions": [
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3-4b-instruct-2507": {
+   "repo": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "readme_status": 200,
+   "family_mentions": [
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3-vl-4b-instruct": {
+   "repo": "Qwen/Qwen3-VL-4B-Instruct",
+   "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "bge-reranker-v2-m3": {
+   "repo": "BAAI/bge-reranker-v2-m3",
+   "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+   "readme_status": 200,
+   "family_mentions": [
+    "gemma",
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "colqwen2-v1.0": {
+   "repo": "vidore/colqwen2-v1.0",
+   "revision": "2b6ac8fb37f46a49e4841e599583d00ae8a20117",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 404,
+   "auto_map": null
+  },
+  "da3metric-large": {
+   "repo": "depth-anything/DA3METRIC-LARGE",
+   "revision": "4010e39f3634a45bc60553321fb49fb760bd594e",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "deepseek-ocr": {
+   "repo": "deepseek-ai/DeepSeek-OCR",
+   "revision": "9f30c71f441d010e5429c532364a86705536c53a",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "modeling_deepseekocr.DeepseekOCRConfig",
+    "AutoModel": "modeling_deepseekocr.DeepseekOCRForCausalLM"
+   }
+  },
+  "deepseek-ocr-2": {
+   "repo": "deepseek-ai/DeepSeek-OCR-2",
+   "revision": "aaa02f3811945a91062062994c5c4a3f4c0af2b0",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "modeling_deepseekocr2.DeepseekOCR2Config",
+    "AutoModel": "modeling_deepseekocr2.DeepseekOCR2ForCausalLM"
+   }
+  },
+  "depth-anything-v2-small-hf": {
+   "repo": "depth-anything/Depth-Anything-V2-Small-hf",
+   "revision": "5426e4f0f36572d16453bbda7a8389317b1bef99",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "dinov2-base": {
+   "repo": "facebook/dinov2-base",
+   "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "docling-layout-heron": {
+   "repo": "docling-project/docling-layout-heron",
+   "revision": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "docling-models": {
+   "repo": "docling-project/docling-models",
+   "revision": "2199320848bb9a8a519d22e4b528185a4f9a6f64",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "dots.ocr": {
+   "repo": "dots-studio/dots.ocr",
+   "revision": "c0111ce6bc07803dbc267932ffef0ae3a51dc951",
+   "readme_status": 200,
+   "family_mentions": [
+    "Qwen2.5-VL-72B"
+   ],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_dots.DotsOCRConfig",
+    "AutoModelForCausalLM": "modeling_dots_ocr.DotsOCRForCausalLM"
+   }
+  },
+  "florence-2-large": {
+   "repo": "microsoft/Florence-2-large",
+   "revision": "21a599d414c4d928c9032694c424fb94458e3594",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_florence2.Florence2Config",
+    "AutoModelForCausalLM": "modeling_florence2.Florence2ForConditionalGeneration"
+   }
+  },
+  "glm-ocr": {
+   "repo": "zai-org/GLM-OCR",
+   "revision": "2e85a62840ccac27daa451df36c736c4636b8628",
+   "readme_status": 200,
+   "family_mentions": [
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "got-ocr-2.0-hf": {
+   "repo": "stepfun-ai/GOT-OCR-2.0-hf",
+   "revision": "d3017ef2c2c1395888c8d635c5e0508bcb0ac78d",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "granite-docling-258m": {
+   "repo": "ibm-granite/granite-docling-258M",
+   "revision": "cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a",
+   "readme_status": 200,
+   "family_mentions": [
+    "Llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "granite-docling-v2-2b": {
+   "repo": "ibm-granite/granite-docling-v2-2b",
+   "revision": "1a542535d21bf6cc423f9b0fa96e94641b65217a",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "grounding-dino-base": {
+   "repo": "IDEA-Research/grounding-dino-base",
+   "revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+   "readme_status": 200,
+   "family_mentions": [
+    "hunyuan"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "gte-moderncolbert-v1": {
+   "repo": "lightonai/GTE-ModernColBERT-v1",
+   "revision": "25f6f7bb8237b7ae25ae1d9b805ce17c0d1cc639",
+   "readme_status": 200,
+   "family_mentions": [
+    "gemma"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "gte-multilingual-base": {
+   "repo": "Alibaba-NLP/gte-multilingual-base",
+   "revision": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "lightonocr-2-1b": {
+   "repo": "lightonai/LightOnOCR-2-1B",
+   "revision": "be7c41313c30e940fe5571de59e5fabc779e00c8",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "lightonocr-3-1b": {
+   "repo": "lightonai/LightOnOCR-3-1B",
+   "revision": "23d544085c886bbdace647bcfab91203299417e2",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "map-anything-apache-v1": {
+   "repo": "facebook/map-anything-apache-v1",
+   "revision": "59bcb2c461d5439939f91e5608877db5c58363eb",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "mineru2.5-pro-2605-1.2b": {
+   "repo": "opendatalab/MinerU2.5-Pro-2605-1.2B",
+   "revision": "08aaea840498d49ce16247b6263196cf02814885",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "mistral-multimodal-embed-1b": {
+   "repo": "mistralai/Mistral-Multimodal-Embed-1B",
+   "revision": "bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff",
+   "readme_status": 200,
+   "family_mentions": [
+    "Gemma"
+   ],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_mistral_contrastive.MistralContrastiveConfig",
+    "AutoImageProcessor": "image_processing_mistral_contrastive.MistralContrastiveImageProcessor",
+    "AutoModel": "modeling_mistral_contrastive.MistralContrastiveModel"
+   }
+  },
+  "moge-2-vitl-normal": {
+   "repo": "Ruicheng/moge-2-vitl-normal",
+   "revision": "cb0e8bbd6b1e243589717c78e750b1ba4c093acf",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 404,
+   "auto_map": null
+  },
+  "moge-3-vitl": {
+   "repo": "Ruicheng/moge-3-vitl",
+   "revision": "184008f877d7ad1ad4c2cd2182a9bd1f63d0e5be",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 404,
+   "auto_map": null
+  },
+  "mxbai-rerank-large-v2": {
+   "repo": "mixedbread-ai/mxbai-rerank-large-v2",
+   "revision": "ca7e1ee484c37c0ddd8d178a9a5c33cec575c5e6",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "olmocr-2-7b-1025": {
+   "repo": "allenai/olmOCR-2-7B-1025",
+   "revision": "7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "paddleocr-vl-1.8": {
+   "repo": "PaddlePaddle/PaddleOCR-VL-1.8",
+   "revision": "ca6cbfe01cd8f7a226fdc4d0fcfed35f81695e0f",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_paddleocr_vl.PaddleOCRVLConfig",
+    "AutoModel": "modeling_paddleocr_vl.PaddleOCRVLForConditionalGeneration",
+    "AutoModelForCausalLM": "modeling_paddleocr_vl.PaddleOCRVLForConditionalGeneration"
+   }
+  },
+  "pp-doclayoutv3_safetensors": {
+   "repo": "PaddlePaddle/PP-DocLayoutV3_safetensors",
+   "revision": "e4f489dc536556fc1be02b973ba06756e0d4a2ac",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "pp-ocrv5_server_rec": {
+   "repo": "PaddlePaddle/PP-OCRv5_server_rec",
+   "revision": "b26c3587fda8da3c8ec0ce357214b4d661ff1558",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3-embedding-0.6b": {
+   "repo": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "readme_status": 200,
+   "family_mentions": [
+    "gemma"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3-embedding-8b": {
+   "repo": "Qwen/Qwen3-Embedding-8B",
+   "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+   "readme_status": 200,
+   "family_mentions": [
+    "gemma"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3-reranker-0.6b": {
+   "repo": "Qwen/Qwen3-Reranker-0.6B",
+   "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3-reranker-8b": {
+   "repo": "Qwen/Qwen3-Reranker-8B",
+   "revision": "77d193c791ed757ca307ee72715aa132723da912",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3-vl-embedding-2b": {
+   "repo": "Qwen/Qwen3-VL-Embedding-2B",
+   "revision": "9f2f7e710d6d81056aa5c0a4f04764fec6bb7bda",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3-vl-reranker-2b": {
+   "repo": "Qwen/Qwen3-VL-Reranker-2B",
+   "revision": "4bd860ac4f15ad1897a214615cccc700f8f71818",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "sam2.1-hiera-large": {
+   "repo": "facebook/sam2.1-hiera-large",
+   "revision": "665f8e2ad61cf5f53d65644ff27c8ee525124610",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "snowflake-arctic-embed-l-v2.0": {
+   "repo": "Snowflake/snowflake-arctic-embed-l-v2.0",
+   "revision": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "unlimited-ocr-2": {
+   "repo": "baidu/Unlimited-OCR-2",
+   "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "modeling_unlimitedocr.UnlimitedOCRConfig",
+    "AutoModel": "modeling_unlimitedocr.UnlimitedOCRForCausalLM"
+   }
+  },
+  "aion-1.0-instruct-2.3b": {
+   "repo": "microsoft/Aion-1.0-Instruct-2.3B",
+   "revision": "c29e95f3e7ad3df7f539aba7c362d3f654091563",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_aion_instruct.AionInstructConfig",
+    "AutoModel": "modeling_aion_instruct.AionInstructModel",
+    "AutoModelForCausalLM": "modeling_aion_instruct.AionInstructForCausalLM"
+   }
+  },
+  "command-a-plus-05-2026-bf16": {
+   "repo": "CohereLabs/command-a-plus-05-2026-bf16",
+   "revision": "5fb6fde5fd12ff89356aae552e11883bc49f069b",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "deepseek-v4-pro-0813": {
+   "repo": "deepseek-ai/DeepSeek-V4-Pro-0813",
+   "revision": "72e1d3230f6c080a530b0a1d46f8eb4602340597",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "deepseek-v4.1-flash": {
+   "repo": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "revision": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "glm-5.3-flash": {
+   "repo": "zai-org/GLM-5.3-Flash",
+   "revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "gpt-oss-120b": {
+   "repo": "openai/gpt-oss-120b",
+   "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+   "readme_status": 200,
+   "family_mentions": [
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "gpt-oss-20b": {
+   "repo": "openai/gpt-oss-20b",
+   "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+   "readme_status": 200,
+   "family_mentions": [
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "granite-4.2-30b": {
+   "repo": "ibm-granite/granite-4.2-30b",
+   "revision": "9e668ce1c538387ef24d3644e9b0606647762636",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "granite-4.2-8b": {
+   "repo": "ibm-granite/granite-4.2-8b",
+   "revision": "a7042144125ce5ae64f89610e8289647fc000b9a",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "granite-vision-5.0-4b": {
+   "repo": "ibm-granite/granite-vision-5.0-4b",
+   "revision": "3f336654d2c97e104c69039dbaa86aad50754069",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "hy3": {
+   "repo": "tencent/Hy3",
+   "revision": "a960ebc3da325ba167f069f76c41eb62c9280d22",
+   "readme_status": 200,
+   "family_mentions": [
+    "Hunyuan",
+    "hunyuan"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "internvl3_5-8b": {
+   "repo": "OpenGVLab/InternVL3_5-8B",
+   "revision": "9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_internvl_chat.InternVLChatConfig",
+    "AutoModel": "modeling_internvl_chat.InternVLChatModel",
+    "AutoModelForCausalLM": "modeling_internvl_chat.InternVLChatModel"
+   }
+  },
+  "kimi-linear-48b-a3b-instruct": {
+   "repo": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+   "revision": "e1df551a447157d4658b573f9a695d57658590e9",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_kimi.KimiLinearConfig",
+    "AutoModel": "modeling_kimi.KimiLinearModel",
+    "AutoModelForCausalLM": "modeling_kimi.KimiLinearForCausalLM"
+   }
+  },
+  "minicpm-v-4.7-1b": {
+   "repo": "openbmb/MiniCPM-V-4.7-1B",
+   "revision": "ad9bf379feb71204c888b22923d63322452407f9",
+   "readme_status": 200,
+   "family_mentions": [
+    "LLaMA",
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "minicpm5-15b-a2.5b": {
+   "repo": "openbmb/MiniCPM5-15B-A2.5B",
+   "revision": "7fb38b9e63b56bf2bf9558a961bccca65fc2d2b6",
+   "readme_status": 200,
+   "family_mentions": [
+    "Gemma",
+    "LLaMA",
+    "Llama",
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "mistral-small-3.2-24b-instruct-2506": {
+   "repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "molmo3-8b": {
+   "repo": "allenai/Molmo3-8B",
+   "revision": "c142d44cd6a01715a847701b4e6c6c40a5476590",
+   "readme_status": 200,
+   "family_mentions": [
+    "Gemma",
+    "non-commercial"
+   ],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_molmo3.Molmo3Config",
+    "AutoModelForImageTextToText": "modeling_molmo3.Molmo3ForConditionalGeneration"
+   }
+  },
+  "olmo-3-7b-instruct": {
+   "repo": "allenai/Olmo-3-7B-Instruct",
+   "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "phi-4": {
+   "repo": "microsoft/phi-4",
+   "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+   "readme_status": 200,
+   "family_mentions": [
+    "Llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "phi-4-mini-instruct": {
+   "repo": "microsoft/Phi-4-mini-instruct",
+   "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+   "readme_status": 200,
+   "family_mentions": [
+    "Gemma",
+    "Llama"
+   ],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_phi3.Phi3Config",
+    "AutoModelForCausalLM": "modeling_phi3.Phi3ForCausalLM",
+    "AutoTokenizer": "Xenova/gpt-4o"
+   }
+  },
+  "qwen3-vl-8b-instruct": {
+   "repo": "Qwen/Qwen3-VL-8B-Instruct",
+   "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3.5-9b": {
+   "repo": "Qwen/Qwen3.5-9B",
+   "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen3.8-27b": {
+   "repo": "Qwen/Qwen3.8-27B",
+   "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "qwen4-35b-a3b": {
+   "repo": "Qwen/Qwen4-35B-A3B",
+   "revision": "849378c8db0d4537b7c6731738147378729d8920",
+   "readme_status": 200,
+   "family_mentions": [
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "seed-oss-36b-instruct": {
+   "repo": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+   "revision": "497f1dca95ebdec98e41d517b9f060ee753c902f",
+   "readme_status": 200,
+   "family_mentions": [
+    "Gemma"
+   ],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "step-3.7-flash": {
+   "repo": "stepfun-ai/Step-3.7-Flash",
+   "revision": "5f6244077ac62e04eec3f320501ff8c2b293373a",
+   "readme_status": 200,
+   "family_mentions": [
+    "LLAMA",
+    "llama"
+   ],
+   "config_status": 200,
+   "auto_map": {
+    "AutoConfig": "configuration_step3p7.Step3p7Config",
+    "AutoProcessor": "processing_step3.Step3VLProcessor",
+    "AutoModelForCausalLM": "modeling_step3p7.Step3p7ForConditionalGeneration"
+   }
+  },
+  "flux.2-klein-4b": {
+   "repo": "black-forest-labs/FLUX.2-klein-4B",
+   "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+   "readme_status": 200,
+   "family_mentions": [
+    "Non-Commercial",
+    "non-commercial"
+   ],
+   "config_status": 404,
+   "auto_map": null
+  },
+  "qwen3-tts-12hz-1.7b-base": {
+   "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "trellis.2-4b": {
+   "repo": "microsoft/TRELLIS.2-4B",
+   "revision": "af44b45f2e35a493886929c6d786e563ec68364d",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 404,
+   "auto_map": null
+  },
+  "wan2.2-ti2v-5b-diffusers": {
+   "repo": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+   "revision": "b8fff7315c768468a5333511427288870b2e9635",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 404,
+   "auto_map": null
+  },
+  "whisper-large-v3-turbo": {
+   "repo": "openai/whisper-large-v3-turbo",
+   "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 200,
+   "auto_map": null
+  },
+  "z-image-turbo": {
+   "repo": "Tongyi-MAI/Z-Image-Turbo",
+   "revision": "f332072aa78be7aecdf3ee76d5c247082da564a6",
+   "readme_status": 200,
+   "family_mentions": [],
+   "config_status": 404,
+   "auto_map": null
+  }
+ }
+}

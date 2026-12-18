@@ -1,0 +1,38 @@
+{
+ "seed": 20261211,
+ "excluded": [
+  "sample_calib",
+  "sample_heldout",
+  "sample_n20"
+ ],
+ "suites": {
+  "gsm8k": [
+   "gsm8k-0229",
+   "gsm8k-0284",
+   "gsm8k-0320",
+   "gsm8k-0331",
+   "gsm8k-0467",
+   "gsm8k-0480",
+   "gsm8k-0486",
+   "gsm8k-0653",
+   "gsm8k-0659",
+   "gsm8k-0758",
+   "gsm8k-0905",
+   "gsm8k-0926",
+   "gsm8k-0970",
+   "gsm8k-1084",
+   "gsm8k-1085",
+   "gsm8k-1107"
+  ],
+  "mbpp": [
+   "mbpp-160",
+   "mbpp-171",
+   "mbpp-229",
+   "mbpp-268",
+   "mbpp-395",
+   "mbpp-448",
+   "mbpp-458",
+   "mbpp-71"
+  ]
+ }
+}

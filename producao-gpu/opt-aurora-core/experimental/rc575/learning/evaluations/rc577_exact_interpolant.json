@@ -1,0 +1,1262 @@
+{
+  "seed": 5772026,
+  "passed": 115,
+  "total": 115,
+  "rows": [
+    {
+      "operation": "derivative",
+      "sample_count": 2,
+      "trial": 0,
+      "expected": "-5",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-5"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 2,
+      "trial": 0,
+      "expected": "-16/5",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-16/5"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 2,
+      "trial": 1,
+      "expected": "-1",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-1"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 2,
+      "trial": 1,
+      "expected": "-21/2",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-21/2"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 2,
+      "trial": 2,
+      "expected": "3",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "3"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 2,
+      "trial": 2,
+      "expected": "141/10",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "141/10"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 2,
+      "trial": 3,
+      "expected": "3",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "3"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 2,
+      "trial": 3,
+      "expected": "448/25",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "448/25"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 2,
+      "trial": 4,
+      "expected": "-4",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-4"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 2,
+      "trial": 4,
+      "expected": "-58/5",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-58/5"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 3,
+      "trial": 0,
+      "expected": "-60/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-60/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 3,
+      "trial": 0,
+      "expected": "1378/75",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1378/75"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 3,
+      "trial": 1,
+      "expected": "-23/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-23/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 3,
+      "trial": 1,
+      "expected": "1379/150",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1379/150"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 3,
+      "trial": 2,
+      "expected": "65/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "65/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 3,
+      "trial": 2,
+      "expected": "132/125",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "132/125"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 3,
+      "trial": 3,
+      "expected": "6",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "6"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 3,
+      "trial": 3,
+      "expected": "-142/25",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-142/25"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 3,
+      "trial": 4,
+      "expected": "-3/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-3/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 3,
+      "trial": 4,
+      "expected": "1748/375",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1748/375"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 4,
+      "trial": 0,
+      "expected": "0",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "0"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 4,
+      "trial": 0,
+      "expected": "-529/750",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-529/750"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 4,
+      "trial": 1,
+      "expected": "-298/49",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-298/49"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 4,
+      "trial": 1,
+      "expected": "-13027/750",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-13027/750"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 4,
+      "trial": 2,
+      "expected": "6",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "6"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 4,
+      "trial": 2,
+      "expected": "-1148/375",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-1148/375"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 4,
+      "trial": 3,
+      "expected": "-102/49",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-102/49"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 4,
+      "trial": 3,
+      "expected": "40963/1875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "40963/1875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 4,
+      "trial": 4,
+      "expected": "292/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "292/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 4,
+      "trial": 4,
+      "expected": "-1121/3750",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-1121/3750"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 5,
+      "trial": 0,
+      "expected": "72",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "72"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 5,
+      "trial": 0,
+      "expected": "16138/46875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "16138/46875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 5,
+      "trial": 1,
+      "expected": "120",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "120"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 5,
+      "trial": 1,
+      "expected": "-8003/500",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-8003/500"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 5,
+      "trial": 2,
+      "expected": "-120/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-120/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 5,
+      "trial": 2,
+      "expected": "-1366576/46875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-1366576/46875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 5,
+      "trial": 3,
+      "expected": "-6420/49",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-6420/49"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 5,
+      "trial": 3,
+      "expected": "-26544/3125",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-26544/3125"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 5,
+      "trial": 4,
+      "expected": "1224/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1224/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 5,
+      "trial": 4,
+      "expected": "1581569/93750",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1581569/93750"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 6,
+      "trial": 0,
+      "expected": "-1224/49",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-1224/49"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 6,
+      "trial": 0,
+      "expected": "2943257/93750",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "2943257/93750"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 6,
+      "trial": 1,
+      "expected": "-187220/2401",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-187220/2401"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 6,
+      "trial": 1,
+      "expected": "-27072/3125",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-27072/3125"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 6,
+      "trial": 2,
+      "expected": "2",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "2"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 6,
+      "trial": 2,
+      "expected": "1031009/187500",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1031009/187500"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 6,
+      "trial": 3,
+      "expected": "-17967/2401",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-17967/2401"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 6,
+      "trial": 3,
+      "expected": "766407/31250",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "766407/31250"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 6,
+      "trial": 4,
+      "expected": "576/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "576/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 6,
+      "trial": 4,
+      "expected": "-59778/15625",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-59778/15625"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 7,
+      "trial": 0,
+      "expected": "-81696/49",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-81696/49"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 7,
+      "trial": 0,
+      "expected": "225997/6562500",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "225997/6562500"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 7,
+      "trial": 1,
+      "expected": "-1434558/16807",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-1434558/16807"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 7,
+      "trial": 1,
+      "expected": "-13506824/1640625",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-13506824/1640625"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 7,
+      "trial": 2,
+      "expected": "-19735/16807",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-19735/16807"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 7,
+      "trial": 2,
+      "expected": "-37749088/1640625",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-37749088/1640625"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 7,
+      "trial": 3,
+      "expected": "2160",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "2160"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 7,
+      "trial": 3,
+      "expected": "1383/14",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1383/14"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 7,
+      "trial": 4,
+      "expected": "-1080/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-1080/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 7,
+      "trial": 4,
+      "expected": "-1864/105",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-1864/105"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 8,
+      "trial": 0,
+      "expected": "-20160",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-20160"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 8,
+      "trial": 0,
+      "expected": "-4947101/6562500",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-4947101/6562500"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 8,
+      "trial": 1,
+      "expected": "-550608/49",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-550608/49"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 8,
+      "trial": 1,
+      "expected": "-992174/328125",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-992174/328125"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 8,
+      "trial": 2,
+      "expected": "-12240",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-12240"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 8,
+      "trial": 2,
+      "expected": "-3149732443/13125000",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-3149732443/13125000"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 8,
+      "trial": 3,
+      "expected": "-25200",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-25200"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 8,
+      "trial": 3,
+      "expected": "-12117532/78125",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-12117532/78125"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 8,
+      "trial": 4,
+      "expected": "-421272/49",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-421272/49"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 8,
+      "trial": 4,
+      "expected": "-944923/187500",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-944923/187500"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 9,
+      "trial": 0,
+      "expected": "1808721/823543",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1808721/823543"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 9,
+      "trial": 0,
+      "expected": "-71450569021/984375000",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-71450569021/984375000"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 9,
+      "trial": 1,
+      "expected": "-59040",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-59040"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 9,
+      "trial": 1,
+      "expected": "7328975357/123046875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "7328975357/123046875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 9,
+      "trial": 2,
+      "expected": "-230400",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-230400"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 9,
+      "trial": 2,
+      "expected": "-1804212449/35156250",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-1804212449/35156250"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 9,
+      "trial": 3,
+      "expected": "-4272/343",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-4272/343"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 9,
+      "trial": 3,
+      "expected": "1753225271/140625000",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1753225271/140625000"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 9,
+      "trial": 4,
+      "expected": "97968/16807",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "97968/16807"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 9,
+      "trial": 4,
+      "expected": "44159058/13671875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "44159058/13671875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 10,
+      "trial": 0,
+      "expected": "-14846611/5764801",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-14846611/5764801"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 10,
+      "trial": 0,
+      "expected": "-4012122664/41015625",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-4012122664/41015625"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 10,
+      "trial": 1,
+      "expected": "-725760",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-725760"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 10,
+      "trial": 1,
+      "expected": "14259246104/123046875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "14259246104/123046875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 10,
+      "trial": 2,
+      "expected": "167172/16807",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "167172/16807"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 10,
+      "trial": 2,
+      "expected": "-20483168/3515625",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-20483168/3515625"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 10,
+      "trial": 3,
+      "expected": "220463498/823543",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "220463498/823543"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 10,
+      "trial": 3,
+      "expected": "-336651037088/3076171875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-336651037088/3076171875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 10,
+      "trial": 4,
+      "expected": "-189913872/2401",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-189913872/2401"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 10,
+      "trial": 4,
+      "expected": "-7912433079/390625000",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-7912433079/390625000"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 11,
+      "trial": 0,
+      "expected": "-10886400",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-10886400"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 11,
+      "trial": 0,
+      "expected": "1101745763259/6015625000",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1101745763259/6015625000"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 11,
+      "trial": 1,
+      "expected": "423048/16807",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "423048/16807"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 11,
+      "trial": 1,
+      "expected": "-84325590151/984375000",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-84325590151/984375000"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 11,
+      "trial": 2,
+      "expected": "13752",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "13752"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 11,
+      "trial": 2,
+      "expected": "-64796858336/966796875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-64796858336/966796875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 11,
+      "trial": 3,
+      "expected": "-182641680/49",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-182641680/49"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 11,
+      "trial": 3,
+      "expected": "-18415784393984/33837890625",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-18415784393984/33837890625"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 11,
+      "trial": 4,
+      "expected": "1433520/343",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "1433520/343"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 11,
+      "trial": 4,
+      "expected": "331644036388/966796875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "331644036388/966796875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 12,
+      "trial": 0,
+      "expected": "-39916800",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-39916800"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 12,
+      "trial": 0,
+      "expected": "34102712488597/90234375000",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "34102712488597/90234375000"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 12,
+      "trial": 1,
+      "expected": "-183928320/7",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-183928320/7"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 12,
+      "trial": 1,
+      "expected": "-191925150507/15039062500",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-191925150507/15039062500"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 12,
+      "trial": 2,
+      "expected": "62928",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "62928"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 12,
+      "trial": 2,
+      "expected": "-446757965327/225585937500",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-446757965327/225585937500"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 12,
+      "trial": 3,
+      "expected": "-60576",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "-60576"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 12,
+      "trial": 3,
+      "expected": "412005568/966796875",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "412005568/966796875"
+      },
+      "passed": true
+    },
+    {
+      "operation": "derivative",
+      "sample_count": 12,
+      "trial": 4,
+      "expected": "50803200",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "50803200"
+      },
+      "passed": true
+    },
+    {
+      "operation": "integral",
+      "sample_count": 12,
+      "trial": 4,
+      "expected": "9556334871513/150390625000",
+      "observed": {
+        "status": "exact_interpolant",
+        "value": "9556334871513/150390625000"
+      },
+      "passed": true
+    },
+    {
+      "operation": "abstention",
+      "case": "duplicate nodes",
+      "observed": {
+        "status": "abstained",
+        "reason": "sample coordinates must be distinct"
+      },
+      "passed": true
+    },
+    {
+      "operation": "abstention",
+      "case": "unsupported operation",
+      "observed": {
+        "status": "abstained",
+        "reason": "unsupported operation or conflicting parameters"
+      },
+      "passed": true
+    },
+    {
+      "operation": "abstention",
+      "case": "float samples",
+      "observed": {
+        "status": "abstained",
+        "reason": "samples and coordinates must use exact rational numbers"
+      },
+      "passed": true
+    },
+    {
+      "operation": "abstention",
+      "case": "too many nodes",
+      "observed": {
+        "status": "abstained",
+        "reason": "expected two to twelve node/value pairs"
+      },
+      "passed": true
+    },
+    {
+      "operation": "abstention",
+      "case": "incomplete request",
+      "observed": {
+        "status": "abstained",
+        "reason": "samples and coordinates must use exact rational numbers"
+      },
+      "passed": true
+    }
+  ]
+}

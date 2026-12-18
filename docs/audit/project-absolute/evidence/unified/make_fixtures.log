@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/user/aurora-core/aurora_unified/tests/make_fixtures.py", line 6, in <module>
+    out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
+               ~~~~~~~~^^^
+IndexError: list index out of range

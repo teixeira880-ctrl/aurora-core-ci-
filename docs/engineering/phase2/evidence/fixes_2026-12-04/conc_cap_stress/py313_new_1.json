@@ -1,0 +1,12 @@
+{
+ "tree_app_py": "/tmp/claude-0/s/148917314181/scratchpad/gb/aurora_unified/app.py",
+ "rounds": 10,
+ "failures": [],
+ "max_seconds_from_release_to_all_answered": 0.011,
+ "latency": {
+  "sequential_median_ms": 1.029,
+  "sequential_p95_ms": 1.347,
+  "concurrent_total_s": 2.531,
+  "concurrent_req_per_s": 790.3
+ }
+}

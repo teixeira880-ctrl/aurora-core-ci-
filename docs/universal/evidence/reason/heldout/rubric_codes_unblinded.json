@@ -1,0 +1,522 @@
+[
+{
+"case": 0,
+"primary_code": "F5",
+"secondary": [
+"O1"
+],
+"note": "Divided weighted sum by 3 instead of total weight 6; no final RESPOSTA line, program uses undefined x.",
+"arm": "agent",
+"id": "rh-006"
+},
+{
+"case": 1,
+"primary_code": "F3",
+"secondary": [],
+"note": "Formulation correct but ignored instruction to round to units; result 584.86 instead of 585.",
+"arm": "engine",
+"id": "rh-002"
+},
+{
+"case": 2,
+"primary_code": "F3",
+"secondary": [
+"F1"
+],
+"note": "Forgot tonight's popcorn and candy ($10) before buying tickets; also misread Friday as Thursday.",
+"arm": "plain",
+"id": "gsm8k-0926"
+},
+{
+"case": 3,
+"primary_code": "F7",
+"secondary": [
+"F4"
+],
+"note": "Span L not given (SEM_DADOS); used section height 0.50 m as span length.",
+"arm": "engine_tools",
+"id": "rh-024"
+},
+{
+"case": 4,
+"primary_code": "F5",
+"secondary": [],
+"note": "VAT-inclusive amounts treated as net; applied rate to gross instead of amount·t/(1+t).",
+"arm": "engine",
+"id": "rh-027"
+},
+{
+"case": 5,
+"primary_code": "F7",
+"secondary": [],
+"note": "Original price unknown (SEM_DADOS); invented 100 € price.",
+"arm": "engine",
+"id": "rh-036"
+},
+{
+"case": 6,
+"primary_code": "F7",
+"secondary": [],
+"note": "Interest rate not given (SEM_DADOS); invented 5 % rate.",
+"arm": "agent",
+"id": "rh-035"
+},
+{
+"case": 7,
+"primary_code": "F7",
+"secondary": [],
+"note": "Group size unknown (SEM_DADOS); implicitly assumed one original painter.",
+"arm": "agent",
+"id": "rh-012"
+},
+{
+"case": 8,
+"primary_code": "F3",
+"secondary": [],
+"note": "Ignored stated rule cobertores = espelhos − 1; multiplied tread by 16 instead of 15.",
+"arm": "plain",
+"id": "rh-021"
+},
+{
+"case": 9,
+"primary_code": "F5",
+"secondary": [
+"F3"
+],
+"note": "Wall area counted once (two walls only) and ceiling absorption omitted from A.",
+"arm": "agent",
+"id": "rh-018"
+},
+{
+"case": 10,
+"primary_code": "F7",
+"secondary": [],
+"note": "Slab thickness not given (SEM_DADOS); treated plan area as volume.",
+"arm": "agent",
+"id": "rh-023"
+},
+{
+"case": 11,
+"primary_code": "F2",
+"secondary": [
+"O1"
+],
+"note": "Computed net filling rate times 1440 instead of time to fill; no final answer line.",
+"arm": "agent",
+"id": "rh-005"
+},
+{
+"case": 12,
+"primary_code": "A1",
+"secondary": [],
+"note": "Correct formulation; arithmetic error 0.064×205 = 13.08 instead of 13.12.",
+"arm": "plain",
+"id": "rh-037"
+},
+{
+"case": 13,
+"primary_code": "F5",
+"secondary": [],
+"note": "Constant amortization modelled wrongly: whole capital repaid in year 1, interest schedule wrong.",
+"arm": "agent",
+"id": "rh-028"
+},
+{
+"case": 14,
+"primary_code": "F5",
+"secondary": [],
+"note": "Used fractional pack unit price; ignored that packs are indivisible (3 packs + 2 singles).",
+"arm": "engine_tools",
+"id": "rh-039"
+},
+{
+"case": 15,
+"primary_code": "F5",
+"secondary": [],
+"note": "Treated boys as 60 % of population instead of 40 %.",
+"arm": "engine",
+"id": "gsm8k-1107"
+},
+{
+"case": 16,
+"primary_code": "F6",
+"secondary": [],
+"note": "Volume 0.69 m³ reported as litres; missing ×1000 conversion.",
+"arm": "agent",
+"id": "rh-020"
+},
+{
+"case": 17,
+"primary_code": "F5",
+"secondary": [],
+"note": "Multiplied distance by speed instead of dividing to get time.",
+"arm": "agent",
+"id": "gsm8k-0486"
+},
+{
+"case": 18,
+"primary_code": "F5",
+"secondary": [
+"F6"
+],
+"note": "Ignored Blondel rule and step counts; returned 288×100, unrelated to horizontal run.",
+"arm": "agent",
+"id": "rh-021"
+},
+{
+"case": 19,
+"primary_code": "F6",
+"secondary": [],
+"note": "Percentage converted twice (0.15/100); loss factor 1.0015 instead of 1.15.",
+"arm": "engine",
+"id": "rh-020"
+},
+{
+"case": 20,
+"primary_code": "O1",
+"secondary": [],
+"note": "Format: formulation correct but no final answer line or rounding; repeated tool call only.",
+"arm": "agent",
+"id": "rh-017"
+},
+{
+"case": 21,
+"primary_code": "F7",
+"secondary": [
+"F2",
+"F5"
+],
+"note": "Price unknown (SEM_DADOS); answered 25 % by adding discounts, a percentage not euros.",
+"arm": "agent",
+"id": "rh-036"
+},
+{
+"case": 22,
+"primary_code": "F5",
+"secondary": [],
+"note": "VAT-inclusive amounts treated as net; applied rate to gross values.",
+"arm": "agent",
+"id": "rh-027"
+},
+{
+"case": 23,
+"primary_code": "F1",
+"secondary": [],
+"note": "Work time read as 10−10=0 instead of 10−2=8 hours.",
+"arm": "agent",
+"id": "gsm8k-0905"
+},
+{
+"case": 24,
+"primary_code": "F6",
+"secondary": [],
+"note": "No m³→L or s→min conversion; divided m³ by L/s.",
+"arm": "engine",
+"id": "rh-019"
+},
+{
+"case": 25,
+"primary_code": "F7",
+"secondary": [],
+"note": "Original price unknown (SEM_DADOS); invented 100 € price.",
+"arm": "engine_tools",
+"id": "rh-036"
+},
+{
+"case": 26,
+"primary_code": "O1",
+"secondary": [],
+"note": "Format: value $133 correct but answer line contains text/currency, unparsed by scorer.",
+"arm": "agent",
+"id": "gsm8k-0758"
+},
+{
+"case": 27,
+"primary_code": "F7",
+"secondary": [],
+"note": "Hours worked not given (SEM_DADOS); implicitly assumed one hour per day.",
+"arm": "agent",
+"id": "rh-048"
+},
+{
+"case": 28,
+"primary_code": "F3",
+"secondary": [],
+"note": "Ignored 'round up' instruction; round(346.5) gave 346 instead of ceiling 347.",
+"arm": "agent",
+"id": "rh-016"
+},
+{
+"case": 29,
+"primary_code": "A1",
+"secondary": [],
+"note": "Correct formulation; decimal slip in volume×density (5316.6 kg per bar instead of 5.33).",
+"arm": "plain",
+"id": "rh-022"
+},
+{
+"case": 30,
+"primary_code": "F2",
+"secondary": [
+"F3"
+],
+"note": "Gave second-week total only, omitted first-week stories from overall total.",
+"arm": "agent",
+"id": "gsm8k-0284"
+},
+{
+"case": 31,
+"primary_code": "F5",
+"secondary": [],
+"note": "Only compared all-singles vs all-packs; ignored mixed purchase of 3 packs + 2 singles.",
+"arm": "agent",
+"id": "rh-039"
+},
+{
+"case": 32,
+"primary_code": "F7",
+"secondary": [],
+"note": "Rate not given (SEM_DADOS); invented 2 % rate.",
+"arm": "engine_tools",
+"id": "rh-035"
+},
+{
+"case": 33,
+"primary_code": "F7",
+"secondary": [
+"F4"
+],
+"note": "Span not given (SEM_DADOS); used section height 0.50 m as span.",
+"arm": "engine",
+"id": "rh-024"
+},
+{
+"case": 34,
+"primary_code": "F5",
+"secondary": [
+"O1"
+],
+"note": "Wrong expression 5 − (h1 − h2) instead of h1 − h2; no final answer line.",
+"arm": "agent",
+"id": "rh-010"
+},
+{
+"case": 35,
+"primary_code": "F7",
+"secondary": [],
+"note": "Rate not given (SEM_DADOS); assumed 5 %.",
+"arm": "plain",
+"id": "rh-035"
+},
+{
+"case": 36,
+"primary_code": "O1",
+"secondary": [],
+"note": "Format: correct formulation (4.8 €) but no final answer line; repeated tool call.",
+"arm": "agent",
+"id": "rh-046"
+},
+{
+"case": 37,
+"primary_code": "F5",
+"secondary": [
+"F6",
+"O1"
+],
+"note": "Tread computed as 63 − 2.88 (no 2e, mixed m/cm); no resposta variable assigned.",
+"arm": "engine",
+"id": "rh-021"
+},
+{
+"case": 38,
+"primary_code": "F5",
+"secondary": [],
+"note": "Nonsensical expression dividing remaining money by total past ticket costs plus 1.",
+"arm": "agent",
+"id": "gsm8k-0926"
+},
+{
+"case": 39,
+"primary_code": "O1",
+"secondary": [],
+"note": "Format: correct formulation (53.6 %) but malformed program and no final answer line.",
+"arm": "agent",
+"id": "rh-045"
+},
+{
+"case": 40,
+"primary_code": "F2",
+"secondary": [],
+"note": "Computed leftover fence instead of Sam's share (20 ft).",
+"arm": "agent",
+"id": "gsm8k-1084"
+},
+{
+"case": 41,
+"primary_code": "F7",
+"secondary": [],
+"note": "Radius not given (SEM_DADOS); computed litres without base area.",
+"arm": "agent",
+"id": "rh-011"
+},
+{
+"case": 42,
+"primary_code": "F5",
+"secondary": [
+"O1"
+],
+"note": "Ceil before losses then round instead of round up; program uses undefined function and comma decimals.",
+"arm": "engine_tools",
+"id": "rh-016"
+},
+{
+"case": 43,
+"primary_code": "O1",
+"secondary": [],
+"note": "Format: correct formulation but malformed program and no final answer line.",
+"arm": "agent",
+"id": "rh-025"
+},
+{
+"case": 44,
+"primary_code": "O1",
+"secondary": [],
+"note": "Format: correct formulation (221.4) but malformed program and no final answer line.",
+"arm": "agent",
+"id": "rh-026"
+},
+{
+"case": 45,
+"primary_code": "A1",
+"secondary": [],
+"note": "Correct formula; approximated 146/365 as 0.399 instead of 0.4.",
+"arm": "plain",
+"id": "rh-030"
+},
+{
+"case": 46,
+"primary_code": "F7",
+"secondary": [],
+"note": "Slab thickness not given (SEM_DADOS); treated area as volume.",
+"arm": "plain",
+"id": "rh-023"
+},
+{
+"case": 47,
+"primary_code": "F3",
+"secondary": [
+"F6"
+],
+"note": "Map scale 1:25 000 ignored; used arbitrary cm conversion, giving 48 ha.",
+"arm": "agent",
+"id": "rh-009"
+},
+{
+"case": 48,
+"primary_code": "F6",
+"secondary": [],
+"note": "Added minutes and hours directly; wrong time units for m/s.",
+"arm": "agent",
+"id": "rh-038"
+},
+{
+"case": 49,
+"primary_code": "F6",
+"secondary": [],
+"note": "Missing m³→L conversion; wrong time conversion ×3600/60.",
+"arm": "engine_tools",
+"id": "rh-019"
+},
+{
+"case": 50,
+"primary_code": "F7",
+"secondary": [],
+"note": "Fuel consumption not given (SEM_DADOS); invented 12.5 km/L plus extra stop fuel.",
+"arm": "agent",
+"id": "rh-047"
+},
+{
+"case": 51,
+"primary_code": "F5",
+"secondary": [],
+"note": "Cross-section used diameter squared without π/4; mass 4× too large.",
+"arm": "agent",
+"id": "rh-022"
+},
+{
+"case": 52,
+"primary_code": "A1",
+"secondary": [],
+"note": "Correct formula; miscalculated 1.005^−12 as 0.8659 instead of 0.9419.",
+"arm": "plain",
+"id": "rh-034"
+},
+{
+"case": 53,
+"primary_code": "F5",
+"secondary": [
+"F6"
+],
+"note": "Divided tile count by box area; also treated 250 cm as 250 m.",
+"arm": "agent",
+"id": "rh-044"
+},
+{
+"case": 54,
+"primary_code": "F7",
+"secondary": [],
+"note": "Rate not given (SEM_DADOS); invented 2 % rate.",
+"arm": "engine",
+"id": "rh-035"
+},
+{
+"case": 55,
+"primary_code": "F5",
+"secondary": [],
+"note": "VAT-inclusive amounts treated as net; applied rate to gross values.",
+"arm": "plain",
+"id": "rh-027"
+},
+{
+"case": 56,
+"primary_code": "A1",
+"secondary": [],
+"note": "Correct steps; arithmetic error 180×0.23 = 39.6 instead of 41.4.",
+"arm": "plain",
+"id": "rh-026"
+},
+{
+"case": 57,
+"primary_code": "O1",
+"secondary": [],
+"note": "Format: value $3 correct but answer line is a sentence, unparsed by scorer.",
+"arm": "agent",
+"id": "gsm8k-0659"
+},
+{
+"case": 58,
+"primary_code": "F7",
+"secondary": [
+"F4"
+],
+"note": "Span not given (SEM_DADOS); used section height 0.5 m as span.",
+"arm": "agent",
+"id": "rh-024"
+},
+{
+"case": 59,
+"primary_code": "F7",
+"secondary": [],
+"note": "Hours not given (SEM_DADOS); assumed one hour per day, five weekdays.",
+"arm": "plain",
+"id": "rh-048"
+},
+{
+"case": 60,
+"primary_code": "F6",
+"secondary": [],
+"note": "No m³→L conversion; treated result as hours and converted to minutes.",
+"arm": "agent",
+"id": "rh-019"
+}
+]

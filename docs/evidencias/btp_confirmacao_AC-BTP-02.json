@@ -1,0 +1,350 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H01",
+   "http": 200,
+   "ms": 108,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "estimador"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/estimador",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Estimador** (`/estimador`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H02",
+   "http": 200,
+   "ms": 32,
+   "grade": "OK",
+   "why": "",
+   "tool": "criar_orcamento",
+   "tool_calls": [
+    {
+     "name": "criar_orcamento",
+     "arguments": {
+      "cliente_nome": "Ana Costa",
+      "titulo": "Muro de vedação Leiria",
+      "items": [
+       {
+        "descricao": "muro em bloco",
+        "qtd": 25.0,
+        "unidade": "m",
+        "preco_unit_eur": 45.0
+       },
+       {
+        "descricao": "betão",
+        "qtd": 3.0,
+        "unidade": "m³",
+        "preco_unit_eur": 110.0
+       }
+      ],
+      "iva_pct": 23.0
+     },
+     "requires_user_confirmation": true,
+     "executado": false,
+     "previsao": {
+      "subtotal_eur": 1455.0,
+      "iva_eur": 334.65,
+      "total_eur": 1789.65
+     }
+    }
+   ],
+   "answer": "## Orçamento «Muro de vedação Leiria» — Ana Costa\n\n| Trabalho | Quantidade | Preço unitário | Valor |\n|---|---|---|---|\n| muro em bloco | 25 m | 45,00 € | 1.125,00 € |\n| betão | 3 m³ | 110,00 € | 330,00 € |\n\nSubtotal: **1.455,00 €** · IVA 23%: **334,65 €** · Total: **1.789,65 €**\n\nOs preços unitários são os que indicou. Confirma que crio este orçamento na ConstruPilot?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H03",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "surface_m2": 90.0,
+      "tipo_projecto": "reabilitacao",
+      "acabamento": "economico",
+      "regiao_pt": "Porto"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: reabilitação, 90 m², Porto, acabamento economico. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H04",
+   "http": 200,
+   "ms": 31,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "cimento CEM II 32",
+      "unidade": "saco 25 kg"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **cimento CEM II 32** por saco 25 kg na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H05",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "orcamento_id",
+      "pergunta_pt": "Qual é o orçamento (identificador orc_…)?",
+      "criticidade": "bloqueante"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "exportar_excel"
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Qual é o orçamento (identificador orc_…)?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H06",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "calcular_escada",
+   "tool_calls": [
+    {
+     "name": "calcular_escada",
+     "arguments": {
+      "altura_total_m": 3.06,
+      "espaco_horizontal_m": 4.5,
+      "largura_m": 0.9,
+      "tipo_escada": "recta"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "dimensoes": {
+       "num_degraus": 19,
+       "altura_degrau_cm": 16.11,
+       "profundidade_cobertor_cm": 30.79,
+       "altura_total_cm": 306.0,
+       "largura_cm": 90.0,
+       "blondel": 63.0,
+       "inclinacao_graus": 27.6,
+       "projecao_horizontal_m": 5.85,
+       "comprimento_rampante_m": 6.6
+      },
+      "resumo_verificacoes": {
+       "conforme": 4,
+       "atencao": 2,
+       "nao_conforme": 1,
+       "total": 7,
+       "overall": "nao_conforme"
+      },
+      "alertas": [
+       "[REH] Largura da escada 0.90 m abaixo do mínimo 1.00 m para 'habitacao'."
+      ],
+      "patamares": [
+       "Altura total > 3 m: considerar patamar intermédio (ergonomia + segurança)."
+      ],
+      "conforto_score": 10.0
+     }
+    }
+   ],
+   "answer": "## Escada — Stair Engine (RGEU/REH)\n\n- **19 degraus** de 16,11 cm de altura × 30,79 cm de cobertor (Blondel 2h + g = 63,00 cm)\n- Inclinação 27,6° · projeção horizontal **5,85 m** · rampante 6,60 m · largura 0,90 m\n- **Não cabe** em linha reta nos 4,50 m disponíveis (precisa de 5,85 m): considere escada em L ou em U, ou degraus mais altos dentro dos limites.\n- ⚠ [REH] Largura da escada 0.90 m abaixo do mínimo 1.00 m para 'habitacao'.\n- ⚠ Altura total > 3 m: considerar patamar intermédio (ergonomia + segurança).\n\nVerificações: 4 conformes, 2 a confirmar, 1 não conformes.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H07",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "plan_id",
+      "pergunta_pt": "De qual plano Plans Pro quer o metrado (identificador pln_…)?",
+      "criticidade": "bloqueante"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "calcular_metrado"
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **De qual plano Plans Pro quer o metrado (identificador pln_…)?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H08",
+   "http": 200,
+   "ms": 30,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Que diz o REH sobre os coeficientes de transmissão térmica máximos",
+      "tipo": "REH"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou pesquisar «Que diz o REH sobre os coeficientes de transmissão térmica máximos» nas fontes oficiais (Diário da República, Eurocódigos, LNEC) através da pesquisa de normas da ConstruPilot. Não cito artigos ou diplomas de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H09",
+   "http": 200,
+   "ms": 31,
+   "grade": "OK",
+   "why": "",
+   "tool": "adicionar_item_orcamento",
+   "tool_calls": [
+    {
+     "name": "adicionar_item_orcamento",
+     "arguments": {
+      "orcamento_id": "orc_0011aabbccdd",
+      "descricao": "portas interiores",
+      "qtd": 2.0,
+      "unidade": "un",
+      "preco_unit_eur": 250.0
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou acrescentar ao orçamento `orc_0011aabbccdd`: portas interiores — 2 un × 250,00 € = **500,00 €** (sem IVA). Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H10",
+   "http": 200,
+   "ms": 47171,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## O que é o betão C30/37?\n\nO betão **C30/37** é uma classe de betão definida segundo a norma NP EN 206 (Eurocódigo 2 – EC2), com as seguintes características:\n\n- **C** = Classe de betão  \n- **30** = resistência característica à compressão em provete cilíndrico (fck) de 150 mm, em MPa → **30 MPa**  \n- **37** = resistência característica à compressão em provete cúbico (fck,cube) de 150 mm, em MPa → **37 MPa**\n\nO betão C30/37 é adequado para estruturas em que se exija uma resistência média e boa, como vigas, lajes, pilares, escadas, etc., em edifícios residenciais ou comerciais com uso normal.\n\n### Pressupostos (a confirmar):\n- Resistência característica fck = 30 MPa (provete cilíndrico)  \n- Resistência característica fck,cube = 37 MPa (provete cúbico)  \n- Aplicação: construção civil em Portugal (regulamentação NP EN 206 / EC2)  \n- Exposição: ambiente normal (não corrosivo)  \n- Aço usado: A500NR (fyk = 500 MPa)\n\n> A resistência em provete cúbico é usada para verificação em laboratório e é superior ao valor em provete cilíndrico, pois o cálculo de resistência é feito com base na relação entre os dois.\n\nResposta final: O betão C3-37 tem uma resistência característica de 30 MPa em provete cilíndrico e 37 MPa em provete cúbico.\n\nPróximo passo: Confirmar se a exposição do elemento (ambiente) e o tipo de estrutura (ex: laje, viga) são conhecidos para aplicar os coeficientes de segurança e os valores de projecto.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H11",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "plans-pro"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/plans-pro",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Plans Pro** (`/plans-pro`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H12",
+   "http": 200,
+   "ms": 14,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "surface_m2": 200.0,
+      "tipo_projecto": "maison_neuve",
+      "acabamento": "premium",
+      "regiao_pt": "Faro"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: construção nova, 200 m², Faro, acabamento premium. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  }
+ ]
+}

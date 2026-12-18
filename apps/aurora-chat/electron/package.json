@@ -1,0 +1,51 @@
+{
+  "name": "aurora-construpilot",
+  "productName": "Aurora",
+  "version": "1.21.0",
+  "description": "Aurora — assistente da ConstruPilot (cliente Windows)",
+  "main": "main.js",
+  "author": "ConstruPilot",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "web": "node -e \"const fs=require('fs');fs.rmSync('web',{recursive:true,force:true});fs.cpSync('../web','web',{recursive:true})\"",
+    "exe": "npm run web && electron-builder --win dir --x64 && node icone_exe.mjs dist/win-unpacked/Aurora.exe icon.ico $npm_package_version && makensis -DVERSAO=$npm_package_version instalador.nsi"
+  },
+  "build": {
+    "appId": "pt.construpilot.aurora",
+    "productName": "Aurora",
+    "copyright": "ConstruPilot",
+    "files": [
+      "main.js",
+      "preload.js",
+      "icon.png",
+      "web/**"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Aurora",
+      "installerIcon": "icon.ico",
+      "uninstallerIcon": "icon.ico",
+      "language": "2070",
+      "artifactName": "Aurora-Instalar-${version}.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "^26.0.12",
+    "resedit": "^2.0.3",
+    "pe-library": "^1.0.1"
+  }
+}

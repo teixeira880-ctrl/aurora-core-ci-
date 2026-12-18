@@ -1,0 +1,1 @@
+Worker suites run from the working tree = BASE_COMMIT + the F18 change in the same commit as this file. worker_test_container: 14 PASS / 1 FAIL (pdf.search, pre-existing, identical on main and in regression_slice1); trailing TypeError is the pre-existing summary bug of the script.

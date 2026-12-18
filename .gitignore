@@ -1,0 +1,75 @@
+# Aurora oficial - .gitignore. Regra: nunca versionar chaves, credenciais, dados privados,
+# documentos de clientes, bases de dados, modelos nem ambientes. Padroes ancorados (/) para
+# nao esconder pastas com o mesmo nome dentro de experimental/rc575.
+
+# --- ambientes e caches ---
+/.venv/
+/.venv-vision/
+**/__pycache__/
+*.pyc
+**/node_modules/
+**/.runtime/
+
+# --- segredos e dados de execucao (NUNCA) ---
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+**/keys.json
+**/*keys*.json
+**/validation_ledger*.json
+**/state.json
+**/gateway.pid
+/gateway/data/
+/aurora_unified/data/*
+!/aurora_unified/data/route_table.json
+/aurora_unified/logs/
+/gateway/logs/
+/logs/
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.db-wal
+**/*.db-shm
+
+# --- dados/documentos que podem ter clientes ou dados pessoais: opt-in explicito ---
+/knowledge/
+/library/
+/training/
+/learning/
+/products/
+/uploads/
+
+# --- backups, arquivos e relatorios gerados ---
+/backups/
+/archive/
+*.tar.gz
+*.zip
+*.part
+/reports/
+/aurora_unified/reports/
+/gateway/results/
+/ops/state/
+/ops/logs/
+/ops/install_manifest.json
+*.bak
+/tools/selector-*.npy
+
+# --- modelos e binarios compilados ---
+*.gguf
+*.safetensors
+/engines/**/bin/
+/engines/**/obj/
+
+# --- repositorios aninhados / preservados ---
+/experimental/rc575.pre-subtree/
+/experimental/remote-probe/
+/experimental/rc575/.git/
+.venv-lab/
+
+# --- treino Aurora-27B: dados gerados e conversas próprias ficam locais ---
+/ops/treino_aurora27b/dados/
+/ops/treino_aurora27b/dados_proprios/*.jsonl
+/ops/treino_aurora27b/.venv/

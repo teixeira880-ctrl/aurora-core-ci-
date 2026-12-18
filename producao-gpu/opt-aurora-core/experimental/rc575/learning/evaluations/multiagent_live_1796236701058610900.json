@@ -1,0 +1,49 @@
+{
+  "passed": 2,
+  "total": 4,
+  "inference": "Ollama local, real HTTP; no mocks",
+  "results": [
+    {
+      "id": "research_integral_pt",
+      "passed": false,
+      "proposal_http": 200,
+      "proposal": {
+        "status": "abstained",
+        "plan": null
+      },
+      "seconds": 14.453
+    },
+    {
+      "id": "research_derivative_en",
+      "passed": false,
+      "proposal_http": 200,
+      "proposal": {
+        "status": "abstained",
+        "plan": null
+      },
+      "seconds": 6.329
+    },
+    {
+      "id": "single_specialist",
+      "passed": true,
+      "proposal_http": 200,
+      "proposal": {
+        "status": "abstained",
+        "plan": null
+      },
+      "seconds": 1.296
+    },
+    {
+      "id": "unsupported",
+      "passed": true,
+      "proposal_http": 200,
+      "proposal": {
+        "status": "abstained",
+        "plan": null
+      },
+      "seconds": 0.922
+    }
+  ],
+  "production_ready": false,
+  "autonomous_learning_verified": false
+}

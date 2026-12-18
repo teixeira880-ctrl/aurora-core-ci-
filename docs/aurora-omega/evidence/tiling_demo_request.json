@@ -1,0 +1,8 @@
+{"layout": "straight", "waste_pct": "10", "pieces_per_box": "8", "joint": {"value": "2", "unit": "mm"},
+ "tile": {"a": {"value": "60", "unit": "cm"}, "b": {"value": "30", "unit": "cm"}},
+ "surfaces": [
+  {"id": "pavimento", "kind": "floor", "a": {"value": "2.40", "unit": "m"}, "b": {"value": "1.85", "unit": "m"},
+   "openings": [{"id": "base-duche", "a": {"value": "90", "unit": "cm"}, "b": {"value": "90", "unit": "cm"}}]},
+  {"id": "parede-norte", "kind": "wall", "a": {"value": "2.40", "unit": "m"}, "b": {"value": "2.20", "unit": "m"},
+   "openings": [{"id": "janela", "a": {"value": "60", "unit": "cm"}, "b": {"value": "50", "unit": "cm"}}]}
+ ]}

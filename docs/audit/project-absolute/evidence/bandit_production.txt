@@ -1,0 +1,873 @@
+Run started:2026-12-03 20:20:03.449338+00:00
+
+Test results:
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: '0'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: aurora_unified/bench/run_bench.py:41:64
+40	        except Exception as e: meta["arms"][name] = {"base": base, "capabilities_error": type(e).__name__}
+41	        summary[name] = {"runs": 0, "http_ok": 0, "checked": 0, "check_pass": 0, "latency_s": []}
+42	        for case in cases:
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: aurora_unified/channels.py:7:0
+6	                                           control.py dev start|stop|status|checkpoint|checkpoints|restore"""
+7	import hashlib, json, os, secrets, shutil, subprocess, sys, tarfile, time, urllib.request, urllib.error
+8	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B607:start_process_with_partial_path] Starting a process with a partial executable path
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b607_start_process_with_partial_path.html
+   Location: aurora_unified/channels.py:29:13
+28	def git(*a, cwd=None, check=True):
+29	    try: p = subprocess.run(["git", *a], cwd=str(cwd or ROOT), capture_output=True, text=True, timeout=120)
+30	    except FileNotFoundError: raise ChannelError("git não está instalado")
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/channels.py:29:13
+28	def git(*a, cwd=None, check=True):
+29	    try: p = subprocess.run(["git", *a], cwd=str(cwd or ROOT), capture_output=True, text=True, timeout=120)
+30	    except FileNotFoundError: raise ChannelError("git não está instalado")
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/channels.py:130:8
+129	    env.pop("AUA_DEV_ROOT", None)
+130	    p = subprocess.run([_python(tree), "-c", code], cwd=str(tree / "aurora_unified"), env=env, capture_output=True, text=True, timeout=90)
+131	    if p.returncode != 0: raise ChannelError("não foi possível ler as rotas de %s: %s" % (tree, p.stderr.strip()[-300:]))
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/channels.py:172:11
+171	    Path(log).parent.mkdir(parents=True, exist_ok=True)
+172	    return subprocess.Popen(cmd, cwd=str(cwd), env=env, stdout=open(log, "ab"), stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, **kw)
+173	
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/channels.py:218:8
+217	    code = "import keystore,json,sys;k,i=keystore.create('regression',scopes=%r,rate_chat=600,max_conc=4);print(json.dumps([k,i]))" % (scopes or ["chat", "calc", "embeddings", "files", "documents", "vision", "plans", "memory", "orchestrate"])
+218	    p = subprocess.run([_python(ROOT), "-c", code], cwd=str(DEV / "aurora_unified"), env={**os.environ, **_dev_env()}, capture_output=True, text=True, timeout=30)
+219	    if p.returncode: raise ChannelError("chave DEV: " + p.stderr[-200:])
+
+--------------------------------------------------
+>> Issue: [B310:blacklist] Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.
+   Severity: Medium   Confidence: High
+   CWE: CWE-22 (https://cwe.mitre.org/data/definitions/22.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b310-urllib-urlopen
+   Location: aurora_unified/channels.py:245:13
+244	    try:
+245	        with urllib.request.urlopen(req, timeout=timeout) as r: return r.status, r.read()
+246	    except urllib.error.HTTPError as e: return e.code, e.read()
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/channels.py:262:11
+261	    t("árvore DEV sem alterações por submeter (o teste corresponde a um commit)", not dirty(tree), dirty(tree)[:3])
+262	    comp = subprocess.run([_python(ROOT), "-m", "compileall", "-q", "server", "aurora_unified"], cwd=str(tree), capture_output=True, text=True, timeout=180)
+263	    t("todo o código Python compila", comp.returncode == 0, comp.stdout[-200:] + comp.stderr[-200:])
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/channels.py:293:12
+292	            t("isolamento: nenhuma chave de STABLE existe na base DEV", not (stable_hashes & dev_hashes))
+293	            subprocess.run([_python(ROOT), "-c", "import keystore;keystore.revoke(%r)" % kid], cwd=str(DEV / "aurora_unified"), env={**os.environ, **_dev_env()}, capture_output=True)
+294	    rep = {"commit": h, "version": version(tree), "when": _now(), "by": by, "passed": all(r["ok"] for r in res), "results": res}
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/channels.py:333:8
+332	    cmd = cfg.get("restart_cmd") or ["powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(ROOT / "AURORA.ps1"), "restart", "-Yes"]
+333	    p = subprocess.run(cmd, cwd=str(ROOT), capture_output=True, text=True, timeout=600); return p.returncode == 0, (p.stdout + p.stderr)[-300:]
+334	
+
+--------------------------------------------------
+>> Issue: [B607:start_process_with_partial_path] Starting a process with a partial executable path
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b607_start_process_with_partial_path.html
+   Location: aurora_unified/channels.py:355:7
+354	    if dirty(tracked_only=True): raise ChannelError("STABLE tem alterações diretas (drift): %s. Incorporá-las em DEV primeiro." % dirty(tracked_only=True)[:3])
+355	    if subprocess.run(["git", "merge-base", "--is-ancestor", "HEAD", h], cwd=str(ROOT)).returncode != 0:
+356	        raise ChannelError("STABLE tem commits que DEV não contém: fazer merge de %s em DEV, repetir regressão e aprovação" % live_branch())
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/channels.py:355:7
+354	    if dirty(tracked_only=True): raise ChannelError("STABLE tem alterações diretas (drift): %s. Incorporá-las em DEV primeiro." % dirty(tracked_only=True)[:3])
+355	    if subprocess.run(["git", "merge-base", "--is-ancestor", "HEAD", h], cwd=str(ROOT)).returncode != 0:
+356	        raise ChannelError("STABLE tem commits que DEV não contém: fazer merge de %s em DEV, repetir regressão e aprovação" % live_branch())
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: aurora_unified/control.py:3:0
+2	install|start|stop|status|test|rollback|keys|bench. Idempotent; reports never contain secrets."""
+3	import getpass, json, os, secrets, subprocess, sys, tempfile, time
+4	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/control.py:94:8
+93	    flags = getattr(subprocess, "DETACHED_PROCESS", 0) | getattr(subprocess, "CREATE_NO_WINDOW", 0)
+94	    p = subprocess.Popen([str(py), "-B", str(script)], cwd=str(HERE), env=env, creationflags=flags, stdout=open(LOGS / logname, "ab"), stderr=subprocess.STDOUT)
+95	    return {"pid": p.pid, "create_time": psutil.Process(p.pid).create_time(), "started": now()}
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/control.py:113:12
+112	    if VPY.exists():
+113	        p = subprocess.run([str(VPY), "-I", "-c", "import PIL, pypdfium2; print('ok')"], capture_output=True, text=True)
+114	        r["checks"]["vision_env_PIL_pypdfium2"] = "ok" if p.stdout.strip() == "ok" else "MISSING: " + (p.stderr.strip()[-120:])
+
+--------------------------------------------------
+>> Issue: [B607:start_process_with_partial_path] Starting a process with a partial executable path
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b607_start_process_with_partial_path.html
+   Location: aurora_unified/control.py:122:26
+121	    r["engines_built"] = {k: (AU / "engines" / k / "bin" / "Release" / "net10.0" / (k + ".exe")).exists() for k in ("dwg", "ifc")}
+122	    r["tesseract"] = bool(subprocess.run(["where", "tesseract"], capture_output=True, shell=True).returncode == 0) or (Path(os.environ.get("ProgramFiles", "")) / "Tesseract-OCR" / "tesseract.exe").exists()
+123	    r["backups_present"] = sorted(p.name for p in (AU / "backups").glob("*")) if (AU / "backups").exists() else []
+
+--------------------------------------------------
+>> Issue: [B602:subprocess_popen_with_shell_equals_true] subprocess call with shell=True identified, security issue.
+   Severity: High   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b602_subprocess_popen_with_shell_equals_true.html
+   Location: aurora_unified/control.py:122:26
+121	    r["engines_built"] = {k: (AU / "engines" / k / "bin" / "Release" / "net10.0" / (k + ".exe")).exists() for k in ("dwg", "ifc")}
+122	    r["tesseract"] = bool(subprocess.run(["where", "tesseract"], capture_output=True, shell=True).returncode == 0) or (Path(os.environ.get("ProgramFiles", "")) / "Tesseract-OCR" / "tesseract.exe").exists()
+123	    r["backups_present"] = sorted(p.name for p in (AU / "backups").glob("*")) if (AU / "backups").exists() else []
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/control.py:177:4
+176	    flags = getattr(subprocess, "DETACHED_PROCESS", 0) | getattr(subprocess, "CREATE_NO_WINDOW", 0)
+177	    subprocess.Popen(cmd, cwd=cwd, env=env, creationflags=flags, stdout=open(LOGS / "core.out", "ab"), stderr=subprocess.STDOUT)
+178	    if not wait_listen(CORE_PORT, 40): print("Núcleo não voltou a escutar em 8000. Arranque-o manualmente com:", " ".join(cmd)); return False
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/control.py:258:8
+257	    try:
+258	        subprocess.run([str(VPY), "-I", "-B", str(HERE / "tests" / "make_fixtures.py"), str(fx)], check=True, capture_output=True, timeout=30)
+259	        key, kid = _tmpkey(max_conc=4, max_steps=30, delegate_tenants=True); k3, kid3 = _tmpkey(scopes=("chat",), rate=3); kb, kidb = _tmpkey(scopes=("chat", "calc"), rate=1000)
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: aurora_unified/control.py:374:12
+373	            try: http("DELETE", "/v1/files/" + f, key=key)
+374	            except Exception: pass
+375	        left = cleanup_stale_tmpkeys()
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/control.py:407:15
+406	        a = ["--arm", "unified=http://127.0.0.1:8001|" + key] + ARGS
+407	        return subprocess.call([str(PY), "-B", str(HERE / "bench" / "run_bench.py")] + a)
+408	    finally: keystore.revoke(kid)
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: aurora_unified/tasks.py:42:12
+41	            try: on_done(t)
+42	            except Exception: pass
+43	    t["_job"] = asyncio.create_task(runner())
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: aurora_unified/worker.py:3:0
+2	Engines are imported lazily from the existing rc575 tree (never copied); failure is reported per engine."""
+3	import base64, hashlib, select, signal, socket, hmac, importlib, json, os, re, shutil, subprocess, sys, tempfile, threading, time
+4	from fractions import Fraction
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/worker.py:145:12
+144	        f = Path(td) / ("input" + ext); f.write_bytes(raw)
+145	        r = subprocess.run([str(exe), str(f)], capture_output=True, timeout=60, cwd=td, check=False)
+146	    try: out = json.loads(r.stdout.decode("utf-8-sig"))
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/worker.py:186:36
+185	    ISOLATED.add("_test.sleep")
+186	    OPS["_test.sleep"] = lambda p: (subprocess.Popen([sys.executable, "-c", "import time; time.sleep(600)"]), time.sleep(float(p.get("seconds", 600))), {"slept": True})[2]
+187	JOB_TIMEOUT = float(os.environ.get("AUA_WORKER_JOB_TIMEOUT", "120"))
+
+--------------------------------------------------
+>> Issue: [B607:start_process_with_partial_path] Starting a process with a partial executable path
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b607_start_process_with_partial_path.html
+   Location: aurora_unified/worker.py:194:28
+193	    try:
+194	        if os.name == "nt": subprocess.run(["taskkill", "/F", "/T", "/PID", str(proc.pid)], capture_output=True, timeout=10)
+195	        else: os.killpg(proc.pid, signal.SIGKILL)
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/worker.py:194:28
+193	    try:
+194	        if os.name == "nt": subprocess.run(["taskkill", "/F", "/T", "/PID", str(proc.pid)], capture_output=True, timeout=10)
+195	        else: os.killpg(proc.pid, signal.SIGKILL)
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: aurora_unified/worker.py:196:4
+195	        else: os.killpg(proc.pid, signal.SIGKILL)
+196	    except Exception: pass
+197	    try: proc.kill()
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: aurora_unified/worker.py:198:4
+197	    try: proc.kill()
+198	    except Exception: pass
+199	
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: aurora_unified/worker.py:215:11
+214	    kw = {"creationflags": getattr(subprocess, "CREATE_NO_WINDOW", 0) | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)} if os.name == "nt" else {"start_new_session": True}
+215	    proc = subprocess.Popen([sys.executable, "-B", str(Path(__file__).resolve()), "--job"], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, **kw)
+216	    ACTIVE["pid"] = proc.pid; box = {}
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: ops/smoke_clone.py:7:0
+6	import socket
+7	import subprocess
+8	import sys
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'testfile'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: ops/smoke_clone.py:43:8
+42	        env.update(AUA_ROOT=str(ROOT), AUA_DATA=str(data), AUA_LOGS=str(root / "logs"),
+43	                   AUA_SECRET_DIR=str(root / "secrets"), AUA_SECRET_BACKEND="testfile", AURORA_API_KEY=core_key,
+44	                   AUA_CORE_KEY=core_key, AUA_WORKER_TOKEN=worker_token,
+45	                   AUA_CORE_URL=f"http://127.0.0.1:{ports['core']}",
+46	                   AUA_WORKER_URL=f"http://127.0.0.1:{ports['worker']}",
+47	                   AUA_GATEWAY_PORT=str(ports["gateway"]), AUA_WORKER_PORT=str(ports["worker"]))
+48	        scripts = {
+49	            "core": ["-m", "uvicorn", "server.main:app", "--host", "127.0.0.1", "--port", str(ports["core"])],
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: ops/smoke_clone.py:59:18
+58	        def authorization(scope):
+59	            key = subprocess.check_output(
+60	                [sys.executable, "-B", "-c",
+61	                 "import sys; sys.path.insert(0,'aurora_unified'); import keystore; "
+62	                 "print(keystore.create('smoke',scopes=sys.argv[1:])[0])", scope],
+63	                env=env, cwd=ROOT, text=True, timeout=12).strip()
+64	            return {"Authorization": f"Bearer {key}"}
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: ops/smoke_clone.py:72:38
+71	                with (root / f"{name}.log").open("wb") as stream:
+72	                    processes[name] = subprocess.Popen([sys.executable, "-B", *command], cwd=ROOT, env=env,
+73	                                                       stdin=subprocess.DEVNULL, stdout=stream, stderr=stream)
+74	            with httpx.Client(timeout=3, trust_env=False) as client:
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: server/admin_api.py:5:0
+4	Reuses the single Unified key store (keys.json) and usage ledger; the gateway enforces what is stored here (next request)."""
+5	import asyncio, hmac, json, os, re, secrets, shutil, subprocess, sys, time
+6	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: server/admin_api.py:286:52
+285	            try:
+286	                o = await asyncio.to_thread(lambda: subprocess.run([smi, "--query-gpu=name,utilization.gpu,memory.used,memory.total,temperature.gpu", "--format=csv,noheader,nounits"],
+287	                                                                   capture_output=True, text=True, timeout=5, check=True).stdout)
+288	                for ln in o.strip().splitlines():
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: server/admin_api.py:296:8
+295	            loaded = [{"name": m.get("name"), "size_mb": round(m.get("size", 0) / 1048576), "vram_mb": round(m.get("size_vram", 0) / 1048576), "expires_at": m.get("expires_at")} for m in rr.json().get("models", [])]
+296	        except Exception: pass
+297	        return {"cpu_pct": cpu, "cpu_cores": psutil.cpu_count(), "ram": {"used_gb": round(vm.used / 1024**3, 2), "total_gb": round(vm.total / 1024**3, 2), "pct": vm.percent},
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: server/admin_api.py:329:8
+328	            c = await _http("GET", "http://127.0.0.1:%s/v1/engines" % os.environ.get("AUA_PROXY_CORE_PORT", "8000"), {"Authorization": "Bearer " + api_key}, timeout=10); out["core"] = c.json() if c.status_code == 200 else None
+329	        except Exception: pass
+330	        return out
+
+--------------------------------------------------
+>> Issue: [B112:try_except_continue] Try, Except, Continue detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b112_try_except_continue.html
+   Location: server/admin_api.py:361:16
+360	                    if host or ready: break
+361	                except Exception: continue
+362	            tgt = p["target"] or ""
+
+--------------------------------------------------
+>> Issue: [B112:try_except_continue] Try, Except, Continue detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b112_try_except_continue.html
+   Location: server/admin_api.py:450:20
+449	                        if q.status_code == 200 and q.json().get("hostname"): return "https://" + q.json()["hostname"]
+450	                    except Exception: continue
+451	        except Exception: pass
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: server/admin_api.py:451:8
+450	                    except Exception: continue
+451	        except Exception: pass
+452	        return None
+
+--------------------------------------------------
+>> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
+   Location: server/compute.py:35:4
+34	
+35	    assert Decimal(result["total_volume_m3"]) == Decimal("46.224")
+36	
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: supervisor/diagnose.py:5:0
+4	no engine is started, stopped or touched. Read-only."""
+5	import json, os, re, shutil, socket, subprocess, sys, time
+6	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: supervisor/diagnose.py:39:4
+38	    try: cfg = json.loads((DATA / "supervisor.json").read_text(encoding="utf-8-sig"))
+39	    except Exception: pass
+40	    P = {"dashboard": 8090, "core": 8000, "gateway": 8001, "worker": 8002, "ollama": 11434, **(cfg.get("ports") or {})}
+
+--------------------------------------------------
+>> Issue: [B607:start_process_with_partial_path] Starting a process with a partial executable path
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b607_start_process_with_partial_path.html
+   Location: supervisor/diagnose.py:45:45
+44	    except OSError: pass
+45	    if shutil.which("nvidia-smi"): w("GPU:", subprocess.run(["nvidia-smi", "--query-gpu=name,memory.used,memory.total,utilization.gpu", "--format=csv,noheader"], capture_output=True, text=True, timeout=20).stdout.strip())
+46	
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/diagnose.py:45:45
+44	    except OSError: pass
+45	    if shutil.which("nvidia-smi"): w("GPU:", subprocess.run(["nvidia-smi", "--query-gpu=name,memory.used,memory.total,utilization.gpu", "--format=csv,noheader"], capture_output=True, text=True, timeout=20).stdout.strip())
+46	
+
+--------------------------------------------------
+>> Issue: [B607:start_process_with_partial_path] Starting a process with a partial executable path
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b607_start_process_with_partial_path.html
+   Location: supervisor/diagnose.py:92:12
+91	                if "ollama" in f.name.lower(): w("pasta Startup:", f.name); finding("o Ollama tem atalho na pasta Startup: %s" % f.name)
+92	        q = subprocess.run(["schtasks", "/Query", "/FO", "CSV", "/NH"], capture_output=True, text=True, creationflags=0x08000000).stdout
+93	        for l in q.splitlines():
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/diagnose.py:92:12
+91	                if "ollama" in f.name.lower(): w("pasta Startup:", f.name); finding("o Ollama tem atalho na pasta Startup: %s" % f.name)
+92	        q = subprocess.run(["schtasks", "/Query", "/FO", "CSV", "/NH"], capture_output=True, text=True, creationflags=0x08000000).stdout
+93	        for l in q.splitlines():
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: supervisor/diagnose.py:127:4
+126	    try: hb = json.loads((DATA / "gateway.json").read_text(encoding="utf-8-sig"))
+127	    except Exception: pass
+128	    w("gateway (nunca sondado por HTTP): TCP", bool([c for c in cons if c.status == "LISTEN" and c.laddr.port == P["gateway"]]), "· sinal de vida há %s s" % (int(time.time() - hb["ts"]) if hb.get("ts") else "?"))
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: supervisor/launcher.py:3:0
+2	Starting the supervisor does NOT start the Aurora engines unless the startup mode says so (manual/auto/server)."""
+3	import os, subprocess, sys, time, urllib.request
+4	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B310:blacklist] Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.
+   Severity: Medium   Confidence: High
+   CWE: CWE-22 (https://cwe.mitre.org/data/definitions/22.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b310-urllib-urlopen
+   Location: supervisor/launcher.py:11:13
+10	    try:
+11	        with urllib.request.urlopen("http://127.0.0.1:%d/health" % PORT, timeout=2) as r: return r.status == 200
+12	    except Exception: return False
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/launcher.py:25:11
+24	    (ROOT / "aurora_unified" / "logs").mkdir(parents=True, exist_ok=True)
+25	    return subprocess.Popen([pyw(), *args], cwd=str(ROOT), stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, **kw)
+26	
+
+--------------------------------------------------
+>> Issue: [B606:start_process_with_no_shell] Starting a process without a shell.
+   Severity: Low   Confidence: Medium
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b606_start_process_with_no_shell.html
+   Location: supervisor/launcher.py:37:13
+36	    if open_browser and healthy():
+37	        try: os.startfile("http://127.0.0.1:%d" % PORT) if NT else None
+38	        except OSError: pass
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: supervisor/manager.py:2:0
+1	"""Component manager: lifecycle, real health, dependencies, ordered start/stop, controlled drain, watchdog with circuit-breaker, history."""
+2	import asyncio, json, os, re, shutil, subprocess, sys, time
+3	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: supervisor/manager.py:80:8
+79	        if c and time.time() - c[0] < 60: return c[1]
+80	        import subprocess
+81	        try:
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/manager.py:82:16
+81	        try:
+82	            r = subprocess.run([str(py), "-I", "-c", "import importlib.util,sys;print(','.join(m for m in sys.argv[1:] if importlib.util.find_spec(m) is None))", *mods], capture_output=True, text=True, timeout=30, **({"creationflags": 0x08000000} if NT else {}))
+83	            out = None if r.returncode else [m for m in r.stdout.strip().split(",") if m]
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/manager.py:319:20
+318	            try:
+319	                o = subprocess.run([exe, "--query-compute-apps=pid,used_memory", "--format=csv,noheader,nounits"], capture_output=True, text=True, timeout=4, check=True,
+320	                                   creationflags=0x08000000 if NT else 0).stdout
+321	                for ln in o.strip().splitlines():
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: supervisor/manager.py:324:12
+323	                    if a.strip().isdigit() and b.strip().replace(".", "").isdigit(): c["v"][int(a)] = float(b)
+324	            except Exception: pass
+325	        return c["v"]
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: supervisor/manager.py:536:8
+535	                    await c.post("http://127.0.0.1:%d/api/generate" % self.ports["ollama"], json={"model": m["name"], "keep_alive": 0}); n += 1
+536	        except Exception: pass
+537	        self.log("models_unloaded", "ollama", True, "%d modelo(s)" % n); return n
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: supervisor/manager.py:661:12
+660	                await self._tunnel_poll()
+661	            except Exception: pass
+662	            await asyncio.sleep(4)
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: supervisor/manual.py:3:0
+2	Tests: reboot | lock | sleep | cloudflare | drain | failures.  Results go to reports\\manual-<test>.json.  Nothing here creates a key or a tunnel; `drain`, `failures` stop/kill Aurora processes (they need --yes) and use a key YOU created in the dashboard, read from an environment variable (never stored)."""
+3	import json, os, socket, subprocess, sys, threading, time, urllib.request, urllib.error
+4	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B310:blacklist] Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.
+   Severity: Medium   Confidence: High
+   CWE: CWE-22 (https://cwe.mitre.org/data/definitions/22.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b310-urllib-urlopen
+   Location: supervisor/manual.py:22:16
+21	def health():
+22	    try: return urllib.request.urlopen("http://127.0.0.1:%d/health" % PORT, timeout=3).status == 200
+23	    except Exception: return False
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: supervisor/manual.py:34:8
+33	            if f(): return True
+34	        except Exception: pass
+35	        time.sleep(2)
+
+--------------------------------------------------
+>> Issue: [B310:blacklist] Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.
+   Severity: Medium   Confidence: High
+   CWE: CWE-22 (https://cwe.mitre.org/data/definitions/22.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b310-urllib-urlopen
+   Location: supervisor/manual.py:41:13
+40	    try:
+41	        with urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(body).encode() if body else None, method=method, headers=h), timeout=timeout) as r: return r.status, r.read()[:200]
+42	    except urllib.error.HTTPError as e: return e.code, e.read()[:200]
+
+--------------------------------------------------
+>> Issue: [B607:start_process_with_partial_path] Starting a process with a partial executable path
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b607_start_process_with_partial_path.html
+   Location: supervisor/manual.py:71:19
+70	def sleep(ph, a):
+71	    c = cfg(); p = subprocess.run(["powercfg", "/requests"], capture_output=True, text=True).stdout if NT else ""; denied = "administrador" in p.lower() or "administrator" in p.lower() or not p
+72	    srv = c.get("runtime_mode") == "server"
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/manual.py:71:19
+70	def sleep(ph, a):
+71	    c = cfg(); p = subprocess.run(["powercfg", "/requests"], capture_output=True, text=True).stdout if NT else ""; denied = "administrador" in p.lower() or "administrator" in p.lower() or not p
+72	    srv = c.get("runtime_mode") == "server"
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: supervisor/procs.py:2:0
+1	"""Process helpers: ownership by (pid, create_time, command-line marker), loopback checks, hidden/detached spawn, graceful tree termination."""
+2	import json, os, subprocess, time
+3	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/procs.py:58:8
+57	    f = open(log, "ab")
+58	    p = subprocess.Popen([str(c) for c in cmd], cwd=str(cwd), env=env, stdout=f, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, **kw)
+59	    f.close(); HANDLES[p.pid] = p; time.sleep(0.2)
+
+--------------------------------------------------
+>> Issue: [B108:hardcoded_tmp_directory] Probable insecure usage of temp file/directory.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-377 (https://cwe.mitre.org/data/definitions/377.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b108_hardcoded_tmp_directory.html
+   Location: supervisor/secrets_store.py:39:49
+38	def _tf():
+39	    d = Path(os.environ.get("AUA_SECRET_DIR") or "/tmp/aurora_testsecrets"); d.mkdir(parents=True, exist_ok=True); return d / "store.json"
+40	
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: supervisor/service.py:3:0
+2	Runs without any Aurora engine. Control actions are a fixed whitelist: no arbitrary command ever comes from the browser."""
+3	import asyncio, hmac, json, os, re, subprocess, sys, time
+4	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B310:blacklist] Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.
+   Severity: Medium   Confidence: High
+   CWE: CWE-22 (https://cwe.mitre.org/data/definitions/22.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b310-urllib-urlopen
+   Location: supervisor/tray.py:21:17
+20	        try:
+21	            with urllib.request.urlopen(req, timeout=300) as r: return json.loads(r.read())
+22	        except urllib.error.HTTPError as e:
+
+--------------------------------------------------
+>> Issue: [B606:start_process_with_no_shell] Starting a process without a shell.
+   Severity: Low   Confidence: Medium
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b606_start_process_with_no_shell.html
+   Location: supervisor/tray.py:78:29
+77	    def act(action, confirm):
+78	        if action == "open": os.startfile("http://127.0.0.1:%d" % PORT); return
+79	        if action == "status": r = cli.status(); toast("Aurora", "\n".join("%s: %s" % (x["label"], STATE_PT.get(x["state"], x["state"])) for x in r["components"]) if "error" not in r else r["error"]); return
+
+--------------------------------------------------
+>> Issue: [B112:try_except_continue] Try, Except, Continue detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b112_try_except_continue.html
+   Location: supervisor/tunnel.py:131:16
+130	                    if res["external_url"] or res["ready"]: break
+131	                except Exception: continue
+132	        if res["mode"] == "named" and not res["external_url"]: res["external_url"] = ("https://" + self.m.cfg["tunnel"]["named_hostname"]) if self.m.cfg["tunnel"].get("named_hostname") else None
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: supervisor/validate.py:5:0
+4	No tunnel is ever created here."""
+5	import json, os, shutil, subprocess, sys, tempfile, time, urllib.request, urllib.error
+6	from pathlib import Path
+
+--------------------------------------------------
+>> Issue: [B310:blacklist] Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.
+   Severity: Medium   Confidence: High
+   CWE: CWE-22 (https://cwe.mitre.org/data/definitions/22.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b310-urllib-urlopen
+   Location: supervisor/validate.py:18:13
+17	    try:
+18	        with urllib.request.urlopen(req, timeout=timeout) as r: return r.status, r.read().decode("utf-8", "replace")
+19	    except urllib.error.HTTPError as e: return e.code, e.read().decode("utf-8", "replace")
+
+--------------------------------------------------
+>> Issue: [B607:start_process_with_partial_path] Starting a process with a partial executable path
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b607_start_process_with_partial_path.html
+   Location: supervisor/validate.py:57:12
+56	        rec("DPAPI: proteger/desproteger", ok, "", "windows")
+57	        q = subprocess.run(["schtasks", "/Query", "/TN", "Aurora Supervisor", "/FO", "LIST"], capture_output=True, text=True, creationflags=0x08000000); rec("tarefa agendada 'Aurora Supervisor' existe", q.returncode == 0 and "Aurora Supervisor" in q.stdout, "", "windows")
+58	        rec("atalho AURORA no ambiente de trabalho", (Path(os.path.expanduser("~")) / "Desktop" / "AURORA.lnk").exists() or any(Path(p).exists() for p in [os.path.join(os.environ.get("OneDrive", ""), "Desktop", "AURORA.lnk")]), "", "windows")
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/validate.py:57:12
+56	        rec("DPAPI: proteger/desproteger", ok, "", "windows")
+57	        q = subprocess.run(["schtasks", "/Query", "/TN", "Aurora Supervisor", "/FO", "LIST"], capture_output=True, text=True, creationflags=0x08000000); rec("tarefa agendada 'Aurora Supervisor' existe", q.returncode == 0 and "Aurora Supervisor" in q.stdout, "", "windows")
+58	        rec("atalho AURORA no ambiente de trabalho", (Path(os.path.expanduser("~")) / "Desktop" / "AURORA.lnk").exists() or any(Path(p).exists() for p in [os.path.join(os.environ.get("OneDrive", ""), "Desktop", "AURORA.lnk")]), "", "windows")
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/validate.py:75:8
+74	        "print(json.dumps({'prefix':t.startswith('chavedatuaaurora_'),'bits':(len(t)-17)*6,'revoked':k.lookup(t)[1]=='revoked','other':k.lookup(t2)[1] is None}))")
+75	    p = subprocess.run([sys.executable, "-B", "-c", code, tmp, str(ROOT / "aurora_unified")], capture_output=True, text=True); shutil.rmtree(tmp, ignore_errors=True)
+76	    try: j = json.loads(p.stdout.strip().splitlines()[-1]); rec("chaves: prefixo chavedatuaaurora_, ≥256 bits, revogação sobrevive a rollback", j["prefix"] and j["bits"] >= 256 and j["revoked"] and j["other"], j)
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: supervisor/validate.py:102:12
+101	            try: keystore.revoke(i)
+102	            except Exception: pass
+103	        r = cli.call("aurora.stop", confirm=True); rec("Desligar Aurora (supervisor)", "error" not in r, r.get("error") or "", "windows" if NT else "portable")
+
+--------------------------------------------------
+>> Issue: [B607:start_process_with_partial_path] Starting a process with a partial executable path
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b607_start_process_with_partial_path.html
+   Location: supervisor/validate.py:109:16
+108	        if shutil.which("nvidia-smi"):
+109	            v = subprocess.run(["nvidia-smi", "--query-gpu=memory.used", "--format=csv,noheader,nounits"], capture_output=True, text=True).stdout.strip(); rec("VRAM em uso após desligar (informativo, MiB)", True, v, "windows" if NT else "portable")
+110	
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: supervisor/validate.py:109:16
+108	        if shutil.which("nvidia-smi"):
+109	            v = subprocess.run(["nvidia-smi", "--query-gpu=memory.used", "--format=csv,noheader,nounits"], capture_output=True, text=True).stdout.strip(); rec("VRAM em uso após desligar (informativo, MiB)", True, v, "windows" if NT else "portable")
+110	
+
+--------------------------------------------------
+>> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
+   Location: tools/aurora_selector_v2.py:15:0
+14	tools = [t for t in all_tools if t.get('exposed_to_profiles')]
+15	assert len(all_tools) == 134 and len(tools) == 120
+16	names = [t['name'] for t in tools]
+
+--------------------------------------------------
+>> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html
+   Location: tools/aurora_selector_v2.py:17:0
+16	names = [t['name'] for t in tools]
+17	assert len(set(names)) == len(names)
+18	texts = [t['name'].replace('_', ' ') + ' ' + t['description'] for t in tools]
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 7623
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 76
+		Medium: 7
+		High: 1
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 5
+		High: 79
+Files skipped (0):

@@ -1,0 +1,7 @@
+[Unit]
+Description=Aurora - ciclo noturno às 00:00 (Paris)
+[Timer]
+OnCalendar=*-*-* 00:00:00 Europe/Paris
+Persistent=false
+[Install]
+WantedBy=timers.target

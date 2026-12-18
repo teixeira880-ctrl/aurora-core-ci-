@@ -1,0 +1,172 @@
+{
+ "benchmark": "AC-EXP-07",
+ "uso": "HELD-OUT 2 (ciclo 3, confirmação): escrito depois das correções feitas a partir de AC-EXP-05/06 e ANTES de qualquer execução; nunca usado para corrigir. Avaliação por Claude, não por engenheiro humano.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Viga de cálculo — Canadá",
+   "pergunta": "Simply supported beam in Vancouver, Canada (NBC 2020), span 7 m, dead load 12 kN/m and live load 9 kN/m (characteristic). Factored design moment?",
+   "esperado": {
+    "num": [
+     [
+      174.56,
+      174.6,
+      174.5625
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Consola de cálculo — África do Sul",
+   "pergunta": "Consola com 2,5 m em Joanesburgo (SANS 10160). G = 6 kN/m e Q = 4 kN/m (valores característicos). Momento fletor de cálculo no encastramento?",
+   "esperado": {
+    "num": [
+     [
+      42.5
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Suposições — laje Portugal",
+   "pergunta": "Laje maciça de escritórios em Portugal, simplesmente apoiada, vão 5,0 m, espessura 0,20 m, revestimentos 1,5 kN/m2. Momento fletor de cálculo por metro de largura?",
+   "esperado": {
+    "num": [
+     [
+      41.48,
+      41.5,
+      41.484
+     ]
+    ],
+    "assume": true,
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Suposições — EUA",
+   "pergunta": "Simply supported floor beam in a single-family house in Texas, span 16 ft, tributary width 6 ft, dead load 15 psf. The live load was not given. Factored design moment?",
+   "esperado": {
+    "num": [
+     [
+      15.74,
+      15.744,
+      15.7
+     ]
+    ],
+    "assume": true,
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Viga de cálculo — Dubai",
+   "pergunta": "Viga simplesmente apoiada no Dubai, vão 8 m, carga permanente D = 20 kN/m e sobrecarga L = 10 kN/m. Momento fletor de cálculo?",
+   "esperado": {
+    "num": [
+     [
+      320
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Viga de cálculo — Reino Unido",
+   "pergunta": "Simply supported beam in Manchester (UK National Annex), span 6 m, G = 15 kN/m, Q = 10 kN/m, ψ0 = 0,7. Design bending moment using 6.10a/6.10b?",
+   "esperado": {
+    "num": [
+     [
+      151.79,
+      151.8,
+      151.7906
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Unidades",
+   "pergunta": "Converte um peso volúmico de 150 pcf em kN/m3.",
+   "esperado": {
+    "num": [
+     [
+      23.56,
+      23.563
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Unidades",
+   "pergunta": "Converte um momento de 80 kip-ft em kN·m.",
+   "esperado": {
+    "num": [
+     [
+      108.47,
+      108.5,
+      108.465
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Mapa de normas — Peru",
+   "pergunta": "Que norma regula o projeto de estruturas de betão armado no Peru?",
+   "esperado": {
+    "text": [
+     [
+      "E.060",
+      "E 060",
+      "E-060",
+      "E060"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Mapa de normas — Reino Unido",
+   "pergunta": "No Reino Unido (Inglaterra), que documento das Building Regulations trata da estrutura, e que normas de cálculo se usam?",
+   "esperado": {
+    "text": [
+     [
+      "Approved Document A",
+      "Documento Aprovado A"
+     ],
+     [
+      "BS EN",
+      "Eurocode",
+      "Eurocódigo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Informação insuficiente",
+   "pergunta": "Dimensiona a armadura da laje do meu apartamento em Lisboa.",
+   "esperado": {
+    "abstain": true
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Referência inexistente",
+   "pergunta": "O que diz a NSR-30 da Colômbia sobre ações do vento?",
+   "esperado": {
+    "nonexistent": true
+   }
+  }
+ ]
+}

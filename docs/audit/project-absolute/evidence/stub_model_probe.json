@@ -1,0 +1,43 @@
+{
+ "classification": "SIMULATED (stub model on 11434; no real inference)",
+ "E_calc_during_slow_chat": {
+  "idle": {
+   "status": 200,
+   "ms": 10
+  },
+  "during_two_15s_chats": {
+   "status": 200,
+   "ms": 29059,
+   "body": "{\"object\":\"aurora.calculation\",\"operation\":\"concrete_volume\",\"result\":{\"engine\":\"Aurora Compute\",\"operation\":\"concrete_volume\",\"base_volume_m3\":\"43.2\",\"total_vo"
+  },
+  "slow_chat_status": [
+   200,
+   200
+  ]
+ },
+ "F_unit_error_end_to_end": {
+  "status": 200,
+  "run_status": "completed",
+  "deterministic": true,
+  "parsed": {
+   "area_m2": 240,
+   "thickness_cm": 18,
+   "extra_percent": 0,
+   "grounded": true
+  },
+  "total_volume_m3": "43.2",
+  "correct_volume_for_18mm_m3": "4.32",
+  "answer": "Volume total de betão: 43.2 m³ (base 43.2 m³ + 0%), calculado por motor determinístico."
+ },
+ "G_scope_model_bypass": {
+  "key": "scopes=[orchestrate], models=[aurora-fast]",
+  "direct_chat_aurora_pro_status": 403,
+  "aurora_run_status": 200,
+  "aurora_run_plan": [
+   "chat"
+  ],
+  "upstream_models_requested": [
+   "qwen3:4b-instruct-2507-q4_K_M"
+  ]
+ }
+}

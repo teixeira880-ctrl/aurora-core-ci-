@@ -1,0 +1,480 @@
+{
+  "state": "CORRECTION_LAB_COMPLETE",
+  "predecessor_sha256": "2fb2a7f6dc9f6fcd6fa3f97f5378660d38a471bf4d89b7759afdcda11c67ad45",
+  "verifier_sha256": "e81ec4e6b356a7730bbfa0e516f660022e9eafb7fd5b4c385370f6f804f730ca",
+  "results": [
+    {
+      "model": "qwen2.5:7b",
+      "status": "NOT_CORRECTED",
+      "attempts": [
+        {
+          "attempt": 1,
+          "input_proposal": {
+            "left_r": -0.5,
+            "center_constant": 1.0,
+            "center_r": 1.0,
+            "right_r": -0.5,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative.",
+            "Derive the largest stable ratio by requiring the Fourier amplification factor magnitude to be at most one for every wave number."
+          ],
+          "raw_response": "{\n  \"left_r\": -0.5,\n  \"right_r\": -0.5,\n  \"center_r\": 1.0,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.25,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": -0.5,
+            "right_r": -0.5,
+            "center_r": 1.0,
+            "center_constant": 1.0,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": false,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 18.672
+        },
+        {
+          "attempt": 2,
+          "input_proposal": {
+            "left_r": -0.5,
+            "right_r": -0.5,
+            "center_r": 1.0,
+            "center_constant": 1.0,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative.",
+            "Derive the largest stable ratio by requiring the Fourier amplification factor magnitude to be at most one for every wave number."
+          ],
+          "raw_response": "{\n  \"left_r\": -0.5,\n  \"right_r\": -0.5,\n  \"center_r\": 1.0,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.25,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": -0.5,
+            "right_r": -0.5,
+            "center_r": 1.0,
+            "center_constant": 1.0,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": false,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 11.703
+        },
+        {
+          "attempt": 3,
+          "input_proposal": {
+            "left_r": -0.5,
+            "right_r": -0.5,
+            "center_r": 1.0,
+            "center_constant": 1.0,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative.",
+            "Derive the largest stable ratio by requiring the Fourier amplification factor magnitude to be at most one for every wave number."
+          ],
+          "raw_response": "{\n  \"left_r\": -0.5,\n  \"right_r\": -0.5,\n  \"center_r\": 1.0,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.25,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": -0.5,
+            "right_r": -0.5,
+            "center_r": 1.0,
+            "center_constant": 1.0,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": false,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 9.344
+        },
+        {
+          "attempt": 4,
+          "input_proposal": {
+            "left_r": -0.5,
+            "right_r": -0.5,
+            "center_r": 1.0,
+            "center_constant": 1.0,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative.",
+            "Derive the largest stable ratio by requiring the Fourier amplification factor magnitude to be at most one for every wave number."
+          ],
+          "raw_response": "{\n  \"left_r\": -0.5,\n  \"right_r\": -0.5,\n  \"center_r\": 1.0,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.25,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": -0.5,
+            "right_r": -0.5,
+            "center_r": 1.0,
+            "center_constant": 1.0,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": false,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 9.328
+        },
+        {
+          "attempt": 5,
+          "input_proposal": {
+            "left_r": -0.5,
+            "right_r": -0.5,
+            "center_r": 1.0,
+            "center_constant": 1.0,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative.",
+            "Derive the largest stable ratio by requiring the Fourier amplification factor magnitude to be at most one for every wave number."
+          ],
+          "raw_response": "{\n  \"left_r\": -0.5,\n  \"right_r\": -0.5,\n  \"center_r\": 1.0,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.25,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": -0.5,
+            "right_r": -0.5,
+            "center_r": 1.0,
+            "center_constant": 1.0,
+            "r_max": 0.25,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": false,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 9.328
+        }
+      ],
+      "final_proposal": {
+        "left_r": -0.5,
+        "right_r": -0.5,
+        "center_r": 1.0,
+        "center_constant": 1.0,
+        "r_max": 0.25,
+        "diffusivity_power": 2,
+        "boundary_value": 0
+      }
+    },
+    {
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "status": "NOT_CORRECTED",
+      "attempts": [
+        {
+          "attempt": 1,
+          "input_proposal": {
+            "left_r": 0.5,
+            "center_constant": 1.0,
+            "center_r": 0.5,
+            "right_r": 0.5,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative."
+          ],
+          "raw_response": "{\n  \"left_r\": 0.5,\n  \"right_r\": 0.5,\n  \"center_r\": 0.5,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.5,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": 0.5,
+            "right_r": 0.5,
+            "center_r": 0.5,
+            "center_constant": 1.0,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": true,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 8.641
+        },
+        {
+          "attempt": 2,
+          "input_proposal": {
+            "left_r": 0.5,
+            "right_r": 0.5,
+            "center_r": 0.5,
+            "center_constant": 1.0,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative."
+          ],
+          "raw_response": "{\n  \"left_r\": 0.5,\n  \"right_r\": 0.5,\n  \"center_r\": 0.5,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.5,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": 0.5,
+            "right_r": 0.5,
+            "center_r": 0.5,
+            "center_constant": 1.0,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": true,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 6.75
+        },
+        {
+          "attempt": 3,
+          "input_proposal": {
+            "left_r": 0.5,
+            "right_r": 0.5,
+            "center_r": 0.5,
+            "center_constant": 1.0,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative."
+          ],
+          "raw_response": "{\n  \"left_r\": 0.5,\n  \"right_r\": 0.5,\n  \"center_r\": 0.5,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.5,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": 0.5,
+            "right_r": 0.5,
+            "center_r": 0.5,
+            "center_constant": 1.0,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": true,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 5.593
+        },
+        {
+          "attempt": 4,
+          "input_proposal": {
+            "left_r": 0.5,
+            "right_r": 0.5,
+            "center_r": 0.5,
+            "center_constant": 1.0,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative."
+          ],
+          "raw_response": "{\n  \"left_r\": 0.5,\n  \"right_r\": 0.5,\n  \"center_r\": 0.5,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.5,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": 0.5,
+            "right_r": 0.5,
+            "center_r": 0.5,
+            "center_constant": 1.0,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": true,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 5.688
+        },
+        {
+          "attempt": 5,
+          "input_proposal": {
+            "left_r": 0.5,
+            "right_r": 0.5,
+            "center_r": 0.5,
+            "center_constant": 1.0,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "feedback": [
+            "Match the left-neighbor coefficient from the centered second derivative.",
+            "Match the central coefficient; a spatially constant field must have zero discrete Laplacian.",
+            "Match the right-neighbor coefficient from the centered second derivative."
+          ],
+          "raw_response": "{\n  \"left_r\": 0.5,\n  \"right_r\": 0.5,\n  \"center_r\": 0.5,\n  \"center_constant\": 1.0,\n  \"r_max\": 0.5,\n  \"diffusivity_power\": 2,\n  \"boundary_value\": 0\n}",
+          "done_reason": "stop",
+          "proposal": {
+            "left_r": 0.5,
+            "right_r": 0.5,
+            "center_r": 0.5,
+            "center_constant": 1.0,
+            "r_max": 0.5,
+            "diffusivity_power": 2,
+            "boundary_value": 0
+          },
+          "verification": {
+            "checks": {
+              "left_r": false,
+              "center_constant": true,
+              "center_r": false,
+              "right_r": false,
+              "r_max": true,
+              "diffusivity_power": true,
+              "boundary_value": true
+            },
+            "passed": false,
+            "benchmarks": []
+          },
+          "status": "LAB_FAIL",
+          "seconds": 5.656
+        }
+      ],
+      "final_proposal": {
+        "left_r": 0.5,
+        "right_r": 0.5,
+        "center_r": 0.5,
+        "center_constant": 1.0,
+        "r_max": 0.5,
+        "diffusivity_power": 2,
+        "boundary_value": 0
+      }
+    }
+  ],
+  "corrected": 0,
+  "live_inference_tested": true,
+  "claims_verified": 0,
+  "approved_engines": 0,
+  "production_ready": false,
+  "engineering_verified": false,
+  "autonomous_learning_verified": false,
+  "generated_code_executed": false
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=Aurora video fotorrealista a partir do layout 3D (LTX-2.5 + Layout to Render) 127.0.0.1:8795
+After=network.target aurora-img.service
+[Service]
+Environment=PYTHONUNBUFFERED=1 L2R_OFFLOAD=cpu
+ExecStart=/usr/bin/python3 /opt/aurora-ltx/servico_l2r.py
+Restart=always
+RestartSec=10
+[Install]
+WantedBy=multi-user.target

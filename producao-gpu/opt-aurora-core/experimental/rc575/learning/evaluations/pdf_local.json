@@ -1,0 +1,379 @@
+{
+  "passed": 8,
+  "total": 8,
+  "checks": {
+    "stable_source_identity": true,
+    "native_page": true,
+    "scanned_page": true,
+    "mixed_auto": true,
+    "mixed_forced": true,
+    "blank_abstention": true,
+    "no_ocr_abstention": true,
+    "selection_order": true
+  },
+  "automatic": {
+    "page_count": 4,
+    "pages": [
+      {
+        "page": 1,
+        "native": "Receiving inspection\r\nRecord RX-581 is ready for review.\r\nChecked cartons: 12",
+        "status": "native_text"
+      },
+      {
+        "page": 2,
+        "native": "",
+        "ocr": {
+          "status": "observed",
+          "engine": "tesseract",
+          "source_sha256": "6bac3995f2ccaae3e4f782fdca6e3f2423a8fecb890e490721503d2d4cb8590c",
+          "visual_input_sha256": "6bac3995f2ccaae3e4f782fdca6e3f2423a8fecb890e490721503d2d4cb8590c",
+          "input_size": [
+            1224,
+            840
+          ],
+          "crop": null,
+          "words": [
+            {
+              "text": "SCANNED",
+              "box": [
+                169,
+                306,
+                441,
+                348
+              ],
+              "confidence": 96.253456
+            },
+            {
+              "text": "DELIVERY",
+              "box": [
+                461,
+                306,
+                727,
+                347
+              ],
+              "confidence": 96.591026
+            },
+            {
+              "text": "Ticket",
+              "box": [
+                168,
+                420,
+                327,
+                464
+              ],
+              "confidence": 91.830765
+            },
+            {
+              "text": "ZN-246",
+              "box": [
+                345,
+                422,
+                539,
+                464
+              ],
+              "confidence": 91.530449
+            },
+            {
+              "text": "Confirmed",
+              "box": [
+                168,
+                535,
+                442,
+                581
+              ],
+              "confidence": 96.667625
+            },
+            {
+              "text": "cartons:",
+              "box": [
+                460,
+                541,
+                667,
+                581
+              ],
+              "confidence": 96.266487
+            },
+            {
+              "text": "31",
+              "box": [
+                685,
+                538,
+                742,
+                581
+              ],
+              "confidence": 96.375572
+            }
+          ]
+        },
+        "status": "ocr_text"
+      },
+      {
+        "page": 3,
+        "native": "Mixed evidence record",
+        "status": "native_text"
+      },
+      {
+        "page": 4,
+        "native": "",
+        "ocr": {
+          "status": "abstained",
+          "engine": "tesseract",
+          "source_sha256": "67125e03869bd67c4b438c31e4a5a9df6d7a4a87bd0a6345a6bf13b57fc0b196",
+          "visual_input_sha256": "67125e03869bd67c4b438c31e4a5a9df6d7a4a87bd0a6345a6bf13b57fc0b196",
+          "input_size": [
+            1224,
+            840
+          ],
+          "crop": null,
+          "words": []
+        },
+        "status": "abstained"
+      }
+    ],
+    "pdfium": "159.0.8149.0@sourcebuild-toolchained",
+    "source_sha256": "4e535b0a680bcfbc72bef6f350ddd0b5f58711d95c842fb00af405f729d9fe05"
+  },
+  "forced_selection": {
+    "page_count": 4,
+    "pages": [
+      {
+        "page": 3,
+        "native": "Mixed evidence record",
+        "ocr": {
+          "status": "observed",
+          "engine": "tesseract",
+          "source_sha256": "76ac6eb26001df8615d2cccddbd117f44a05e62593bba8b93d7d0fbbdcf0a06b",
+          "visual_input_sha256": "76ac6eb26001df8615d2cccddbd117f44a05e62593bba8b93d7d0fbbdcf0a06b",
+          "input_size": [
+            1224,
+            840
+          ],
+          "crop": null,
+          "words": [
+            {
+              "text": "Mixed",
+              "box": [
+                89,
+                116,
+                224,
+                153
+              ],
+              "confidence": 96.222046
+            },
+            {
+              "text": "evidence",
+              "box": [
+                243,
+                116,
+                454,
+                153
+              ],
+              "confidence": 96.30806
+            },
+            {
+              "text": "record",
+              "box": [
+                473,
+                116,
+                622,
+                153
+              ],
+              "confidence": 96.695473
+            },
+            {
+              "text": "Panel",
+              "box": [
+                171,
+                367,
+                314,
+                412
+              ],
+              "confidence": 96.695709
+            },
+            {
+              "text": "tag",
+              "box": [
+                330,
+                373,
+                411,
+                423
+              ],
+              "confidence": 92.566277
+            },
+            {
+              "text": "HJ-904",
+              "box": [
+                434,
+                370,
+                624,
+                412
+              ],
+              "confidence": 83.690109
+            },
+            {
+              "text": "Visual",
+              "box": [
+                167,
+                484,
+                323,
+                528
+              ],
+              "confidence": 95.934357
+            },
+            {
+              "text": "tally:",
+              "box": [
+                338,
+                484,
+                459,
+                539
+              ],
+              "confidence": 96.063988
+            },
+            {
+              "text": "16",
+              "box": [
+                482,
+                486,
+                541,
+                528
+              ],
+              "confidence": 96.980286
+            }
+          ]
+        },
+        "status": "native_text"
+      },
+      {
+        "page": 1,
+        "native": "Receiving inspection\r\nRecord RX-581 is ready for review.\r\nChecked cartons: 12",
+        "ocr": {
+          "status": "observed",
+          "engine": "tesseract",
+          "source_sha256": "af216488c906292ce21d8867172f66fca00ca054e0487da9e13fb21d30e9b72e",
+          "visual_input_sha256": "af216488c906292ce21d8867172f66fca00ca054e0487da9e13fb21d30e9b72e",
+          "input_size": [
+            1224,
+            840
+          ],
+          "crop": null,
+          "words": [
+            {
+              "text": "Receiving",
+              "box": [
+                96,
+                117,
+                334,
+                165
+              ],
+              "confidence": 96.473213
+            },
+            {
+              "text": "inspection",
+              "box": [
+                356,
+                117,
+                609,
+                164
+              ],
+              "confidence": 96.520767
+            },
+            {
+              "text": "Record",
+              "box": [
+                95,
+                255,
+                199,
+                280
+              ],
+              "confidence": 93.158676
+            },
+            {
+              "text": "RX-581",
+              "box": [
+                214,
+                255,
+                320,
+                281
+              ],
+              "confidence": 73.283623
+            },
+            {
+              "text": "is",
+              "box": [
+                338,
+                255,
+                359,
+                280
+              ],
+              "confidence": 96.884384
+            },
+            {
+              "text": "ready",
+              "box": [
+                372,
+                255,
+                454,
+                287
+              ],
+              "confidence": 95.719559
+            },
+            {
+              "text": "for",
+              "box": [
+                464,
+                255,
+                504,
+                280
+              ],
+              "confidence": 97.011574
+            },
+            {
+              "text": "review.",
+              "box": [
+                515,
+                255,
+                618,
+                280
+              ],
+              "confidence": 96.531799
+            },
+            {
+              "text": "Checked",
+              "box": [
+                94,
+                345,
+                224,
+                371
+              ],
+              "confidence": 96.442467
+            },
+            {
+              "text": "cartons:",
+              "box": [
+                237,
+                347,
+                354,
+                370
+              ],
+              "confidence": 95.546089
+            },
+            {
+              "text": "12",
+              "box": [
+                370,
+                345,
+                402,
+                370
+              ],
+              "confidence": 96.764633
+            }
+          ]
+        },
+        "status": "native_text"
+      }
+    ],
+    "pdfium": "159.0.8149.0@sourcebuild-toolchained",
+    "source_sha256": "4e535b0a680bcfbc72bef6f350ddd0b5f58711d95c842fb00af405f729d9fe05"
+  }
+}

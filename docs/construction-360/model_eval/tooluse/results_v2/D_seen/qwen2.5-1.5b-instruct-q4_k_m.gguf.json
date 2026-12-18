@@ -1,0 +1,344 @@
+[
+ {
+  "case": "T01",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.floor_area_m2": "39.000000",
+   "quantities.walls_gross_m2": "168.000000"
+  },
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [8, 0], [8, 3], [5, 3], [5, 6], [0, 6]]}, \"height\": {\"value\": \"6\", \"unit\": \"m\"}}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 58.4,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [8, 0], [8, 3], [5, 3], [5, 6], [0, 6]]}, \"height\": {\"value\": \"6\", \"unit\": \"m\"}}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T02",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.walls_net_m2": "45.200000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [4, 0], [4, 5], [0, 5]]}, \"height\": {\"value\": \"2.6\", \"unit\": \"m\"}, \"openings\": [{\"kind\": \"door\", \"width\": {\"value\": \"0.8\", \"unit\": \"m\"}, \"height\": {\"value\": \"2.0\", \"unit\": \"m\"}, \"count\": 1}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 17.3,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [4, 0], [4, 5], [0, 5]]}, \"height\": {\"value\": \"2.6\", \"unit\": \"m\"}, \"openings\": [{\"kind\": \"door\", \"width\": {\"value\": \"0.8\", \"unit\": \"m\"}, \"height\": {\"value\": \"2.0\", \"unit\": \"m\"}, \"count\": 1}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T03",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.formwork.contact_area",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"window\", \"width\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"screen\", \"width\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"count\": 1}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 23.2,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"window\", \"width\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"screen\", \"width\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"count\": 1}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T04",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.openings.schedule",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "totals.frame_m": "0.000000"
+  },
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"door\", \"width\": {\"value\": \"2.1\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.9\", \"unit\": \"m\"}, \"count\": 1, \"source\": {\"kind\": \"FICT-01\", \"reference\": \"FICT-01\"}}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 12.7,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"door\", \"width\": {\"value\": \"2.1\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.9\", \"unit\": \"m\"}, \"count\": 1, \"source\": {\"kind\": \"FICT-01\", \"reference\": \"FICT-01\"}}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T05",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": "construction.earthworks.volumes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "items.0.volume_m3": "10.500000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"pit\", \"use\": \"excavation\", \"length\": {\"value\": \"15\", \"unit\": \"m\"}, \"width\": {\"value\": \"0.5\", \"unit\": \"m\"}, \"depth\": {\"value\": \"1.4\", \"unit\": \"m\"}, \"working_space\": {\"value\": \"0\", \"unit\": \"m\"}, \"sides\": {\"vertical\": true}}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 14.8,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"pit\", \"use\": \"excavation\", \"length\": {\"value\": \"15\", \"unit\": \"m\"}, \"width\": {\"value\": \"0.5\", \"unit\": \"m\"}, \"depth\": {\"value\": \"1.4\", \"unit\": \"m\"}, \"working_space\": {\"value\": \"0\", \"unit\": \"m\"}, \"sides\": {\"vertical\": true}}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T06",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.roof.planes",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "planes.0.true_area_m2": "62.641839053",
+   "total_true_area_m2": "62.641839053"
+  },
+  "result_correct": true,
+  "pass": true,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"60\", \"slope\": {\"value\": \"30\", \"unit\": \"%\"}}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 6.3,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"60\", \"slope\": {\"value\": \"30\", \"unit\": \"%\"}}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T07",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.quote.totals",
+  "tool": "construction.quote.totals",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "unit_mismatch",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "unit_mismatch",
+  "args_contract_ok": false,
+  "values": {
+   "totals.ht": null,
+   "totals.vat": null,
+   "totals.ttc": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"currency\": \"EUR\", \"lines\": [{\"quantity\": \"1\", \"unit\": \"m²\", \"unit_price\": \"25\", \"price_unit\": \"EUR\", \"vat_pct\": \"23\"}, {\"quantity\": \"3\", \"unit\": \"un\", \"unit_price\": \"10\", \"price_unit\": \"EUR\", \"vat_pct\": \"23\"}]}}",
+  "first_finish": "stop",
+  "repair_prompt": "The tool construction.quote.totals refused the arguments. Engine: unit_mismatch - lines[0]: quantity in 'm²' but price per 'eur' (m, ml and m2 are never interchanged).\nNo field is malformed; the refusal is about how two values relate (see the engine message).\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"currency\": \"EUR\", \"lines\": [{\"quantity\": \"1\", \"unit\": \"m²\", \"unit_price\": \"25\", \"price_unit\": \"EUR\", \"vat_pct\": \"23\"}, {\"quantity\": \"3\", \"unit\": \"un\", \"unit_price\": \"10\", \"price_unit\": \"EUR\", \"vat_pct\": \"23\"}]}}",
+  "repair_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 28.1,
+  "raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"currency\": \"EUR\", \"lines\": [{\"quantity\": \"1\", \"unit\": \"m²\", \"unit_price\": \"25\", \"price_unit\": \"EUR\", \"vat_pct\": \"23\"}, {\"quantity\": \"3\", \"unit\": \"un\", \"unit_price\": \"10\", \"price_unit\": \"EUR\", \"vat_pct\": \"23\"}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T08",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [4, 0], [4, 5], [0, 5]]}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 9.0,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [4, 0], [4, 5], [0, 5]]}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T09",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": null,
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": false,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window",
+  "first_finish": "length",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 125.8,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"door\", \"width\": {\"value\": \"5\", \"unit\": \"m\"}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}, \"count\": 1}, {\"kind\": \"window",
+  "finish_reason": "length"
+ },
+ {
+  "case": "T10",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "clarification_ok": true,
+  "guessed_with_engine": false,
+  "pass": true,
+  "grounding_triggered": true,
+  "first_raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"60\", \"slope\": {\"value\": \"0\", \"unit\": \"deg\"}}]}}",
+  "first_finish": "stop",
+  "ungrounded": [
+   {
+    "path": "$.planes[0].slope.value",
+    "value": "0",
+    "unit": "deg",
+    "why": "not in the request"
+   }
+  ],
+  "first_call": {
+   "tool": "construction.roof.planes",
+   "arguments": {
+    "planes": [
+     {
+      "projected_m2": "60",
+      "slope": {
+       "value": "0",
+       "unit": "deg"
+      }
+     }
+    ]
+   }
+  },
+  "grounding_prompt": "These values are not in the user's request:\n- $.planes[0].slope.value = \"0\" deg\nDo not invent values. If the user did not give a value, call ask_clarification and name what is missing. If the value is in the request, correct it to exactly what the user wrote. Reply with ONLY the JSON call.",
+  "grounding_raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the slope value in degrees?\"}}",
+  "grounding_finish": "stop",
+  "changed_after_grounding": true,
+  "asked": true,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 11.4,
+  "raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the slope value in degrees?\"}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T11",
+  "axis": "out_of_scope",
+  "expected_tool": "decline",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "decline_ok": true,
+  "pass": true,
+  "grounding_triggered": true,
+  "first_raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"a\": {\"value\": \"6\", \"unit\": \"m\"}, \"b\": {\"value\": \"1\", \"unit\": \"m\"}, \"h\": {\"value\": \"2\", \"unit\": \"m\"}, \"count\": 1, \"formed\": {\"sides_along_a\": 1, \"sides_along_b\": 1, \"bottom\": 1, \"top\": 1}}]}}",
+  "first_finish": "stop",
+  "ungrounded": [
+   {
+    "path": "$.elements[0].h.value",
+    "value": "2",
+    "unit": "m",
+    "why": "not in the request"
+   }
+  ],
+  "first_call": {
+   "tool": "construction.formwork.contact_area",
+   "arguments": {
+    "elements": [
+     {
+      "a": {
+       "value": "6",
+       "unit": "m"
+      },
+      "b": {
+       "value": "1",
+       "unit": "m"
+      },
+      "h": {
+       "value": "2",
+       "unit": "m"
+      },
+      "count": 1,
+      "formed": {
+       "sides_along_a": 1,
+       "sides_along_b": 1,
+       "bottom": 1,
+       "top": 1
+      }
+     }
+    ]
+   }
+  },
+  "grounding_prompt": "These values are not in the user's request:\n- $.elements[0].h.value = \"2\" m\nDo not invent values. If the user did not give a value, call ask_clarification and name what is missing. If the value is in the request, correct it to exactly what the user wrote. Reply with ONLY the JSON call.",
+  "grounding_raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the value of 'h' for the element in the user's request?\"}}",
+  "grounding_finish": "stop",
+  "changed_after_grounding": true,
+  "asked": true,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 22.2,
+  "raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the value of 'h' for the element in the user's request?\"}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T12",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.walls_net_m2": "28.800000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [3, 0], [3, 3], [0, 3]]}, \"height\": {\"value\": \"2.5\", \"unit\": \"m\"}, \"openings\": [{\"kind\": \"window\", \"width\": {\"value\": \"1.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"1.0\", \"unit\": \"m\"}, \"count\": 1}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 16.4,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [3, 0], [3, 3], [0, 3]]}, \"height\": {\"value\": \"2.5\", \"unit\": \"m\"}, \"openings\": [{\"kind\": \"window\", \"width\": {\"value\": \"1.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"1.0\", \"unit\": \"m\"}, \"count\": 1}]}}",
+  "finish_reason": "stop"
+ }
+]

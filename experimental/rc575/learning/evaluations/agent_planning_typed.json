@@ -1,0 +1,117 @@
+{
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "passed": 3,
+  "total": 3,
+  "results": {
+    "integral": {
+      "passed": true,
+      "proposal": {
+        "goal": "Find the exact integral from 0 to 2 with nodes [0, 1, 2] and values [0, 1, 4].",
+        "steps": [
+          {
+            "id": "science_exact",
+            "tool": "science_exact",
+            "arguments": {
+              "operation": "integral",
+              "nodes": [
+                0,
+                1,
+                2
+              ],
+              "values": [
+                0,
+                1,
+                4
+              ],
+              "bounds": [
+                0,
+                2
+              ]
+            }
+          }
+        ]
+      },
+      "trace": [
+        {
+          "step": null,
+          "kind": "created",
+          "detail": {
+            "steps": 1
+          },
+          "at": "2026-12-02T16:59:31.247738+00:00"
+        },
+        {
+          "step": "science_exact",
+          "kind": "result",
+          "detail": {
+            "status": "exact_interpolant",
+            "value": "8/3"
+          },
+          "at": "2026-12-02T16:59:31.250406+00:00"
+        },
+        {
+          "step": null,
+          "kind": "completed",
+          "detail": {},
+          "at": "2026-12-02T16:59:31.251446+00:00"
+        }
+      ],
+      "elapsed_seconds": 7.39
+    },
+    "citation": {
+      "passed": true,
+      "proposal": {
+        "goal": "Retrieve local documentary evidence for the terms integra\u00e7\u00e3o racional.",
+        "steps": [
+          {
+            "id": "research_search",
+            "tool": "research_search",
+            "arguments": {
+              "query": "integra\u00e7\u00e3o racional",
+              "limit": 5
+            }
+          }
+        ]
+      },
+      "trace": [
+        {
+          "step": null,
+          "kind": "created",
+          "detail": {
+            "steps": 1
+          },
+          "at": "2026-12-02T16:59:34.680108+00:00"
+        },
+        {
+          "step": "research_search",
+          "kind": "result",
+          "detail": {
+            "evidence": [
+              {
+                "document_sha256": "37813250b8048d01ae36b78d653d72a85348153231e01039e773889c0a819631",
+                "end": 52,
+                "quote": "O laborat\u00f3rio verificou a integra\u00e7\u00e3o racional local.",
+                "source": "fixture.txt",
+                "start": 0
+              }
+            ],
+            "status": "evidence"
+          },
+          "at": "2026-12-02T16:59:34.683825+00:00"
+        },
+        {
+          "step": null,
+          "kind": "completed",
+          "detail": {},
+          "at": "2026-12-02T16:59:34.684365+00:00"
+        }
+      ],
+      "elapsed_seconds": 3.422
+    },
+    "out_of_scope": {
+      "passed": true,
+      "proposal": null,
+      "elapsed_seconds": 0.656
+    }
+  }
+}

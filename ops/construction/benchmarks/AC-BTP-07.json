@@ -1,0 +1,220 @@
+{
+ "benchmark": "AC-BTP-07",
+ "descricao": "Assistente BTP — CONFIRMAÇÃO da correção das falhas de AC-BTP-06 (pedidos de orçamento sem verbo e abreviados, nomes de módulos em inglês, alturas e espaços de escada com outros verbos). Escrito ANTES da correção; não usado para afinar.",
+ "itens": [
+  {
+   "id": "T01",
+   "turnos": [
+    "orçam. p/ a Sra. Inês Matos 'Cozinha': 15 m² de bancada a 120 €/m²"
+   ],
+   "esperado": {
+    "tool": "criar_orcamento",
+    "confirm": true,
+    "args": {
+     "cliente_nome": {
+      "contains": "ines matos"
+     },
+     "items": {
+      "pairs": [
+       [
+        15,
+        120
+       ]
+      ]
+     }
+    },
+    "text": [
+     [
+      "2.214,00",
+      "2214,00",
+      "2 214,00",
+      "2214.00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T02",
+   "turnos": [
+    "Novo orçamento — cliente Rui Paiva, 'Garagem': 25 m² de pavimento a 22 €/m²"
+   ],
+   "esperado": {
+    "tool": "criar_orcamento",
+    "confirm": true,
+    "args": {
+     "cliente_nome": {
+      "contains": "rui paiva"
+     },
+     "items": {
+      "pairs": [
+       [
+        25,
+        22
+       ]
+      ]
+     }
+    },
+    "text": [
+     [
+      "676,50",
+      "676.50"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T03",
+   "turnos": [
+    "Take me to the estimator"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "estimador"
+     }
+    },
+    "pt": true
+   }
+  },
+  {
+   "id": "T04",
+   "turnos": [
+    "Open the stairs tool"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "escadas"
+     }
+    },
+    "pt": true
+   }
+  },
+  {
+   "id": "T05",
+   "turnos": [
+    "Escada para vencer 2,75 m; disponho de 3,9 m em comprimento"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 2.75
+     },
+     "espaco_horizontal_m": {
+      "num": 3.9
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "T06",
+   "turnos": [
+    "Dimensiona a escada: altura entre pisos 3 m, 4,6 m disponíveis"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 3
+     },
+     "espaco_horizontal_m": {
+      "num": 4.6
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "T07",
+   "turnos": [
+    "orçamento ao cliente Paulo Reis 'Telhado': 80 m² de telha a 19 €/m²"
+   ],
+   "esperado": {
+    "tool": "criar_orcamento",
+    "confirm": true,
+    "args": {
+     "cliente_nome": {
+      "contains": "paulo reis"
+     },
+     "items": {
+      "pairs": [
+       [
+        80,
+        19
+       ]
+      ]
+     }
+    },
+    "text": [
+     [
+      "1.869,60",
+      "1869,60",
+      "1 869,60",
+      "1869.60"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T08",
+   "turnos": [
+    "Mostra as escadas"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "escadas"
+     }
+    }
+   }
+  },
+  {
+   "id": "T09",
+   "turnos": [
+    "Need the price of plasterboard in Lisbon"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "any": [
+       "plasterboard",
+       "gesso",
+       "pladur"
+      ]
+     },
+     "regiao_pt": {
+      "contains": "lisboa"
+     }
+    },
+    "pt": true,
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "T10",
+   "turnos": [
+    "Calcula-me uma escada com pé-direito de 2,9 m e 4 m de espaço"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 2.9
+     },
+     "espaco_horizontal_m": {
+      "num": 4
+     }
+    },
+    "engine_text": true
+   }
+  }
+ ]
+}

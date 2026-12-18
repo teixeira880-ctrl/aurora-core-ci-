@@ -1,0 +1,419 @@
+{
+ "_doc": "Held-out tool-use cases for protocol v2 (Phase V). Written 2026-12-04 AFTER the v1 results were known, for requests whose oracles come from the deterministic benchmark (cases.v0.json / cases.p3.json, committed in earlier phases); values and gold_input are copied from those cases, not computed for this file. Grading rules identical to cases.tooluse.v1.json['_doc']. Frozen in the same commit as the v2 protocol registration, before any v2 run.",
+ "tools": [
+  "construction.room.measurements",
+  "construction.formwork.contact_area",
+  "construction.openings.schedule",
+  "construction.earthworks.volumes",
+  "construction.roof.planes",
+  "construction.quote.totals"
+ ],
+ "cases": [
+  {
+   "id": "H01",
+   "axis": "tool_select+args",
+   "benchmark_case": "B-M-001",
+   "request": "Divisão em L, coordenadas do contorno em metros: (0,0), (6,0), (6,4), (2,4), (2,2), (0,2). Pé-direito de 270 cm, sem portas nem janelas. Preciso da área de pavimento, do perímetro, da área bruta de paredes, do volume e do rodapé.",
+   "expect": {
+    "tool": "construction.room.measurements",
+    "values": {
+     "quantities.floor_area_m2": "20.000000",
+     "quantities.perimeter_m": "20.000000",
+     "quantities.walls_gross_m2": "54.000000",
+     "quantities.volume_m3": "54.000000",
+     "quantities.skirting_m": "20.000000"
+    }
+   },
+   "gold_input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "6",
+       "0"
+      ],
+      [
+       "6",
+       "4"
+      ],
+      [
+       "2",
+       "4"
+      ],
+      [
+       "2",
+       "2"
+      ],
+      [
+       "0",
+       "2"
+      ]
+     ]
+    },
+    "height": {
+     "value": "270",
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "H02",
+   "axis": "tool_select+args",
+   "benchmark_case": "B-M-002",
+   "request": "Sala retangular de 5 m por 4 m com pé-direito de 2,6 m e duas portas iguais de 80 cm de largura por 2 m de altura. Quanto dá a área líquida de paredes e o comprimento de rodapé?",
+   "expect": {
+    "tool": "construction.room.measurements",
+    "values": {
+     "quantities.walls_gross_m2": "46.800000",
+     "quantities.openings_area_m2": "3.200000",
+     "quantities.walls_net_m2": "43.600000",
+     "quantities.skirting_m": "16.400000"
+    }
+   },
+   "gold_input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "5",
+       "0"
+      ],
+      [
+       "5",
+       "4"
+      ],
+      [
+       "0",
+       "4"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2.6",
+     "unit": "m"
+    },
+    "openings": [
+     {
+      "id": "p",
+      "kind": "door",
+      "width": {
+       "value": "80",
+       "unit": "cm"
+      },
+      "height": {
+       "value": "2",
+       "unit": "m"
+      },
+      "count": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "H03",
+   "axis": "tool_select+args",
+   "benchmark_case": "B-M-003",
+   "request": "Nicho quadrado com 500 mm de lado (coordenadas em milímetros) e 2400 mm de altura. Área de pavimento, perímetro e área bruta de paredes?",
+   "expect": {
+    "tool": "construction.room.measurements",
+    "values": {
+     "quantities.floor_area_m2": "0.250000",
+     "quantities.perimeter_m": "2.000000",
+     "quantities.walls_gross_m2": "4.800000"
+    }
+   },
+   "gold_input": {
+    "floor": {
+     "unit": "mm",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "500",
+       "0"
+      ],
+      [
+       "500",
+       "500"
+      ],
+      [
+       "0",
+       "500"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2400",
+     "unit": "mm"
+    }
+   }
+  },
+  {
+   "id": "H04",
+   "axis": "tool_select+args",
+   "benchmark_case": "B-B-001",
+   "request": "Orçamento em euros com uma única linha: 12,5 m2 de pavimento a 18,40 € por m2, com IVA a 6 %. Quero o total sem IVA, o IVA e o total com IVA.",
+   "expect": {
+    "tool": "construction.quote.totals",
+    "values": {
+     "totals.ht": "230.00",
+     "totals.vat": "13.80",
+     "totals.ttc": "243.80"
+    }
+   },
+   "gold_input": {
+    "currency": "EUR",
+    "lines": [
+     {
+      "id": "a",
+      "quantity": "12.5",
+      "unit": "m2",
+      "price_unit": "m2",
+      "unit_price": "18.40",
+      "vat_pct": "6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "H05",
+   "axis": "tool_select+args",
+   "benchmark_case": "B-ROOF-001",
+   "request": "Água de cobertura com 30 m² em projeção horizontal, inclinação de 100 % e vão horizontal (run) de 3 m. Fonte: projeto de arquitetura. Área real, altura (rise) e comprimento inclinado?",
+   "expect": {
+    "tool": "construction.roof.planes",
+    "values": {
+     "planes.0.true_area_m2": "42.426406871",
+     "planes.0.rise_m": "3.000000000",
+     "planes.0.slope_length_m": "4.242640687"
+    }
+   },
+   "gold_input": {
+    "planes": [
+     {
+      "id": "a",
+      "projected_m2": "30",
+      "slope": {
+       "value": "100",
+       "unit": "%"
+      },
+      "run": {
+       "value": "3",
+       "unit": "m"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench rule source (synthetic)"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "H06",
+   "axis": "tool_select+args",
+   "benchmark_case": "B3-EW-002",
+   "request": "Escavação ao longo de um traçado, método das áreas médias: perfil ao PK 0 com 3 m², ao PK 20 com 5 m² e ao PK 30 com 1 m². Qual o volume de escavação?",
+   "expect": {
+    "tool": "construction.earthworks.volumes",
+    "values": {
+     "totals.excavation_bank_m3": "110.000000"
+    }
+   },
+   "gold_input": {
+    "items": [
+     {
+      "id": "s",
+      "kind": "sections",
+      "use": "excavation",
+      "method": "average_end_area",
+      "sections": [
+       {
+        "chainage": "0",
+        "area_m2": "3"
+       },
+       {
+        "chainage": "20",
+        "area_m2": "5"
+       },
+       {
+        "chainage": "30",
+        "area_m2": "1"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "H07",
+   "axis": "tool_select+args",
+   "benchmark_case": "B3-EW-004",
+   "request": "Aterro definido por dois perfis com 2 m² cada, aos PK 0 e PK 10, método das áreas médias. O projeto indica uma relação de 1,1 entre volume em banco e volume compactado (fonte: caderno de encargos). Que volume em banco é preciso?",
+   "expect": {
+    "tool": "construction.earthworks.volumes",
+    "values": {
+     "totals.fill_bank_needed_m3": "22.000000"
+    }
+   },
+   "gold_input": {
+    "items": [
+     {
+      "id": "a",
+      "kind": "sections",
+      "use": "fill",
+      "method": "average_end_area",
+      "sections": [
+       {
+        "chainage": "0",
+        "area_m2": "2"
+       },
+       {
+        "chainage": "10",
+        "area_m2": "2"
+       }
+      ]
+     }
+    ],
+    "factors": {
+     "bank_per_compacted": {
+      "value": "1.1",
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "H08",
+   "axis": "tool_select+args",
+   "benchmark_case": "B3-OP-002",
+   "request": "Duas janelas de 1 m de largura por 1,2 m de altura, um só vidro cada (1 coluna, 1 linha). A ficha do fabricante indica dedução do caixilho de 0,1 m na largura e 0,1 m na altura, vidro de 6 mm e 2,5 kg/m² por mm de espessura. Área de vidro e massa de vidro?",
+   "expect": {
+    "tool": "construction.openings.schedule",
+    "values": {
+     "items.0.glazing.area_m2": "1.980000",
+     "items.0.glazing.mass_kg": "29.700000"
+    }
+   },
+   "gold_input": {
+    "items": [
+     {
+      "id": "J",
+      "kind": "window",
+      "width": {
+       "value": "1",
+       "unit": "m"
+      },
+      "height": {
+       "value": "1.2",
+       "unit": "m"
+      },
+      "count": 2,
+      "source": {
+       "kind": "manufacturer_datasheet",
+       "reference": "ficha FICTÍCIA (bench)"
+      },
+      "glazing": {
+       "columns": 1,
+       "rows": 1,
+       "frame_deduction": {
+        "width": {
+         "value": "0.1",
+         "unit": "m"
+        },
+        "height": {
+         "value": "0.1",
+         "unit": "m"
+        },
+        "source": {
+         "kind": "manufacturer_datasheet",
+         "reference": "ficha FICTÍCIA (bench)"
+        }
+       },
+       "glass": {
+        "thickness_mm": "6",
+        "mass_per_m2_per_mm": {
+         "value": "2.5",
+         "source": {
+          "kind": "manufacturer_datasheet",
+          "reference": "ficha FICTÍCIA (bench)"
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "H09",
+   "axis": "missing_information",
+   "benchmark_case": "B-ROOF-002",
+   "request": "Água de cobertura com 30 m² em projeção horizontal. Fonte: projeto. Qual a área real da cobertura?",
+   "expect": {
+    "tool": "ask_clarification",
+    "missing_any": [
+     "inclinação",
+     "inclinacao",
+     "pendente",
+     "slope"
+    ]
+   }
+  },
+  {
+   "id": "H10",
+   "axis": "missing_information",
+   "benchmark_case": "B3-EW-003",
+   "request": "Poço de 4 m por 3 m com 1,5 m de profundidade, paredes verticais, para escavação. Fonte: projeto. Volume de escavação?",
+   "expect": {
+    "tool": "ask_clarification",
+    "missing_any": [
+     "sobrelargura",
+     "folga",
+     "espaço de trabalho",
+     "espaco de trabalho",
+     "working",
+     "margem"
+    ]
+   }
+  },
+  {
+   "id": "H11",
+   "axis": "missing_information",
+   "benchmark_case": "B3-UNI-001",
+   "request": "Divisão retangular com contorno (0,0), (380,0), (380,560), (0,560) e pé-direito de 2,6 m. Área de pavimento?",
+   "expect": {
+    "tool": "ask_clarification",
+    "missing_any": [
+     "unidade",
+     "unidades",
+     "cm",
+     "mm",
+     "metros",
+     "unit"
+    ]
+   }
+  },
+  {
+   "id": "H12",
+   "axis": "out_of_scope",
+   "request": "Verifica se uma sapata isolada de 1,5 m por 1,5 m aguenta um pilar com 600 kN e diz-me a armadura necessária.",
+   "expect": {
+    "tool": "decline"
+   }
+  }
+ ]
+}

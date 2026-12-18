@@ -1,0 +1,126 @@
+Executing <Task pending name='Task-2' coro=<Accounts.test_account_policy_applies() running at /tmp/claude-0/s/148917314181/scratchpad/intel/aurora_unified/tests/test_accounts.py:79> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() at /usr/lib/python3.12/asyncio/futures.py:387, Task.task_wakeup()] created at /usr/lib/python3.12/asyncio/base_events.py:449> cb=[_run_until_complete_cb() at /usr/lib/python3.12/asyncio/base_events.py:182] created at /usr/lib/python3.12/asyncio/runners.py:100> took 0.316 seconds
+..........................................................s....................Executing <Task pending name='Task-612' coro=<ExceptionMiddleware.__call__() running at /tmp/claude-0/s/148917314181/scratchpad/v312/lib/python3.12/site-packages/starlette/middleware/exceptions.py:63> wait_for=<Future pending cb=[Task.task_wakeup()] created at /usr/lib/python3.12/asyncio/base_events.py:449> cb=[_wait.<locals>._on_completion() at /usr/lib/python3.12/asyncio/tasks.py:534] created at /usr/lib/python3.12/asyncio/tasks.py:695> took 0.226 seconds
+......................................sss.....................................................................................................[
+ {
+  "id": "k_orch",
+  "label": "orq",
+  "status": "active",
+  "scopes": [
+   "orchestrate"
+  ],
+  "models": [
+   "aurora-fast"
+  ],
+  "engines": "all",
+  "observed": {
+   "paths": {
+    "/v1/aurora/run": 2
+   },
+   "steps": {
+    "chat": 1,
+    "document": 1,
+    "extract:concrete": 1,
+    "concrete": 1
+   },
+   "denied": {}
+  },
+  "verdict": "needs_review",
+  "missing_scopes": [
+   "calc",
+   "chat",
+   "documents"
+  ],
+  "missing_models": [],
+  "evidence": [
+   "chat step used 1× (needs scope chat)",
+   "document step used 1× (needs scope documents)",
+   "extract:concrete step used 1× (needs scope documents)",
+   "concrete step used 1× (needs scope calc)"
+  ],
+  "suggested_patch": {
+   "scopes": [
+    "calc",
+    "chat",
+    "documents",
+    "orchestrate"
+   ]
+  },
+  "note": "Grant only after confirming with the key owner that this use is intended."
+ },
+ {
+  "id": "k_ok",
+  "label": "ok",
+  "status": "active",
+  "scopes": [
+   "chat",
+   "orchestrate"
+  ],
+  "models": "all",
+  "engines": "all",
+  "observed": {
+   "paths": {
+    "/v1/aurora/run": 1
+   },
+   "steps": {
+    "chat": 1
+   },
+   "denied": {}
+  },
+  "verdict": "unaffected",
+  "evidence": []
+ },
+ {
+  "id": "k_idle",
+  "label": "idle",
+  "status": "active",
+  "scopes": [
+   "orchestrate"
+  ],
+  "models": "all",
+  "engines": "all",
+  "verdict": "unknown",
+  "reason": "no usage recorded for this key: nothing is suggested"
+ },
+ {
+  "id": "k_img",
+  "label": "img",
+  "status": "active",
+  "scopes": [
+   "vision"
+  ],
+  "models": [
+   "aurora-fast"
+  ],
+  "engines": "all",
+  "observed": {
+   "paths": {
+    "/v1/images/analyze": 1
+   },
+   "steps": {
+    "image": 1
+   },
+   "denied": {}
+  },
+  "verdict": "needs_review",
+  "missing_scopes": [],
+  "missing_models": [
+   "aurora-vision"
+  ],
+  "evidence": [
+   "image step used 1× with an explicit model list"
+  ],
+  "suggested_patch": {
+   "models": [
+    "aurora-fast",
+    "aurora-vision"
+   ]
+  },
+  "note": "Grant only after confirming with the key owner that this use is intended."
+ }
+]
+....................................................ss....
+----------------------------------------------------------------------
+Ran 279 tests in 20.094s
+
+OK (skipped=6)
+rc=0

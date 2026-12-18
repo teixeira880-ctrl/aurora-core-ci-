@@ -1,0 +1,56 @@
+{
+ "ficheiro": "casa_tnta.rvt",
+ "bytes": 11743232,
+ "results": [
+  {
+   "pergunta": "Quantas paredes, pavimentos (lajes), portas e janelas tem este modelo, e qual a área total das paredes e dos pavimentos?",
+   "http": 200,
+   "ms": 94,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "steps": [],
+   "file": {
+    "nome": "casa_tnta.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "RVT",
+     "megabytes": 11.2,
+     "versao_revit_provavel": 2009
+    },
+    "pre_visualizacao": false
+   },
+   "answer": "Não consigo medir este modelo (casa_tnta.rvt, Revit 2009, deduzida do build 20080321): a Autodesk só lê ficheiros do Revit 2015 ou posterior\n\nPara obter paredes, pavimentos, portas, janelas, áreas e volumes, abra o ficheiro num Revit recente (2015 ou posterior) e grave-o de novo, ou exporte para IFC ou DXF e envie esse ficheiro. Não apresento valores estimados.",
+   "limitations": [
+    "Ficheiro RVT de 11 MB: leitor local não usado (só a Autodesk APS lê modelos deste tamanho).",
+    "Revit 2009 (deduzida do build 20080321): a Autodesk só traduz ficheiros do Revit 2015 ou posterior."
+   ]
+  },
+  {
+   "pergunta": "Qual o volume total das paredes deste modelo?",
+   "http": 200,
+   "ms": 46,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "steps": [],
+   "file": {
+    "nome": "casa_tnta.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "RVT",
+     "megabytes": 11.2,
+     "versao_revit_provavel": 2009
+    },
+    "pre_visualizacao": false
+   },
+   "answer": "Não consigo medir este modelo (casa_tnta.rvt, Revit 2009, deduzida do build 20080321): a Autodesk só lê ficheiros do Revit 2015 ou posterior\n\nPara obter paredes, pavimentos, portas, janelas, áreas e volumes, abra o ficheiro num Revit recente (2015 ou posterior) e grave-o de novo, ou exporte para IFC ou DXF e envie esse ficheiro. Não apresento valores estimados.",
+   "limitations": [
+    "Ficheiro RVT de 11 MB: leitor local não usado (só a Autodesk APS lê modelos deste tamanho).",
+    "Revit 2009 (deduzida do build 20080321): a Autodesk só traduz ficheiros do Revit 2015 ou posterior."
+   ]
+  }
+ ]
+}

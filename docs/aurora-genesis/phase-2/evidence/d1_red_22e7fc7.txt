@@ -1,0 +1,4 @@
+FAIL: test_attached_file_needs_the_documents_scope_and_readfile_engine (test_p2_s11_vision.VisionInChat.test_attached_file_needs_the_documents_scope_and_readfile_engine)
+AssertionError: 200 != 403 : ('s11_vision', {'id': 'chatcmpl-2ed68d0619f34bd7', 'object': 'chat.completion', 'created': 1796996503, 'model': 'aurora-vision', 'choices': [{'index': 0, 'message': {'role': 'assistant', 'content': 'uma casa'}, 'finish_reason': 'stop'}], 'usage': {'prompt_tokens': 7, 'completion_tokens': 3, 'total_tokens': 10}})
+Ran 1 test in 0.143s
+FAILED (failures=1)

@@ -1,0 +1,288 @@
+{
+ "_doc": "Model registry entries. Licence state is NOT stored here: it is read from the catalogue via catalog_id. Hardware numbers are estimates unless basis says measured. Adding a model = adding an entry. Phase IV: aurora_identity (public name), approval_state (activation approval, separate from the catalogue licence state), scopes, limits; provenance and licence are READ from the Omega catalogue, never copied.",
+ "models": [
+  {
+   "id": "granite-3.3-2b",
+   "catalog_id": "granite-3.3-2b-instruct",
+   "runtime": "ollama",
+   "runtime_ref": "granite3.3:2b",
+   "version": {
+    "digest": "07bd1f170855240f9e162bf54ea494a8bc1c73d8cbd1365d7fccbeb7d2504947",
+    "source": "models/manifest.json (Ollama /api/tags observed during centralisation)"
+   },
+   "capabilities": [
+    "chat"
+   ],
+   "origin": "PRE_EXISTING",
+   "aliases": [
+    "aurora-fast"
+   ],
+   "hardware": {
+    "ram_mb": 2353,
+    "vram_mb": 0,
+    "gpu_required": false,
+    "basis": "estimate_from_file_size",
+    "note": "file 1473 MB; RAM = 1.25 x file + 512 MB context margin, CPU inference; NOT measured"
+   },
+   "restrictions": [],
+   "metrics": {
+    "declared": [
+     "latency_ms",
+     "tokens_per_s",
+     "errors"
+    ],
+    "measured": null,
+    "evidence": null
+   },
+   "aurora_identity": {
+    "public_name": "Aurora Intelligence Fast",
+    "family": "Aurora Intelligence",
+    "note": "commercial identity only: the model is a third-party work (see provenance from the catalogue); Aurora does not claim its authorship"
+   },
+   "approval_state": "NOT_REVIEWED",
+   "scopes": [
+    "chat"
+   ],
+   "limits": {
+    "max_context_tokens": null,
+    "max_concurrency": null,
+    "basis": "not_measured"
+   }
+  },
+  {
+   "id": "qwen3-4b-instruct-2507-q4km",
+   "catalog_id": "qwen3-4b-instruct-2507",
+   "runtime": "ollama",
+   "runtime_ref": "qwen3:4b-instruct-2507-q4_K_M",
+   "version": {
+    "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "source": "models/manifest.json (Ollama /api/tags observed during centralisation)"
+   },
+   "capabilities": [
+    "chat",
+    "reasoning"
+   ],
+   "origin": "PRE_EXISTING",
+   "aliases": [
+    "aurora-pro"
+   ],
+   "hardware": {
+    "ram_mb": 3488,
+    "vram_mb": 0,
+    "gpu_required": false,
+    "basis": "estimate_from_file_size",
+    "note": "file 2381 MB; RAM = 1.25 x file + 512 MB context margin, CPU inference; NOT measured"
+   },
+   "restrictions": [],
+   "metrics": {
+    "declared": [
+     "latency_ms",
+     "tokens_per_s",
+     "errors"
+    ],
+    "measured": null,
+    "evidence": null
+   },
+   "aurora_identity": {
+    "public_name": "Aurora Intelligence Pro",
+    "family": "Aurora Intelligence",
+    "note": "commercial identity only: the model is a third-party work (see provenance from the catalogue); Aurora does not claim its authorship"
+   },
+   "approval_state": "NOT_REVIEWED",
+   "scopes": [
+    "chat"
+   ],
+   "limits": {
+    "max_context_tokens": null,
+    "max_concurrency": null,
+    "basis": "not_measured"
+   }
+  },
+  {
+   "id": "bge-m3",
+   "catalog_id": "bge-m3",
+   "runtime": "ollama",
+   "runtime_ref": "bge-m3:latest",
+   "version": {
+    "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "source": "models/manifest.json (Ollama /api/tags observed during centralisation)"
+   },
+   "capabilities": [
+    "embeddings"
+   ],
+   "origin": "PRE_EXISTING",
+   "aliases": [
+    "aurora-embed-m3"
+   ],
+   "hardware": {
+    "ram_mb": 1892,
+    "vram_mb": 0,
+    "gpu_required": false,
+    "basis": "estimate_from_file_size",
+    "note": "file 1104 MB; RAM = 1.25 x file + 512 MB context margin, CPU inference; NOT measured"
+   },
+   "restrictions": [],
+   "metrics": {
+    "declared": [
+     "latency_ms",
+     "tokens_per_s",
+     "errors"
+    ],
+    "measured": null,
+    "evidence": null
+   },
+   "aurora_identity": {
+    "public_name": "Aurora Knowledge Embed",
+    "family": "Aurora Knowledge",
+    "note": "commercial identity only: the model is a third-party work (see provenance from the catalogue); Aurora does not claim its authorship"
+   },
+   "approval_state": "NOT_REVIEWED",
+   "scopes": [
+    "embeddings"
+   ],
+   "limits": {
+    "max_context_tokens": null,
+    "max_concurrency": null,
+    "basis": "not_measured"
+   }
+  },
+  {
+   "id": "qwen3-vl-4b-instruct-q4km",
+   "catalog_id": "qwen3-vl-4b-instruct",
+   "runtime": "ollama",
+   "runtime_ref": "qwen3-vl:4b-instruct-q4_K_M",
+   "version": {
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "source": "models/manifest.json (Ollama /api/tags observed during centralisation)"
+   },
+   "capabilities": [
+    "vision"
+   ],
+   "origin": "PRE_EXISTING",
+   "aliases": [],
+   "hardware": {
+    "ram_mb": 4489,
+    "vram_mb": 0,
+    "gpu_required": false,
+    "basis": "estimate_from_file_size",
+    "note": "file 3182 MB; RAM = 1.25 x file + 512 MB context margin, CPU inference; NOT measured"
+   },
+   "restrictions": [],
+   "metrics": {
+    "declared": [
+     "latency_ms",
+     "tokens_per_s",
+     "errors"
+    ],
+    "measured": null,
+    "evidence": null
+   },
+   "aurora_identity": {
+    "public_name": "Aurora Vision",
+    "family": "Aurora Vision",
+    "note": "commercial identity only: the model is a third-party work (see provenance from the catalogue); Aurora does not claim its authorship"
+   },
+   "approval_state": "NOT_REVIEWED",
+   "scopes": [
+    "vision"
+   ],
+   "limits": {
+    "max_context_tokens": null,
+    "max_concurrency": null,
+    "basis": "not_measured"
+   }
+  },
+  {
+   "id": "granite-3.3-8b",
+   "catalog_id": "granite-3.3-8b-instruct",
+   "runtime": "ollama",
+   "runtime_ref": "granite3.3:8b",
+   "version": {
+    "digest": "fd429f23b90980ed1bef53b990894e7b0199331f6ae90c5650240a7d5b70f1f7",
+    "source": "models/manifest.json (Ollama /api/tags observed during centralisation)"
+   },
+   "capabilities": [
+    "chat"
+   ],
+   "origin": "CANDIDATE",
+   "aliases": [],
+   "hardware": {
+    "ram_mb": 6403,
+    "vram_mb": 0,
+    "gpu_required": false,
+    "basis": "estimate_from_file_size",
+    "note": "file 4713 MB; RAM = 1.25 x file + 512 MB context margin, CPU inference; NOT measured"
+   },
+   "restrictions": [],
+   "metrics": {
+    "declared": [
+     "latency_ms",
+     "tokens_per_s",
+     "errors"
+    ],
+    "measured": null,
+    "evidence": null
+   },
+   "aurora_identity": {
+    "public_name": "Aurora Intelligence (candidate 8B)",
+    "family": "Aurora Intelligence",
+    "note": "commercial identity only: the model is a third-party work (see provenance from the catalogue); Aurora does not claim its authorship"
+   },
+   "approval_state": "NOT_REVIEWED",
+   "scopes": [
+    "chat"
+   ],
+   "limits": {
+    "max_context_tokens": null,
+    "max_concurrency": null,
+    "basis": "not_measured"
+   }
+  },
+  {
+   "id": "qwen2.5-coder-7b",
+   "catalog_id": "qwen2.5-coder-7b-instruct",
+   "runtime": "ollama",
+   "runtime_ref": "qwen2.5-coder:7b",
+   "version": {
+    "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+    "source": "models/manifest.json (Ollama /api/tags observed during centralisation)"
+   },
+   "capabilities": [
+    "code"
+   ],
+   "origin": "CANDIDATE",
+   "aliases": [],
+   "hardware": {
+    "ram_mb": 6094,
+    "vram_mb": 0,
+    "gpu_required": false,
+    "basis": "estimate_from_file_size",
+    "note": "file 4466 MB; RAM = 1.25 x file + 512 MB context margin, CPU inference; NOT measured"
+   },
+   "restrictions": [],
+   "metrics": {
+    "declared": [
+     "latency_ms",
+     "tokens_per_s",
+     "errors"
+    ],
+    "measured": null,
+    "evidence": null
+   },
+   "aurora_identity": {
+    "public_name": "Aurora Code (candidate)",
+    "family": "Aurora Code",
+    "note": "commercial identity only: the model is a third-party work (see provenance from the catalogue); Aurora does not claim its authorship"
+   },
+   "approval_state": "NOT_REVIEWED",
+   "scopes": [
+    "chat"
+   ],
+   "limits": {
+    "max_context_tokens": null,
+    "max_concurrency": null,
+    "basis": "not_measured"
+   }
+  }
+ ]
+}

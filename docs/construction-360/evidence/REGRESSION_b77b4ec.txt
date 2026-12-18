@@ -1,0 +1,11 @@
+commit b77b4ec (regressão corrida sobre ff83cb7 + alterações só de documentação, depois registadas neste commit) python Python 3.13.18
+test_p2          rc=0  Ran 121 tests in 8.581s OK 
+parity           rc=0  PASS burst: only 200/429/503 (per-key concurrency cap, queue, overload) [200, 200, 200, 200, 200, 200] 31 / 31 passed 
+phase2           rc=0  PASS table: exact sum via rc_table sum(volume) = 266/5 (exato, 2 linhas consideradas) 49 / 49 
+worker           rc=0  PASS science exact integral x^2 0..2 = 8/3 {'status': 'exact_interpolant', 'value': '8/3', 'engine': 'rc577_science'} 15 / 15 
+worker_cancel    rc=0  5 / 5 
+admin_keys       rc=0  RESULT 94/94 OK 
+admin_persist    rc=0  RESULT 10/10 
+guardian         rc=0  14 / 14 
+channels         rc=0  
+logs: /tmp/claude-0/s/148917314181/scratchpad/reg_p4

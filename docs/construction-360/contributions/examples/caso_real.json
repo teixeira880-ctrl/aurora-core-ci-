@@ -1,0 +1,9 @@
+{"_aviso": "EXEMPLO FICTÍCIO do formato de um caso real: um caso real exige autorização, anonimização e validação por outro profissional.",
+ "id": "exemplo-caso-1", "type": "real_case", "date": "2026-12-04", "basis": "company_practice",
+ "contributor": {"name": "Contribuidor Exemplo", "role": "diretor de obra (fictício)"},
+ "scope": {"specialty": "pintura", "country": "PT"},
+ "body": {"authorisation": {"by": "dono de obra (fictício)", "reference": "autorização n.º 0 (fictícia)", "date": "2026-12-04"}, "anonymised": true,
+          "validated_by": "Validador Exemplo",
+          "capability": "construction.room.measurements",
+          "input": {"floor": {"unit": "m", "outline": [["0","0"],["4","0"],["4","3"],["0","3"]]}, "height": {"value": "2.5", "unit": "m"}},
+          "expected": {"result_class": "exploratory", "values": {"quantities.floor_area_m2": "12.000000", "quantities.walls_gross_m2": "35.000000"}}}}

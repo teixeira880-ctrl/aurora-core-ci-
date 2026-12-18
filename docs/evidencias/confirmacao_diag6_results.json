@@ -1,0 +1,113 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-DIAG-06",
+   "id": "05-P08",
+   "area": "Estruturas metálicas",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 78813,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular o momento resistente plástico \\( M_{pl,Rd} \\) de um perfil IPE 240 em aço S275, classe 1, com \\( \\gamma_M0 = 1,0 \\), é necessário:\n\n- O valor da resistência à tração do aço (S275): \\( f_y = 275 \\, \\text{MPa} \\)\n- A secção bruta (área e inércia) do perfil IPE 240\n\nDados do perfil IPE 240 (segundo NP EN 10296 e tabelas de perfis):\n\n- Área bruta \\( A = 48,3 \\, \\text{cm}^2 = 4830 \\, \\text{mm}^2 \\)\n- Momento de inércia de resistência plástica \\( W_{pl} = 1470 \\, \\text{cm}^3 = 1,470 \\times 10^6 \\, \\text{mm}^3 \\)\n\nFórmula para o momento resistente plástico:\n\n\\[\nM_{pl,Rd} = \\frac{f_y \\cdot W_{pl}}{\\gamma_M0}\n\\]\n\nSubstituição:\n\n\\[\nM_{pl,Rd} = \\frac{275 \\, \\text{MPa} \\cdot 1,470 \\times 10^ 6 \\, \\text{mm}^3}{1,0}\n\\]\n\n\\[\nM_{pl,Rd} = 275 \\times 1,470 \\times 10^3 \\, \\text{N} \\cdot \\text{mm} = 405,75 \\times 10^3 \\, \\text{N} \\cdot \\text{mm}\n\\]\n\nConvertendo para kN·m:\n\n\\[\nM_{pl,Rd} = 405,75 \\times 10^3 \\, \\text{N} \\cdot \\text{mm} = 405,75 \\, \\text{N} \\cdot \\text{m} = 405,75 \\, \\text{kN} \\cdot \\text{m} \\div 1000 = 0,4057",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor perfil_aco_ec3 recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: ec3_perfil() got an unexpected keyword argument 'gamma_m0'\")).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-06",
+   "id": "05-P08",
+   "area": "Estruturas metálicas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 61561,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor perfil_aco_ec3): fy_MPa = 275; W_cm3 = 366,8; fy_mpa = 275; section_class = 1; mc_rd_knm = 100,9; mc_rd_eff_knm = 100,9; med_knm = 0; vpl_rd_kn = 304,1; ved_kn = 0.\n\nPara calcular o momento resistente plástico \\( M_{pl,Rd} \\) do perfil IPE 240 em aço S275, de secção de classe 1, aplicam-se as seguintes premissas:\n\n- O aço é S275, com resistência à tração \\( f_y = 275 \\, \\text{MPa} \\).\n- A secção é de classe 1, o que permite o uso do momento plástico.\n- A fórmula para o momento resistente plástico é:\n\n\\[\nM_{pl,Rd} = \\frac{f_y \\cdot W_{pl}}{1.0}\n\\]\n\nOnde:\n- \\( f_y = 275 \\, \\text{MPa} \\)\n- \\( W_{pl} \\) é o momento de inércia plástico (valor tabelado para IPE 240).\n\nValor tabelado de \\( W_{pl} \\) para IPE 240 (NP EN 10296):  \n\\( W_{pl} = 366,8 \\, \\text{cm}^3 = 366,8 \\times 10^{-6} \\, \\text{m}^3 \\)\n\nSubstituição:\n\n\\[\nM_{pl,R.} = \\frac{275 \\times 366,8 \\times 10^{-6}}{1.0}\n\\]\n\nCálculo:\n\n\\[\n275 \\times 366,8 = 100,91 \\times 10^3 = 100,91 \\, \\text{kN}\\cdot\\text{m}\n\\]\n\nResposta final:  \n\\( M_{pl,Rd} = 100,9 \\, \\text{kN}\\cdot\\text{m} \\)",
+   "calc_engine": "perfil_aco_ec3",
+   "calc_params": {
+    "perfil": "IPE240",
+    "aco": "S275",
+    "m_ed_knm": null,
+    "v_ed_kn": null
+   },
+   "limitations": [
+    "Valores de perfil_aco_ec3 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-06",
+   "id": "05-P10",
+   "area": "Medições",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 59234,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular a área líquida de um quarto, devemos:\n\n1. Calcular a área bruta do solo (comprimento × largura):  \n   \\( 4 \\, \\text{m} \\times 3,5 \\, \\text{m} = 14 \\, \\text{m}^2 \\)\n\n2. Subtrair as áreas das portas e janelas:  \n   - Porta: \\( 0,80 \\, \\text{m} \\times 2,00 \\, \\text{m} = 1,60 \\, \\text{m}^2 \\)  \n   - Janela 1: \\( 1,20 \\, \\text{m} \\times 0,80 \\, \\text{m} = 0,96 \\, \\text{m}^2 \\) (corrigido: a janela é 1,20 m × 1,00 m → \\( 1,20 \\times 1,00 = 1,20 \\, \\text{m}^2 \\))  \n   - Janela 2: \\( 1,20 \\, \\text{m} \\times 1,00 \\, \\text{m} = 1,20 \\, \\text{m}^2 \\)  \n   Total de aberturas: \\( 1,60 + 1,20 + 1,20 = 4,00 \\, \\text{m}^2 \\)\n\n3. Área líquida:  \n   \\( 14 \\, \\text{m}^2 - 4,00 \\, \\text{m}^2 = 10,00 \\, \\text{m}^2 \\)\n\nObservação: O pé-direito (2,60 m) não influencia a área líquida de paredes, pois a área líquida refere-se à superfície do solo, não à área das paredes.\n\nResposta final: 10,00 m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-06",
+   "id": "05-P10",
+   "area": "Medições",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53812,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular a área líquida de um quarto, devemos:\n\n1. Calcular a área bruta do solo (comprimento × largura):  \n   \\( 4 \\, \\text{m} \\times 3,5 \\, \\text{m} = 14 \\, \\text{m}^2 \\)\n\n2. Subtrair as áreas das portas e janelas:  \n   - Porta: \\( 0,80 \\, \\text{m} \\times 2,00 \\, \\text{m} = 1,60 \\, \\text{m}^2 \\)  \n   - Janela 1: \\( 1,20 \\, \\text{m} \\times 0,80 \\, \\text{m} = 0,96 \\, \\text{m}^2 \\) (corrigido: 1,00 m de altura, então \\( 1,20 \\times 1,00 = 1,20 \\, \\text{m}^2 \\))  \n   - Janela 2: \\( 1,20 \\, \\text{m} \\times 1,00 \\, \\text{m} = 1,20 \\, \\text{m}^2 \\)  \n   Total de aberturas: \\( 1,60 + 1,20 + 1,20 = 4,00 \\, \\text{m}^2 \\)\n\n3. Área líquida:  \n   \\( 14,00 - 4,00 = 10,00 \\, \\text{m}^2 \\)\n\nObservação: O pé-direito (2,60 m) não influencia a área líquida de paredes, pois a área líquida refere-se à superfície do solo, não à altura.\n\nResposta final: 10,00 m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  }
+ ]
+}

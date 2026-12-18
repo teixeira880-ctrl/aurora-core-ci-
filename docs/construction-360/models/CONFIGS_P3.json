@@ -1,0 +1,1009 @@
+{
+ "_doc": "Per-profile configurations computed by make_sizing_p3.py. ESTIMATES. Per role: the LARGEST candidate (by parameters) whose weights + KV (ctx 32768, 4 sequences, bf16) leave non-negative headroom before runtime overhead; for non-standard attention, weights only. Size heuristic, not a quality ranking; fits = not_claimed (no runtime overhead declared). Nothing was run on a GPU.",
+ "configs": [
+  {
+   "profile_gb": 24,
+   "gpus": 1,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-20b",
+     "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+     "weights_gb": "13.76",
+     "kv_gb": "3.23",
+     "need_gb": "17.00",
+     "headroom_before_runtime_gb": "7.00",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": null,
+    "coding": null,
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": null
+  },
+  {
+   "profile_gb": 24,
+   "gpus": 2,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-20b",
+     "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+     "weights_gb": "13.76",
+     "kv_gb": "3.23",
+     "need_gb": "17.00",
+     "headroom_before_runtime_gb": "31.00",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": null,
+    "coding": null,
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": null
+  },
+  {
+   "profile_gb": 24,
+   "gpus": 4,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "25.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "21.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "22.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": null
+  },
+  {
+   "profile_gb": 24,
+   "gpus": 8,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "121.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "117.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "118.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4-Flash",
+    "revision": "60d8d70770c6776ff598c94bb586a859a38244f1",
+    "weights_gb": "159.62",
+    "weights_headroom_gb": "32.38",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 48,
+   "gpus": 1,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-20b",
+     "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+     "weights_gb": "13.76",
+     "kv_gb": "3.23",
+     "need_gb": "17.00",
+     "headroom_before_runtime_gb": "31.00",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": null,
+    "coding": null,
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": null
+  },
+  {
+   "profile_gb": 48,
+   "gpus": 2,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "25.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "21.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "22.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": null
+  },
+  {
+   "profile_gb": 48,
+   "gpus": 4,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "121.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "117.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "118.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4-Flash",
+    "revision": "60d8d70770c6776ff598c94bb586a859a38244f1",
+    "weights_gb": "159.62",
+    "weights_headroom_gb": "32.38",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 48,
+   "gpus": 8,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "313.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "309.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "310.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "zai-org/GLM-5.3-Flash",
+    "revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+    "weights_gb": "328.34",
+    "weights_headroom_gb": "55.66",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 96,
+   "gpus": 1,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "25.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "21.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "22.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": null
+  },
+  {
+   "profile_gb": 96,
+   "gpus": 2,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "121.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "117.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "118.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4-Flash",
+    "revision": "60d8d70770c6776ff598c94bb586a859a38244f1",
+    "weights_gb": "159.62",
+    "weights_headroom_gb": "32.38",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 96,
+   "gpus": 4,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "313.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "309.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "310.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "zai-org/GLM-5.3-Flash",
+    "revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+    "weights_gb": "328.34",
+    "weights_headroom_gb": "55.66",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 96,
+   "gpus": 8,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "697.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "693.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "694.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "revision": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+    "weights_gb": "510.30",
+    "weights_headroom_gb": "257.70",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 141,
+   "gpus": 1,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "70.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "66.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "67.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": null
+  },
+  {
+   "profile_gb": 141,
+   "gpus": 2,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "211.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "207.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "208.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4-Flash",
+    "revision": "60d8d70770c6776ff598c94bb586a859a38244f1",
+    "weights_gb": "159.62",
+    "weights_headroom_gb": "122.38",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 141,
+   "gpus": 4,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "493.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "489.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "490.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "revision": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+    "weights_gb": "510.30",
+    "weights_headroom_gb": "53.70",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 141,
+   "gpus": 8,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "1057.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "1053.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "1054.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4-Pro",
+    "revision": "b5968e9190ef611bbf34a7229255be88a0e937c1",
+    "weights_gb": "864.72",
+    "weights_headroom_gb": "263.28",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 288,
+   "gpus": 1,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "217.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "213.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "214.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4-Flash",
+    "revision": "60d8d70770c6776ff598c94bb586a859a38244f1",
+    "weights_gb": "159.62",
+    "weights_headroom_gb": "128.38",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 288,
+   "gpus": 2,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "505.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "501.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "502.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "revision": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+    "weights_gb": "510.30",
+    "weights_headroom_gb": "65.70",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 288,
+   "gpus": 4,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "1081.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "1077.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "1078.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4-Pro",
+    "revision": "b5968e9190ef611bbf34a7229255be88a0e937c1",
+    "weights_gb": "864.72",
+    "weights_headroom_gb": "287.28",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  },
+  {
+   "profile_gb": 288,
+   "gpus": 8,
+   "ctx": 32768,
+   "sequences": 4,
+   "roles": {
+    "text reasoning": {
+     "candidate": "openai/gpt-oss-120b",
+     "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+     "weights_gb": "65.25",
+     "kv_gb": "4.85",
+     "need_gb": "70.10",
+     "headroom_before_runtime_gb": "2233.90",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "vision (image input)": {
+     "candidate": "Qwen/Qwen3.6-35B-A3B",
+     "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+     "weights_gb": "71.90",
+     "kv_gb": "2.68",
+     "need_gb": "74.59",
+     "headroom_before_runtime_gb": "2229.41",
+     "fits": "not_claimed",
+     "kv_note": "need_gb omits the constant per-sequence state of 30 linear-attention layers (not estimated)"
+    },
+    "coding": {
+     "candidate": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+     "weights_gb": "61.07",
+     "kv_gb": "12.88",
+     "need_gb": "73.95",
+     "headroom_before_runtime_gb": "2230.05",
+     "fits": "not_claimed",
+     "kv_note": null
+    },
+    "document OCR": {
+     "candidate": "baidu/Unlimited-OCR-2",
+     "revision": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+     "weights_gb": "6.69",
+     "kv_gb": null,
+     "need_gb": null,
+     "headroom_before_runtime_gb": null,
+     "fits": "not_claimed",
+     "kv_note": "KV not estimated (non-standard attention): weights only"
+    }
+   },
+   "largest_weights_only_text": {
+    "candidate": "deepseek-ai/DeepSeek-V4-Pro",
+    "revision": "b5968e9190ef611bbf34a7229255be88a0e937c1",
+    "weights_gb": "864.72",
+    "weights_headroom_gb": "1439.28",
+    "kv_note": "KV not estimated (non-standard attention)"
+   }
+  }
+ ]
+}

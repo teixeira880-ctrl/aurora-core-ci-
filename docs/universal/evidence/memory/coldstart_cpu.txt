@@ -1,0 +1,4 @@
+model_load_s 2.4
+short_note_s 0.056
+long_note_512tok_s 1.033
+recalls_until_hybrid 8 [(20.1, 'memory_recall', 'TimeoutError'), (20.3, 'memory_recall', 'TimeoutError'), (21.0, 'memory_recall', 'TimeoutError')] (17.0, 'memory_hybrid', None)

@@ -1,0 +1,10 @@
+smoke_clone            rc=0
+buffered_sse           rc=0
+revocation             rc=0
+admin_auth             rc=0
+phase2_units           rc=0
+lab                    Ran 89 tests in 2.007s  FAILED (errors=32) rc=1 
+supervisor             rc=1
+build_ifc              rc=0
+build_dwg              rc=0
+FAIL lines: 3

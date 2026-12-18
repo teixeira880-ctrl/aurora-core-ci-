@@ -1,0 +1,14 @@
+[Unit]
+Description=Aurora core
+After=network-online.target ollama.service
+Wants=network-online.target
+[Service]
+WorkingDirectory=/opt/aurora/core
+EnvironmentFile=/etc/aurora/aurora.env
+ExecStart=/opt/aurora/venv/bin/python -B -m uvicorn server.main:app --host 127.0.0.1 --port 8781
+Restart=always
+RestartSec=3
+StandardOutput=append:/var/log/aurora/core.out
+StandardError=append:/var/log/aurora/core.out
+[Install]
+WantedBy=multi-user.target

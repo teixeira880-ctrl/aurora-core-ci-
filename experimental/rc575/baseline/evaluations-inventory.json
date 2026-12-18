@@ -1,0 +1,1370 @@
+{
+  "total": 187,
+  "invalid": 0,
+  "states": {
+    "ABSTRACT_DISCOVERY_COMPLETED": 1,
+    "ACQUISITION_ATTEMPTED": 1,
+    "ALGORITHM_ARCHITECT_LAB_PASSED": 1,
+    "ALGORITHM_PROPOSAL_LAB_COMPLETE": 1,
+    "ARITHMETIC_WORKFLOW_COMPLETE": 1,
+    "BENCHMARK_COMPLETE": 7,
+    "BIBLIOGRAPHIC_CROSSCHECK_COMPLETED": 1,
+    "CAD_INVENTORY_EXTRACTED": 1,
+    "CAD_TOPOLOGY_CANDIDATES_EXTRACTED": 1,
+    "CASCADE_REPLAY_COMPLETE": 1,
+    "CLAIM_CLASSIFICATION_LAB_COMPLETE": 1,
+    "CLARIFICATION_REQUIRED": 5,
+    "CONSOLIDATED_PARTIAL_INVENTORY": 1,
+    "CONTENT_INVENTORY_COMPLETED": 1,
+    "CONTROLLED_KNOWLEDGE_LAB_PASSED": 1,
+    "CORRECTION_LAB_COMPLETE": 1,
+    "DECLARED_RECORDS_MATCHED": 8,
+    "DEEP_INVENTORY_EXTRACTED": 10,
+    "DETERMINISTIC_ROUTER_LAB_COMPLETE": 1,
+    "ENGINEERING_CHECKPOINT_PASSED": 1,
+    "ENGINEERING_REFERENCE_GUARD_LAB_PASSED": 1,
+    "ENGINEERING_ROUTER_LAB_PASSED": 1,
+    "ENGINE_SPECIFICATION_GATE_LAB_PASSED": 1,
+    "EVIDENCE_EXTRACTION_COMPLETED": 1,
+    "EXACT_AFFINE_EQUATION_LAB_PASSED": 1,
+    "EXACT_CROSS_DRAWING_CANDIDATES_EXTRACTED": 1,
+    "EXACT_DIMENSIONAL_ALGEBRA_LAB_PASSED": 1,
+    "EXACT_ENDPOINT_CONNECTIVITY_EXTRACTED": 1,
+    "EXACT_RATIONAL_ARITHMETIC_LAB_PASSED": 1,
+    "EXPERIMENTAL_ENGINE_LAB_PASSED": 1,
+    "FORMALIZATION_RETRIEVAL_LAB_COMPLETE": 1,
+    "FORMULA_CANDIDATE_INVENTORY_COMPLETED": 1,
+    "FORMULA_CONDITION_GUARD_LAB_PASSED": 1,
+    "FTCS_VERIFICATION_LAB_COMPLETE": 1,
+    "IFC_DATABASE_OPENED": 2,
+    "IMAGE_METADATA_ONLY": 1,
+    "INDEPENDENT_NUMERICAL_LAB_PASSED": 1,
+    "KNOWLEDGE_GAP_CLASSIFIER_LAB_PASSED": 1,
+    "LAB_ELIGIBILITY_PASSED": 1,
+    "LAYER_CANDIDATES_AND_RAW_GEOMETRY_EXTRACTED": 1,
+    "LOCAL_EVIDENCE_EXTRACTION_ATTEMPTED": 2,
+    "LOCAL_INFERENCE_RECEIVED": 1,
+    "LOCAL_MODEL_CANDIDATE_FOUND": 1,
+    "LOCAL_PLANS_ACCEPTED": 1,
+    "MATERIALS_CHECKPOINT_PASSED": 1,
+    "MATERIAL_EVIDENCE_GUARD_LAB_PASSED": 1,
+    "MATERIAL_PROPERTY_REGISTRY_LAB_PASSED": 1,
+    "MATERIAL_RESEARCH_MISSIONS_PLANNED": 1,
+    "MATHEMATICAL_CHECKPOINT_PASSED": 1,
+    "MATHEMATICAL_REFERENCE_AUDIT_PASSED": 1,
+    "METADATA_RETRIEVAL_COMPLETE": 1,
+    "METADATA_TRIAGE_COMPLETED": 1,
+    "MULTIDOCUMENT_CANDIDATE_GRAPH_PASSED": 1,
+    "MULTIRES_RASTER_COMPLETE": 1,
+    "NEURAL_SYMBOLIC_ROUTER_LAB_COMPLETE": 1,
+    "OA_DISCOVERY_ATTEMPTED": 1,
+    "OCCURRENCE_INVENTORY_EXTRACTED": 1,
+    "OFFLINE_REPLAY_COMPLETE": 1,
+    "OMNIVISION_EVIDENCE_CHECKPOINT_PASSED": 1,
+    "PARSER_REQUIRED": 2,
+    "PARTIAL_PROJECT_INVENTORY": 1,
+    "PDF_TEXT_EXTRACTED_VISUAL_PENDING": 1,
+    "POLYNOMIAL_ROOT_BRACKET_LAB_PASSED": 1,
+    "PROJECT_CANDIDATE_AUDIT_PASSED": 1,
+    "PROJECT_EXTRACTED_INVENTORIED": 1,
+    "PUBLIC_METADATA_RETRIEVED": 1,
+    "PUBLIC_RESEARCH_PREVIEW": 1,
+    "RASTER_COVERAGE_COMPLETE": 3,
+    "RESEARCH_EXECUTION_ATTEMPTED": 1,
+    "RESEARCH_MISSIONS_PLANNED": 1,
+    "RESEARCH_QUEUE_CREATED": 1,
+    "RESTRICTIONS_REVIEW_REQUIRED": 1,
+    "REVIEW_REQUIRED": 1,
+    "SCIENTIFIC_RECOVERY_LAB_COMPLETE": 1,
+    "SCOPED_REVIEW_LAB_COMPLETE": 1,
+    "SECOND_PASS_METADATA_COMPLETE": 1,
+    "SEMANTIC_GATE_LAB_COMPLETE": 1,
+    "SEMANTIC_ROUTER_LAB_COMPLETE": 1,
+    "SYMBOLIC_LAB_COMPLETE": 1,
+    "SYNTHETIC_AXIAL_ELASTICITY_LAB_PASSED": 1,
+    "SYNTHETIC_BEAM_RESPONSE_LAB_PASSED": 1,
+    "SYNTHETIC_BIM_GRAPH_PASSED": 1,
+    "SYNTHETIC_BIM_REPORT_AUDIT_PASSED": 1,
+    "SYNTHETIC_BOX_CASES_PASSED": 1,
+    "SYNTHETIC_DC_RESISTIVE_CIRCUIT_LAB_PASSED": 1,
+    "SYNTHETIC_DISCRETE_DEGRADATION_LAB_PASSED": 1,
+    "SYNTHETIC_ENERGY_BALANCE_LAB_PASSED": 1,
+    "SYNTHETIC_EVIDENCE_COMPARISON_LAB_PASSED": 1,
+    "SYNTHETIC_FLUID_CONTINUITY_HYDROSTATIC_LAB_PASSED": 1,
+    "SYNTHETIC_GEOMETRY_CHECKS_PASSED": 1,
+    "SYNTHETIC_IDEAL_LAMINATE_LAB_PASSED": 1,
+    "SYNTHETIC_IFC_INTEGRATION_PASSED": 1,
+    "SYNTHETIC_INTERSECTION_PASSED": 1,
+    "SYNTHETIC_MULTIDISCIPLINARY_WORKFLOW_LAB_PASSED": 1,
+    "SYNTHETIC_ORTHOTROPIC_CONDUCTION_LAB_PASSED": 1,
+    "SYNTHETIC_QUANTITY_PASSED": 1,
+    "SYNTHETIC_RECTANGULAR_SECTION_LAB_PASSED": 1,
+    "SYNTHETIC_STATIC_EQUILIBRIUM_LAB_PASSED": 1,
+    "SYNTHETIC_STEADY_CONDUCTION_LAB_PASSED": 1,
+    "TOOL_ROUTING_SMOKE_PASSED": 1
+  },
+  "reports": [
+    {
+      "path": "btp_rc21_20261201-221608-891998.json",
+      "bytes": 268617,
+      "sha256": "f09211bcc5942929ee92d13d2865aaceb95d07d4d8f54e5df2441fa8515e0e60",
+      "valid_json": true
+    },
+    {
+      "path": "btp_rc21_20261201-221619-779888.json",
+      "bytes": 8405,
+      "sha256": "864325cbf0988c41a6d0aab7ece07745fe66c2600359d6924fa0a9ee9b604890",
+      "state": "CLARIFICATION_REQUIRED",
+      "valid_json": true
+    },
+    {
+      "path": "btp_rc2_20261201-221345-704648.json",
+      "bytes": 437,
+      "sha256": "ce759a6a6c430c5c75c1a79b55668750b7080048a95b08dc02014fbae1d8a99d",
+      "valid_json": true
+    },
+    {
+      "path": "btp_rc2_20261201-221355-573410.json",
+      "bytes": 14008,
+      "sha256": "9d26b41e6e773ea28e5883ad331face24dca4fbef60757e8bcdd552c993f7ed2",
+      "state": "CLARIFICATION_REQUIRED",
+      "valid_json": true
+    },
+    {
+      "path": "btp_rc2_20261201-221401-313664.json",
+      "bytes": 8209,
+      "sha256": "f485f49800da19b7c1ed241bbbfee27000602e92ddb1ccc3c099b3f14e9fbaef",
+      "state": "CLARIFICATION_REQUIRED",
+      "valid_json": true
+    },
+    {
+      "path": "btp_rc2_20261201-221410-365751.json",
+      "bytes": 8090,
+      "sha256": "66de8a63e3f5e884f31cd1bab8759a350e3601083072fdb3bc624f75cfc23bf5",
+      "state": "CLARIFICATION_REQUIRED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc4612_20261201234958.json",
+      "bytes": 17997404,
+      "sha256": "e891f9828755850e11f67368c16977d4e8b9b9c139870311851366f295d13d77",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc4613_20261201235241.json",
+      "bytes": 18672755,
+      "sha256": "7346e63b13f6908816f773837ebca5d3531de41f34f7b8dfb484bf89bb9569c2",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc4614_20261201235412.json",
+      "bytes": 21928953,
+      "sha256": "cd66dd7f68d3f1b21f68f2e00235b96f8fb3b631d8f0d2e744e7e9de2df2f535",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc462_20261201233249.json",
+      "bytes": 3064063,
+      "sha256": "0d5196cf088ee4e3928e2a01e98758e4ef1ab3861c23ec8ad22437b70fb80b37",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc463_20261201233415.json",
+      "bytes": 3064063,
+      "sha256": "0d5196cf088ee4e3928e2a01e98758e4ef1ab3861c23ec8ad22437b70fb80b37",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc463_20261201233540.json",
+      "bytes": 3999831,
+      "sha256": "0d94c4cbd01d47e44602cb85e1c701cd3b7fd5aa07c9f7599440d00cb78df49a",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc464_20261201233645.json",
+      "bytes": 4523006,
+      "sha256": "3991d1a72d79b9c28a0565ec41426d5b7d464d20d378d60af5c0c3aa86edd3b6",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc465_20261201233809.json",
+      "bytes": 4887634,
+      "sha256": "c35abdb8b8147426b30f71ed808b156ba220cd0417b0883ec6724528576a53ae",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc466_20261201233926.json",
+      "bytes": 4892890,
+      "sha256": "038a68b8d636c341da08ab2663a9bc9288109ce65a2231aa00be74446784f4b9",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc467_20261201234107.json",
+      "bytes": 17912690,
+      "sha256": "f596dfce63e995eee09e5ab35a4910a0399ec02731f06a0e982bc93a56a543e6",
+      "state": "DEEP_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "dwg_rc468_20261201234318.json",
+      "bytes": 1894,
+      "sha256": "8f60645a7fdf48e4c3c64eb1b54f8e91a6728c1363e36e90b1add059e474b2b5",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc471_20261201235843.json",
+      "bytes": 4189,
+      "sha256": "5112bed5c3192cb8289824cf636c137ffd02d36b2cb43dcfefdc0ea9b7efa794",
+      "state": "IFC_DATABASE_OPENED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc472_20261202000348.json",
+      "bytes": 4189,
+      "sha256": "5112bed5c3192cb8289824cf636c137ffd02d36b2cb43dcfefdc0ea9b7efa794",
+      "state": "IFC_DATABASE_OPENED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc472_20261202000501.json",
+      "bytes": 11861,
+      "sha256": "919ca249ef08dd9af01c5d5cf4ed7b9f4b6c6103bf0d91d50a1a8abb1a997bc4",
+      "state": "DECLARED_RECORDS_MATCHED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc473_20261202000620.json",
+      "bytes": 14817,
+      "sha256": "76290eb1dd0da32f4b8b75923587964fc97bae5c557e96e4f001554f9aebbf83",
+      "state": "DECLARED_RECORDS_MATCHED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc4741_20261202000823.json",
+      "bytes": 16255,
+      "sha256": "4431772f92a5187fa019314535c9021651b98bead589f12ce589794e32a3141b",
+      "state": "DECLARED_RECORDS_MATCHED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc474_20261202000723.json",
+      "bytes": 16209,
+      "sha256": "8851c743a94d2ac092bee8dbb369d1efcc4e254795d704a35f47435d69f1cd90",
+      "state": "DECLARED_RECORDS_MATCHED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc4751_20261202001037.json",
+      "bytes": 1843,
+      "sha256": "0f57422554d5da555bcd5d85864de741000f975dda13b6d08b6c12106a1a5e11",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc475_20261202000936.json",
+      "bytes": 16872,
+      "sha256": "431e9d9fdc9b8d29e152442794f8fb807a091c092c7e392859388c481abda0cf",
+      "state": "DECLARED_RECORDS_MATCHED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc4761_20261202001258.json",
+      "bytes": 1702,
+      "sha256": "1653cdab9b1cfef1a7ba1f8b98063ff7ec9d7a9fca827f1740fbeddeb54111c1",
+      "state": "SYNTHETIC_GEOMETRY_CHECKS_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc4762_20261202001539.json",
+      "bytes": 28409,
+      "sha256": "bbb9f5639d13ef3e704e75d63cc4172dd22c95109714acdec4a2fd350f17e3fb",
+      "state": "DECLARED_RECORDS_MATCHED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc4763_20261202001702.json",
+      "bytes": 28981,
+      "sha256": "119492897a62cb5c21971083036c4c9184cce7e5fb82ab81a6a26223b32b3940",
+      "state": "DECLARED_RECORDS_MATCHED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc4764_20261202001820.json",
+      "bytes": 1685,
+      "sha256": "bbb60b3a4ef82de3fb8fd993ba7780eec08270547338af1200f21dcd7acc6421",
+      "state": "SYNTHETIC_INTERSECTION_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc4765_20261202-001950-837968.json",
+      "bytes": 1943,
+      "sha256": "2969bd87cee1323a928f9ae52005511549fc30b09232881bd4073b1218737b74",
+      "state": "SYNTHETIC_BOX_CASES_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc4766_20261202-002143-462903.json",
+      "bytes": 2206,
+      "sha256": "f1330b9afa352ffba64229b2346e00d23d864a1977bf788b7fae6797906c4806",
+      "state": "SYNTHETIC_IFC_INTEGRATION_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc476_20261202001141.json",
+      "bytes": 21528,
+      "sha256": "89967b73e27419f16fa21b9b3fc9cd9af9f267d7f61a4fafff97ce2bd87b5cb0",
+      "state": "DECLARED_RECORDS_MATCHED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc477_20261202-002316-807699.json",
+      "bytes": 1069,
+      "sha256": "459bca22908cd0f857c115c391c60d4e7affcceef50ec76a5591442ad4df8f3e",
+      "state": "SYNTHETIC_QUANTITY_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc478_20261202-002503-490103.json",
+      "bytes": 6713,
+      "sha256": "38c479732c00fea5e06344842e880177802474c46c3542faaaf322e2f82d06f2",
+      "state": "SYNTHETIC_BIM_GRAPH_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "ifc_rc479_20261202-002633-612990.json",
+      "bytes": 2521,
+      "sha256": "b75b6ec3d141d5cc9ad6512f288a2ca1364d3e2c9687ceb0e5494518f974f0ae",
+      "state": "SYNTHETIC_BIM_REPORT_AUDIT_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "model_benchmark.json",
+      "bytes": 11872,
+      "sha256": "2f38028db5977c50a11d10f5663be74065f8f8636de5889d2e862803ef76a56a",
+      "valid_json": true
+    },
+    {
+      "path": "pdf_layers_20261201-231021-056366/report.json",
+      "bytes": 3348,
+      "sha256": "93518b8acec79c3c7bcd6bb08fd450cda0ec0e5d7f19e3fca222acc03377f0e6",
+      "valid_json": true
+    },
+    {
+      "path": "pdf_native_20261201-215921-789468.json",
+      "bytes": 2324,
+      "sha256": "7ff3ca52d23ebbb82efbd8b50ba2a216e480b0967b4ff415293c190e6c85a0a9",
+      "valid_json": true
+    },
+    {
+      "path": "rc31_selector_20261201-223012-113805.json",
+      "bytes": 9586,
+      "sha256": "559f1eacda535137fedf292d196676b76dc813f34310b8a73574698bb301f767",
+      "valid_json": true
+    },
+    {
+      "path": "rc32_guard_20261201-223343-106180.json",
+      "bytes": 18383,
+      "sha256": "beb07bda7e92b37b89219b6a2e673b3defe035f5ad8d76a31b0543081bcd779a",
+      "valid_json": true
+    },
+    {
+      "path": "rc33_recovery_20261201-223809-920712.json",
+      "bytes": 32436,
+      "sha256": "d145a8942776b53840d0b480cbdf03d83be15ddc8a88d23d7ebe1b320da4612a",
+      "valid_json": true
+    },
+    {
+      "path": "rc33_recovery_20261201-224015-281192.json",
+      "bytes": 32439,
+      "sha256": "4979e987c633ca69352730a20e3c28e97a4fc0f8418b2f0043c54b5037ce3482",
+      "valid_json": true
+    },
+    {
+      "path": "rc33_recovery_20261201-224215-933685.json",
+      "bytes": 32437,
+      "sha256": "7e20e49f3afb68930967c446fa9dde4feba0a4d4fd942e83538ccade6d692323",
+      "valid_json": true
+    },
+    {
+      "path": "rc34_workflow_20261201-224434-984068.json",
+      "bytes": 1506,
+      "sha256": "3cb0f402fba497d1558ab6ed8382839a606c0a7ad681854bdf1f3726d814a34f",
+      "state": "ARITHMETIC_WORKFLOW_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc34_workflow_20261201-224440-526462.json",
+      "bytes": 1078,
+      "sha256": "246e065cfcb41197fe890933d7e6dbcbeedb94112470b899e33b0aecdba14eb4",
+      "state": "CLARIFICATION_REQUIRED",
+      "valid_json": true
+    },
+    {
+      "path": "rc361_hybrid_20261201-225125-237157.json",
+      "bytes": 9153,
+      "sha256": "8e44342c9079f4f77be6fdad070f5dd35d892ac5a1a841292d66fdb0b86d5a60",
+      "valid_json": true
+    },
+    {
+      "path": "rc361_hybrid_20261201-225158-540957.json",
+      "bytes": 11446,
+      "sha256": "41ff44e83b77910d00475648ce56bb683eb21f723b2566a8a06649399df77463",
+      "valid_json": true
+    },
+    {
+      "path": "rc362_intent_20261201-225447-364349.json",
+      "bytes": 27460,
+      "sha256": "63826c011ea376238ed24937fbbb3c3143a5176b84ff2165590955cdc17132ec",
+      "valid_json": true
+    },
+    {
+      "path": "rc362_intent_20261201-225538-651531.json",
+      "bytes": 32114,
+      "sha256": "3b69ad25f4f4eb036ae694a0a09b865e37b09f4eb549523a270f2966d7920881",
+      "valid_json": true
+    },
+    {
+      "path": "rc36_planner_20261201-224925-946940.json",
+      "bytes": 4767,
+      "sha256": "f3be12aea50b9757dce99303bdfb84a25384b858107137bcf0ba132a32f51f7b",
+      "valid_json": true
+    },
+    {
+      "path": "rc39_20261201-230824-147639.json",
+      "bytes": 3914,
+      "sha256": "a015e89fef530922d66398791a009e555fe5479c0fe366919b8a3404f5b6cc88",
+      "valid_json": true
+    },
+    {
+      "path": "rc42_coverage_20261201-231235-544847/report.json",
+      "bytes": 36263,
+      "sha256": "4ba7f3f9292fccf18aabe0c1294ba4c1cf68e1c23874e98244b645d22776bf30",
+      "state": "RASTER_COVERAGE_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc43_multires_20261201-231626-915817/dpi_144/report.json",
+      "bytes": 3057,
+      "sha256": "a2f8ec6f95e1d901fa871ea1bfe563af4c0c77d54f953b8237b37a808a493380",
+      "valid_json": true
+    },
+    {
+      "path": "rc43_multires_20261201-231626-915817/dpi_216/report.json",
+      "bytes": 3057,
+      "sha256": "2521caf33bf554206096ac0b31b1f7c38f45a384eb10f84e7fe4f9e2d10e789d",
+      "valid_json": true
+    },
+    {
+      "path": "rc43_multires_20261201-231626-915817/report.json",
+      "bytes": 1045,
+      "sha256": "7fc4c0f7aaff6f22c8b46dc80cc56800e74c6471663198e83147cbd2874cea06",
+      "state": "MULTIRES_RASTER_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc43_multires_20261201-231626-915817/tiles_144/report.json",
+      "bytes": 36263,
+      "sha256": "4aa25e278f2a55d823cf2c4de2da205f3f942e0bdb17f8c0293c9e62a0746706",
+      "state": "RASTER_COVERAGE_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc43_multires_20261201-231626-915817/tiles_216/report.json",
+      "bytes": 70666,
+      "sha256": "af5cde3179b9b5e7f3935e56b003fd64c4037535f3e61d6f938775fbccda4b49",
+      "state": "RASTER_COVERAGE_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc44_20261201-232006-187707.json",
+      "bytes": 918,
+      "sha256": "0d87c7bb71ceedd5151f0dcba162e0b4ba19411338af594625b2259b62fa08d4",
+      "valid_json": true
+    },
+    {
+      "path": "rc44_20261201-232012-696394.json",
+      "bytes": 45604,
+      "sha256": "89bb83d9b53beb7124cbb654f19e5f4ca95a1589cd3e2713af75ef0c32914d8d",
+      "valid_json": true
+    },
+    {
+      "path": "rc45_20261201-232249-349483.json",
+      "bytes": 3116,
+      "sha256": "329433689cabdeae1e337119a29903a293538cad259724f456eef21509b7437d",
+      "state": "PDF_TEXT_EXTRACTED_VISUAL_PENDING",
+      "valid_json": true
+    },
+    {
+      "path": "rc45_20261201-232254-662422.json",
+      "bytes": 406,
+      "sha256": "90ea968421b263ec0be850834c2ff0828097722ee62c30af60b27102c34a5ba5",
+      "state": "PARSER_REQUIRED",
+      "valid_json": true
+    },
+    {
+      "path": "rc45_20261201-232300-694919.json",
+      "bytes": 425,
+      "sha256": "528aea4577d6e1c10841105bc061b5ceca57e1a083b34d789f44be1902e6f432",
+      "state": "IMAGE_METADATA_ONLY",
+      "valid_json": true
+    },
+    {
+      "path": "rc4610_guardian_20261201-234717-079340.json",
+      "bytes": 1446,
+      "sha256": "b70bece9481366f8ce334db499fa308e2a2b6c20c7d1f86641b4fee35c6de1c1",
+      "state": "RESTRICTIONS_REVIEW_REQUIRED",
+      "valid_json": true
+    },
+    {
+      "path": "rc4611_audit_20261201-234844-628390.json",
+      "bytes": 1510,
+      "sha256": "dda7251cf043ca08375b462c462fcca93ca8869f71c1ac649479875ba03980a5",
+      "valid_json": true
+    },
+    {
+      "path": "rc4615_consolidated_20261201-235607-688984.json",
+      "bytes": 14886560,
+      "sha256": "9ff32ecc24568256ba5a474ebba308a36eb0ff2037d110402891c85a5a11322e",
+      "state": "CONSOLIDATED_PARTIAL_INVENTORY",
+      "valid_json": true
+    },
+    {
+      "path": "rc469_graph_20261201-234529-074489.json",
+      "bytes": 13289194,
+      "sha256": "a0217adc7d396da760b144f7447c5fd2a5c1133673547b8b575781a483d36710",
+      "state": "OCCURRENCE_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc46_20261201-232550-758112.json",
+      "bytes": 1510,
+      "sha256": "2cdebf110e5567ea4ce5d5736e91d9135fc7c6c55a5b951ee0407ab7dd793adb",
+      "state": "CAD_INVENTORY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc46_20261201-232602-147699.json",
+      "bytes": 352,
+      "sha256": "f303eab97a9c7a558bddb0bed5619079d067f821fe85186dfa0edb56cabc4f4c",
+      "state": "PARSER_REQUIRED",
+      "valid_json": true
+    },
+    {
+      "path": "rc481_project_20261202002824.json",
+      "bytes": 3538,
+      "sha256": "a160d7368c2ab44d960382b743567b8914daae9e805d96b72f71edfe37221d10",
+      "state": "PROJECT_EXTRACTED_INVENTORIED",
+      "valid_json": true
+    },
+    {
+      "path": "rc482_project_20261202-003006-752082.json",
+      "bytes": 11253,
+      "sha256": "b150a4123dde33fb854784a80ad5d4f84156b2d2b98c1c717e579bc23ec77f47",
+      "state": "PARTIAL_PROJECT_INVENTORY",
+      "valid_json": true
+    },
+    {
+      "path": "rc483_semantic_20261202-003223-025372.json",
+      "bytes": 408293,
+      "sha256": "a59827695b1f19abf9e687f6782cc2ec7d2ddf622b9fbe5547ad08e5f2c5de80",
+      "state": "LAYER_CANDIDATES_AND_RAW_GEOMETRY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc484_topology_20261202-003519-815321.json",
+      "bytes": 234883,
+      "sha256": "58cb3398b250d4b36c3e4004d1df85c64729d1eb7ed683d55b281830cc1b6c57",
+      "state": "CAD_TOPOLOGY_CANDIDATES_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc485_connectivity_20261202-003726-908184.json",
+      "bytes": 215972,
+      "sha256": "bc6f9d36b705ad8d7a2746f405757ccaa4bafc44acafc9074775a4127e8a024b",
+      "state": "EXACT_ENDPOINT_CONNECTIVITY_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc486_crossfloor_20261202-003918-549021.json",
+      "bytes": 169429,
+      "sha256": "11a098d3641db5337a1567eb297fdf1d99d0513ca153cc9f47f7911d5b1b73f3",
+      "state": "EXACT_CROSS_DRAWING_CANDIDATES_EXTRACTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc487_graph_20261202-004532-810684.json",
+      "bytes": 719297,
+      "sha256": "cdeeb3098821ee9b183334254fa6598615ae17afe75f3a268959f829f034c469",
+      "state": "MULTIDOCUMENT_CANDIDATE_GRAPH_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc488_gaps_20261202-004720-071040.json",
+      "bytes": 9358,
+      "sha256": "25112803a055264da7f35ea51be7f16db0b4af729249cc0cfc9cb648f8de15d3",
+      "state": "RESEARCH_QUEUE_CREATED",
+      "valid_json": true
+    },
+    {
+      "path": "rc489_consolidate_20261202-005109-318689.json",
+      "bytes": 10861,
+      "sha256": "a77ef24286fb43df9ec6520251c9d703fa794233c319740f3bfef1bffc4d2fa8",
+      "state": "PROJECT_CANDIDATE_AUDIT_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc49_omnivision_20261202-005243-309151.json",
+      "bytes": 12222,
+      "sha256": "dae948116fde38b7b79f64657726a8c1a85db28e8e60b125794c80da1dcd9db6",
+      "state": "OMNIVISION_EVIDENCE_CHECKPOINT_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc50_research_20261202-005406-601437.json",
+      "bytes": 11852,
+      "sha256": "832588984b841e4c9f824904097a17ecd70d0e36e9b58d137994aab7b9833095",
+      "state": "RESEARCH_MISSIONS_PLANNED",
+      "valid_json": true
+    },
+    {
+      "path": "rc51_explorer_20261202-005535-199502.json",
+      "bytes": 1033,
+      "sha256": "e0836fec734b810cad27c24a741d36402517c3564a04d3f8f036915937dac21f",
+      "state": "PUBLIC_RESEARCH_PREVIEW",
+      "valid_json": true
+    },
+    {
+      "path": "rc51_explorer_20261202-005543-389715.json",
+      "bytes": 6414,
+      "sha256": "1a240f9ffc5dc277e76fb4576b73a87f9102a2319b6514ce328161063d7fc60f",
+      "state": "PUBLIC_METADATA_RETRIEVED",
+      "valid_json": true
+    },
+    {
+      "path": "rc521_search_20261202-005857-773139.json",
+      "bytes": 13925,
+      "sha256": "79841cc888ed64856c0bb8cf112085b4bc266bf2988ec34fae42c0ac95330e61",
+      "state": "SECOND_PASS_METADATA_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc522_reader_20261202-010048-277546.json",
+      "bytes": 7787,
+      "sha256": "944bb234f4abaca03053db8d52e8a4f151f72dc58b28f5ea3dceb322e75f1128",
+      "state": "ABSTRACT_DISCOVERY_COMPLETED",
+      "valid_json": true
+    },
+    {
+      "path": "rc523_openaccess_20261202-010312-850885.json",
+      "bytes": 3474,
+      "sha256": "844e316ea004306437cea0ffc8666ac9fb9c1b473e30327f6fb5a11127c036c4",
+      "state": "OA_DISCOVERY_ATTEMPTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc524_crossverify_20261202-010446-409841.json",
+      "bytes": 2674,
+      "sha256": "75e67ba5226ca32c951c3eb5808e0132749d7f169ced9e147cdfa18cbb9d312c",
+      "state": "BIBLIOGRAPHIC_CROSSCHECK_COMPLETED",
+      "valid_json": true
+    },
+    {
+      "path": "rc525_agent_20261202-010627-097395.json",
+      "bytes": 1765,
+      "sha256": "da922e94763d039796ab355cd8d7c8d4f5c3cacb3804077c5987d7892a06ee95",
+      "state": "LOCAL_PLANS_ACCEPTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc526_executor_20261202-010823-822979.json",
+      "bytes": 8850,
+      "sha256": "76955ff9e5f92be6ab4cda37387577bfd7064e5f5fcfda28e155db481e36a46c",
+      "state": "RESEARCH_EXECUTION_ATTEMPTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc527_content_20261202-011016-517593.json",
+      "bytes": 1156,
+      "sha256": "14494331010de9685e7ba7f10e2b10a270e0b1ff46dca2e4f68ac2aa93783037",
+      "state": "CONTENT_INVENTORY_COMPLETED",
+      "valid_json": true
+    },
+    {
+      "path": "rc528_acquire_20261202-011242-824658.json",
+      "bytes": 2125,
+      "sha256": "71d9693593968ed3dad13f93edbfe94029a26a0dcd6c04aaf9e26aa4413df1e6",
+      "state": "ACQUISITION_ATTEMPTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc529_reasoning_20261202-011548-064127.json",
+      "bytes": 3933,
+      "sha256": "b799a27d401e6ebe5343e6342037d6c8cefcc093572c96eb5d450e89f9f930f6",
+      "state": "LOCAL_EVIDENCE_EXTRACTION_ATTEMPTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc529_reasoning_20261202-012046-284311.json",
+      "bytes": 15292,
+      "sha256": "98381a218bcccec9345d1e2888e27c742e9c13c8af5e76bdb545d5448c2036e2",
+      "state": "LOCAL_EVIDENCE_EXTRACTION_ATTEMPTED",
+      "valid_json": true
+    },
+    {
+      "path": "rc52_evidence_20261202-005716-377499.json",
+      "bytes": 4821,
+      "sha256": "66b77b5fe9e74ffe0ed6be05fa53c3b2c537264602eb579a0cc3297740534a0e",
+      "state": "METADATA_TRIAGE_COMPLETED",
+      "valid_json": true
+    },
+    {
+      "path": "rc530_math_20261202-012216-586345.json",
+      "bytes": 1477,
+      "sha256": "60db0d781e823310f0fa9b6fd67fd08e72fff33407f279eed40a0f210eca95ea",
+      "state": "EXACT_RATIONAL_ARITHMETIC_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc531_dimensions_20261202-012411-521067.json",
+      "bytes": 1876,
+      "sha256": "15cb125e2ef9b4f3c62dcd672e7e8d5049f0525ec08146d2c5f920656f4d1988",
+      "state": "EXACT_DIMENSIONAL_ALGEBRA_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc532_guardian_20261202-012541-879955.json",
+      "bytes": 2842,
+      "sha256": "b3762e34e773bf5ef208c90eb045800decdf57178134a71afddea7c85fca1e45",
+      "state": "FORMULA_CONDITION_GUARD_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc533_symbolic_20261202-012716-258602.json",
+      "bytes": 2267,
+      "sha256": "85aabfdcdd0ec29dfc7f8a4741c1036858dfbe468eb415b4b27fcfc4d245818d",
+      "state": "EXACT_AFFINE_EQUATION_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc534_numerical_20261202-012852-187780.json",
+      "bytes": 2547,
+      "sha256": "8b47c3801589cdf225b87670487455e07460bd6ad8fe72d6766361348ccf9212",
+      "state": "POLYNOMIAL_ROOT_BRACKET_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc535_discovery_20261202-013033-778271.json",
+      "bytes": 1723,
+      "sha256": "be9c9341223338ef5eda61a2a9c3ffee42851a757f337c1b5dbf996cbfd658f0",
+      "state": "FORMULA_CANDIDATE_INVENTORY_COMPLETED",
+      "valid_json": true
+    },
+    {
+      "path": "rc536_verify_20261202-013214-182549.json",
+      "bytes": 1737,
+      "sha256": "3d79190bf738d9425be9bdbc70a922b4696b0f9360da26e869ad9b599216fccb",
+      "state": "MATHEMATICAL_REFERENCE_AUDIT_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc537_consolidate_20261202-013351-466764.json",
+      "bytes": 2669,
+      "sha256": "4863df5d81db1243af1d79035fbaedd96bf4391ed240685732f67d1d22792ab6",
+      "state": "MATHEMATICAL_CHECKPOINT_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc540_materials_20261202-013539-498722.json",
+      "bytes": 3114,
+      "sha256": "daa80b2156a537f3e4f921448356f3c7030a8f02bd673edd255f689cdca272bf",
+      "state": "MATERIAL_PROPERTY_REGISTRY_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc541_research_20261202-013653-571174.json",
+      "bytes": 7584,
+      "sha256": "321357785570d7090ad8bde3b805ce6e71df5f8c19824b298fce23adee479da6",
+      "state": "MATERIAL_RESEARCH_MISSIONS_PLANNED",
+      "valid_json": true
+    },
+    {
+      "path": "rc542_mechanics_20261202-013806-042581.json",
+      "bytes": 1032,
+      "sha256": "c448582bc2ffc4bb066d08049b7e6455b5d035c099c9d000fd328129b1731655",
+      "state": "SYNTHETIC_AXIAL_ELASTICITY_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc543_thermal_20261202-013926-287059.json",
+      "bytes": 1641,
+      "sha256": "b1acd4ca1a4a322bc4f6bf30422c6014ac2ea84f7e7f7394c97af25aeea8afc8",
+      "state": "SYNTHETIC_STEADY_CONDUCTION_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc544_anisotropy_20261202-014039-037464.json",
+      "bytes": 1096,
+      "sha256": "2d32516a5dd1cdfe1285173a0742375b82a300a3d50211863cd1074ca7df5921",
+      "state": "SYNTHETIC_ORTHOTROPIC_CONDUCTION_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc545_composites_20261202-014321-240214.json",
+      "bytes": 1175,
+      "sha256": "8e3e6a4e0553604cff0ecd9ee23b8f81eacd5ca6ba7d761979fa3523cdd76735",
+      "state": "SYNTHETIC_IDEAL_LAMINATE_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc546_durability_20261202-014452-247251.json",
+      "bytes": 1437,
+      "sha256": "ec3c86bd4534598461a5ce360fb8282497a588ec57a9f52900b4a9b658514635",
+      "state": "SYNTHETIC_DISCRETE_DEGRADATION_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc547_evidence_20261202-014608-574439.json",
+      "bytes": 5667,
+      "sha256": "a877aee5b634d5db46cb19ef07dc7c95eb6685c0f72b5c31bc58343fbf69469d",
+      "state": "SYNTHETIC_EVIDENCE_COMPARISON_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc548_guardian_20261202-014747-870378.json",
+      "bytes": 2698,
+      "sha256": "1e65fc87f172aa645473db0b30e952ed9b9b811d36685c28eff5a46d5f7606d6",
+      "state": "MATERIAL_EVIDENCE_GUARD_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc549_consolidate_20261202-014925-910072.json",
+      "bytes": 2438,
+      "sha256": "a979b63ad7332608f6c4f4781ef8cbb89d1fdb48826612e505dfff9d6fc77c1e",
+      "state": "MATERIALS_CHECKPOINT_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc550_engineering_20261202-015048-939322.json",
+      "bytes": 2890,
+      "sha256": "92b5065a1acb3c6bbdf4f4aa551914a2d108bb7cdfa7f5676b78e183ce783d74",
+      "state": "ENGINEERING_ROUTER_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc551_geometry_20261202-015223-206385.json",
+      "bytes": 614,
+      "sha256": "d815e9593d558e98104a0f55ea009a7031f53443c74c0ad1a55d4be552d098b7",
+      "state": "SYNTHETIC_RECTANGULAR_SECTION_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc552_statics_20261202-015439-281655.json",
+      "bytes": 625,
+      "sha256": "de6093015713a1a4bbb7dcba8c2bf82bf34120e5c3eebfb4e59f7615e70d2a06",
+      "state": "SYNTHETIC_STATIC_EQUILIBRIUM_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc553_structures_20261202-015613-897245.json",
+      "bytes": 1359,
+      "sha256": "ea39308f2e30e01913e3d64642ce2a648f596d52a9f83021623296800038d2f2",
+      "state": "SYNTHETIC_BEAM_RESPONSE_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc554_fluids_20261202-015800-102020.json",
+      "bytes": 848,
+      "sha256": "3690a8f626c04ef92b85762821e75752b1e1c08823ecc169e36824616549b4ac",
+      "state": "SYNTHETIC_FLUID_CONTINUITY_HYDROSTATIC_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc555_energy_20261202-015951-315709.json",
+      "bytes": 1094,
+      "sha256": "e2d10a9a0289a7b81d7ccf24e831616f437e89276a0166967755cdc43459ba29",
+      "state": "SYNTHETIC_ENERGY_BALANCE_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc556_electrical_20261202-020133-452926.json",
+      "bytes": 1813,
+      "sha256": "41322fef0ae552d0121034f4c7dad02280312605ba87acd5c9639049e4c5e312",
+      "state": "SYNTHETIC_DC_RESISTIVE_CIRCUIT_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc557_multidisciplinary_20261202-020345-529196.json",
+      "bytes": 3068,
+      "sha256": "69f647ea020d0c08eb8817c5739375486536e4b89feb7cb8a672eb02d43a624f",
+      "state": "SYNTHETIC_MULTIDISCIPLINARY_WORKFLOW_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc558_guardian_20261202-020515-856978.json",
+      "bytes": 634,
+      "sha256": "a427d8ef9a1a322edfee7f535c9d1ef6ad5b68cb18bcd22c46f5896b29df1ca8",
+      "state": "ENGINEERING_REFERENCE_GUARD_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc559_consolidate_20261202-020710-173588.json",
+      "bytes": 2342,
+      "sha256": "cfba3e63e5f15058c52e0c26fe41201e808ef74648e33949404cccebb1645418",
+      "state": "ENGINEERING_CHECKPOINT_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc560_factory_20261202-020933-717212.json",
+      "bytes": 1882,
+      "sha256": "b5c70856bfe4b550ece33e3e6097dea5193386283a72c5c00cbf835dd99a93f4",
+      "state": "ENGINE_SPECIFICATION_GATE_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc561_gaps_20261202-021056-067083.json",
+      "bytes": 2876,
+      "sha256": "a0bf66de58c6930b0d2dfb6b90287b2a58e651745096c82446fe6b99e7c379cd",
+      "state": "KNOWLEDGE_GAP_CLASSIFIER_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc562_research_20261202-021225-476964.json",
+      "bytes": 5569,
+      "sha256": "59165626b38a8dbe65229802e17c2d8bb8ef8603e6b3f2938d15a743307db3e5",
+      "state": "METADATA_RETRIEVAL_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc563_architect_20261202-021519-308646.json",
+      "bytes": 5001,
+      "sha256": "8fa8b3a77e0a8686f9b19b5bd9c7bc83091bfc2ae719b197fc28129061deb01a",
+      "state": "ALGORITHM_ARCHITECT_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc564_builder_20261202-021622-397088.json",
+      "bytes": 2453,
+      "sha256": "618aac8fe7fc1027c269982554580edb8b413fa1838b7650558854d48008a310",
+      "state": "EXPERIMENTAL_ENGINE_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc565_validator_20261202-021730-904398.json",
+      "bytes": 1204,
+      "sha256": "dbe525e46fc66b7504cc2f8c89ada0c851a3c7d953018f9231cf917bc51529dc",
+      "state": "INDEPENDENT_NUMERICAL_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc566_certifier_20261202-021836-422684.json",
+      "bytes": 873,
+      "sha256": "bbe9eef7679f806918c79c34a6d5c41290f1c60bc78c60eb2decac745562134a",
+      "state": "LAB_ELIGIBILITY_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc567_registry_20261202-021950-226520.json",
+      "bytes": 1555,
+      "sha256": "3e4e5ba05127bd982850cb333cae9d85b0fa899d832c6987edb4fc638fe314b3",
+      "state": "CONTROLLED_KNOWLEDGE_LAB_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc570_probe_20261202-022055-599404.json",
+      "bytes": 1707,
+      "sha256": "f0a40aa0ef3d7868b4095dcd6035327e352ed801742139cabcf12c45c2b13183",
+      "state": "LOCAL_MODEL_CANDIDATE_FOUND",
+      "valid_json": true
+    },
+    {
+      "path": "rc571_bridge_20261202-022348-797498.json",
+      "bytes": 3161,
+      "sha256": "78eef663598b364255dfd30aa96c01964cf01906c3ccf553780bab6d93d0e45d",
+      "state": "LOCAL_INFERENCE_RECEIVED",
+      "valid_json": true
+    },
+    {
+      "path": "rc572_router_20261202-023008-306011.json",
+      "bytes": 7318,
+      "sha256": "22646a993700b392ec93421f49029eba75cf0051e748d8757feb85d586d7f70a",
+      "state": "TOOL_ROUTING_SMOKE_PASSED",
+      "valid_json": true
+    },
+    {
+      "path": "rc572b_a511bf98678c63fc.jsonl",
+      "bytes": 33853,
+      "sha256": "330e65a12f87eb2df4eb88bf933efd4a2c736ad9c63a23692d378d5bb7d29de9",
+      "records": 150,
+      "valid_json": true
+    },
+    {
+      "path": "rc572b_a511bf98678c63fc_summary.json",
+      "bytes": 2760,
+      "sha256": "17261d5b11bbdc235cf03194847c04db1509c0df207ad2e40fe8e5b278929b6b",
+      "state": "BENCHMARK_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572b_d832983f7c606c51.jsonl",
+      "bytes": 673420,
+      "sha256": "da1ac27080519f71758ee7a32030cd76c1d1edbe9c0b610455a5d9ee4cf20334",
+      "records": 3000,
+      "valid_json": true
+    },
+    {
+      "path": "rc572b_d832983f7c606c51_summary.json",
+      "bytes": 2868,
+      "sha256": "e38684d923323817877e2b60a9815d17f99464ff39f2786b2ba448b59cafbb4d",
+      "state": "BENCHMARK_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572c_replay_da1ac27080519f71.json",
+      "bytes": 10123,
+      "sha256": "6253bc043b60136366d712aade19a9c6519e6bbe5b1053aa5097fd95e541a343",
+      "state": "OFFLINE_REPLAY_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572d1_cd4330c3d9a15280.json",
+      "bytes": 12385,
+      "sha256": "8f812714f0203ecd55326c94fca644dcf630f09281760194a8dc094bc4e8cc1d",
+      "state": "DETERMINISTIC_ROUTER_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572d_57204_10_60_6c1ec9288639.jsonl",
+      "bytes": 22406,
+      "sha256": "cd4330c3d9a15280b1b714779686c37a6152957d223565618a788e38e0678c75",
+      "records": 80,
+      "valid_json": true
+    },
+    {
+      "path": "rc572d_57204_10_60_6c1ec9288639_summary.json",
+      "bytes": 821,
+      "sha256": "0e10074d11d2c8502d9b8077300c327437c73d9d577a012bf26877ff83f38697",
+      "state": "BENCHMARK_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572e_ed1c47199c8b306d.jsonl",
+      "bytes": 10783,
+      "sha256": "f71645580b0dce64639d83b0eb346936a60eb1710920086f56934a3624371acd",
+      "records": 36,
+      "valid_json": true
+    },
+    {
+      "path": "rc572e_ed1c47199c8b306d_summary.json",
+      "bytes": 1573,
+      "sha256": "52751bd93197dce6b17cc87b2c01fe7038f7a7548c622528cb5d38545b75cc8f",
+      "state": "BENCHMARK_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572f_9b2ee6ed1827.jsonl",
+      "bytes": 6673,
+      "sha256": "50361449ce1f1b30552efc883975988ca3aeaef089fbe322df6a59d7669e51b5",
+      "records": 18,
+      "valid_json": true
+    },
+    {
+      "path": "rc572f_9b2ee6ed1827_summary.json",
+      "bytes": 394,
+      "sha256": "6019eb61569a4d17d79bcc4c24aec655de8d999af6d58a0b88d23b21dc2f4c08",
+      "state": "BENCHMARK_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572g_8f88579843d3.jsonl",
+      "bytes": 29659,
+      "sha256": "3c3d5e6a75d799eed1852efc3e25b06f4ec7205142bc7b97273caf0d7bfc3cf3",
+      "records": 72,
+      "valid_json": true
+    },
+    {
+      "path": "rc572g_8f88579843d3_summary.json",
+      "bytes": 1569,
+      "sha256": "80e397c0d66352e4ac261fd4e19938611aaeb2511d346aa2194e03da08a3aeba",
+      "state": "BENCHMARK_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572h_3c3d5e6a75d7.json",
+      "bytes": 6720,
+      "sha256": "b0ed027bd0085ee5d4a08c0306ed68f08963ef7fdc803539cfe358182588a551",
+      "state": "CASCADE_REPLAY_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572i_1796220132271037100.jsonl",
+      "bytes": 5807,
+      "sha256": "9c2fb4b3d7cf1ff669f383597c93f2a8f9056f518f7c93225bde4f238ba4d3bd",
+      "records": 15,
+      "valid_json": true
+    },
+    {
+      "path": "rc572i_1796220132271037100_summary.json",
+      "bytes": 406,
+      "sha256": "5e430e7ff93d016034a34e570a18f89702eb762393ca53f2b37e7634826e2d1e",
+      "state": "SEMANTIC_GATE_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc572j_1796220408950049200.jsonl",
+      "bytes": 15221,
+      "sha256": "f960a12e7ab0768f46c62e8836683dcf052ba5184885b28afef9d556906aa425",
+      "records": 50,
+      "valid_json": true
+    },
+    {
+      "path": "rc572j_1796220408950049200_summary.json",
+      "bytes": 807,
+      "sha256": "b1fc030e065683a4bf438d022de1541b6f93f3a63fe5648bf7dc1c4db5888585",
+      "state": "BENCHMARK_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc573_evidence_20261202-141045-015300.json",
+      "bytes": 8562,
+      "sha256": "14bd76b2a620c2a4a100e8b64b2be9d613caa6aa3afbc9ff85c4bd89f8009090",
+      "state": "EVIDENCE_EXTRACTION_COMPLETED",
+      "valid_json": true
+    },
+    {
+      "path": "rc573a_1796220956086475200.json",
+      "bytes": 47341,
+      "sha256": "a042a159fb9184d05284dbe656bb2163f274cef84f63c58b32644396fed36f3d",
+      "state": "CLAIM_CLASSIFICATION_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc573b1_1796221767760812600.json",
+      "bytes": 11575,
+      "sha256": "306f1ff9fcffc13d321ac6c4c48e7ce0b45759408f4af179b06b806528a2c6de",
+      "state": "SCIENTIFIC_RECOVERY_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc573b2_1796223097555770200.json",
+      "bytes": 11685,
+      "sha256": "f41da287510b204f6fbc23f7d038aeb480bea32361d67165c82e50f09133bc3c",
+      "state": "SCOPED_REVIEW_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc573b_1796221221599222000.json",
+      "bytes": 15303,
+      "sha256": "e899a8dea6d39adc49e7abbdf739cc61ad19a32b8915067437ac4c9996e583ee",
+      "state": "FORMALIZATION_RETRIEVAL_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc574_1796223914391401500.json",
+      "bytes": 4541,
+      "sha256": "d534fb3ff35c1bcce40f8c684965454b12b50a4ad9e7d1b89e090bb7364870da",
+      "state": "ALGORITHM_PROPOSAL_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc574a_1796227545627300200.json",
+      "bytes": 4001,
+      "sha256": "2fb2a7f6dc9f6fcd6fa3f97f5378660d38a471bf4d89b7759afdcda11c67ad45",
+      "state": "FTCS_VERIFICATION_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc574b_1796227758557428500.json",
+      "bytes": 17847,
+      "sha256": "e8a0169f226f45e50b35aa2ad95fa6f3955573a2fa22159392ddb9a90ab05de1",
+      "state": "CORRECTION_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc574c_1796227954960678400.json",
+      "bytes": 3728,
+      "sha256": "94c80b42dba8266becbadcaf50f15d6dc030c1dd7202ec89f061820710ac1f3b",
+      "state": "SYMBOLIC_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc574d_1796228129252262500.json",
+      "bytes": 22345,
+      "sha256": "6b2c8adba203ce58aa7becdb8c6a9a3bdd21fec7dd28dace7e47f701a97a0e67",
+      "state": "NEURAL_SYMBOLIC_ROUTER_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "rc574e_1796228447562284300.json",
+      "bytes": 37838,
+      "sha256": "70f606bbb41bdc4d5aa30cc56e71abb3f3f4e34f415bfebbc9b6a01f748fe8d6",
+      "state": "SEMANTIC_ROUTER_LAB_COMPLETE",
+      "valid_json": true
+    },
+    {
+      "path": "v71_rerank.json",
+      "bytes": 58173,
+      "sha256": "6953b5a3b7311c14585e321313d859e5ccd4ce1ef63349663ea5d8f6249e80b7",
+      "valid_json": true
+    },
+    {
+      "path": "v72_pilot.json",
+      "bytes": 12712,
+      "sha256": "63c79e6a965199a541ea4ee6dbd143f391099bb09357c248b9d9e31e70ab1e4a",
+      "valid_json": true
+    },
+    {
+      "path": "v73/FR_cards.json",
+      "bytes": 824552,
+      "sha256": "a4bcf81273a92816e12e59ed2a592b7fc6c526de7ebeda5c04a012496ab50660",
+      "valid_json": true
+    },
+    {
+      "path": "v73/PT_cards.json",
+      "bytes": 172671,
+      "sha256": "9d21d230e5aded9a031d7835b5a8843f09cc1b77288a18dda19b8d951b3ed8b8",
+      "valid_json": true
+    },
+    {
+      "path": "v73/report.json",
+      "bytes": 75480,
+      "sha256": "5e931dc72870c1ffb7f39f1ee1e6cc7ef67c77536d1744992543363772b95391",
+      "valid_json": true
+    },
+    {
+      "path": "v74_domain_hybrid.json",
+      "bytes": 371860,
+      "sha256": "5a6c365d59a54f02f92df5e4bbab98b7b6dd85ec5ea3aae25e2f95963d670cc6",
+      "valid_json": true
+    },
+    {
+      "path": "v7_hybrid.json",
+      "bytes": 105638,
+      "sha256": "d93b05776d843cab43b8a7269730c141664e0ee5e68f07705aa792c50474e09e",
+      "valid_json": true
+    },
+    {
+      "path": "v7_preparation.json",
+      "bytes": 53508,
+      "sha256": "02ab1a1aacc3fee1aac581e03860ee620c45bc30fab53deb47e1a592b1a80a20",
+      "valid_json": true
+    },
+    {
+      "path": "v8/review_inventory.jsonl",
+      "bytes": 1179236,
+      "sha256": "3b32870afe769c07ef110af1f5850ea52ba121885e975c0073f0b77229fbc832",
+      "records": 2165,
+      "valid_json": true
+    },
+    {
+      "path": "v8/review_summary.json",
+      "bytes": 223,
+      "sha256": "2d2f720602d026bddf287225aa70b76df9779369034caaaeb2fec0378cc0296b",
+      "state": "REVIEW_REQUIRED",
+      "valid_json": true
+    },
+    {
+      "path": "v882_EVAL-3ee26aa6aa2b.json",
+      "bytes": 4644,
+      "sha256": "084f9cf38958c3717ceca63a482f65d3b71b66ad73830842a814a0a94546fafb",
+      "valid_json": true
+    },
+    {
+      "path": "v882_EVAL-4459e4565fe2.json",
+      "bytes": 4384,
+      "sha256": "a21dcf93bd3115a72ae1eb2fcf65433f03a8bc34c7b667c43ac48338c0446ce0",
+      "valid_json": true
+    },
+    {
+      "path": "v882_EVAL-613c26475c4c.json",
+      "bytes": 4646,
+      "sha256": "aa0469f11d315326bec98f916b3eeda01644a4c2b2ab4d96073adc214ff83147",
+      "valid_json": true
+    },
+    {
+      "path": "v882_EVAL-90f2b6233302.json",
+      "bytes": 4645,
+      "sha256": "2e8ea9b28ebe21ec25b970a1593d59cc94517238a8d8704ae7fbfcee79bee249",
+      "valid_json": true
+    },
+    {
+      "path": "v882_EVAL-cc826e834199.json",
+      "bytes": 4875,
+      "sha256": "740ecc730922779812d9b578273ea733d436101ae4570c175a7012b8f9f770b2",
+      "valid_json": true
+    },
+    {
+      "path": "v885_math_20261201-202436-801408.json",
+      "bytes": 20852,
+      "sha256": "839a99a980edb512a3a16cc8d545fd76a45b049ed80397d345da8438dbe66ab2",
+      "valid_json": true
+    },
+    {
+      "path": "v885_math_20261201-203603-826321.json",
+      "bytes": 20852,
+      "sha256": "f1461870b4e4eb02eb0ba1e1e3f4fbc871f64133384e68e764bd98fbd6c45d90",
+      "valid_json": true
+    },
+    {
+      "path": "v891_ocr_20261201-204728-963028/report.json",
+      "bytes": 3505,
+      "sha256": "2f8d798e8fbf33eaa06a9eddb49630273e84d3762c5243c3ca27b851932cbdd1",
+      "valid_json": true
+    },
+    {
+      "path": "v892_dual_20261201-205530-176017/report.json",
+      "bytes": 4184,
+      "sha256": "ee7dc6eb6e8c95ece2bc2e7c73c49d0da38873857fd12a36ca5e16e01b3d5b4b",
+      "valid_json": true
+    },
+    {
+      "path": "v8931_tri_20261201-211437-983350/report.json",
+      "bytes": 3772,
+      "sha256": "67e66fdb72f40f6ace6eafd2a6294051ade719b1822b1d2ff4f7812f04431500",
+      "valid_json": true
+    },
+    {
+      "path": "v8932_consensus_20261201-211835-476914/manifest.json",
+      "bytes": 25575,
+      "sha256": "e3a4d2042f9fc51c7045a55b068948e281fcc16b40fba244210b8d2e68de3cd8",
+      "valid_json": true
+    },
+    {
+      "path": "v8932_consensus_20261201-211835-476914/report.json",
+      "bytes": 16785,
+      "sha256": "57d758ec3fe2d502833d970bf6708998658e219e42f3626ce94a3008e7785147",
+      "valid_json": true
+    },
+    {
+      "path": "v893_adaptive_20261201-210127-955238/report.json",
+      "bytes": 5500,
+      "sha256": "630b6d46e0b236164f097810b7deb0c798c0275f51ba73039dfe78128239b485",
+      "valid_json": true
+    },
+    {
+      "path": "v89_vision_20261201-204503-562900.json",
+      "bytes": 1795,
+      "sha256": "e02599dbb45b72770cdb64694da46a54c0439a127a91d63dcb5f63e3c4fb6f59",
+      "valid_json": true
+    },
+    {
+      "path": "v90_audit_20261201-214437-031915.json",
+      "bytes": 7858,
+      "sha256": "c7936e330784084d9f61fdb4f23fb77661904c5adeab4b2b171c8e5e7f491d17",
+      "valid_json": true
+    },
+    {
+      "path": "vision_inventory_20261201-215727-036627.json",
+      "bytes": 972,
+      "sha256": "3cd03856211423d1aea60ef18bdaf249a45fc23f06d2aff613cc6a355b398940",
+      "valid_json": true
+    }
+  ]
+}

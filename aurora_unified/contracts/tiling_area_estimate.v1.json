@@ -1,0 +1,135 @@
+{
+ "capability": "construction.tiling.area_estimate",
+ "contract_version": "1.0.1",
+ "status": "EXPERIMENTAL",
+ "label": "Ceramic tiling quantities - area-based estimate (not a cut-layout take-off)",
+ "implementation": "aurora_unified/tiling.py:estimate",
+ "wired": false,
+ "wiring_plan": "docs/engineering/phase2/WORKLOAD_ISOLATION.md section 3: POST /v1/compute/tiling-estimate, ROUTE_CLASS 'compute', isolation test; only after Gate B approval and Stage F",
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "engines_note": "pure Python standard library (decimal, fractions); no model, no third-party package",
+ "deterministic": true,
+ "validator": "aurora_unified/tiling.py:verify",
+ "input": {
+  "type": "object",
+  "required": [
+   "surfaces",
+   "tile",
+   "joint",
+   "waste_pct",
+   "pieces_per_box",
+   "layout"
+  ],
+  "quantity": {
+   "value": "exact decimal string ^[0-9]{1,9}(\\.[0-9]{1,6})?$ or int; never float",
+   "unit": "length unit mm|cm|dm|m|km (units.py), required"
+  },
+  "properties": {
+   "surfaces": "list (1..200) of {id?, kind: floor|wall, a: quantity, b: quantity, openings?: list (0..50) of {id?, a: quantity, b: quantity}}",
+   "tile": "{a: quantity, b: quantity}",
+   "joint": "quantity (0 .. 50 mm); 0 only when there is truly no joint",
+   "waste_pct": "exact decimal string 0..100; no default",
+   "pieces_per_box": "whole number 1..10000; no default",
+   "layout": "'straight' only; anything else abstains"
+  },
+  "hard_bounds_si": {
+   "surface_side_m": [
+    "0.001",
+    "1000"
+   ],
+   "tile_side_m": [
+    "0.001",
+    "5"
+   ],
+   "joint_m": [
+    "0",
+    "0.05"
+   ],
+   "waste_pct": [
+    "0",
+    "100"
+   ],
+   "pieces_per_box": [
+    1,
+    10000
+   ]
+  }
+ },
+ "output": {
+  "ok_true": [
+   "net_area_m2",
+   "tile_area_m2",
+   "module_area_m2",
+   "pieces_without_waste",
+   "pieces",
+   "boxes",
+   "purchased_area_m2",
+   "surfaces",
+   "inputs (provenance and exact conversion per length)",
+   "warnings",
+   "limitations",
+   "levels",
+   "validation"
+  ],
+  "ok_false": [
+   "reason",
+   "message",
+   "field?"
+  ],
+  "abstention_reasons": [
+   "invalid_request",
+   "invalid_number",
+   "missing_value",
+   "unit_missing",
+   "unit_unknown",
+   "wrong_dimension",
+   "out_of_bounds",
+   "non_positive",
+   "missing_layout",
+   "unsupported_layout",
+   "missing_tile",
+   "missing_joint",
+   "missing_waste",
+   "missing_pieces_per_box",
+   "missing_surfaces",
+   "missing_kind",
+   "too_many_surfaces",
+   "opening_larger_than_surface",
+   "openings_exceed_surface",
+   "validation_failed"
+  ]
+ },
+ "formulas": {
+  "net_area": "sum(a*b - sum(openings a*b))",
+  "module": "(tile_a + joint) * (tile_b + joint)",
+  "pieces": "ceil(net_area * (1 + waste_pct/100) / module)  - one rounding on the total",
+  "boxes": "ceil(pieces / pieces_per_box)",
+  "purchased_area": "boxes * pieces_per_box * tile_a * tile_b"
+ },
+ "heuristic_bands": "tiling.py BANDS - Aurora heuristics, not a standard; warnings only",
+ "limitations": [
+  "pieces_without_waste is a lower bound assuming every offcut is reused; cut layout and per-surface cut losses not modelled",
+  "waste_pct is the user's allowance; its sufficiency is not checked",
+  "opening position/overlap not checked",
+  "no adhesive, grout, skirting, trims, labour",
+  "regulatory conformity and professional approval: not_assessed"
+ ],
+ "risk": "medium: exact arithmetic, but an area-based estimate under-counts cuts on small or irregular surfaces unless the user-supplied waste % is large enough, which the engine does not check",
+ "cost_unit": "cpu_ms (not measured)",
+ "metrics": [
+  "latency_ms",
+  "abstentions_by_reason",
+  "validation_failures"
+ ],
+ "tests": [
+  "aurora_unified/tests/test_omega_tiling.py"
+ ],
+ "licence": "Aurora proprietary code; no third-party component",
+ "validator_note": "independent formulation: Fraction arithmetic, own unit table, shoelace areas, inequality invariants",
+ "family": "Aurora Measure",
+ "node": "works.revestimentos_ceramicos",
+ "risk_class": "measurement"
+}

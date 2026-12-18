@@ -1,0 +1,86 @@
+{
+  "passed": 4,
+  "total": 4,
+  "seconds": 14.266,
+  "checks": {
+    "live_chat": {
+      "http": 200,
+      "response": {
+        "revision": 1,
+        "turn": {
+          "id": 1,
+          "user": "What is seven plus five? Return the number only.",
+          "assistant": "12"
+        }
+      },
+      "passed": true
+    },
+    "isolated_history": {
+      "http": 200,
+      "passed": true
+    },
+    "live_plan": {
+      "http": 200,
+      "proposal": {
+        "status": "proposed",
+        "plan": {
+          "goal": "Find the exact integral from 0 to 2 with nodes [0, 1, 2] and values [0, 1, 4].",
+          "steps": [
+            {
+              "id": "science_exact",
+              "tool": "science_exact",
+              "arguments": {
+                "operation": "integral",
+                "nodes": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  0,
+                  1,
+                  4
+                ],
+                "bounds": [
+                  0,
+                  2
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "passed": true,
+      "execution_http": 200,
+      "trace": [
+        {
+          "step": null,
+          "kind": "created",
+          "detail": {
+            "steps": 1
+          },
+          "at": "2026-12-02T18:03:35.200443+00:00"
+        },
+        {
+          "step": "science_exact",
+          "kind": "result",
+          "detail": {
+            "status": "exact_interpolant",
+            "value": "8/3"
+          },
+          "at": "2026-12-02T18:03:35.217443+00:00"
+        },
+        {
+          "step": null,
+          "kind": "completed",
+          "detail": {},
+          "at": "2026-12-02T18:03:35.219443+00:00"
+        }
+      ]
+    },
+    "private_plan": {
+      "http": 404,
+      "passed": true
+    }
+  }
+}

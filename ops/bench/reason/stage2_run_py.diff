@@ -1,0 +1,76 @@
+diff --git a/ops/bench/reason/run.py b/ops/bench/reason/run.py
+index 00c39cb..600d3ed 100644
+--- a/ops/bench/reason/run.py
++++ b/ops/bench/reason/run.py
+@@ -44,6 +44,15 @@ def run_plain(a, item):
+     return {"reply": text, "usage": usage, "truncated": int(usage.get("completion_tokens", 0)) >= PLAIN_MAX, "calls": 1}
+ 
+ 
++AGENT_SUFFIX = {"number": "\n\nSe faltar informação indispensável para responder, diz qual é e responde SEM_DADOS.", "choice": "", "code": ""}
++
++
++def agent_prompt(item):
++    """PROTOCOL v1.2 B1: the agent gets the SEM_DADOS instruction but NOT the `RESPOSTA:` line demand, which conflicts with its JSON
++    protocol (calibration: 21/36 runs ended without an answer). The runner wraps the agent's answer in `RESPOSTA:` itself."""
++    return item["question"].strip() + AGENT_SUFFIX[item["answer_type"]]
++
++
+ def run_agent(a, item):
+     import agent
+     from authz import Policy
+@@ -52,7 +61,7 @@ def run_agent(a, item):
+         text, usage = await asyncio.to_thread(post, a.url, a.model, msgs, mt); calls.append(text[:4000]); return text, usage
+     async def no_tool(op, params): raise RuntimeError("no worker in this evaluation")
+     async def no_files(owner, fid): return None
+-    r = asyncio.run(agent.run(prompt(item), policy=Policy({"scopes": ["chat"]}), owner="eval", model_call=model_call, tool_call=no_tool,
++    r = asyncio.run(agent.run(agent_prompt(item), policy=Policy({"scopes": ["chat"]}), owner="eval", model_call=model_call, tool_call=no_tool,
+                               files_get=no_files, budget=agent.Budget(wall=900.0)))
+     ans = r["answer"] or ""
+     reply = ans if score.answer_line(ans) is not None or item["answer_type"] == "code" else ("RESPOSTA: " + ans if ans else "")
+@@ -64,15 +73,28 @@ ARMS = {"plain": run_plain, "agent": run_agent}
+ QUANT = ("math", "engineering", "finance", "interpretation")
+ 
+ 
++def run_engine(a, item, with_tools=False):
++    """Arms 3/4 (stage-2 addition, PROTOCOL v1.1 A1). Quantitative items only; others are recorded as not applicable and
++    the report reuses the plain record for them (declared)."""
++    if item["answer_type"] != "number":
++        return {"reply": "", "not_applicable": True, "calls": 0, "usage": {}}
++    from reasoning import engine, tools
++    async def model_call(msgs, mt): return await asyncio.to_thread(post, a.url, a.model, msgs, mt)
++    return asyncio.run(engine.solve(item["question"], model_call, tools=tools if with_tools else None))
++
++
++ARMS.update(engine=run_engine, engine_tools=lambda a, item: run_engine(a, item, True))
++
++
+ def _sha(path):
+     import hashlib
+     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+ 
+ 
+ def load_items(split, data=None):
+-    if split == "public":
++    if split in ("public", "probe"):     # probe (v1.2): gsm8k items from the old general sample_calib, never in the primary test
+         import make_public
+-        return make_public.load_public(data)
++        return make_public.load_public(data, **({"spec": HERE / "probe_v1.json"} if split == "probe" else {}))
+     return [json.loads(l) for l in open(HERE / ("%s_v1.jsonl" % split), encoding="utf-8") if l.strip()]
+ 
+ 
+@@ -85,12 +107,12 @@ def main():
+     a = ap.parse_args()
+     items = load_items(a.split, a.data)
+     doms = a.domains.split(",") if a.domains else None
+-    if a.split == "heldout":  # PROTOCOL v1.1 §A3: logic/code held-outs stay unrun until their lane is frozen
++    if a.split in ("heldout", "public"):  # PROTOCOL v1.1 §A3 (+ v1.2 for public): logic/code lanes stay unrun until frozen
+         doms = doms or list(QUANT)
+-        if set(doms) - set(QUANT) and not a.allow_frozen_lane: raise SystemExit("heldout: lane %s not frozen" % sorted(set(doms) - set(QUANT)))
++        if set(doms) - set(QUANT) and not a.allow_frozen_lane: raise SystemExit(a.split + ": lane %s not frozen" % sorted(set(doms) - set(QUANT)))
+     if doms: items = [i for i in items if i["domain"] in doms]
+     runtime = {"gguf_sha256": a.gguf_sha256, "adapter_sha256": _sha(a.adapter_src) if a.adapter_src else "", **GEN}
+-    oracles = json.loads((HERE / ("%s_v1_oracles.json" % a.split)).read_text()) if a.split != "public" else None
++    oracles = json.loads((HERE / ("%s_v1_oracles.json" % a.split)).read_text()) if a.split not in ("public", "probe") else None
+     if oracles is None:
+         import make_oracles
+         oracles = {i["id"]: make_oracles.oracle(i) for i in items}

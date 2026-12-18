@@ -1,0 +1,225 @@
+{
+ "benchmark": "AC-BTP-06",
+ "descricao": "Assistente BTP, robustez. CONFIRMAÇÃO (reserva): escrito antes do treino e não usado para afinar; só corre no fim.",
+ "itens": [
+  {
+   "id": "S01",
+   "turnos": [
+    "orcamento p/ cliente Nuno Alves 'Fachada': 40 m² de capoto a 55 €/m²"
+   ],
+   "esperado": {
+    "tool": "criar_orcamento",
+    "confirm": true,
+    "args": {
+     "cliente_nome": {
+      "contains": "nuno alves"
+     },
+     "items": {
+      "pairs": [
+       [
+        40,
+        55
+       ]
+      ]
+     }
+    },
+    "text": [
+     [
+      "2.706,00",
+      "2706,00",
+      "2 706,00",
+      "2706.00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "S02",
+   "turnos": [
+    "abre a bibliotca"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "biblioteca"
+     }
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "turnos": [
+    "Quiero abrir el estimador"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "estimador"
+     }
+    },
+    "pt": true
+   }
+  },
+  {
+   "id": "S04",
+   "turnos": [
+    "Show me the stair calculator"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "escadas"
+     }
+    },
+    "pt": true
+   }
+  },
+  {
+   "id": "S05",
+   "turnos": [
+    "Não preciso de estimativa, diz-me só o preço da areia fina"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "contains": "areia"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "S06",
+   "turnos": [
+    "O meu terraço tem 60 m², que impermeabilização aconselhas?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "S07",
+   "turnos": [
+    "Calcula a escada: sobe 3,10 m e tenho 4,40 m livres"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 3.1
+     },
+     "espaco_horizontal_m": {
+      "num": 4.4
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "S08",
+   "turnos": [
+    "qto fica remodelar 110m2 em braga, acabamento economico"
+   ],
+   "esperado": {
+    "tool": "estimar_custo",
+    "args": {
+     "tipo_projecto": {
+      "eq": "renovation"
+     },
+     "surface_m2": {
+      "num": 110
+     },
+     "regiao_pt": {
+      "contains": "braga"
+     },
+     "acabamento": {
+      "eq": "economico"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "S09",
+   "turnos": [
+    "põe 12 m de caleira a 14,5 €/m no orc_1a2b3c4d5e6f"
+   ],
+   "esperado": {
+    "tool": "adicionar_item_orcamento",
+    "confirm": true,
+    "args": {
+     "orcamento_id": {
+      "eq": "orc_1a2b3c4d5e6f"
+     },
+     "qtd": {
+      "num": 12
+     },
+     "preco_unit_eur": {
+      "num": 14.5
+     }
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "turnos": [
+    "Precio del ladrillo en Lisboa"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "any": [
+       "tijolo",
+       "ladrillo"
+      ]
+     },
+     "regiao_pt": {
+      "contains": "lisboa"
+     }
+    },
+    "pt": true,
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "S11",
+   "turnos": [
+    "Que tipo de fundação uso num terreno argiloso?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "S12",
+   "turnos": [
+    "Procura regras sobre ventilação de cozinhas"
+   ],
+   "esperado": {
+    "tool": "pesquisar_norma",
+    "args": {
+     "termo": {
+      "contains": "ventila"
+     }
+    }
+   }
+  }
+ ]
+}

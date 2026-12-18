@@ -1,0 +1,385 @@
+{
+ "_doc": "Internal methods of Aurora engines (source: code + tests). No external norm, article or material property is stored here.",
+ "entries": [
+  {
+   "knowledge_class": "internal_method",
+   "jurisdiction": "none",
+   "language": "pt",
+   "date": "2026-12-04",
+   "version": "0.1.0",
+   "licence": "proprietary (Aurora)",
+   "validation_state": "internal_tested",
+   "binding": false,
+   "id": "kn.measurement_economics.polygon_area",
+   "domain": "measurement_economics",
+   "node": "measurement_economics.areas",
+   "concept": "Área de um polígono simples (fórmula do laço / shoelace)",
+   "definition": "Área plana delimitada por um polígono simples dado pelos seus vértices em coordenadas métricas.",
+   "methodology": "A = |Σ (x_i·y_{i+1} − x_{i+1}·y_i)| / 2 em aritmética racional exata; verificação independente pela regra dos trapézios.",
+   "formula": "A = |Σ(x_i y_{i+1} − x_{i+1} y_i)| / 2",
+   "variables": [
+    {
+     "symbol": "x_i, y_i",
+     "meaning": "coordenadas do vértice i",
+     "unit": "m"
+    },
+    {
+     "symbol": "A",
+     "meaning": "área",
+     "unit": "m2"
+    }
+   ],
+   "conditions": [
+    "polígono simples (sem auto-interseções)",
+    "coordenadas já em unidades métricas (escala verificada)"
+   ],
+   "limitations": [
+    "não converte píxeis de planta sem escala verificada",
+    "plano horizontal: sem inclinação"
+   ],
+   "source": {
+    "authority": "internal_engine",
+    "reference": "aurora_unified/construction_math.py:room; aurora_unified/tiling_layout.py:area",
+    "tests": "aurora_unified/tests/test_omega_construction_math.py"
+   },
+   "relations": [
+    {
+     "type": "implemented_by",
+     "target": "construction.room.measurements"
+    }
+   ]
+  },
+  {
+   "knowledge_class": "internal_method",
+   "jurisdiction": "none",
+   "language": "pt",
+   "date": "2026-12-04",
+   "version": "0.1.0",
+   "licence": "proprietary (Aurora)",
+   "validation_state": "internal_tested",
+   "binding": false,
+   "id": "kn.measurement_economics.quote_rounding",
+   "domain": "measurement_economics",
+   "node": "measurement_economics.impostos",
+   "concept": "Totais de orçamento com um único arredondamento por linha",
+   "definition": "Total sem imposto, imposto por taxa e total com imposto, sem arredondamentos repetidos.",
+   "methodology": "HT da linha = quantidade × preço unitário, arredondado uma vez ao cêntimo (meio para cima); IVA por taxa sobre a soma dos HT dessa taxa; TTC = HT + IVA.",
+   "formula": "TTC = Σ HT + Σ_t round(Σ_{linhas t} HT × t/100)",
+   "variables": [
+    {
+     "symbol": "t",
+     "meaning": "taxa de IVA em percentagem",
+     "unit": "%"
+    },
+    {
+     "symbol": "HT",
+     "meaning": "total sem imposto",
+     "unit": "EUR"
+    }
+   ],
+   "conditions": [
+    "preço unitário na mesma unidade que a quantidade",
+    "taxa de IVA indicada pelo utilizador"
+   ],
+   "limitations": [
+    "a taxa aplicável depende da jurisdição e do tipo de obra: não é escolhida pela Aurora",
+    "sem descontos nem retenções"
+   ],
+   "source": {
+    "authority": "internal_engine",
+    "reference": "aurora_unified/construction_math.py:quote",
+    "tests": "aurora_unified/tests/test_omega_construction_math.py"
+   },
+   "relations": [
+    {
+     "type": "implemented_by",
+     "target": "construction.quote.totals"
+    }
+   ]
+  },
+  {
+   "knowledge_class": "internal_method",
+   "jurisdiction": "none",
+   "language": "pt",
+   "date": "2026-12-04",
+   "version": "0.1.0",
+   "licence": "proprietary (Aurora)",
+   "validation_state": "internal_tested",
+   "binding": false,
+   "id": "kn.materials.declared_rate_consumption",
+   "domain": "materials",
+   "node": "materials.rendimentos",
+   "concept": "Consumo de produto a partir de um rendimento declarado",
+   "definition": "Quantidade de produto para uma superfície ou comprimento, a partir do rendimento que o utilizador declara com a sua fonte (ficha técnica, profissional). O motor não contém rendimentos próprios.",
+   "methodology": "Q = alvo × rendimento × demãos (× espessura em mm, se o rendimento for por mm); Q_perdas = Q × (1 + perdas/100) com perdas explícitas; embalagens = teto(Q_perdas / tamanho). Aritmética racional exata; recontagem independente em Decimal e verificação do intervalo de embalagem.",
+   "formula": "n = ceil(A · r · c · (t) · (1 + w/100) / s)",
+   "variables": [
+    {
+     "symbol": "A",
+     "meaning": "alvo (m2 ou m)",
+     "unit": "m2"
+    },
+    {
+     "symbol": "r",
+     "meaning": "rendimento declarado",
+     "unit": "qty/m2"
+    },
+    {
+     "symbol": "c",
+     "meaning": "demãos/camadas",
+     "unit": "1"
+    },
+    {
+     "symbol": "t",
+     "meaning": "espessura (só rendimentos por mm)",
+     "unit": "mm"
+    },
+    {
+     "symbol": "w",
+     "meaning": "perdas explícitas",
+     "unit": "%"
+    },
+    {
+     "symbol": "s",
+     "meaning": "tamanho da embalagem",
+     "unit": "qty"
+    }
+   ],
+   "conditions": [
+    "rendimento com fonte; sem fonte o resultado fica 'unverified'",
+    "regra de dedução de vãos escolhida pelo utilizador"
+   ],
+   "limitations": [
+    "absorção do suporte, textura e método de aplicação estão no rendimento declarado, não são modelados",
+    "teto plano"
+   ],
+   "source": {
+    "authority": "internal_engine",
+    "reference": "aurora_unified/consumption.py:compute",
+    "tests": "aurora_unified/tests/test_omega_consumption.py"
+   },
+   "relations": [
+    {
+     "type": "implemented_by",
+     "target": "construction.coverings.consumption"
+    },
+    {
+     "type": "uses",
+     "target": "kn.measurement_economics.polygon_area"
+    }
+   ]
+  },
+  {
+   "knowledge_class": "internal_method",
+   "jurisdiction": "none",
+   "language": "pt",
+   "date": "2026-12-04",
+   "version": "0.1.0",
+   "licence": "proprietary (Aurora)",
+   "validation_state": "internal_tested",
+   "binding": false,
+   "id": "kn.measurement_economics.opening_deduction_rules",
+   "domain": "measurement_economics",
+   "node": "measurement_economics.areas",
+   "concept": "Regras configuráveis de dedução de vãos",
+   "definition": "Mecanismo que aplica a regra de dedução de vãos escolhida pelo utilizador, contrato ou metodologia. Não contém nenhuma regra, limite ou norma própria.",
+   "methodology": "Modos none/full/threshold. No modo threshold: limite exclusivo (gt) ou inclusivo (ge); base por vão (área unitária) ou pela soma; dedução do vão inteiro ou só do excesso. Perfis com âmbito (especialidade, trabalho, material, contrato, país, metodologia, norma, fabricante) e fonte obrigatória; sem metodologia, ou com zero ou vários perfis aplicáveis, o motor pede esclarecimento.",
+   "formula": "por vão: Σ n·(a ou a−T) para a ⋛ T; soma: S ou S−T se S ⋛ T",
+   "variables": [
+    {
+     "symbol": "a",
+     "meaning": "área de um vão (largura × altura)",
+     "unit": "m2"
+    },
+    {
+     "symbol": "n",
+     "meaning": "número de vãos iguais",
+     "unit": "1"
+    },
+    {
+     "symbol": "T",
+     "meaning": "limite declarado",
+     "unit": "m2"
+    },
+    {
+     "symbol": "S",
+     "meaning": "soma das áreas dos vãos",
+     "unit": "m2"
+    }
+   ],
+   "conditions": [
+    "regra ou perfil fornecido com fonte",
+    "metodologia definida"
+   ],
+   "limitations": [
+    "não interpreta normas: um perfil que cite uma norma é dado do utilizador, não verificado pela Aurora",
+    "sem ombreiras/padieiras"
+   ],
+   "source": {
+    "authority": "internal_engine",
+    "reference": "aurora_unified/measurement_rules.py",
+    "tests": "aurora_unified/tests/test_omega_consumption.py"
+   },
+   "relations": [
+    {
+     "type": "implemented_by",
+     "target": "construction.coverings.consumption"
+    }
+   ]
+  },
+  {
+   "knowledge_class": "internal_method",
+   "jurisdiction": "none",
+   "language": "pt",
+   "date": "2026-12-04",
+   "version": "0.1.0",
+   "licence": "proprietary (Aurora)",
+   "validation_state": "internal_tested",
+   "binding": false,
+   "id": "kn.works.masonry_units_geometric",
+   "domain": "works",
+   "node": "works.alvenarias",
+   "concept": "Unidades de alvenaria por m² a partir da geometria",
+   "definition": "Número médio de unidades por m² de parede, dado o tamanho da unidade e as espessuras de junta declaradas.",
+   "methodology": "n/m² = 1/((L+j_v)(H+j_h)); volume de junta (unidades maciças) = A·e·(1 − L·H·n/m²).",
+   "formula": "n = 1/((L+jv)(H+jh))",
+   "variables": [
+    {
+     "symbol": "L, H, e",
+     "meaning": "comprimento, altura e espessura da unidade",
+     "unit": "m"
+    },
+    {
+     "symbol": "jv, jh",
+     "meaning": "juntas vertical e horizontal",
+     "unit": "m"
+    },
+    {
+     "symbol": "A",
+     "meaning": "área líquida da parede",
+     "unit": "m2"
+    }
+   ],
+   "conditions": [
+    "todas as dimensões, espaçamentos e perdas declarados pelo utilizador com fonte"
+   ],
+   "limitations": [
+    "média em aparelho corrido; cortes e cunhais não modelados",
+    "argamassa geométrica só para unidades maciças"
+   ],
+   "source": {
+    "authority": "internal_engine",
+    "reference": "aurora_unified/masonry.py",
+    "tests": "aurora_unified/tests/test_omega_p2_engines.py"
+   },
+   "relations": [
+    {
+     "type": "implemented_by",
+     "target": "construction.masonry.units"
+    }
+   ]
+  },
+  {
+   "knowledge_class": "internal_method",
+   "jurisdiction": "none",
+   "language": "pt",
+   "date": "2026-12-04",
+   "version": "0.1.0",
+   "licence": "proprietary (Aurora)",
+   "validation_state": "internal_tested",
+   "binding": false,
+   "id": "kn.works.linear_members_spacing",
+   "domain": "works",
+   "node": "works.gesso_cartonado",
+   "concept": "Elementos lineares a espaçamento declarado",
+   "definition": "Contagem de montantes, barrotes, vigotas ou ripas ao longo de um troço, e barras de stock necessárias.",
+   "methodology": "Com elementos nas extremidades: n = ⌈L/s⌉ + 1; só interiores: n = ⌈L/s⌉ − 1; peças por barra = ⌊(b + k)/(m + k)⌋.",
+   "formula": "n = ceil(L/s) + 1",
+   "variables": [
+    {
+     "symbol": "L",
+     "meaning": "comprimento do troço",
+     "unit": "m"
+    },
+    {
+     "symbol": "s",
+     "meaning": "espaçamento",
+     "unit": "m"
+    },
+    {
+     "symbol": "m, b, k",
+     "meaning": "comprimento da peça, da barra e do corte",
+     "unit": "m"
+    }
+   ],
+   "conditions": [
+    "todas as dimensões, espaçamentos e perdas declarados pelo utilizador com fonte"
+   ],
+   "limitations": [
+    "troços retos; vãos e cunhais modelados pelo utilizador"
+   ],
+   "source": {
+    "authority": "internal_engine",
+    "reference": "aurora_unified/framing.py",
+    "tests": "aurora_unified/tests/test_omega_p2_engines.py"
+   },
+   "relations": [
+    {
+     "type": "implemented_by",
+     "target": "construction.framing.linear"
+    }
+   ]
+  },
+  {
+   "knowledge_class": "internal_method",
+   "jurisdiction": "none",
+   "language": "pt",
+   "date": "2026-12-04",
+   "version": "0.1.0",
+   "licence": "proprietary (Aurora)",
+   "validation_state": "internal_tested",
+   "binding": false,
+   "id": "kn.works.roof_true_area",
+   "domain": "works",
+   "node": "works.coberturas",
+   "concept": "Área real de uma água de cobertura",
+   "definition": "Área inclinada a partir da área projetada e da inclinação declarada.",
+   "methodology": "% : A_real = A_proj·√(1+p²); graus: A_real = A_proj/cos θ (Decimal, 50 dígitos, publicado a 1e-9 e marcado como arredondado).",
+   "formula": "A = Ap·sqrt(1+p^2)",
+   "variables": [
+    {
+     "symbol": "Ap",
+     "meaning": "área projetada",
+     "unit": "m2"
+    },
+    {
+     "symbol": "p",
+     "meaning": "inclinação",
+     "unit": "1"
+    },
+    {
+     "symbol": "θ",
+     "meaning": "ângulo",
+     "unit": "deg"
+    }
+   ],
+   "conditions": [
+    "todas as dimensões, espaçamentos e perdas declarados pelo utilizador com fonte"
+   ],
+   "limitations": [
+    "águas planas apenas; beirados e sobreposições não incluídos"
+   ],
+   "source": {
+    "authority": "internal_engine",
+    "reference": "aurora_unified/roof.py",
+    "tests": "aurora_unified/tests/test_omega_p2_engines.py"
+   },
+   "relations": [
+    {
+     "type": "implemented_by",
+     "target": "construction.roof.planes"
+    }
+   ]
+  }
+ ]
+}

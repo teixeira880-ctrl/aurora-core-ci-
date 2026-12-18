@@ -1,0 +1,8 @@
+#!/bin/bash
+# Aponta o vLLM para os pesos ATUAIS da aurora-4b no Ollama (o mesmo ficheiro GGUF) e reinicia-o. Usado na instalação e no fim do ciclo noturno.
+B=$(ollama show aurora-4b --modelfile 2>/dev/null | sed -n 's#^FROM ##p' | head -1)
+[ -f "$B" ] || { echo "aurora-4b sem ficheiro GGUF"; exit 1; }
+ln -sfn "$B" /opt/aurora-vllm/aurora-4b.gguf
+systemctl restart aurora-vllm
+for i in $(seq 1 90); do curl -s -m 2 127.0.0.1:8799/v1/models >/dev/null && { echo "vLLM pronto ($(basename $B | cut -c8-19))"; exit 0; }; sleep 4; done
+echo "vLLM não respondeu (o router usa o Ollama)"; exit 1

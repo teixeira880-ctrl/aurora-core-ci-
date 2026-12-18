@@ -1,0 +1,120 @@
+{
+ "_doc": "PR #1 clean install (requirements.txt + pypdfium2==5.15.2, Python 3.13 and 3.12) queried on PyPI JSON 2026-12-04 (api.osv.dev is blocked by the proxy). Covers Python packages only, not native libraries bundled in wheels.",
+ "results": {
+  "annotated-doc==0.0.7": {
+   "vulnerabilities": [],
+   "licence": "MIT",
+   "requires_python": ">=3.11"
+  },
+  "annotated-types==0.8.0": {
+   "vulnerabilities": [],
+   "licence": "MIT",
+   "requires_python": ">=3.10"
+  },
+  "anyio==4.16.0": {
+   "vulnerabilities": [],
+   "licence": "MIT",
+   "requires_python": ">=3.10"
+  },
+  "certifi==2026.11.20": {
+   "vulnerabilities": [],
+   "licence": "MPL-2.0",
+   "requires_python": ">=3.7"
+  },
+  "click==8.5.1": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.10"
+  },
+  "fastapi==0.165.0": {
+   "vulnerabilities": [],
+   "licence": "MIT",
+   "requires_python": ">=3.11"
+  },
+  "h11==0.16.0": {
+   "vulnerabilities": [],
+   "licence": "MIT",
+   "requires_python": ">=3.8"
+  },
+  "httpcore==1.0.9": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.8"
+  },
+  "httpx==0.29.0": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.10"
+  },
+  "idna==3.21": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.10"
+  },
+  "numpy==2.5.5": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+   "requires_python": ">=3.12"
+  },
+  "opentelemetry-api==1.45.3": {
+   "vulnerabilities": [],
+   "licence": "Apache-2.0",
+   "requires_python": ">=3.10"
+  },
+  "pillow==13.0.0": {
+   "vulnerabilities": [],
+   "licence": "MIT-CMU",
+   "requires_python": ">=3.11"
+  },
+  "psutil==7.2.2": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.6"
+  },
+  "pydantic==2.14.4": {
+   "vulnerabilities": [],
+   "licence": "MIT",
+   "requires_python": ">=3.10"
+  },
+  "pydantic_core==2.50.5": {
+   "vulnerabilities": [],
+   "licence": "MIT",
+   "requires_python": ">=3.10"
+  },
+  "pypdf==7.2.0": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.10"
+  },
+  "pypdfium2==5.15.2": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause, Apache-2.0, dependency lic",
+   "requires_python": ">=3.6"
+  },
+  "rank-bm25==0.2.2": {
+   "vulnerabilities": [],
+   "licence": "Apache2.0",
+   "requires_python": ""
+  },
+  "starlette==1.10.0": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.11"
+  },
+  "typing-inspection==0.4.5": {
+   "vulnerabilities": [],
+   "licence": "MIT",
+   "requires_python": ">=3.10"
+  },
+  "typing_extensions==4.16.0": {
+   "vulnerabilities": [],
+   "licence": "PSF-2.0",
+   "requires_python": ">=3.9"
+  },
+  "uvicorn==0.55.0": {
+   "vulnerabilities": [],
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.11"
+  }
+ }
+}

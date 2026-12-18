@@ -1,0 +1,555 @@
+{
+  "seed": 59156,
+  "planned": 48,
+  "executed": 48,
+  "passed": 48,
+  "final_revision": 14,
+  "trace": [
+    {
+      "action": {
+        "op": "return",
+        "id": "r5"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 0,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r2",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 0,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r4",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 0,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r3",
+        "borrower": "ana",
+        "sku": "tripod"
+      },
+      "expected_status": 201,
+      "status": 201,
+      "revision": 1,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r3"
+      },
+      "expected_status": 200,
+      "status": 200,
+      "revision": 2,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r2",
+        "borrower": "ana",
+        "sku": "camera"
+      },
+      "expected_status": 201,
+      "status": 201,
+      "revision": 3,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r1",
+        "borrower": "rui",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 3,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r5",
+        "borrower": "ana",
+        "sku": "tripod"
+      },
+      "expected_status": 201,
+      "status": 201,
+      "revision": 4,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r5",
+        "borrower": "ana",
+        "sku": "tripod"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 4,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r5",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 4,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r3",
+        "borrower": "rui",
+        "sku": "tripod"
+      },
+      "expected_status": 201,
+      "status": 201,
+      "revision": 5,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r3",
+        "borrower": "ana",
+        "sku": "tripod"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 5,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r3",
+        "borrower": "rui",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 5,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r5",
+        "borrower": "rui",
+        "sku": "camera"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 5,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r1"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 5,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r5"
+      },
+      "expected_status": 200,
+      "status": 200,
+      "revision": 6,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r1",
+        "borrower": "rui",
+        "sku": "camera"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 6,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r3"
+      },
+      "expected_status": 200,
+      "status": 200,
+      "revision": 7,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r5",
+        "borrower": "rui",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 7,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r4",
+        "borrower": "ana",
+        "sku": "camera"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 7,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r3",
+        "borrower": "rui",
+        "sku": "tripod"
+      },
+      "expected_status": 201,
+      "status": 201,
+      "revision": 8,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r4",
+        "borrower": "ana",
+        "sku": "camera"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 8,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r3"
+      },
+      "expected_status": 200,
+      "status": 200,
+      "revision": 9,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r5"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 9,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r3",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 9,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r4"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 9,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r3",
+        "borrower": "rui",
+        "sku": "tripod"
+      },
+      "expected_status": 201,
+      "status": 201,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r4",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r1",
+        "borrower": "ana",
+        "sku": "camera"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r4"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r4"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r4",
+        "borrower": "rui",
+        "sku": "camera"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r2",
+        "borrower": "ana",
+        "sku": "tripod"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r1",
+        "borrower": "rui",
+        "sku": "camera"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r2",
+        "borrower": "ana",
+        "sku": "camera"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r1",
+        "borrower": "rui",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 10,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r4",
+        "borrower": "ana",
+        "sku": "tripod"
+      },
+      "expected_status": 201,
+      "status": 201,
+      "revision": 11,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r4",
+        "borrower": "rui",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 11,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r4",
+        "borrower": "ana",
+        "sku": "tripod"
+      },
+      "expected_status": 409,
+      "status": 409,
+      "revision": 11,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r2"
+      },
+      "expected_status": 200,
+      "status": 200,
+      "revision": 12,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r2"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 12,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r4"
+      },
+      "expected_status": 200,
+      "status": 200,
+      "revision": 13,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r4"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 13,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r5",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 13,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r1",
+        "borrower": "rui",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 13,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r1",
+        "borrower": "rui",
+        "sku": "camera"
+      },
+      "expected_status": 201,
+      "status": 201,
+      "revision": 14,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r5"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 14,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r3",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 14,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_consumption.py"
+ ],
+ "contract_version": "0.3.0",
+ "capability": "construction.coverings.consumption",
+ "label": "Coverings consumption (paint, render, screed, adhesive, skirting...): room geometry or declared surfaces -> declared rate x coats (x thickness) -> explicit waste -> packs -> optional priced lines; one composite execution",
+ "implementation": "aurora_unified/consumption.py:compute",
+ "validator": "aurora_unified/consumption.py:verify",
+ "input": {
+  "required": [
+   "layers"
+  ],
+  "properties": {
+   "room": "construction.room.measurements input (optional when only declared surfaces are used)",
+   "room_source": "{kind plan|document|site_measurement|user_measurement|..., reference} - evidence of the geometry; absent = unverified",
+   "deduction_rule": "required when a measured area has openings: inline {mode none|full} | {mode threshold, threshold_m2, comparison gt|ge, basis per_opening|total, deduct whole|excess} | {profile: id} | {context: {methodology (required), specialty, work, material, contract, country, norm, manufacturer}}; optional source {kind, reference}. No default (measurement_rules.py)",
+   "layers": "[{id, target floor|ceiling|walls|skirting|surface:<id>, product {name, rate {value, unit <qty>/m2|<qty>/m2/mm|<qty>/m (consumption) or m2/<qty>|m/<qty> (coverage, qty not m/m2)}, coats>=1, thickness? (per-mm rates), pack {size, unit}, source {kind, reference}}, waste_pct (explicit), waste_source?}]",
+   "pricing": "optional {currency, lines {layer_id: {unit_price per pack, vat_pct}}} via construction_math.quote; ids that match no layer are refused; layer ids must be unique",
+   "surfaces": "[{id, kind area|length, gross_m2 | length {value, unit}, openings? [{id, width, height, count}], deduction_rule?, source {kind, reference}}] -> targets 'surface:<id>'",
+   "measurement_profiles": "[{id, scope {...methodology required}, rule, source {kind, reference} (required), validation_state}] supplied by the caller; none shipped"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "room",
+   "layers",
+   "evidence_basis",
+   "validation",
+   "limitations",
+   "quote?"
+  ]
+ },
+ "limitations": [
+  "declared rate only: no built-in yield, density, waste, coats, deduction rule or threshold",
+  "flat ceiling = floor area",
+  "skirting deducts door widths only",
+  "declared surfaces: gross area/length as given by the caller (evidence class from its source)",
+  "sheet/roll coverage = (width - side_lap)(length - end_lap) with declared laps (0.3.0)"
+ ],
+ "family": "Aurora Measure",
+ "node": "works.pintura",
+ "risk_class": "measurement"
+}

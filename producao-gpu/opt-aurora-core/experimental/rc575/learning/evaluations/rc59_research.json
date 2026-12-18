@@ -1,0 +1,183 @@
+{
+  "passed": 11,
+  "total": 11,
+  "rows": [
+    {
+      "query": "Licen\u00e7as comerciais Creative",
+      "expected_source": "aurora_master_roadmap.md",
+      "expected_fragment": "V\u00eddeo real de pelo menos cinco minutos",
+      "response": {
+        "status": "evidence",
+        "evidence": [
+          {
+            "source": "aurora_master_roadmap.md",
+            "document_sha256": "eb484049e224872582dcbc5be1830091da9285d41f06f50ed8d2d3b9236d9136",
+            "start": 1512,
+            "end": 1681,
+            "quote": "| Creative | Imagem, v\u00eddeo, voz, \u00e1udio, storyboard, montagem e consist\u00eancia | V\u00eddeo real de pelo menos cinco minutos, hardware medido e licen\u00e7as comerciais verificadas |"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "query": "corre\u00e7\u00e3o neurossimb\u00f3lica",
+      "expected_source": "aurora_master_roadmap.md",
+      "expected_fragment": "casos reservados",
+      "response": {
+        "status": "evidence",
+        "evidence": [
+          {
+            "source": "aurora_master_roadmap.md",
+            "document_sha256": "eb484049e224872582dcbc5be1830091da9285d41f06f50ed8d2d3b9236d9136",
+            "start": 451,
+            "end": 565,
+            "quote": "| RC5.7.5B | Corre\u00e7\u00e3o neurossimb\u00f3lica | Provas de contrato geram diagn\u00f3stico, nova execu\u00e7\u00e3o com casos reservados |"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "query": "isolamento multiutilizador RGPD",
+      "expected_source": "aurora_master_roadmap.md",
+      "expected_fragment": "restauro exercitado",
+      "response": {
+        "status": "evidence",
+        "evidence": [
+          {
+            "source": "aurora_master_roadmap.md",
+            "document_sha256": "eb484049e224872582dcbc5be1830091da9285d41f06f50ed8d2d3b9236d9136",
+            "start": 1842,
+            "end": 2083,
+            "quote": "| Infraestrutura comercial | API, autentica\u00e7\u00e3o, isolamento, seguran\u00e7a, RGPD, subscri\u00e7\u00f5es, limites, escalabilidade, monitoriza\u00e7\u00e3o, backups, recupera\u00e7\u00e3o e GPU | Isolamento multiutilizador, restauro exercitado e crit\u00e9rios comerciais validados |"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "query": "delega\u00e7\u00e3o auditoria",
+      "expected_source": "aurora_master_roadmap.md",
+      "expected_fragment": "rein\u00edcio testado",
+      "response": {
+        "status": "evidence",
+        "evidence": [
+          {
+            "source": "aurora_master_roadmap.md",
+            "document_sha256": "eb484049e224872582dcbc5be1830091da9285d41f06f50ed8d2d3b9236d9136",
+            "start": 1184,
+            "end": 1350,
+            "quote": "| Agentes | Objetivos, planeamento, delega\u00e7\u00e3o, mem\u00f3ria contextual, ferramentas e recupera\u00e7\u00e3o | Limites e permiss\u00f5es aplicados, trilha de auditoria, rein\u00edcio testado |"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "query": "benchmark independente",
+      "expected_source": "aurora_master_roadmap.md",
+      "expected_fragment": "Casos e m\u00e9trica externos ao gerador",
+      "response": {
+        "status": "evidence",
+        "evidence": [
+          {
+            "source": "aurora_master_roadmap.md",
+            "document_sha256": "eb484049e224872582dcbc5be1830091da9285d41f06f50ed8d2d3b9236d9136",
+            "start": 914,
+            "end": 1008,
+            "quote": "| RC5.9 | Benchmark independente | Casos e m\u00e9trica externos ao gerador, testes reproduz\u00edveis |"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "query": "mem\u00f3ria persistente transacionais",
+      "expected_source": "aurora_master_roadmap.md",
+      "expected_fragment": "verifica\u00e7\u00e3o de regress\u00f5es",
+      "response": {
+        "status": "evidence",
+        "evidence": [
+          {
+            "source": "aurora_master_roadmap.md",
+            "document_sha256": "eb484049e224872582dcbc5be1830091da9285d41f06f50ed8d2d3b9236d9136",
+            "start": 566,
+            "end": 689,
+            "quote": "| RC5.7.6 | Mem\u00f3ria persistente | Registos transacionais, vers\u00f5es e proveni\u00eancia, verifica\u00e7\u00e3o de regress\u00f5es e recupera\u00e7\u00e3o |"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "query": "replay passed",
+      "expected_source": "rc574e_1796228447562284300.json",
+      "expected_fragment": "\"replay_passed\": 12",
+      "response": {
+        "status": "evidence",
+        "evidence": [
+          {
+            "source": "rc574e_1796228447562284300.json",
+            "document_sha256": "70f606bbb41bdc4d5aa30cc56e71abb3f3f4e34f415bfebbc9b6a01f748fe8d6",
+            "start": 156,
+            "end": 180,
+            "quote": "    \"replay_passed\": 12,"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "query": "new model calls",
+      "expected_source": "rc574e_1796228447562284300.json",
+      "expected_fragment": "\"new_model_calls\": 28",
+      "response": {
+        "status": "evidence",
+        "evidence": [
+          {
+            "source": "rc574e_1796228447562284300.json",
+            "document_sha256": "70f606bbb41bdc4d5aa30cc56e71abb3f3f4e34f415bfebbc9b6a01f748fe8d6",
+            "start": 252,
+            "end": 277,
+            "quote": "    \"new_model_calls\": 28"
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "query": "Lua previs\u00e3o meteorol\u00f3gica",
+      "expected_source": null,
+      "expected_fragment": null,
+      "response": {
+        "status": "abstained",
+        "reason": "no passage matches all terms",
+        "evidence": []
+      },
+      "passed": true
+    },
+    {
+      "query": "autentica\u00e7\u00e3o submarino",
+      "expected_source": null,
+      "expected_fragment": null,
+      "response": {
+        "status": "abstained",
+        "reason": "no passage matches all terms",
+        "evidence": []
+      },
+      "passed": true
+    },
+    {
+      "query": "?",
+      "expected_source": null,
+      "expected_fragment": null,
+      "response": {
+        "status": "abstained",
+        "reason": "no search terms",
+        "evidence": []
+      },
+      "passed": true
+    }
+  ]
+}

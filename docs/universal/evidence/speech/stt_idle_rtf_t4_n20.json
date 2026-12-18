@@ -1,0 +1,33 @@
+{
+ "protocol": "stt-fleurs-ptbr-v1",
+ "dataset": "google/fleurs pt_br dev @ 70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+ "licence": "CC-BY-4.0",
+ "language": "pt-BR (not pt-PT)",
+ "n": 20,
+ "of": 386,
+ "model": [
+  "{\"model_bin_sha256\": \"3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671\", \"repo\": \"Systran/faster-whisper-small\", \"revision\": \"536b0662742c02347bc0e980a01041f333bce120\"}"
+ ],
+ "compute": [
+  "int8"
+ ],
+ "wer": 0.0515,
+ "wer_ci95": [
+  0.0158,
+  0.0832
+ ],
+ "sentences": 7,
+ "cer": 0.0193,
+ "cer_ci95": [
+  0.0027,
+  0.0394
+ ],
+ "hyp_with_digits": 3,
+ "ref_with_digits": 0,
+ "audio_seconds": 245.9,
+ "compute_seconds": 45.7,
+ "rtf": 0.186,
+ "load_seconds": [
+  0.93
+ ]
+}

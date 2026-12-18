@@ -1,0 +1,11 @@
+PASS chave revogada continua revogada após reinício 
+PASS chave criada pelo admin sobrevive ao reinício (autentica; 429 = limite, não 401) 
+PASS chave antiga cpk_ sobrevive ao reinício 
+PASS contador diário persiste (limite continua aplicado) {"error":{"message":"Daily request limit reached for this key","type":"rate_limi
+PASS chave em período de transição (rotação com 1h) mantém-se válida após reinício 
+PASS sessão admin não sobrevive ao reinício do núcleo 
+PASS novo login 
+PASS histórico de uso persiste (recontado dos ficheiros) (2, 1)
+PASS estados persistem (revogadas/suspensas/ativas) ['active', 'expired', 'revoked']
+PASS chave interna do laboratório regenerada (texto em memória) 
+RESULT 10/10

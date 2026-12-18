@@ -1,0 +1,5 @@
+NAME                             ID              SIZE      MODIFIED     
+bge-m3:latest                    790764642607    1.2 GB    35 hours ago    
+granite3.3:2b                    07bd1f170855    1.5 GB    35 hours ago    
+qwen3:4b-instruct-2507-q4_K_M    0edcdef34593    2.5 GB    35 hours ago    
+qwen3.5:4b                       d8b0f5e9760c    3.3 GB    6 weeks ago     

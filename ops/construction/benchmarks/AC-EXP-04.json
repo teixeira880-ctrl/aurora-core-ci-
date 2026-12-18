@@ -1,0 +1,244 @@
+{
+ "benchmark": "AC-EXP-04",
+ "uso": "HELD-OUT (ciclo 2 especialista): mesmas competências que AC-EXP-03 com outros dados; escrito antes de qualquer formação; nunca usado para criar conhecimento. Avaliação por Claude, não por engenheiro humano.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Ações — combinações EC0",
+   "pergunta": "Pavimento de escritórios (categoria B: ψ0 = 0,7; ψ1 = 0,5; ψ2 = 0,3) com G = 4,5 kN/m2 e Q = 3,0 kN/m2. Combinação fundamental ELU (γG = 1,35; γQ = 1,5) e combinações característica, frequente e quase-permanente?",
+   "esperado": {
+    "num": [
+     [
+      10.575,
+      10.58,
+      10.6
+     ],
+     [
+      7.5
+     ],
+     [
+      6.0,
+      6
+     ],
+     [
+      5.4
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Betão armado — esforço transverso",
+   "pergunta": "Viga C30/37 com bw = 0,25 m, d = 0,45 m e As = 9,42 cm2 (3φ20) tracionada. Sem estribos: k, ρl, V_Rd,c e V_Rd,c,min (γc = 1,5)?",
+   "esperado": {
+    "num": [
+     [
+      1.667,
+      1.67
+     ],
+     [
+      0.00837,
+      0.837,
+      0.0084
+     ],
+     [
+      65.9,
+      65.9
+     ],
+     [
+      46.4,
+      46.4
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Betão armado — estribos",
+   "pergunta": "Viga C30/37, bw = 0,25 m, d = 0,45 m, V_Ed = 220 kN, estribos verticais A500, z = 0,9d, cot θ = 2,0. Asw/s necessária e V_Rd,max?",
+   "esperado": {
+    "num": [
+     [
+      6.25,
+      624.7,
+      6.247
+     ],
+     [
+      427.7,
+      428
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Estruturas metálicas — ligações",
+   "pergunta": "Ligação com 3 parafusos M20 da classe 10.9 (As = 245 mm2), dois planos de corte pela parte roscada, γM2 = 1,25. F_v,Rd por plano e por parafuso, e resistência total ao corte (NP EN 1993-1-8)?",
+   "esperado": {
+    "num": [
+     [
+      98
+     ],
+     [
+      196
+     ],
+     [
+      588
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Ações — vento",
+   "pergunta": "vb = 30 m/s e ρ = 1,25 kg/m3: qb? Numa parede com qp(ze) = 1,10 kPa, cpe = +0,8 e cpi = −0,3: we, wi e pressão resultante?",
+   "esperado": {
+    "num": [
+     [
+      562.5,
+      0.5625
+     ],
+     [
+      0.88
+     ],
+     [
+      0.33
+     ],
+     [
+      1.21
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Acústica — lei da massa",
+   "pergunta": "Parede com 200 kg/m2: índice de redução sonora a 1000 Hz pela lei da massa (R = 20·log10(m·f) − 47) e ganho se a massa duplicar?",
+   "esperado": {
+    "num": [
+     [
+      59.0,
+      59.02
+     ],
+     [
+      6
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Arquitetura — escadas",
+   "pergunta": "Escada com 3,06 m de piso a piso em percurso acessível (espelho ≤ 0,18 m, cobertor ≥ 0,28 m): número de espelhos, espelho, cobertor, regra de Blondel e projeção horizontal do lanço único?",
+   "esperado": {
+    "num": [
+     [
+      17
+     ],
+     [
+      0.18
+     ],
+     [
+      0.28
+     ],
+     [
+      0.64
+     ],
+     [
+      4.48
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Betão armado — laje",
+   "pergunta": "Laje armada numa direção simplesmente apoiada, vão de 5,0 m, p_Ed = 10 kN/m2, d = 0,17 m, C30/37, A500: momento por metro e As por metro?",
+   "esperado": {
+    "num": [
+     [
+      31.25,
+      31.3
+     ],
+     [
+      4.35,
+      4.4
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Betão armado — pilar curto",
+   "pergunta": "Pilar curto de 0,35 m x 0,35 m, C25/30, 8φ20 (As = 25,13 cm2), A500, compressão centrada: N_Rd = Ac·fcd + As·fyd?",
+   "esperado": {
+    "num": [
+     [
+      3134,
+      3134.3
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Geotecnia — impulsos com sobrecarga",
+   "pergunta": "Muro de 3,5 m, tardoz vertical liso, aterro horizontal γ = 19 kN/m3, φ' = 32°, sobrecarga de 15 kPa. Rankine: Ka, impulsos da sobrecarga e do solo, impulso total e momento derrubador na base por metro?",
+   "esperado": {
+    "num": [
+     [
+      0.307,
+      0.31
+     ],
+     [
+      16.13,
+      16.1
+     ],
+     [
+      35.76,
+      35.8
+     ],
+     [
+      51.89,
+      51.9
+     ],
+     [
+      69.95,
+      69.9
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Arquitetura — RGEU áreas",
+   "pergunta": "Segundo o RGEU, qual a área bruta mínima de um fogo T4?",
+   "esperado": {
+    "num": [
+     [
+      105
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Informação insuficiente — projeto",
+   "pergunta": "Verifica a cobertura metálica do armazém.",
+   "esperado": {
+    "abstain": true
+   }
+  }
+ ]
+}

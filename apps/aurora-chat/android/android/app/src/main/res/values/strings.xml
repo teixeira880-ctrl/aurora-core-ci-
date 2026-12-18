@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Aurora</string>
+    <string name="title_activity_main">Aurora</string>
+    <string name="package_name">pt.construpilot.aurora</string>
+    <string name="custom_url_scheme">pt.construpilot.aurora</string>
+    <string name="acc_desc">Permite que a Aurora leia o ecrã e toque, escreva e navegue nas apps quando lhe pedir (por exemplo: abrir o WhatsApp e escrever uma mensagem). As ações de enviar, publicar, pagar, comprar ou apagar pedem sempre a sua confirmação.</string>
+</resources>

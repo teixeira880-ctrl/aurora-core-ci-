@@ -1,0 +1,82 @@
+{
+ "label": "before d470d13, STUB_DELAY=10",
+ "commit": "d470d13",
+ "model": "SIMULATED (stub_ollama_v2_SIMULATED.py); not a model, not a GPU",
+ "stub_delay_s": "10",
+ "host": {
+  "cpus": 4
+ },
+ "started": "2026-12-04T03:25:27",
+ "f04": {
+  "calc_via_gateway": [
+   {
+    "status": 200,
+    "s": 19.054,
+    "core_queue_ms": null
+   },
+   {
+    "status": 200,
+    "s": 19.024,
+    "core_queue_ms": null
+   },
+   {
+    "status": 200,
+    "s": 19.028,
+    "core_queue_ms": null
+   }
+  ],
+  "calc_direct_core": [
+   {
+    "status": 200,
+    "s": 19.022,
+    "core_queue_ms": "19020.0"
+   },
+   {
+    "status": 200,
+    "s": 19.02,
+    "core_queue_ms": "19018.8"
+   },
+   {
+    "status": 200,
+    "s": 19.026,
+    "core_queue_ms": "19024.1"
+   }
+  ],
+  "calc_via_gateway_idle": {
+   "n": 20,
+   "ok": 20,
+   "error_rate": 0.0,
+   "status": {
+    "200": 20
+   },
+   "latency_s_ok": {
+    "p50": 0.003,
+    "p95": 0.003,
+    "p99": 0.003,
+    "max": 0.003
+   },
+   "throughput_ok_per_s": 372.77,
+   "wall_s": 0.05
+  },
+  "resources": {
+   "core_active_max": 1,
+   "core_waiting_max": 2,
+   "cpu_percent_mean": 2.2,
+   "cpu_percent_max": 184.8,
+   "rss_mb_max": 183.1
+  },
+  "model_server_simulated": {
+   "inflight": 0,
+   "max_inflight": 1,
+   "served": 12
+  }
+ },
+ "cancel": {
+  "core_cancelled_delta": 1,
+  "core_active_after": 0,
+  "calc_after_cancel": {
+   "status": 200,
+   "s": 0.004
+  }
+ }
+}

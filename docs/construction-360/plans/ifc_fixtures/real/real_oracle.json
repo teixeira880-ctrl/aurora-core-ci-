@@ -1,0 +1,158 @@
+{
+ "method": "ifcopenshell.geom (world coords, metres) + ifcopenshell.util.shape",
+ "ifcopenshell": "0.9.0.post1",
+ "files": {
+  "Duplex_A_20110907.ifc": {
+   "sha256": "b347a2c8aa8fff6db896a4417a9c50c22ac0ccd7c5cfc22b99b8d29336c606ed",
+   "spaces": {
+    "0BTBFw6f90Nfh9rP1dlXr2": {
+     "name": "A102",
+     "footprint_area_m2": 27.660089,
+     "footprint_perimeter_m": 21.132,
+     "volume_m3": 71.390689709,
+     "z_extent_m": 2.581
+    },
+    "0BTBFw6f90Nfh9rP1dlXr$": {
+     "name": "A103",
+     "footprint_area_m2": 12.95407,
+     "footprint_perimeter_m": 16.078,
+     "volume_m3": 33.51217909,
+     "z_extent_m": 2.587
+    },
+    "0BTBFw6f90Nfh9rP1dlXru": {
+     "name": "A104",
+     "footprint_area_m2": 3.160976,
+     "footprint_perimeter_m": 7.254,
+     "volume_m3": 8.177444912,
+     "z_extent_m": 2.587
+    },
+    "0BTBFw6f90Nfh9rP1dlXrr": {
+     "name": "A101",
+     "footprint_area_m2": 15.591342,
+     "footprint_perimeter_m": 22.982,
+     "volume_m3": 40.241253702,
+     "z_extent_m": 2.581
+    },
+    "0BTBFw6f90Nfh9rP1dlXri": {
+     "name": "A201",
+     "footprint_area_m2": 0.0,
+     "footprint_perimeter_m": 37.5008,
+     "volume_m3": 114.950038201,
+     "z_extent_m": 2.881
+    },
+    "0BTBFw6f90Nfh9rP1dlXre": {
+     "name": "A204",
+     "footprint_area_m2": 4.731434426,
+     "footprint_perimeter_m": 9.25723153,
+     "volume_m3": 12.240220859,
+     "z_extent_m": 2.587
+    },
+    "0BTBFw6f90Nfh9rP1dlXrb": {
+     "name": "A203",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "0BTBFw6f90Nfh9rP1dlXrc": {
+     "name": "A202",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "0BTBFw6f90Nfh9rP1dl_CZ": {
+     "name": "B102",
+     "footprint_area_m2": 27.660089,
+     "footprint_perimeter_m": 21.132,
+     "volume_m3": 71.390689709,
+     "z_extent_m": 2.581
+    },
+    "0BTBFw6f90Nfh9rP1dl_3S": {
+     "name": "B103",
+     "footprint_area_m2": 12.95407,
+     "footprint_perimeter_m": 16.078,
+     "volume_m3": 33.51217909,
+     "z_extent_m": 2.587
+    },
+    "0BTBFw6f90Nfh9rP1dl_3P": {
+     "name": "B104",
+     "footprint_area_m2": 3.160976,
+     "footprint_perimeter_m": 7.254,
+     "volume_m3": 8.177444912,
+     "z_extent_m": 2.587
+    },
+    "0BTBFw6f90Nfh9rP1dl_3Q": {
+     "name": "B101",
+     "footprint_area_m2": 15.591342,
+     "footprint_perimeter_m": 22.982,
+     "volume_m3": 40.241253702,
+     "z_extent_m": 2.581
+    },
+    "0BTBFw6f90Nfh9rP1dl_3G": {
+     "name": "B201",
+     "footprint_area_m2": 0.0,
+     "footprint_perimeter_m": 37.5008,
+     "volume_m3": 71.776645661,
+     "z_extent_m": 2.881
+    },
+    "0BTBFw6f90Nfh9rP1dl_3C": {
+     "name": "B204",
+     "footprint_area_m2": 4.754957996,
+     "footprint_perimeter_m": 9.288102357,
+     "volume_m3": 12.301076336,
+     "z_extent_m": 2.587
+    },
+    "0BTBFw6f90Nfh9rP1dl_39": {
+     "name": "B203",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "0BTBFw6f90Nfh9rP1dl_3A": {
+     "name": "B202",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "2gRXFgjRn2HPE$YoDLX3FV": {
+     "name": "A205",
+     "footprint_area_m2": 1.419429574,
+     "footprint_perimeter_m": 4.91076847,
+     "volume_m3": 3.672064309,
+     "z_extent_m": 2.587
+    },
+    "2gRXFgjRn2HPE$YoDLX3FC": {
+     "name": "B205",
+     "footprint_area_m2": 1.395906004,
+     "footprint_perimeter_m": 4.879897643,
+     "volume_m3": 3.611208832,
+     "z_extent_m": 2.587
+    },
+    "10mjSDZJj9gPS2PrQaxa3z": {
+     "name": "A105",
+     "footprint_area_m2": 3.804,
+     "footprint_perimeter_m": 9.5288,
+     "volume_m3": 20.79606224,
+     "z_extent_m": 5.681
+    },
+    "10mjSDZJj9gPS2PrQaxa4o": {
+     "name": "B105",
+     "footprint_area_m2": 3.804,
+     "footprint_perimeter_m": 9.5288,
+     "volume_m3": 20.79606224,
+     "z_extent_m": 5.681
+    },
+    "0pNy6pOyf7JPmXRLgxs3sW": {
+     "name": "R301",
+     "footprint_area_m2": 135.151156,
+     "footprint_perimeter_m": 49.864,
+     "volume_m3": 405.453468,
+     "z_extent_m": 3.0
+    }
+   }
+  }
+ }
+}

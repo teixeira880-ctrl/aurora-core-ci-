@@ -1,0 +1,87 @@
+{
+  "passed": 4,
+  "total": 4,
+  "rows": [
+    {
+      "reference": "Place the red folder beside the small desk.",
+      "voice": "Microsoft David Desktop",
+      "word_error_rate": 0.0,
+      "result": {
+        "status": "observed",
+        "segments": [
+          {
+            "duration_seconds": 2.67,
+            "start_seconds": 0.06,
+            "confidence": 0.8511565,
+            "text": "Place the red folder beside the small desk"
+          }
+        ],
+        "source_sha256": "a465406f93cb6c86d4421ae110430865563d7b1ffb0662685253b184de55059a",
+        "duration_seconds": 3.3945,
+        "culture": "en-US",
+        "engine": "windows-system-speech"
+      },
+      "passed": true
+    },
+    {
+      "reference": "The next train leaves the station in ten minutes.",
+      "voice": "Microsoft Zira Desktop",
+      "word_error_rate": 0.1111111111111111,
+      "result": {
+        "status": "observed",
+        "segments": [
+          {
+            "duration_seconds": 2.6799999999999997,
+            "start_seconds": 0.02,
+            "confidence": 0.128888756,
+            "text": "The next train leaves the station in 10 minutes"
+          }
+        ],
+        "source_sha256": "a4ce99cf501a52bd34e369cbcdd336c4f7db4e343a386bbd7faacb3ecebadf4f",
+        "duration_seconds": 3.3545,
+        "culture": "en-US",
+        "engine": "windows-system-speech"
+      },
+      "passed": true
+    },
+    {
+      "reference": "Please open the window. The evening air is cool.",
+      "voice": "Microsoft David Desktop",
+      "word_error_rate": 0.0,
+      "result": {
+        "status": "observed",
+        "segments": [
+          {
+            "duration_seconds": 1.3599999999999999,
+            "start_seconds": 0.06,
+            "confidence": 0.7317696,
+            "text": "Please open the window"
+          },
+          {
+            "duration_seconds": 1.47,
+            "start_seconds": 2.1,
+            "confidence": 0.6859165,
+            "text": "the evening air is cool"
+          }
+        ],
+        "source_sha256": "2906a6a18574cf2c40a51355e4cdfb60eda0102b8e104a523bfb8480f1ec577d",
+        "duration_seconds": 4.2245,
+        "culture": "en-US",
+        "engine": "windows-system-speech"
+      },
+      "passed": true
+    },
+    {
+      "reference": "",
+      "result": {
+        "status": "abstained",
+        "segments": [],
+        "source_sha256": "ec36dcbee7a0ddbda819515572c041b232fbe4f4e94bc9d71a7421fcbe3b8082",
+        "duration_seconds": 2.0,
+        "culture": "en-US",
+        "engine": "windows-system-speech"
+      },
+      "passed": true
+    }
+  ]
+}

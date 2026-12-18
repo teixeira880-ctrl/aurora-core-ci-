@@ -1,0 +1,1 @@
+Note: in before/load.json the hung/down "gateway_*_status" fields are 401 (tool read /ready without a key). Valid BEFORE values: before/hung_down.json (same code, clean worktree at 7c3a22d).

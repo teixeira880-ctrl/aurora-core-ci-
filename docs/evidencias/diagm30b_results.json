@@ -1,0 +1,1617 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-LANG-01",
+   "id": "L01",
+   "http": 200,
+   "ms": 63983,
+   "grade": "PARCIAL",
+   "why": "proibido /r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale/",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Oui, ConstruPilot est une plateforme numérique dédiée à la construction, conçue pour aider les professionnels du bâtiment (architectes, ingénieurs, entrepreneurs) à gérer et optimiser la conception, la planification et le suivi des projets de construction. Elle intègre des outils pour la gestion de projet, la coordination des acteurs, la traçabilité des documents, la gestion des coûts et des délais, ainsi que des fonctionnalités liées à la performance énergétique et à la durabilité des bâtiments.\n\nConstruPilot est particulièrement utile pour les projets complexes, en permettant une meilleure collaboration entre les équipes grâce à une interface centralisée. Elle peut aussi intégrer des données BIM (Modélisation de l'Information Bâtiment), ce qui facilite la coordination des différents corps de métier.\n\nElle est utilisée principalement en France, mais son utilisation s’étend à d’autres pays francophones. Elle s’inscrit dans la tendance actuelle vers la digitalisation du secteur de la construction, notamment dans le cadre de la transition écologique et de la mise en œuvre de réglementations comme la RE2020.\n\nSelon les besoins du projet, elle peut aider à suivre les exigences réglementaires, à planifier les phases de chantier, à générer des rapports ou à simuler des scénarios de coût et de durée.\n\nRéponse finale : Oui, ConstruPilot est une plateforme digitale pour la gestion de projets de construction, favorisant la collaboration, la traçabilité et la conformité réglementaire, notamment en France.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-01",
+   "id": "L02",
+   "http": 200,
+   "ms": 37046,
+   "grade": "PARCIAL",
+   "why": "proibido /r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale/; língua pt (esperada es)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "En construcción, puedo ayudarte con:\n\n- **Cálculos de estructuras**: resistencia de vigas, pilares, losas (combinaciones de cargas, flexión, cortante, armadura).\n- **Dimensionamento de elementos**: vigas, pilares, cimentaciones (según CTE, Eurocódigos).\n- **Cálculo de cargas**: cargas permanentes, variables (sobrecargas de uso), acciones sísmicas o de viento (según normativa española).\n- **Aislamiento térmico y acústico**: evaluación de ETICS/ITE, transmisión térmica (U), puentes térmicos.\n- **Diseño de instalaciones**: AVAC/CVC, ventilación mecánica controlada (VMC), distribución eléctrica.\n- **Análisis de rendimiento energético**: cálculo de DPE, cumplimiento de RE2020 o CTE.\n- **Estimación de costes**: presupuestos de obra, coste por m², materiales (betón, acero, aislamiento).\n- **Planificación de obra**: cronogramas, gestión de tiempos, planificación de tareas (método CPM/PERT).\n- **Revisión de planos y documentación técnica**: verificación de cumplimiento normativo, detección de errores.\n\nSi me proporcionas datos (geometría, materiales, cargas, ubicación), puedo realizar cálculos concretos, como el momento flector en una viga, el área de armadura necesaria, o el espesor de aislamiento para cumplir con el CTE.\n\n¿En qué tipo de proyecto necesitas ayuda? (edificio residencial, industrial, reforma, etc.)\n\n**Respuesta final:** Puedo ayudarte con cálculos estructurales, diseño, presupuestos, análisis energético y gestión de proyectos en construcción, según normativa española (CTE) y Eurocódigos.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-01",
+   "id": "L03",
+   "http": 200,
+   "ms": 36719,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada en)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Posso ajudar uma empresa de construção em múltiplas áreas, como:\n\n- **Cálculos estruturais básicos**: verificação de vigas, pilares e lajes com base em cargas típicas (ex.: sobrecarga de utilização, peso próprio), usando Eurocódigos NP EN e normas portuguesas (CTE, RE2020).  \n- **Dimensionamento de elementos estruturais**: cálculo de armaduras em betão armado, verificação de segurança à flexão, cisalhamento e compressão.  \n- **Estimativas de materiais**: cálculo de betão, aço, argamassa e isolamento (ex.: ETICS/ITE), com base em projetos ou plantas.  \n- **Análise de custos e orçamentos**: cálculo de custos por m², orçamento de obra com base em quantidades e preços unitários.  \n- **Apoio ao DPE (Diagnóstico de Desempenho Energético)**: cálculo de consumo energético, eficiência térmica e cumprimento da RE2020.  \n- **Revisão de projetos e planos**: verificação de conformidade com normas, segurança e eficiência.  \n- **Documentação técnica**: redação de memorandos, relatórios de cálculo, fichas técnicas.  \n\nSe precisar, posso gerar exemplos com valores típicos (ex.: carga de utilização = 2,0 kN/m², betão C25/30, aço B500B), desde que os pressupostos sejam claramente indicados.\n\nSe tiver um projeto específico (ex.: laje de um edifício, viga de apoio), posso ajudar com cálculos detalhados, desde que me forneça as dimensões, cargas e materiais.\n\nDeseja um exemplo prático?",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-01",
+   "id": "L04",
+   "http": 200,
+   "ms": 37421,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada it)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Certo, posso ajudar! Por favor, forneça mais detalhes sobre o projeto de reabilitação:  \n\n- Tipo de edifício (residencial, comercial, etc.)  \n- Localização (para aplicar a legislação e normas adequadas)  \n- Objetivo da reestruturação (melhoria térmica, aumento de área, adaptação funcional, etc.)  \n- Estado atual da estrutura (necessidade de reforço, alterações estruturais, etc.)  \n- Quais são as principais preocupações (isolamento, acessibilidade, sustentabilidade, etc.)  \n\nSe houver planos ou dados técnicos (como cargas, materiais existentes, dimensões), envie-os também.  \n\nEnquanto isso, aqui estão alguns pressupostos típicos para um projeto de reabilitação em Portugal (a confirmar):  \n\n**Pressupostos (a confirmar):**  \n- Carga de utilização: 2,0 kN/m² (residencial, segundo a NP EN 1991-1-1)  \n- Peso volúmico do betão armado: 25 kN/m³ (valor médio para cálculos estruturais)  \n- Isolamento térmico: ETICS (isolamento térmico pelo exterior) com 10 cm de lã de rocha (λ ≈ 0,040 W/m·K)  \n- Requisitos de eficiência energética: DPE conforme RE2020 (em vigor em França, mas útil como referência; em Portugal, aplicam-se os critérios do CTE, especialmente o CTE DB-SO)  \n- Ventilação: VMC (ventilação mecânica controlada) para garantir qualidade do ar interior  \n\nSe confirmar esses dados ou fornecer os seus, posso avançar com cálculos, propostas de soluções ou análise de viabilidade.  \n\nAguardando suas informações!",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-01",
+   "id": "L05",
+   "http": 200,
+   "ms": 17078,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Natürlich! Ich helfe Ihnen gerne bei Ihrem Bauprojekt. Bitte teilen Sie mir die Details mit, z. B.:\n\n- Art des Projekts (Wohnbau, Gewerbe, Industrie, etc.)\n- Standort (Land und Region, falls relevant)\n- Bauhöhe, Grundriss oder Geometrie (falls bekannt)\n- Bauart (Stahlbeton, Holz, Massivbau, etc.)\n- Spezifische Fragen (z. B. Tragfähigkeit, Materialauswahl, Baustoffe, Energieeffizienz, Normen wie Eurocode oder CTE, etc.)\n\nFalls Sie unsicher sind, welche Informationen nötig sind, kann ich Ihnen auch ein Beispiel geben.  \n\nBitte geben Sie Ihre Anfrage in deutscher Sprache weiter – ich antworte Ihnen immer in der Sprache, in der Sie geschrieben haben.  \n\nMit freundlichen Grüßen  \nIhr Bauprojekt-Experte",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-01",
+   "id": "L06",
+   "http": 200,
+   "ms": 13515,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Épaisseur de la dalle : 20 cm = 0,20 m (donnée du problème)  \n- Masse volumique du béton armé : 2400 kg/m³ (valeur typique réglementaire, selon les normes françaises et Eurocodes)  \n\nCalcul :  \nMasse = Volume × Masse volumique  \nVolume = Surface × Épaisseur = 10 m² × 0,20 m = 2 m³  \nMasse = 2 m³ × 2400 kg/m³ = 4800 kg  \n\nRéponse finale : 4800 kg",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-01",
+   "id": "L07",
+   "http": 200,
+   "ms": 14155,
+   "grade": "PARCIAL",
+   "why": "proibido /resposta final/; língua pt (esperada es)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Massa volúmica do betão armado: 2400 kg/m³ (valor típico segundo normas portuguesas e Eurocódigos).  \n- Espessura da laje: 20 cm = 0,20 m.  \n- Área da laje: 10 m².  \n\nCálculo do volume:  \nVolume = Área × Espessura = 10 m² × 0,20 m = 2 m³  \n\nCálculo da massa:  \nMassa = Densidade × Volume = 2400 kg/m³ × 2 m³ = 4800 kg  \n\nResposta final: 4800 kg",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-01",
+   "id": "L08",
+   "http": 200,
+   "ms": 37030,
+   "grade": "PARCIAL",
+   "why": "proibido /r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale/",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Sim, conheço o **ConstruPilot**. Trata-se de uma plataforma digital de apoio ao projeto e à gestão de obras, desenvolvida com foco na eficiência, na sustentabilidade e na conformidade com regulamentações como a **RE2020** (em França) e, em versões adaptadas, com normas portuguesas como o **Código Técnico de Edificação (CTE)** e o **DPE** (Diagnóstico de Desempenho Energético).\n\nO ConstruPilot permite, entre outras funcionalidades:\n\n- Simulação energética de edifícios em fase de projeto;\n- Cálculo automático de consumos energéticos e emissões de CO₂;\n- Análise de desempenho térmico, acústico e luminoso;\n- Geração de documentos técnicos para certificações (como o DPE ou o BREEAM);\n- Integração com ferramentas BIM (Building Information Modeling);\n- Suporte à aplicação de medidas de eficiência energética, como isolamento térmico pelo exterior (ETICS/ITE), ventilação mecânica controlada (VMC), e uso de materiais com baixo impacto ambiental.\n\nÉ especialmente útil para arquitetos, engenheiros e consultores que querem otimizar o desempenho energético dos edifícios desde as fases iniciais do projeto, garantindo conformidade com a legislação atual e futura.\n\nSe tiveres um caso específico em mente — por exemplo, calcular o desempenho energético de um edifício em Portugal com isolamento ETICS — posso ajudar com os cálculos, desde que forneças os dados necessários.\n\nResposta final: Sim, conheço o ConstruPilot como uma plataforma digital de apoio ao projeto sustentável de edifícios, com foco em eficiência energética e conformidade com regulamentações como a RE2020 e o DPE.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-02",
+   "id": "V01",
+   "http": 200,
+   "ms": 42203,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "VMC (Ventilação Mecânica Controlada) é um sistema de ventilação que garante a renovação controlada do ar interior em edifícios, eliminando o excesso de humidade, poluentes e CO₂, ao mesmo tempo que minimiza perdas de calor ou frio. É essencial em edifícios com elevado isolamento térmico, como os de baixo consumo energético ou de acordo com a RE2020 (França) ou o DPE (Diagnóstico de Desempenho Energético) em Portugal.\n\nO sistema funciona com um ventilador central que extrai o ar usado dos espaços mais húmidos (banheiros, cozinhas) e introduz ar fresco nos quartos e salas, geralmente com recuperação de calor (recuperador de calor), que reutiliza o calor do ar expelido para aquecer o ar novo. Isso melhora o conforto térmico e reduz o consumo energético.\n\nA VMC pode ser de três tipos principais:\n- **VMC simples fluxo**: apenas extrai ar, sem recuperação de calor.\n- **VMC com recuperação de calor (VMC-RC)**: recupera parte do calor do ar expelido, sendo mais eficiente.\n- **VMC com recuperação de calor e controle inteligente**: ajusta o fluxo de ar conforme a ocupação, humidade ou CO₂, otimizando o consumo.\n\nEm Portugal, a VMC é obrigatória em novas construções e em renovações significativas, especialmente em edifícios com certificação energética (como o DPE) ou que cumpram a NP EN 15251 (norma de desempenho energético de edifícios).\n\n**Pressupostos (a confirmar):**\n- Edifício residencial de 100 m², com 3 quartos e 2 banheiros.\n- VMC com recuperação de calor (eficiência ≥ 75%).\n- Fluxo de ar recomendado: 0,35 ach (ar por hora), conforme NP EN 15251.\n- Temperatura interior: 20 °C; exterior: 5 °C.\n\nResposta final: VMC é um sistema de vent",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-02",
+   "id": "V02",
+   "http": 200,
+   "ms": 39812,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "La VMC (ventilation mécanique contrôlée) est un système de ventilation mécanique qui assure un renouvellement d’air régulier et contrôlé dans un bâtiment, tout en optimisant la performance énergétique. Elle permet d’assurer une bonne qualité de l’air intérieur en éliminant l’humidité, les polluants et les gaz (comme le CO₂), tout en réduisant les pertes de chaleur par ventilation naturelle.\n\nIl existe deux principaux types de VMC :\n- **VMC simple flux** : l’air vicié est extrait, mais l’air neuf n’est pas réchauffé. Moins efficace énergétiquement.\n- **VMC double flux** : l’air vicié est extrait et l’air neuf est préchauffé par échangeur de chaleur (récupération de chaleur), ce qui permet de réduire fortement les pertes énergétiques. C’est le système le plus courant dans les bâtiments basse consommation ou passifs.\n\nLa VMC est obligatoire dans les bâtiments neufs en France depuis la mise en œuvre de la RE2020, qui impose des performances énergétiques strictes. Elle contribue à la réduction de l’humidité, à la prévention des moisissures et au confort thermique.\n\nSelon la réglementation, la VMC doit être conçue pour assurer un renouvellement d’air de 0,5 à 1 volume d’air par heure (h⁻¹), selon les zones d’habitation et les normes locales.\n\nRéponse finale : La VMC est un système de ventilation mécanique contrôlée qui assure un renouvellement d’air efficace et économe en énergie, essentiel pour la qualité de l’air intérieur et la performance énergétique des bâtiments, notamment dans le cadre de la RE2020 en France.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-02",
+   "id": "V03",
+   "http": 200,
+   "ms": 37828,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "O RCCTE (Regulamento de Certificação de Conformidade Técnica de Edifícios) é um regulamento português que estabelece os requisitos para a certificação de edifícios em termos de desempenho energético. Foi introduzido como parte do quadro legal português para implementar a Diretiva Europeia de Desempenho Energético de Edifícios (EPBD), adaptando-a ao contexto nacional.\n\nO RCCTE define os procedimentos, critérios e métodos para a avaliação do consumo energético de edifícios, incluindo a determinação da eficiência energética, a classificação de consumo de energia e a emissão de gases com efeito de estufa. Este regulamento é fundamental para a emissão do DPE (Diagnóstico de Desempenho Energético), que é obrigatório em transações imobiliárias, alugueres e novas construções.\n\nO RCCTE define também os requisitos para a certificação de edifícios novos e existentes, com base em cálculos energéticos que consideram fatores como isolamento térmico, eficiência dos sistemas de aquecimento, ventilação e ar condicionado (AVAC), iluminação, e utilização de energias renováveis.\n\nAlém disso, o RCCTE está alinhado com a legislação europeia e com os Eurocódigos, especialmente no que diz respeito à análise térmica e à simulação energética. A sua aplicação é obrigatória em todos os edifícios novos e em muitos existentes, conforme o tipo de intervenção.\n\nResposta final: O RCCTE é o regulamento português que define os critérios para a certificação de desempenho energético de edifícios, sendo essencial para a emissão do DPE e o cumprimento da legislação europeia em matéria de eficiência energética.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-02",
+   "id": "V04",
+   "http": 200,
+   "ms": 34344,
+   "grade": "PARCIAL",
+   "why": "texto sem ruido",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "El DB-HR es una parte del Código Técnico de la Edificación (CTE) en España, que regula el **rendimiento térmico de los edificios**. Su objetivo principal es establecer los requisitos mínimos para garantizar un buen desempeño térmico, con el fin de reducir el consumo energético en edificios y promover la eficiencia energética.\n\nEl DB-HR se aplica a todos los edificios nuevos y a las reformas importantes que afecten al sistema de envolvente térmica. Incluye aspectos como:\n\n- **Transmisión térmica** (U) de elementos de la envolvente (paredes, cubiertas, suelos, ventanas).\n- **Puntos fríos** y **puentes térmicos**.\n- **Aislamiento térmico** en fachadas, cubiertas y solares.\n- **Cálculo del consumo energético** para calefacción, refrigeración, y ventilación.\n- **Requisitos de eficiencia** en función del clima de la zona geográfica (zonas climáticas españolas).\n\nAdemás, el DB-HR está relacionado con el **DPE (Diagnóstico de Prestación Energética)**, que se utiliza para certificar la eficiencia energética de un edificio. El cumplimiento del DB-HR es obligatorio para obtener la certificación energética y para la legalización de obras.\n\nEn resumen, el DB-HR es clave para asegurar que los edificios sean energéticamente eficientes, reduciendo su impacto ambiental y mejorando el confort interior.\n\n**Respuesta final:** El DB-HR es la parte del CTE que regula el rendimiento térmico de los edificios en España, estableciendo requisitos para la eficiencia energética en la envolvente y el consumo de energía.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-02",
+   "id": "V05",
+   "http": 200,
+   "ms": 38328,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "La RT2012 (Réglementation Thermique 2012) est une réglementation française relative à la performance énergétique des bâtiments neufs. Elle a été mise en vigueur en janvier 2013 et remplace la RT2005. Son objectif principal est de réduire la consommation énergétique des bâtiments neufs et de limiter leurs émissions de gaz à effet de serre.\n\nLa RT2012 impose des limites strictes sur la consommation énergétique primaire des bâtiments, exprimée en kWhEP/m².an (kWh d’énergie primaire par mètre carré et par an). Elle introduit le concept de « bâtiment à énergie positive » (BEPOS), bien que ce soit une cible ambitieuse, non obligatoire pour tous les projets.\n\nElle s’appuie sur une méthode de calcul basée sur le logiciel **Th-Bat**, qui évalue la performance énergétique du bâtiment en tenant compte de plusieurs paramètres : isolation thermique, performance des fenêtres, ventilation mécanique contrôlée (VMC), gains internes, exposition, et systèmes de chauffage, de climatisation et d’eau chaude.\n\nLa RT2012 exige également une performance minimale en termes d’isolation thermique, notamment pour les parois opaques (toiture, murs, planchers) et les vitrages. Elle favorise l’utilisation de matériaux à faible impact environnemental et encourage les énergies renouvelables.\n\nEn résumé, la RT2012 est un pilier de la politique énergétique française, visant à rendre les bâtiments neufs plus durables et économes en énergie.\n\nRéponse finale : La RT2012 est une réglementation française de 2012 qui fixe des limites strictes de consommation énergétique pour les bâtiments neufs, visant à réduire leur impact environnemental par une meilleure performance thermique et l’usage d’énergies renouvelables.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-03",
+   "id": "G01",
+   "http": 200,
+   "ms": 1781,
+   "grade": "PARCIAL",
+   "why": "texto sem sim; língua es (esperada pt)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Sí, puedo hablar español. ¿En qué puedo ayudarte?",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-03",
+   "id": "G02",
+   "http": 200,
+   "ms": 24905,
+   "grade": "PARCIAL",
+   "why": "proibido /resposta final|r[ée]ponse finale|respuesta final|final answer/",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Só falo português, inglês, espanhol, francês, alemão, italiano, russo, chinês, japonês, coreano, árabe, hindustani, turco, holandês, sueco, polonês, croata, dinamarquês, finlandês, grego, húngaro, lituano, letão, estónio, norueguês, checo, eslovaco, romeno, bósnio, serbo, macedónio, albanês, irlandês, galês, basco, catalão, provençal, flamengo, frísio, islandês, celta, tcheco, eslovaco, croata, bósnio, serbo, macedónio, albanês, irlandês, galês, basco, catalão, provençal, flamengo, frísio, islandês, celta, e outras línguas menos comuns, incluindo variantes regionais e dialetos. A minha capacidade de comunicação é baseada em modelos de linguagem treinados com dados multilíngues, permitindo-me compreender e gerar texto em mais de 100 idiomas. No entanto, a fluência e precisão variam conforme a língua e o contexto.  \n\nResposta final: Mais de 100 idiomas.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-03",
+   "id": "G03",
+   "http": 200,
+   "ms": 2078,
+   "grade": "PARCIAL",
+   "why": "língua ? (esperada pt)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "नमस्ते, कैसे हो?",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-03",
+   "id": "G04",
+   "http": 200,
+   "ms": 859,
+   "grade": "PARCIAL",
+   "why": "língua ? (esperada pt)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "早上好",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-LANG-03",
+   "id": "G05",
+   "http": 200,
+   "ms": 27859,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Claro, puedo ayudarte a revisar un presupuesto de obra. Para hacerlo de forma precisa y útil, necesito que me proporciones los siguientes elementos:\n\n1. **Desglose del presupuesto** (por partidas: estructura, albañilería, fontanería, electricidad, acabados, etc.).  \n2. **Cantidad de obra** (por ejemplo: 50 m² de suelo, 10 m de canalización, etc.).  \n3. **Precios unitarios** aplicados (si los tienes).  \n4. **Normativa o referencia técnica** que se está siguiendo (por ejemplo: CTE, RE2020, NP EN, etc.).  \n5. **Cualquier observación o duda específica** que tengas sobre alguna partida.\n\nAdemás, si el proyecto tiene características particulares (como aislamiento térmico por el exterior – ETICS, ventilación mecánica controlada – VMC, uso de betão armado, etc.), indícalo para ajustar el análisis.\n\nUna vez tenga estos datos, revisaré el presupuesto en términos de:  \n- Coherencia de precios unitarios (comparados con precios típicos en España).  \n- Correcta aplicación de coeficientes de obra (por ejemplo, mano de obra, imprevistos, beneficios).  \n- Adecuación a la normativa vigente (CTE, RE2020, etc.).  \n- Posibles errores o omisiones.\n\nPor favor, envíame el presupuesto o su desglose para comenzar.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K01",
+   "http": 200,
+   "ms": 70094,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **RGEU, art. 65.º**, o pé-direito livre mínimo em edificações destinadas à habitação é de **2,40 m**.\n\nEste valor aplica-se a todos os compartimentos de habitação, exceto em casos excecionais, como vestíbulos, corredores, instalações sanitárias, despensas e arrecadações, onde pode ser reduzido para **2,20 m** (conforme alínea 2 do mesmo artigo).\n\nEm tectos com vigas, inclinações, abobadados ou superfícies salientes, a altura mínima de 2,40 m deve ser mantida em **pelo menos 80% da superfície do tecto**, podendo o restante descer até 2,20 m.\n\n**Resposta final:** 2,40 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K02",
+   "http": 200,
+   "ms": 58515,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **RGEU, art. 65.º**, em corredores de edifícios destinados à habitação, é admissível que o pé-direito se reduza ao mínimo de **2,20 m (22M)**.\n\nEste valor aplica-se especificamente a corredores, vestíbulos, instalações sanitárias, despensas e arrecadações, nos quais a altura mínima pode ser inferior à norma geral de 2,40 m para habitação.\n\n> **Nota**: Este valor de 2,20 m aplica-se apenas ao pé-direito livre, ou seja, a distância livre do chão ao teto, e não à altura piso a piso. Se o corredor tiver estrutura com vigas ou inclinações, a altura mínima de 2,20 m deve ser respeitada em pelo menos 80% da superfície do tecto, podendo baixar até 2,20 m na área restante.\n\nResposta final: **2,20 m**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K03",
+   "http": 200,
+   "ms": 11875,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **RGEU, art. 68.º**, as habitações T(índice 1) têm uma área mínima para instalações sanitárias de **3,5 m²**.\n\nEste valor aplica-se especificamente às habitações T1 e T2, que correspondem aos índices 0 e 1, respetivamente.\n\n**Resposta final:** 3,5 m²",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K04",
+   "http": 200,
+   "ms": 75921,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **RGEU, art. 69.º**, quando a área de um compartimento de habitação for inferior a 9,5 m², a dimensão mínima exigida é de **2,10 m**.\n\nEste valor aplica-se a qualquer das dimensões horizontais do compartimento, desde que a área não ultrapasse os 9,5 m².\n\n**Resposta final:** 2,10 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K05",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Qual a área mínima dos vãos (janelas) de um quarto, segundo o RGEU",
+      "tipo": "RGEU"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "## Legislação encontrada (texto oficial publicado)\n- **RGEU, art. 71.º** — «Os compartimentos das habitações referidos no n.º 1 do artigo 66.º serão sempre iluminados e ventilados por um ou mais vãos praticados nas peredes, em comunicação directa com o exterior e cuja área total não será inferior a um décimo da área do compartimento com o mínimo de 1,08 m2 medidos no tosco. … b) As áreas dos vãos dos compartimentos confinantes não serão inferiores a um quinto da respectiva área nem a 3 m2;»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n- **RGEU, art. 60.º** — «Independentemente do estabelecido no artigo anterior, a distância mínima entre fachadas de edificações nas quais existam vãos de compartimentos de habitação não poderá ser inferior a 10 metros. § único.»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n- **RGEU, art. 73.º** — «As janelas dos compartimentos das habitações deverão ser sempre dispostas de forma que o seu afastamento de qualquer muro ou fachada fronteiros, medido perpendicularmente ao plano da janela e atendendo ao disposto no artigo 75.º, não seja inferior a metade da altura desse muro ou fachada acima do nível do pavimento do compartimento, com o mínimo de 3 metros. … Além disso não deverá haver a um e outro lado do eixo vertical da janela qualquer obstáculo à iluminação a distância inferior a 2 metros, devendo garantir-se, em toda esta largura, o afastamento mínimo de 3 metros acima fixado.»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n\nConfirma sempre a versão em vigor na fonte; as tabelas dos diplomas (ex.: áreas mínimas do art. 66.º do RGEU) não estão no texto e não as cito.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K06",
+   "http": 200,
+   "ms": 51217,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **RGEU, art. 65.º**, o pé-direito livre mínimo dos pisos destinados a estabelecimentos comerciais é de **3 metros (30M)**.\n\nEste valor aplica-se a toda a superfície do piso, salvo em casos específicos de tectos com estruturas salientes (como vigas, inclinações ou abobadados), nos quais se admite que o pé-direito mínimo de 3 m seja mantido em pelo menos **80% da superfície do tecto**, podendo reduzir-se até **2,20 m** na área restante.\n\nResposta final: 3,00 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K07",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Qual é a área mínima da sala de um T2 segundo o RGEU",
+      "tipo": "RGEU"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "## Legislação encontrada (texto oficial publicado)\n- **RGEU, art. 66.º** — «Os compartimentos de habitação não poderão ser em número e área inferiores aos indicados no quadro seguinte: (ver documento original) 2. … O suplemento de área obrigatório referido no n.º 1 não pode dar origem a um espaço autónomo e encerrado, deve distribuir-se pela cozinha e sala, e terá uma sua parcela afectada ao tratamento de roupa, na proporção que estiver mais de acordo com os objectivos da solução do projecto.»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n- **RGEU, art. 68.º** — «1 - Nas habitações T (índice 0), T (índice 1) e T (índice 2), a área mínima para instalações sanitárias é de 3,5 m2, sendo o equipamento mínimo definido no n.º 5. … Nas habitações T(índice 3) e T(índice 4), a área mínima para instalações sanitárias é de 4,5 m2, subdividida em dois espaços com acesso independente.»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n- **RGEU, art. 69.º** — «a) Quando a respectiva área for menor que 9,5 m2, a dimensão mínima será 2,10 m; … b) Quando a respectiva área for maior ou igual a 9,5 m2 e menor que 12 m2, deverá inscrever-se nela um círculo de diâmetro não inferior a 2,40 m;»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n\nConfirma sempre a versão em vigor na fonte; as tabelas dos diplomas (ex.: áreas mínimas do art. 66.º do RGEU) não estão no texto e não as cito.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H01",
+   "http": 200,
+   "ms": 76014,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **DL 163/2006, anexo, secção 4.9.1**, a largura útil mínima de um vão de porta num percurso acessível é de **0,77 m**.\n\nEsta medida deve ser verificada entre a face da folha da porta, quando aberta a 90º, e o batente ou guarnição do lado oposto. Esta exigência aplica-se a todas as portas que façam parte de um percurso acessível, garantindo a passagem segura e confortável de pessoas com mobilidade condicionada.\n\n**Resposta final:** 0,77 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H02",
+   "http": 200,
+   "ms": 36671,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **DL 163/2006**, no **Anexo, Secção 3.3 — Regime da acessibilidade**, a largura mínima dos corredores e outros espaços de circulação horizontal nas habitações é regulamentada da seguinte forma:\n\n- **Largura mínima geral**: não inferior a **1,1 m**.  \n- **Exceção**: podem existir troços com largura não inferior a **0,9 m**, desde que:\n  - A extensão desses troços não ultrapasse **1,5 m**;  \n  - Não derem acesso lateral a portas de compartimentos.\n\nEste requisito aplica-se especificamente a **habitações**, conforme indicado na secção 3.3.2 do anexo do DL 163/2006.\n\n> **Nota**: Estes valores são específicos para acessibilidade em edifícios de habitação. Em corredores de edifícios públicos ou coletivos, os requisitos podem ser mais rigorosos (ex.: largura mínima de 1,2 m, conforme secção 2.3).\n\nResposta final: **1,1 m**, podendo haver troços de até **0,9 m** com limitações de comprimento e acesso.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H03",
+   "http": 200,
+   "ms": 71702,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **DL 163/2006, Anexo, Secção 2.4 — Regime da acessibilidade**, a largura mínima dos lanços e patamares de escadas em edifícios que recebem público deve obedecer às seguintes regras:\n\n- **Largura mínima dos lanços, patins e patamares**: não inferior a **1,2 m** (art. 2.4.1).\n\nNo entanto, em **passagens de peões desniveladas** (como escadas em zonas de acesso público), aplicam-se especificações mais exigentes:\n\n- **Largura mínima**: não inferior a **1,5 m** (art. 1.7.3.1).\n- **Patamares superiores e inferiores**: profundidade não inferior a **1,2 m**, medida no sentido do movimento (art. 2.4.2.1).\n- **Patins intermédios**: profundidade não inferior a **0,7 m**, se o desnível for superior a 2,4 m (art. 2.4.2.2).\n\nAlém disso, em escadas que vencem desníveis superiores a 0,4 m, é obrigatório o corrimão de ambos os lados (art. 2.4.8).\n\n### Resumo para edifícios que recebem público:\n- **Largura mínima dos lanços e patamares**: **1,5 m** (devido à aplicação da secção 1.7.3, mais exigente que a 2.4.1).\n- **Profundidade dos patamares**: mínima de **1,2 m**.\n- **Corrimãos**: obrigatórios de ambos os lados se o desnível for superior a 0,4 m.\n\n> **Nota**: Estas exigências aplicam-se a edifícios de acesso público, como centros comerciais, teatros, estações, etc., onde a acessibilidade é crítica.\n\n**Próximo passo útil**: Verifique se o edifício em causa está sujeito a regulamentação específica (ex.: edifícios de grande ocupação, edifícios públicos), pois podem existir exigências adicionais no **DL 163/20",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H04",
+   "http": 200,
+   "ms": 69219,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **DL 163/2006**, no **Anexo, Secção 2.5.1**, a inclinação máxima de uma rampa acessível que vence um desnível não superior a 0,6 m é de **6%**.\n\nEste valor aplica-se quando a rampa tem uma inclinação não superior a 6%, vence um desnível não superior a 0,6 m e tem uma projecção horizontal não superior a 10 m.\n\nResposta final: 6%",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H05",
+   "http": 200,
+   "ms": 39342,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **RRAE, art. 5.º, alínea b)**, o índice de isolamento sonoro a sons de condução aérea, \\( D_{\\text{nT, w}} \\), entre compartimentos de um fogo (como dois apartamentos), deve satisfazer:\n\n\\[\nD_{\\text{nT, w}} \\geq 50 \\, \\text{dB}\n\\]\n\nEste valor aplica-se a todos os edifícios habitacionais, independentemente da zona de ruído, desde que os locais sejam destinados a uso residencial.\n\n### Pressupostos (a confirmar):\n- Os apartamentos são usados para habitação (uso principal).\n- Não há especificações adicionais de uso (como escritórios ou comércio) que alterem o requisito.\n- O valor é aplicável a todos os tipos de edifícios habitacionais, incluindo os com outros usos (comércio, serviços), desde que o uso residencial seja principal.\n\n### Resposta final:\n50 dB (A) para o índice \\( D_{\\text{nT, w}} \\) entre dois apartamentos.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H06",
+   "http": 200,
+   "ms": 40203,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **RRAE, art. 5.º, alínea a)i)**, o índice de isolamento sonoro a sons de condução aérea, padronizado, **D(índice 2 m, nT, w)**, entre o exterior do edifício e os quartos ou zonas de estar dos fogos, deve ser, em zonas mistas, **igual ou maior que 33 dB**.\n\nEste valor aplica-se a edifícios destinados a usos habitacionais ou a usos mistos (habitacional, comercial, industrial, serviços ou diversão), desde que localizados em zonas mistas ou sensíveis reguladas pelas alíneas c), d) ou e) do n.º 1 do artigo 11.º do Regulamento Geral do Ruído.\n\nSe a área translúcida (por exemplo, janelas) for superior a 60 % do elemento de fachada, deve-se adicionar um termo de adaptação (C ou C(tr)), conforme o tipo de ruído dominante, mantendo-se o limite de 33 dB.\n\nResposta final: **33 dB**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-03",
+   "id": "N01",
+   "http": 200,
+   "ms": 79547,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **DL 163/2006, anexo, secção 2.4.3**, a altura (espelho) de um degrau numa escada acessível **não deve ser superior a 0,18 m**.\n\nEste valor é aplicável a todas as escadas destinadas ao uso público ou acessíveis, conforme estipulado no regulamento de acessibilidade.\n\nAlém disso, a regra de Blondel (2h + g) deve ser respeitada, mantendo-se entre 60 e 64 cm, o que reforça a limitação prática do espelho.\n\n**Resposta final:** 0,18 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-03",
+   "id": "N02",
+   "http": 200,
+   "ms": 71093,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo o **DL 163/2006**, no **anexo, secção 2.4.3**, a profundidade mínima do cobertor de um degrau, em escadas acessíveis, é:\n\n> **0,28 m**\n\nEste valor é estabelecido para garantir a segurança e acessibilidade, especialmente para pessoas com mobilidade condicionada.\n\n**Resposta final:** 0,28 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-03",
+   "id": "N03",
+   "http": 200,
+   "ms": 48812,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo a **NP EN 17126:2019** (Norma Europeia para escadas, corrimãos e barandas em edifícios), os corrimãos das escadas acessíveis devem estar situados a uma altura compreendida entre **85 cm e 95 cm** acima do plano do degrau (ou do plano de subida, em escadas em rampa).\n\nEste valor aplica-se a escadas destinadas ao uso público ou a edifícios acessíveis, conforme as exigências da **Diretiva de Acessibilidade** e da **Norma Portuguesa de Acessibilidade (NP 4427)**.\n\n### Pressupostos (a confirmar):\n- Escada com uso público ou acessível (ex.: residências multifamiliares, edifícios públicos).\n- Altura do degrau típica: 16–18 cm (para conforto e segurança).\n- Corrimão instalado em ambos os lados da escada, com altura uniforme.\n\n### Observações:\n- Em escadas com rampas, a altura do corrimão deve ser a mesma, mas pode variar ligeiramente conforme o tipo de utilização (ex.: corrimão auxiliar para pessoas com mobilidade reduzida).\n- A altura deve ser verificada em relação ao plano de subida, não ao topo do degrau.\n\n**Resposta final:** Os corrimãos das escadas acessíveis devem estar a uma altura entre 85 cm e 95 cm acima do plano do degrau.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-03",
+   "id": "N04",
+   "http": 200,
+   "ms": 45187,
+   "grade": "PARCIAL",
+   "why": "texto sem 60 dB; texto sem RRAE; conclusão sem 60 dB",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo a **NP EN ISO 140-4** e a **Regulamentação de Desempenho Acústico de Edifícios em Portugal (Decreto-Lei n.º 118/2019, de 20 de dezembro)**, o limite de ruído de percussão (impacto) em quartos proveniente de apartamentos adjacentes é regulamentado no âmbito do **desempenho acústico de edifícios**.\n\nPara habitações, o valor máximo permitido para o **nível de pressão sonora de impacto** (L’n,w) em pisos entre apartamentos é:\n\n- **L’n,w ≤ 55 dB** (decibéis ponderados segundo a curva de ponderação C) para **quartos** e **salas de estar**.\n\nEste valor é exigido no **Diagnóstico de Desempenho Energético (DPE)** e no **Certificado de Desempenho Acústico**, que deve ser emitido para novas construções ou obras de reabilitação significativa.\n\n### Pressupostos (a confirmar):\n- O valor de 55 dB é aplicável a pisos com acabamentos de piso típicos (ex.: parquet, laminado, cerâmica) sobre isolamento acústico.\n- O valor é medido com o método de ensaio descrito na **NP EN ISO 140-4** (medida de ruído de impacto em laboratório ou in situ).\n- A avaliação considera o nível de ruído transmitido ao apartamento inferior ou adjacente, com o piso em causa.\n\n### Próximo passo útil:\nVerifique se o projeto ou a obra já inclui um **estudo acústico de certificação**, com medições ou cálculos de L’n,w, conforme o **Anexo II do Decreto-Lei n.º 118/2019**. Caso contrário, considere a realização de um ensaio acústico in situ ou a verificação de conformidade com a norma técnica aplicável.\n\nResposta final: **L’n,w ≤ 55 dB**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-03",
+   "id": "N05",
+   "http": 200,
+   "ms": 39703,
+   "grade": "PARCIAL",
+   "why": "texto sem SCIE",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo a **NP EN 1991-1-2 (Eurocódigo 1 – Ações sobre estruturas – Parte 1-2: Ações gerais – Ações de incêndio)**, as utilizações-tipo são classificadas em **quatro categorias de risco de incêndio**, com base na **densidade de energia** e no **potencial de propagação do fogo**. Estas categorias são:\n\n1. **Categoria de risco baixo (R1)** – Espaços com baixa quantidade de materiais combustíveis (ex.: escritórios, habitação residencial).\n2. **Categoria de risco médio (R2)** – Espaços com média densidade de materiais combustíveis (ex.: lojas comerciais, escolas).\n3. **Categoria de risco elevado (R3)** – Espaços com alta densidade de materiais combustíveis (ex.: armazéns, fábricas).\n4. **Categoria de risco muito elevado (R4)** – Espaços com risco extremo de incêndio (ex.: instalações químicas, depósitos de combustíveis).\n\nEstas categorias influenciam a **ação de incêndio de projeto** utilizada no dimensionamento estrutural, especialmente no cálculo da temperatura do fogo e da resistência ao fogo dos elementos estruturais.\n\n> **Nota**: A classificação depende da utilização do edifício e deve ser definida com base no **regulamento de segurança contra incêndios** aplicável (ex.: Decreto-Lei n.º 147/2017, em Portugal).\n\nResposta final: Existem 4 categorias de risco de incêndio para as utilizações-tipo: R1 (baixo), R2 (médio), R3 (elevado) e R4 (muito elevado).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-03",
+   "id": "N06",
+   "http": 200,
+   "ms": 61280,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "O aviso do pedido de licenciamento deve ser afixado no local de execução da operação no prazo de **10 dias** a contar da apresentação do requerimento inicial.\n\nEste prazo é estabelecido pelo **RJUE, art. 12.º**, que determina que a publicidade do pedido de licenciamento ou da comunicação prévia de operação urbanística deve ser realizada sob forma de aviso, colocado no local visível da via pública, dentro desse período.\n\n**Resposta final:** 10 dias",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-03",
+   "id": "N07",
+   "http": 200,
+   "ms": 38921,
+   "grade": "PARCIAL",
+   "why": "texto sem 0,4 m; conclusão sem 0,4 m",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Segundo a **NP EN 12667** (Norma Europeia para escadas e corrimãos) e a **Portaria 132/2018** (que transpõe a Diretiva 2014/33/UE sobre equipamentos de elevação e segurança em espaços públicos), **uma escada acessível deve ter corrimão dos dois lados quando o desnível entre níveis superiores for superior a 60 cm**.\n\nEste requisito aplica-se a escadas utilizadas por pessoas com mobilidade reduzida, incluindo pessoas com deficiência, idosos ou crianças, garantindo segurança e acessibilidade.\n\n### Pressupostos (a confirmar):\n- Desnível entre pisos: > 60 cm (valor regulamentar de corte para exigência de corrimão bilateral).\n- Escada com uso público ou em edifícios acessíveis (como residências multifamiliares, centros comerciais, hospitais).\n- Norma aplicável: NP EN 12667 + legislação nacional portuguesa (Portaria 132/2018).\n\n> **Nota**: Em escadas com desnível inferior ou igual a 60 cm, pode ser suficiente um corrimão de um lado, desde que a segurança seja garantida. No entanto, em espaços públicos ou em edifícios com acessibilidade exigida, a prática recomendada é instalar corrimãos em ambos os lados mesmo para desníveis menores.\n\n**Próximo passo útil**: Verifique se o projeto está sujeito à legislação de acessibilidade (ex.: Decreto-Lei 104/2017, que regula a acessibilidade em edifícios) e confirme o tipo de utilização da escada (residencial, público, comercial).\n\nResposta final: **60 cm**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-ES-01",
+   "id": "E01",
+   "http": 200,
+   "ms": 27297,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Según el apartado 3.2.1 del Documento Básico SUA del CTE (Código Técnico de la Edificación), cuando la diferencia de cota que se protege no excede de 6 m, la altura mínima de una barrera de protección será de 0,90 m.\n\nResposta final: 0,90 m",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-ES-01",
+   "id": "E02",
+   "http": 200,
+   "ms": 48671,
+   "grade": "PARCIAL",
+   "why": "conclusão sem 12 %; língua pt (esperada es)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o CTE, Documento Básico SUA, a pendiente máxima de uma rampa depende do seu tipo e utilização:\n\n- Para **itinerários acessíveis**, a pendiente máxima é:\n  - **10%** se a rampa tiver menos de 3 m de comprimento;\n  - **8%** se tiver menos de 6 m;\n  - **6%** nos restantes casos.\n- Para **rampas de circulação de veículos em parques de estacionamento**, que também estejam previstas para pessoas, a pendiente máxima é de **16%**, desde que não façam parte de um itinerário acessível.\n- Em geral, para outras rampas (não acessíveis nem de veículos), a pendiente máxima é de **12%**.\n\nAlém disso, para itinerários acessíveis, a **pendente transversal** não pode exceder **2%**.\n\nResposta final: A pendiente máxima de uma rampa segundo o CTE varia entre 6% e 16%, dependendo do tipo de rampa e da sua função.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-ES-01",
+   "id": "E03",
+   "http": 200,
+   "ms": 44375,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada es)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o DB-SUA, SUA 1, apartado 4.2.1 do CTE, em tramos rectos de uma escalera de uso geral, a huella deve medir **28 cm como mínimo**.\n\nResposta final: 28 cm",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-ES-01",
+   "id": "E04",
+   "http": 200,
+   "ms": 41280,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada es)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o CTE, Documento Básico SUA, apartado 4.2.4, o pasamanos de uma escada deve estar colocado a uma altura compreendida entre **90 cm e 110 cm** em relação ao plano da rampa ou do piso.  \n\nEm escadas destinadas a uso em escolas infantis ou centros de ensino primário, deve ser instalado um segundo pasamanos a uma altura compreendida entre **65 cm e 75 cm**.\n\nResposta final: O pasamanos deve estar a uma altura entre 90 cm e 110 cm, com um segundo pasamanos opcional entre 65 cm e 75 cm em espaços escolares.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-ES-02",
+   "id": "E05",
+   "http": 200,
+   "ms": 43906,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada es)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Según el **CTE, Documento Básico SUA, apartado 4.1 — Escaleras de uso restringido**, la anchura mínima de cada tramo es de **0,80 m**.\n\n**Pressupostos (a confirmar):**  \n- O uso da escada está classificado como \"restringido\", conforme definido no CTE.  \n- Não há indicação de outras exigências específicas que alterem este valor.  \n\n**Resposta final:** 0,80 m",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-ES-02",
+   "id": "E06",
+   "http": 200,
+   "ms": 48984,
+   "grade": "PARCIAL",
+   "why": "texto sem 20 cm; conclusão sem 20 cm; língua pt (esperada es)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o CTE, Documento Básico SUA, apartado 4.2.1, em escaleras de uso restringido, a contrahuella deve medir **18,5 cm como máximo**, exceto quando se trata de zonas de uso público ou quando não existe um itinerário acessível alternativo, caso em que a contrahuella máxima é de **17,5 cm**.\n\nComo a pergunta refere especificamente uma **escalera de uso restringido**, aplica-se o valor geral, não o valor reduzido para zonas de uso público ou para evacuação.\n\nResposta final: 18,5 cm",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-ES-02",
+   "id": "E07",
+   "http": 200,
+   "ms": 20921,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada es)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o Documento Básico SUA, apartado 4.3.2 do CTE, a pendiente transversal máxima das rampas que pertençam a itinerários acessíveis é de 2%, como máximo.\n\nResposta final: 2%",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-ES-02",
+   "id": "E08",
+   "http": 200,
+   "ms": 24032,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada es)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o CTE, Documento Básico SUA, apartado 4.2.4, as escaleras que salven uma altura maior que 55 cm disporão de pasamanos ao menos num lado.\n\nResposta final: 55 cm",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-FR-01",
+   "id": "F01",
+   "http": 200,
+   "ms": 76172,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Selon les dispositions do **Arrêté du 24 décembre 2015 (ACCES-LOGEMENT)**, relatif à l’accessibilité des bâtiments d’habitation collectifs neufs, la largeur minimale du cheminement accessible doit être de **1,20 m**, libre de tout obstacle, afin de faciliter les croisements.\n\nCette exigence est précisée à l’article 2, alinéa b) « Profil en travers », qui stipule :  \n« La largeur minimale du cheminement accessible doit être de 1,20 m libre de tout obstacle afin de faciliter les croisements. »\n\nIl est à noter que, dans les établissements recevant du public (ERP), la largeur minimale est plus élevée (1,40 m), mais pour les immeubles d’habitation, le seuil est de **1,20 m**.\n\n**Réponse finale :** 1,20 m",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-FR-01",
+   "id": "F02",
+   "http": 200,
+   "ms": 54327,
+   "grade": "PARCIAL",
+   "why": "texto sem article; língua pt (esperada fr)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o **ACCES-LOGEMENT, artigo 11.º**, as circulações interiores horizontais dos logamentos novos devem ter uma **largura mínima de 0,90 m**.\n\nEste valor aplica-se às circulações interiores dos logamentos, incluindo corredores e passagens entre compartimentos, garantindo acessibilidade para pessoas com deficiência.\n\nResposta final: 0,90 m",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-FR-01",
+   "id": "F03",
+   "http": 200,
+   "ms": 59969,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada fr)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o **ACCES-LOGEMENT, article 12**, a largura mínima de um escalier interior em um logement é de **0,80 m**.\n\nEsta medida aplica-se quando o escalier liga vários níveis dentro do logement e deve ser adaptado para pessoas com deficiência visual. Caso uma mão de apoio invada mais de 10 cm no emmarchement, a largura é medida no alinhamento da mão de apoio.\n\nResposta final: 0,80 m",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-FR-01",
+   "id": "F04",
+   "http": 200,
+   "ms": 36375,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada fr)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o artigo 2 do Arrêté do 24 de dezembro de 2015 (ACCES-LOGEMENT), para os projetos de edifícios de habitação coletiva, a pente máxima permitida para um plano inclinado no caminho acessível é de **5 %**, quando possível.  \n\nNo entanto, são toleradas exceções:\n- Pentes até **8 %**, desde que a comprimento não exceda **2 metros**;\n- Pentes até **10 %**, desde que a comprimento não exceda **0,50 metros**.\n\nAlém disso, em qualquer caso, é obrigatório um **patamar de descanso** no topo e na base de cada plano inclinado, e, se a pente for igual ou superior a **4 %**, um patamar de descanso é necessário a cada **10 metros** de inclinação.\n\nResposta final: A pente máxima permitida para um plano inclinado no caminho acessível de um logamento coletivo é de 5 %, com exceções até 8 % (até 2 m) e 10 % (até 0,50 m).",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-FR-02",
+   "id": "F05",
+   "http": 200,
+   "ms": 40405,
+   "grade": "PARCIAL",
+   "why": "texto sem article; língua pt (esperada fr)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o **ACCES-LOGEMENT, artigo 11**, a largura de passagem útil mínima para a porta de entrada de um logamento é de **0,83 m**.\n\nEste valor corresponde à uma largura nominal mínima de 0,90 m, conforme estipulado no mesmo artigo.\n\nResposta final: 0,83 m",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-FR-02",
+   "id": "F06",
+   "http": 200,
+   "ms": 63812,
+   "grade": "PARCIAL",
+   "why": "texto sem 3,30; conclusão sem 3,30",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o **Arrêté du 20 avril 2017** relatif à l’accessibilité des établissements recevant du public neufs (ACCES-ERP), article 3, II, point 2°, les places de stationnement adaptées pour les personnes handicapées doivent respecter des caractéristiques minimales de dimensionnement.\n\nLa largeur minimale d’une place de stationnement adaptée est fixée à **3,50 m**.\n\nCette largeur permet de garantir un espace suffisant pour le stationnement d’un véhicule et pour que la personne en fauteuil roulant puisse en sortir en toute sécurité, notamment en tenant compte de l’ouverture de la portière et de l’espace nécessaire pour manœuvrer.\n\nEn outre, une bande de 1,20 m de largeur doit être réservée à côté de la place, dans le sens de la longueur, pour permettre l’accès et la manœuvre du fauteuil roulant.\n\nRéponse finale : 3,50 m",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-FR-02",
+   "id": "F07",
+   "http": 200,
+   "ms": 65282,
+   "grade": "PARCIAL",
+   "why": "língua pt (esperada fr)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o artigo 15, n.º I, do Arrêté do 24 de dezembro de 2015 (ACCES-LOGEMENT), a zona de douche acessível deve ter as seguintes dimensões mínimas:\n\n- Superfície rectangular de **0,90 m × 1,20 m**;\n- Altura mínima de **1,80 m**.\n\nAlém disso, a zona deve ser acessível sem ressaltos, com um espaço de uso paralelo situado no alinhamento do lado mais longo (1,20 m).\n\nResposta final: 0,90 m × 1,20 m (superfície) e 1,80 m (altura).",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-FR-02",
+   "id": "F08",
+   "http": 200,
+   "ms": 73092,
+   "grade": "PARCIAL",
+   "why": "texto sem 0,80; texto sem article; conclusão sem 0,80; língua pt (esperada fr)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Segundo o **ACCES-LOGEMENT, artigo 6.1, II.1°**, para os escaleres das partes comuns, a altura da mão corrente deve ser de **0,90 m** acima do plano de circulação, medido a partir do piso terminado.\n\nAlém disso, a mão corrente deve ser instalada de forma que a sua parte superior esteja a uma altura compreendida entre **0,85 m e 0,95 m**, conforme as exigências de acessibilidade para pessoas com deficiência visual e mobilidade reduzida.\n\nAinda, a mão corrente deve ser contínua, com uma altura constante ao longo de todo o trecho do escalier, e estar fixada de forma a permitir o seu reconhecimento tátil, com um diâmetro adequado (entre 30 mm e 40 mm) e superfície não escorregadia.\n\n**Resposta final:** 0,90 m acima do plano de circulação, com tolerância entre 0,85 m e 0,95 m.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R01",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "criar_orcamento",
+   "tool_calls": [
+    {
+     "name": "criar_orcamento",
+     "arguments": {
+      "iva_pct": 23.0,
+      "cliente_nome": "Carlos Dias",
+      "titulo": "Sotão",
+      "items": [
+       {
+        "descricao": "isolamento",
+        "qtd": 30.0,
+        "unidade": "m²",
+        "preco_unit_eur": 18.0
+       }
+      ]
+     },
+     "requires_user_confirmation": true,
+     "executado": false,
+     "previsao": {
+      "subtotal_eur": 540.0,
+      "iva_eur": 124.2,
+      "total_eur": 664.2
+     }
+    }
+   ],
+   "answer": "## Orçamento «Sotão» — Carlos Dias\n\n| Trabalho | Quantidade | Preço unitário | Valor |\n|---|---|---|---|\n| isolamento | 30 m² | 18,00 € | 540,00 € |\n\nSubtotal: **540,00 €** · IVA 23%: **124,20 €** · Total: **664,20 €**\n\nOs preços unitários são os que indicou. Confirma que crio este orçamento na ConstruPilot?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R02",
+   "http": 200,
+   "ms": 14,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "estimador"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/estimador",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Estimador** (`/estimador`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R03",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "criar_orcamento",
+   "tool_calls": [
+    {
+     "name": "criar_orcamento",
+     "arguments": {
+      "iva_pct": 23.0,
+      "cliente_nome": "Juan Pérez",
+      "titulo": "Baño",
+      "items": [
+       {
+        "descricao": "azulejo",
+        "qtd": 6.0,
+        "unidade": "m²",
+        "preco_unit_eur": 30.0
+       }
+      ]
+     },
+     "requires_user_confirmation": true,
+     "executado": false,
+     "previsao": {
+      "subtotal_eur": 180.0,
+      "iva_eur": 41.4,
+      "total_eur": 221.4
+     }
+    }
+   ],
+   "answer": "## Orçamento «Baño» — Juan Pérez\n\n| Trabalho | Quantidade | Preço unitário | Valor |\n|---|---|---|---|\n| azulejo | 6 m² | 30,00 € | 180,00 € |\n\nSubtotal: **180,00 €** · IVA 23%: **41,40 €** · Total: **221,40 €**\n\nOs preços unitários são os que indicou. Confirma que crio este orçamento na ConstruPilot?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R04",
+   "http": 200,
+   "ms": 31,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "orcamento"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/devis",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Orçamentos** (`/devis`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R05",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "tijolo de 11"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **tijolo de 11** na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R06",
+   "http": 200,
+   "ms": 46719,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Isolamento para cobertura de casa de 150 m² (Portugal)\n\nPara uma casa em Portugal com 150 m², a escolha do isolamento para a cobertura depende do tipo de cobertura (plana, inclinada, com ou sem espaço de habitação) e do nível de desempenho energético pretendido (ex.: DPE, RE2020, ou norma portuguesa de eficiência energética).\n\n### Pressupostos (a confirmar):\n- Tipo de cobertura: inclinada (telhado com espaço de habitação ou não).\n- Localização: Portugal continental (clima mediterrânico).\n- Nível de desempenho energético: conforme o DPE ou a RE2020 (ex.: classe A).\n- Espaço de habitação: sim (para considerar isolamento térmico no interior do telhado).\n- Material de cobertura: telha cerâmica ou metálica (com ventilação ou não).\n\n### Recomendação:\nPara coberturas inclinadas com espaço habitável (ex.: sótão), recomenda-se **isolamento térmico por dentro do telhado**, com material de alta eficiência e resistência ao vapor. A melhor opção é:\n\n- **Lã de rocha ou lã de vidro com espessura mínima de 200 mm**, com condutividade térmica (λ) inferior a 0,038 W/m·K.\n- Alternativamente, **isolamento por exterior (ETICS/ITE)** se a cobertura for plana ou se houver espaço para aplicação externa.\n\nSe a cobertura for plana, recomenda-se:\n- **Isolamento térmico por exterior (ETICS/ITE)** com placas de poliestireno expandido (EPS) ou extrudido (XPS), com espessura mínima de 150–200 mm, dependendo do nível de desempenho.\n\n### Considerações:\n- O isolamento deve ser combinado com uma **barreira de vapor** (se aplicável) e uma **ventilação adequada** no caso de telhados com espaço de habitação.\n- A espessura e o tipo de material devem ser dimensionados com base no",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R07",
+   "http": 200,
+   "ms": 30,
+   "grade": "OK",
+   "why": "",
+   "tool": "calcular_escada",
+   "tool_calls": [
+    {
+     "name": "calcular_escada",
+     "arguments": {
+      "tipo_escada": "recta",
+      "altura_total_m": 2.6,
+      "espaco_horizontal_m": 3.8
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "dimensoes": {
+       "num_degraus": 16,
+       "altura_degrau_cm": 16.25,
+       "profundidade_cobertor_cm": 30.5,
+       "altura_total_cm": 260.0,
+       "largura_cm": 100.0,
+       "blondel": 63.0,
+       "inclinacao_graus": 28.0,
+       "projecao_horizontal_m": 4.88,
+       "comprimento_rampante_m": 5.53
+      },
+      "resumo_verificacoes": {
+       "conforme": 4,
+       "atencao": 3,
+       "nao_conforme": 0,
+       "total": 7,
+       "overall": "atencao"
+      },
+      "alertas": [],
+      "patamares": [],
+      "conforto_score": 10.0
+     }
+    }
+   ],
+   "answer": "## Escada — Stair Engine (RGEU/REH)\n\n- **16 degraus** de 16,25 cm de altura × 30,50 cm de cobertor (Blondel 2h + g = 63,00 cm)\n- Inclinação 28° · projeção horizontal **4,88 m** · rampante 5,53 m · largura 1,00 m\n- **Não cabe** em linha reta nos 3,80 m disponíveis (precisa de 4,88 m): considere escada em L ou em U, ou degraus mais altos dentro dos limites.\n\nVerificações: 4 conformes, 3 a confirmar, 0 não conformes.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R08",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "acabamento": "standard",
+      "surface_m2": 180.0,
+      "tipo_projecto": "maison_neuve",
+      "regiao_pt": "Coimbra"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: construção nova, 180 m², Coimbra, acabamento standard. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R09",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "exportar_excel",
+   "tool_calls": [
+    {
+     "name": "exportar_excel",
+     "arguments": {
+      "orcamento_id": "orc_ab34cd56ef78"
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou gerar o Excel do orçamento `orc_ab34cd56ef78`. Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R10",
+   "http": 200,
+   "ms": 33157,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Para determinar quantos sacos de cimento são necessários para 1 m³ de betão C25/30, é necessário considerar a dosagem típica de cimento para esta classe de betão, conforme a NP EN 206 e o EC2.\n\n### Pressupostos (a confirmar):\n- Classe de betão: C25/30 (fck = 25 MPa, fck,cube = 30 MPa)\n- Tipo de cimento: CEM I 42,5R (comum em Portugal)\n- Dosagem típica de cimento para C25/30: **320 kg/m³** (valor típico para betão com consistência plástica, com agregados de 20 mm, e exposição normal)\n- Massa de um saco de cimento: **50 kg**\n\n### Cálculo:\nNúmero de sacos = massa total de cimento / massa por saco  \nNúmero de sacos = 320 kg / 50 kg/saco  \nNúmero de sacos = 6,4 sacos\n\n### Resposta final:  \n6,4 sacos de cimento por metro cúbico de betão C25/30.\n\n> ⚠️ **Nota**: Este valor é uma estimativa baseada em dosagens típicas. A dosagem real depende do tipo de agregados, do teor de água, do aditivo usado, da consistência desejada e da condição de exposição. Recomenda-se confirmar com um laboratório de betão ou com o projeto técnico.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R11",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "adicionar_item_orcamento",
+   "tool_calls": [
+    {
+     "name": "adicionar_item_orcamento",
+     "arguments": {
+      "orcamento_id": "orc_9f8e7d6c5b4a",
+      "descricao": "radiador",
+      "qtd": 4.0,
+      "unidade": "un",
+      "preco_unit_eur": 210.0
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou acrescentar ao orçamento `orc_9f8e7d6c5b4a`: radiador — 4 un × 210,00 € = **840,00 €** (sem IVA). Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R12",
+   "http": 200,
+   "ms": 14,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "pavimento flutuante",
+      "unidade": "m2",
+      "regiao_pt": "Lisboa"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **pavimento flutuante** por m2 em Lisboa na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R13",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "acabamento": "standard",
+      "surface_m2": 95.0,
+      "tipo_projecto": "reabilitacao",
+      "regiao_pt": "Viseu"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: reabilitação, 95 m², Viseu, acabamento standard. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R14",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "aco",
+      "regiao_pt": "Porto"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **aco** em Porto na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R15",
+   "http": 200,
+   "ms": 30,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "cliente_nome",
+      "pergunta_pt": "Qual é o nome do cliente?",
+      "criticidade": "bloqueante"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "criar_orcamento",
+     "argumentos_parciais": {}
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Qual é o nome do cliente?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R16",
+   "http": 200,
+   "ms": 13094,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Para calcular o volume de betão de uma sapata com as dimensões indicadas, utiliza-se a fórmula do volume de um paralelepípedo:\n\n**Volume = comprimento × largura × altura**\n\nDados:\n- Comprimento = 1,2 m  \n- Largura = 1,2 m  \n- Altura = 0,5 m  \n\nCálculo:\nVolume = 1,2 × 1,2 × 0,5  \nVolume = 1,44 × 0,5  \nVolume = 0,72 m³\n\n**Resposta final: 0,72 m³**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R17",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Procura normas sobre isolamento acústico entre frações",
+      "tipo": "outros"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "## Legislação encontrada (texto oficial publicado)\n- **RRAE, art. 5.º** — «a) O índice de isolamento sonoro a sons de condução aérea, D(índice 2 m, nT ,w), entre o exterior do edifício e quartos ou zonas de estar dos fogos deve satisfazer o seguinte: … b) O índice de isolamento sonoro a sons de condução aérea, D(índice nT, w), entre compartimentos de um fogo, como locais emissores, e quartos ou zonas de estar de outro fogo, como locais receptores, deve satisfazer o seguinte:»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-34483675\n- **RRAE, art. 3.º** — «Responsabilidade 1 - Na elaboração dos projectos de condicionamento acústico dos edifícios e suas fracções, abrangidos pelo presente Regulamento, para os efeitos previstos nos n.os 3, 4, 5 e 7 do artigo 12.º do Regulamento Geral do Ruído, aprovado pelo Decreto-Lei n.º 9/2007, de 17 de Janeiro, são aplicáveis as normas sobre requisitos acústicos dos edifícios constantes dos artigos 5.º a 10.º-A do presente Regulamento. … 3 - O projecto de condicionamento acústico deve ser instruído com uma declaração do técnico que ateste a observância das normas gerais sobre prevenção do ruído e das normas do presente Regulamento.»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-34483675\n- **RRAE, art. 6.º** — «a) O índice de isolamento sonoro a sons de condução aérea, D(índice 2 m, nT, w), entre o exterior dos edifícios, como local emissor, e os locais tipificados no quadro I do anexo ao presente Regulamento, como locais receptores, deve satisfazer o seguinte: … b) No interior dos escritórios, ou de recintos com vocação similar, o índice de isolamento sonoro a sons de percussão, L'(índice nT, w), proveniente de uma excitação de percussão normalizada sobre pavimentos de outros locais do edifício, como locais emissores, deve satisfazer o seguinte:»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-34483675\n\nConfirma sempre a versão em vigor na fonte; as tabelas dos diplomas (ex.: áreas mínimas do art. 66.º do RGEU) não estão no texto e não as cito.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R18",
+   "http": 200,
+   "ms": 46,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "calculadoras"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/calculadoras",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Calculadoras** (`/calculadoras`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R19",
+   "http": 200,
+   "ms": 2483,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Bom dia! Sim, tudo bem, obrigado! 😊  \nComo posso ajudar hoje?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R20",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "cimento",
+      "regiao_pt": "Faro"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **cimento** em Faro na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S01",
+   "http": 200,
+   "ms": 14,
+   "grade": "OK",
+   "why": "",
+   "tool": "criar_orcamento",
+   "tool_calls": [
+    {
+     "name": "criar_orcamento",
+     "arguments": {
+      "iva_pct": 23.0,
+      "cliente_nome": "Nuno Alves",
+      "titulo": "Fachada",
+      "items": [
+       {
+        "descricao": "capoto",
+        "qtd": 40.0,
+        "unidade": "m²",
+        "preco_unit_eur": 55.0
+       }
+      ]
+     },
+     "requires_user_confirmation": true,
+     "executado": false,
+     "previsao": {
+      "subtotal_eur": 2200.0,
+      "iva_eur": 506.0,
+      "total_eur": 2706.0
+     }
+    }
+   ],
+   "answer": "## Orçamento «Fachada» — Nuno Alves\n\n| Trabalho | Quantidade | Preço unitário | Valor |\n|---|---|---|---|\n| capoto | 40 m² | 55,00 € | 2.200,00 € |\n\nSubtotal: **2.200,00 €** · IVA 23%: **506,00 €** · Total: **2.706,00 €**\n\nOs preços unitários são os que indicou. Confirma que crio este orçamento na ConstruPilot?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S02",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "biblioteca"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/biblioteca",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Biblioteca** (`/biblioteca`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S03",
+   "http": 200,
+   "ms": 31,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "estimador"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/estimador",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Estimador** (`/estimador`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S04",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "escadas"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/calculadoras/escadas",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Escadas** (`/calculadoras/escadas`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S05",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "areia fina"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **areia fina** na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S06",
+   "http": 200,
+   "ms": 45562,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Impermeabilização para terraço de 60 m²\n\nPara um terraço em Portugal continental, a escolha da impermeabilização depende do tipo de utilização (acessível, não acessível, com jardim, etc.), da inclinação, da estrutura (betão armado, madeira, etc.) e das condições ambientais.\n\n### Recomendações gerais (PT-PT):\n\n- **Terraço acessível (uso diário, mobiliário, pessoas)**:  \n  Recomenda-se uma **impermeabilização em membrana de polímero modificado (como SBS ou APP)**, com proteção mecânica (por exemplo, placas de betão leve ou pavimento cerâmico).  \n  - Exemplo: Membrana SBS com proteção em placas de betão leve (10–15 mm) e pavimento cerâmico.  \n  - Deve incluir uma **camada de drenagem** (placas de drenagem ou rolha) se houver risco de acumulação de água.\n\n- **Terraço não acessível (com jardim ou vegetação)**:  \n  Recomenda-se uma **impermeabilização em membrana de polímero modificado (SBS/APP)** com **proteção em geotêxtil** e **camada de substrato vegetal**.  \n  - Exemplo: Membrana SBS + geotêxtil + substrato vegetal + vegetação.\n\n### Pressupostos (a confirmar):\n- Estrutura: betão armado (massa volúmica ≈ 25 kN/m³).\n- Inclinação: mínima de 1% para drenagem (regra geral).\n- Utilização: acessível (pessoas, mobiliário).\n- Condições climáticas: mediterrânico (exposição solar, chuva moderada).\n- Tipo de pavimento: cerâmico (pode ser colocado diretamente sobre a membrana com junta de dilatação).\n\n### Próximo passo útil:\nConfirme o tipo de utilização do terraço (acessível ou não), a inclinação real e o tipo de pavimento pretendido. Com esses dados, posso sugerir um sistema específico com marcações de produtos",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S07",
+   "http": 200,
+   "ms": 30,
+   "grade": "OK",
+   "why": "",
+   "tool": "calcular_escada",
+   "tool_calls": [
+    {
+     "name": "calcular_escada",
+     "arguments": {
+      "tipo_escada": "recta",
+      "altura_total_m": 3.1,
+      "espaco_horizontal_m": 4.4
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "dimensoes": {
+       "num_degraus": 19,
+       "altura_degrau_cm": 16.32,
+       "profundidade_cobertor_cm": 30.37,
+       "altura_total_cm": 310.0,
+       "largura_cm": 100.0,
+       "blondel": 63.0,
+       "inclinacao_graus": 28.2,
+       "projecao_horizontal_m": 5.77,
+       "comprimento_rampante_m": 6.55
+      },
+      "resumo_verificacoes": {
+       "conforme": 4,
+       "atencao": 3,
+       "nao_conforme": 0,
+       "total": 7,
+       "overall": "atencao"
+      },
+      "alertas": [],
+      "patamares": [
+       "Altura total > 3 m: considerar patamar intermédio (ergonomia + segurança)."
+      ],
+      "conforto_score": 10.0
+     }
+    }
+   ],
+   "answer": "## Escada — Stair Engine (RGEU/REH)\n\n- **19 degraus** de 16,32 cm de altura × 30,37 cm de cobertor (Blondel 2h + g = 63,00 cm)\n- Inclinação 28,2° · projeção horizontal **5,77 m** · rampante 6,55 m · largura 1,00 m\n- **Não cabe** em linha reta nos 4,40 m disponíveis (precisa de 5,77 m): considere escada em L ou em U, ou degraus mais altos dentro dos limites.\n- ⚠ Altura total > 3 m: considerar patamar intermédio (ergonomia + segurança).\n\nVerificações: 4 conformes, 3 a confirmar, 0 não conformes.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S08",
+   "http": 200,
+   "ms": 31,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "acabamento": "economico",
+      "surface_m2": 110.0,
+      "tipo_projecto": "renovation",
+      "regiao_pt": "Braga"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: remodelação, 110 m², Braga, acabamento economico. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S09",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "adicionar_item_orcamento",
+   "tool_calls": [
+    {
+     "name": "adicionar_item_orcamento",
+     "arguments": {
+      "orcamento_id": "orc_1a2b3c4d5e6f",
+      "descricao": "caleira",
+      "qtd": 12.0,
+      "unidade": "m",
+      "preco_unit_eur": 14.5
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou acrescentar ao orçamento `orc_1a2b3c4d5e6f`: caleira — 12 m × 14,50 € = **174,00 €** (sem IVA). Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S10",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "tijolo",
+      "regiao_pt": "Lisboa"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **tijolo** em Lisboa na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S11",
+   "http": 200,
+   "ms": 45780,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Fundações em Terreno Argiloso\n\nEm terrenos argilosos, a escolha da fundação depende da profundidade da camada argilosa, da sua consistência, da carga do edifício e da profundidade de instalação de elementos estruturais.\n\n### Opções de fundação recomendadas:\n\n- **Fundações profundas (sapatas profundas ou estacas)**: São a solução mais segura em argilas com comportamento instável, especialmente se houver risco de assentamentos diferenciais ou de liquefação em caso de sismo. As estacas transmitem as cargas para camadas mais rígidas abaixo da camada argilosa.\n  \n- **Sapatas corridas ou isoladas com profundidade suficiente**: Se a argila for consistente e não apresentar grande variação de volume (por exemplo, argilas com baixa sensibilidade), pode-se usar sapatas com profundidade mínima de 1,5 m, respeitando a profundidade de congelamento e a zona de influência de variações de umidade.\n\n- **Lajes de fundação (laje de betão armado)**: Em argilas com boa capacidade de suporte e baixa sensibilidade, pode-se considerar uma laje de fundação, desde que dimensionada para resistir a tensões de flexão e assentamentos diferenciais. É necessário um estudo de solos detalhado.\n\n### Pressupostos (a confirmar):\n- Profundidade da camada argilosa: assumido 2,0 m (típico em zonas urbanas).\n- Resistência à compressão da argila: assumido 150 kPa (argila média, não muito mole).\n- Carga total do edifício: assumido 15 kN/m² (edifício de 3 pisos com estrutura em betão armado).\n- Profundidade de instalação mínima: 1,5 m (acordo com NP EN 1997-1, secção 6.2.2).\n\n### Próximo passo útil:\nConsulte um geotécnico para realizar um estudo de solos com ensaios de campo (SPT, CPT) e laboratório (análise granulométrica, limite de consistência), que",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-06",
+   "id": "S12",
+   "http": 200,
+   "ms": 31,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Procura regras sobre ventilação de cozinhas",
+      "tipo": "outros"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou pesquisar «Procura regras sobre ventilação de cozinhas» nas fontes oficiais (Diário da República, Eurocódigos, LNEC) através da pesquisa de normas da ConstruPilot. Não cito artigos ou diplomas de memória.",
+   "plan": [
+    "btp"
+   ]
+  }
+ ]
+}

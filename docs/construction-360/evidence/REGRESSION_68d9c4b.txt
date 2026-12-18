@@ -1,0 +1,20 @@
+commit 68d9c4b dirty_tracked_files=0 python Python 3.13.18
+test_p2          rc=0  Ran 118 tests in 8.397s OK 
+parity           rc=0  PASS burst: only 200/429/503 (per-key concurrency cap, queue, overload) [200, 200, 200, 200, 200, 200] 31 / 31 passed 
+phase2           rc=0  PASS table: exact sum via rc_table sum(volume) = 266/5 (exato, 2 linhas consideradas) 49 / 49 
+worker           rc=0  PASS science exact integral x^2 0..2 = 8/3 {'status': 'exact_interpolant', 'value': '8/3', 'engine': 'rc577_science'} 15 / 15 
+worker_cancel    rc=0  5 / 5 
+admin_keys       rc=0  RESULT 94/94 OK 
+admin_persist    rc=0  RESULT 10/10 
+guardian         rc=0  14 / 14 
+channels         rc=0  
+channels: channels_test: 39 ok, 0 falhas
+note: no suite of this runner references python.wasm (grep of the logs); results identical with and without it
+test_omega_* (Python 3.13.18) at aef8e64:
+test_shipped_catalog_ids_exist_when_catalogue_present (test_omega_registries.ModelEntries.test_shipped_catalog_ids_exist_when_catalogue_present) ... skipped 'Omega catalogue not on this branch yet (fail-closed: every model ineligible)'
+Ran 143 tests in 41.732s
+OK (skipped=1)
+test_omega_* (Python 3.12.3) at aef8e64:
+test_shipped_catalog_ids_exist_when_catalogue_present (test_omega_registries.ModelEntries.test_shipped_catalog_ids_exist_when_catalogue_present) ... skipped 'Omega catalogue not on this branch yet (fail-closed: every model ineligible)'
+Ran 143 tests in 46.562s
+OK (skipped=1)

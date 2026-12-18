@@ -1,0 +1,58 @@
+"""Headless Chrome (REAL browser, REAL core/gateway; Ollama SIMULATED): the extended dashboard UI end-to-end."""
+import json, os, sys, time
+from playwright.sync_api import sync_playwright
+os.environ.setdefault("AUA_DATA", "/tmp/adm_d"); sys.path.insert(0, os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))); import keystore
+LBL = "ui-%d" % int(time.time()); C = "http://127.0.0.1:8000"; SH = "/tmp/shots"; os.makedirs(SH, exist_ok=True); res = []; errs = []
+def t(n, ok, i=""): res.append(bool(ok)); print(("PASS " if ok else "FAIL ") + n, str(i)[:140], flush=True)
+with sync_playwright() as p:
+    b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"]); ctx = b.new_context(viewport={"width": 1440, "height": 900}, permissions=["clipboard-read", "clipboard-write"]); pg = ctx.new_page()
+    pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None); pg.on("response", lambda r: errs.append("HTTP %d %s" % (r.status, r.url)) if r.status >= 400 else None); pg.on("pageerror", lambda e: errs.append(str(e)))
+    pg.goto(C); pg.wait_for_selector(".brand img")
+    _f = os.environ["AUA_DATA"] + "/ADMIN_SETUP_CODE.txt"; _pw = "Teste-Dashboard-Seguro-123"      # admin is real: setup (first run) or login (re-run), no silent auto-login
+    _r = ctx.request.post(C + "/admin/api/setup", data={"code": open(_f).read().split()[-1], "password": _pw}, headers={"Origin": C}) if os.path.exists(_f) else ctx.request.post(C + "/admin/api/login", data={"password": _pw}, headers={"Origin": C})
+    assert _r.status == 200, _r.text(); pg.reload(); pg.wait_for_selector(".brand img")
+    t("logótipo e navegação originais preservados", pg.locator(".brand img").count() == 1 and pg.locator(".nav[data-view=overview]").count() == 1 and pg.locator(".nav[data-view=play]").count() == 1)
+    t("novas secções na barra lateral", all(pg.locator(".nav[data-view=%s]" % v).count() == 1 for v in ("ops", "keys", "reqlive", "infra", "lab", "bench")))
+    pg.click(".nav[data-view=settings]"); pg.fill("#key", "testcorekey"); pg.click("#connect"); pg.wait_for_function("document.getElementById('authstate').textContent.includes('autenticada')")
+    t("funções originais: ligação com chave e métricas do núcleo", True); pg.screenshot(path=SH + "/0_overview.png")
+    pg.click(".nav[data-view=ops]"); pg.wait_for_selector("#o1:not(:text('—'))", timeout=8000); t("Operação: dados reais carregados com auto-login", pg.inner_text("#heading") == "Operação" and pg.locator("#o_svc").inner_text().count("Ativo") >= 3, pg.locator("#o_svc").inner_text()[:80]); pg.screenshot(path=SH + "/1_ops.png", full_page=True)
+    NAME = "Cliente <b>UI</b> " + LBL
+    pg.click(".nav[data-view=keys]"); pg.wait_for_selector("text=Criar nova chave API"); kt = pg.inner_text("#keys")
+    t("API Keys: menu «Chaves API», título «API Keys», descrição e botão principal", pg.inner_text("#heading") == "Chaves API" and "API Keys" in kt and "Cria e gere as chaves de acesso à Aurora API." in kt and "Criar nova chave API" in kt and pg.locator("#keys .pagehead button.primary").count() == 1, kt[:100].replace("\n", " "))
+    pg.click("button:has-text('Criar nova chave API')"); pg.wait_for_selector(".modal"); pg.click(".modal button.primary:has-text('Criar chave')"); t("nome obrigatório", "Indica o nome da chave" in pg.inner_text(".modal"))
+    mt = pg.inner_text(".modal"); t("modal: «Todas as capacidades disponíveis» (por omissão) e «Acesso restrito»; técnico escondido em «Configurações avançadas»", "Todas as capacidades disponíveis" in mt and "Acesso restrito" in mt and "Configurações avançadas" in mt and not pg.locator(".modal details.adv").evaluate("e=>e.open") and pg.locator(".modal input[value=all]").is_checked(), mt[:80])
+    pg.fill(".modal input[name=name]", NAME); pg.click(".modal details.adv summary"); pg.fill(".modal input[name=daily_tokens]", "5000"); pg.screenshot(path=SH + "/2_create.png"); pg.click(".modal button.primary:has-text('Criar chave')")
+    pg.wait_for_selector(".keybox"); k = pg.inner_text(".keybox").strip(); mt = pg.inner_text(".modal"); pg.screenshot(path=SH + "/2_newkey.png")
+    t("UI: chave chavedatuaaurora_ (≥256 bit) mostrada uma vez com a mensagem de segurança exata", k.startswith("chavedatuaaurora_") and len(k) - len("chavedatuaaurora_") >= 43 and "Guarda a tua chave API. Por motivos de segurança, não será possível voltar a visualizar a chave completa." in mt, (k[:24], len(k)))
+    t("botões: Copiar chave / Copiar configuração de integração / Concluir", all(x in mt for x in ("Copiar chave", "Copiar configuração de integração", "Concluir")))
+    pg.click("text=Copiar chave"); clip = pg.evaluate("navigator.clipboard.readText()"); t("botão copiar chave", clip == k)
+    pg.click("text=Copiar configuração de integração"); clip2 = pg.evaluate("navigator.clipboard.readText()"); t("configuração copiada (chave só na criação; autenticação, endpoints reais, limitações e segurança)", k in clip2 and "AURORA_BASE_URL" in clip2 and "curl" in clip2 and "TypeScript" in clip2 and "Authorization: Bearer" in clip2 and "Limitações conhecidas" in clip2 and "Segurança" in clip2)
+    pg.click(".modal button:has-text('Concluir')"); pg.wait_for_selector("#keys tr:has-text('UI')"); row = pg.locator("#keys tbody tr").filter(has_text=LBL)
+    e0 = next(x for x in keystore.list_keys() if x["label"] == NAME)
+    t("XSS: nome renderizado como texto", pg.locator("#keys b").count() == 0 and "Cliente <b>UI</b>" in row.inner_text())
+    t("tabela: chave mascarada (nunca completa), estado, criada, último uso", "…" in row.inner_text() and k not in pg.inner_text("#keys") and "Ativa" in row.inner_text() and "Nunca" in row.inner_text() and "hint" in e0 and k not in json.dumps(e0), row.inner_text().replace("\n", " ")[:120])
+    t("permissões por omissão = todas as capacidades públicas, nunca administração", sorted(e0["scopes"]) == sorted(keystore.config.SCOPES) and e0["daily_tokens"] == 5000 and not any("admin" in x for x in e0["scopes"]), e0["scopes"])
+    pg.screenshot(path=SH + "/3_keys.png", full_page=True)
+    def menu(item): row.locator(".menubtn").click(); pg.click(".menu button:has-text('%s')" % item)
+    row.locator(".menubtn").click(); mn = pg.inner_text(".menu"); t("menu de ações por chave", all(x in mn for x in ("Editar nome", "Configurar permissões", "Consultar utilização", "Suspender", "Rodar chave", "Revogar definitivamente")), mn.replace("\n", " | ")); pg.keyboard.press("Escape"); pg.click("body", position={"x": 5, "y": 5})
+    menu("Editar nome"); NAME2 = NAME + " R"; pg.fill(".modal input", NAME2); pg.click(".modal button.primary:has-text('Guardar')"); time.sleep(1.2); t("Editar nome", any(x["label"] == NAME2 for x in keystore.list_keys())); row = pg.locator("#keys tbody tr").filter(has_text=LBL)
+    menu("Configurar permissões"); pg.click(".modal input[value=restricted]"); pg.wait_for_selector(".modal input[data-g=scopes]"); [pg.uncheck(".modal input[data-g=scopes][value=%s]" % x) for x in keystore.config.SCOPES if x != "chat"]; pg.click(".modal button.primary:has-text('Guardar')"); time.sleep(1.2)
+    t("Configurar permissões (acesso restrito → só chat)", next(x for x in keystore.list_keys() if x["label"] == NAME2)["scopes"] == ["chat"])
+    menu("Copiar configuração de integração"); time.sleep(1); c3 = pg.evaluate("navigator.clipboard.readText()"); t("config posterior usa marcador, sem chave completa", "<CHAVE_API>" in c3 and k not in c3)
+    menu("Consultar utilização"); pg.wait_for_selector(".modal h2"); t("Consultar utilização", "Utilização" in pg.inner_text(".modal")); pg.click(".modal button:has-text('Fechar')"); pg.wait_for_selector(".modal", state="detached", timeout=5000)
+    menu("Suspender"); time.sleep(1.2); st = keystore.verify(k) is None and next(x for x in keystore.list_keys() if x["label"] == NAME2)["state"]; t("UI: suspender (sem confirmação desnecessária) → suspended, efeito imediato", st == "suspended", st)
+    pg.reload(); pg.wait_for_selector(".nav[data-view=keys]"); pg.click(".nav[data-view=keys]"); row = pg.locator("#keys tbody tr").filter(has_text=LBL); row.wait_for(); t("estado «Suspensa» visível", "Suspensa" in row.inner_text())
+    menu("Reativar"); time.sleep(1.2); t("UI: reativar", keystore.verify(k) is not None)
+    menu("Rodar chave"); pg.click(".modal button.primary:has-text('Rodar chave')"); pg.wait_for_selector(".keybox"); k2 = pg.inner_text(".keybox").strip(); t("UI: rodar chave → nova chave mostrada; a antiga deixa de funcionar de imediato", k2.startswith("chavedatuaaurora_") and k2 != k and keystore.verify(k) is None and keystore.verify(k2) is not None)
+    pg.click(".modal button:has-text('Concluir')"); time.sleep(1); row = pg.locator("#keys tbody tr").filter(has_text=LBL).filter(has_text="Ativa"); k = k2
+    menu("Revogar definitivamente"); t("UI: revogar pede confirmação (irreversível)", "irreversível" in pg.inner_text(".modal")); pg.click(".modal button.danger:has-text('Revogar definitivamente')"); time.sleep(1.5)
+    t("UI: revogar definitivamente", keystore.lookup(k)[1] == "revoked")
+    for v, sel in (("reqlive", "#r_tb table"), ("infra", "text=Guardian e filas"), ("lab", "#l_o"), ("bench", "#bench .card")):
+        pg.click(".nav[data-view=%s]" % v); pg.wait_for_selector(sel, timeout=8000); pg.screenshot(path=SH + "/5_%s.png" % v, full_page=True)
+    t("Infra/Requests/Lab/Bench renderizam", True)
+    pg.click(".nav[data-view=lab]"); pg.fill("#l_p", "Olá Aurora"); pg.click("button:has-text('Enviar') >> nth=0"); pg.wait_for_function("document.getElementById('l_o').textContent.includes('HTTP 200')", timeout=60000); t("Laboratório: chat real através do gateway", True)
+    pg.click("button:has-text('Calcular')"); pg.wait_for_function("document.getElementById('c_o').textContent.includes('HTTP 200')", timeout=30000); t("Laboratório: cálculo", True)
+    pg.click(".nav[data-view=play]"); t("Playground original continua acessível", pg.locator("#prompt").count() == 1 and pg.inner_text("#heading") == "Playground")
+    pg.set_viewport_size({"width": 800, "height": 900}); pg.click(".nav[data-view=ops]"); pg.screenshot(path=SH + "/6_narrow.png"); b.close()
+print(errs); bad = [e for e in errs if "favicon" not in e and not e.startswith("Failed to load resource")]; t("sem erros de consola/JS", not bad, bad[:3])
+print("RESULT %d/%d" % (sum(res), len(res))); sys.exit(0 if all(res) else 1)

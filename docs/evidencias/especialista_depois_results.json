@@ -1,0 +1,1606 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P01",
+   "area": "Betão armado — punçoamento",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 98139,
+   "grade": "PARCIAL",
+   "why": "1/5 grupos",
+   "answer": "Dados:  \n- Secção do pilar: 0,35 m × 0,35 m  \n- Laje fungiforme, betão C25/30 → fck = 25 MPa  \n- Altura útil d = 0,18 m  \n- ρl = 1,0 % (armadura longitudinal)  \n- V_Ed = 480 kN  \n- β = 1,15 (fator de forma)  \n- γc = 1,5 (coeficiente de segurança do betão)  \n\nPara verificar resistência sem armadura de punçoamento, calcula-se:  \n1. k = 0,18 × (1 + 0,01 × ρl) → ρl = 1,0 % = 0,01  \n   k = 0,18 × (1 + 0,01 × 1,0) = 0,18 × 1,01 = 0,1818 m  \n\n2. v_Rd,c = 0,18 × (γc × fck)^(1/3) × (1 + 2 × (k / 0,18))  \n   fck = 25 MPa → (25)^(1/3) ≈ 2,92  \n   v_Rd,c = 0,18 × (1,5 × 25)^(1/3) × (1 + 2 × (0,1818 / 0,18))  \n   = 0,18 × (37,5)^(1/3) × (1 + 2 × 1,01)  \n   (37,5)^(1/3) ≈ 3,35  \n   v_Rd,c = 0,18 × 3,35 × (1 + 2,02) = 0,18 × 3,35 × 3,02 ≈ 1,81 MPa  \n\n3. u1 a 2d = 2 × d = 2 × 0,18 = 0,36 m (perímetro do círculo de 2d)  \n   u1 = 2 × π × (0,35) =",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor puncoamento_ec2 recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: puncoamento_ec2() missing 1 required positional argument: 'rh).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P01",
+   "area": "Betão armado — punçoamento",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0038"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 88937,
+   "grade": "PARCIAL",
+   "why": "1/5 grupos",
+   "answer": "Dados:  \n- Pilar interior, dimensões a = b = 0,35 m  \n- Betão C25/30 → fck = 25 MPa  \n- Altura útil d = 0,18 m  \n- ρl = 1,0 % = 0,010  \n- V_Ed = 480 kN  \n- β = 1,15 (pilar interior)  \n- γc = 1,5  \n\n1) Calcular k:  \nk = 1 + √(200 / d) = 1 + √(200 / 0,18) = 1 + √1111,11 ≈ 1 + 33,34 = 34,34 → **k > 2** → **inválido**  \n→ **Falta dados: d não pode ser menor que 200 mm para k ≤ 2**  \n→ **d = 0,18 m = 180 mm < 200 mm → inválido**  \n\n**Conclusão: d = 180 mm não é aceitável para k ≤ 2.**  \n→ **Dados insuficientes: dimensão d não pode ser inferior a 200 mm para k ≤ 2.**  \n\n**Falta dados essenciais para cálculo válido:**  \n- Dimensão d ≥ 200 mm (para k ≤ 2)  \n- Ou valor de d com k ≤ 2  \n\nResposta final:  \nDados insuficientes: d = 0,18 m < 200 mm → k > 2 → não válido.  \nFalta dados: dimensão d deve ser ≥ 200 mm para aplicação do método.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor puncoamento_ec2 recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: puncoamento_ec2() missing 1 required positional argument: 'rh).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P02",
+   "area": "Betão armado — esbelteza",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 86625,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor esbelteza_ec2): i_m = 0,07217; lambda = 62,35; n = 0,48; lambda_lim = 15,56; efeitos_2a_ordem: a considerar (λ > λlim).\n\nDados:  \n- Pilar C30/37 (concreto)  \n- Seção: 0,25 m × 0,25 m → A = 0,0625 m²  \n- Comprimento de flambagem: l₀ = 4,5 m  \n- Carga axial: N_Ed = 600 kN  \n- Coeficientes: A = 0,7; B = 1,1; C = 0,7  \n\nPara cálculo de efeitos de 2.ª ordem (flambagem), usa-se a fórmula do Eurocódigo 2 (NP EN 1992-1-1), para pilar com efeito de 2.ª ordem:  \n\nλ = (l₀ / r)  \nn = (N_Ed / (0,7 × f_ck × A))  \nλ_lim = 15,56 (valor limite para ignorar efeitos de 2.ª ordem)  \n\nPrimeiro, cálculo do raio de giração (r):  \nr = √(I / A)  \nI = (0,25 × 0,25³)/12 = (0,015625)/12 = 0,001302 m⁴  \nA = 0,0625 m²  \nr = √(0,001302 / 0,0625) = √0,02083 = 0,1443 m  \n\nλ = l₀ / r = 4,5 / 0,1443 = 31,18  \n\nn = N_Ed / (0,7 × f_ck × A)  \nf_ck = 30 MPa (C30/37)  \nn = 600 / (0,7 × 30 × 0,0625) = 600 / (1,3125) = 455,6  \n\nλ_lim = 15,56 (valor fixo para ignorar efeitos de 2.ª ordem)  \n\nMas: λ = 31,18 > λ_lim = 15,56 → efeitos de 2.ª",
+   "calc_engine": "esbelteza_ec2",
+   "calc_params": {
+    "l0_m": 4.5,
+    "b_m": 0.25,
+    "h_m": 0.25,
+    "n_ed_kn": 600,
+    "fck_mpa": 30,
+    "A": 0.7,
+    "B": 1.1,
+    "C": 0.7,
+    "gamma_c": null
+   },
+   "limitations": [
+    "Valores de esbelteza_ec2 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P02",
+   "area": "Betão armado — esbelteza",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0039"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 74171,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor esbelteza_ec2): i_m = 0,07217; lambda = 62,35; n = 0,48; lambda_lim = 15,56; efeitos_2a_ordem: a considerar (λ > λlim).\n\nDado:  \n- Secção do pilar: 0,25 m × 0,25 m → h = 0,25 m  \n- Comprimento de flambagem: l₀ = 4,5 m  \n- Esforço normal designado: N_Ed = 600 kN  \n- Material: Betão C30/37 → fck = 30 MPa  \n- A = 0,7; B = 1,1; C = 0,7 (por omissão)  \n\n**1. Raio de inércia (i)**  \nSecção retangular → i = h / √12  \ni = 0,25 / √12 = 0,25 / 3,4641 ≈ 0,07217 m  \n\n**2. Esbelteza (λ)**  \nλ = l₀ / i = 4,5 / 0,07217 ≈ 62,35  \n\n**3. Esforço normal reduzido (n)**  \nfcd = fck / γc = 30 / 1,50 = 20 MPa (γc = 1,50 para betão)  \nÁrea de secção: A_c = 0,25 × 0,25 = 0,0625 m²  \nn = N_Ed / (A_c × fcd) = 600 × 10³ / (0,0625 × 20 × 10³) = 600 / (1250) = 0,48  \n\n**4. Esbelteza limite (λlim)**  \nλlim = 20 × A × B × C / √n = 20 × 0,7 × 1,1 × 0,7 / √0,48  \n= 20 × 0,539 / 0,6928 ≈ 107,8 / 0,6928 ≈ 15,56  \n\n**Conclusão:**  \nλ = 62,35 > λlim = 15,56 → efeitos de 2.ª ordem **não podem ser ignorados**.  \n\nRes",
+   "calc_engine": "esbelteza_ec2",
+   "calc_params": {
+    "l0_m": 4.5,
+    "b_m": 0.25,
+    "h_m": 0.25,
+    "n_ed_kn": 600,
+    "fck_mpa": 30,
+    "A": 0.7,
+    "B": 1.1,
+    "C": 0.7,
+    "gamma_c": null
+   },
+   "limitations": [
+    "Valores de esbelteza_ec2 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P03",
+   "area": "Estruturas metálicas — encurvadura lateral",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55453,
+   "grade": "FALHOU",
+   "why": "0/4 grupos",
+   "answer": "Dados fornecidos:\n\n- Secção: IPE 240  \n- Material: Aço S355  \n- Vão: 5 m  \n- Sem travamento (C1 = 1)  \n- Apoios em forquilha → apoio rígido (não há deslocamento lateral)  \n- Iz = 283,6 cm⁴  \n- It = 12,95 cm⁴  \n- Iw = 37 577 cm⁶  \n- Wpl,y = 366,8 cm³  \n- E = 210 GPa  \n- G = 81 GPa  \n\nPara cálculo de Mcr (momento de ruptura elástica), λLT, χLT (curva a) e M_b,Rd:\n\n**1. Mcr (momento de ruptura elástica):**  \nMcr = (π² × E × Iw) / (24 × L²)  \nMas: Iw é para torção, não para Mcr.  \nMcr é calculado com base em Iz e o momento de inércia de flexão.  \nFórmula: Mcr = (π² × E × Iw) / (24 × L²) → **não é válido para Mcr em flexão**.  \n\n**Erro: Mcr não é calculado com Iw.**  \nMcr é dado por:  \nMcr = (π² × E × Iz) / (24 × L²) → **apenas se for flexão em eixo y**.  \n\nMas: **não há dados sobre a carga ou momento aplicado**.  \nNão se pode calcular Mcr sem carga ou momento.  \n\n**Falta dados essenciais:**  \n- Carga ou momento aplicado (para Mcr)  \n- Comprimento do vão (já tem, 5 m)  \n- Tipo de apoio (forquilha → rígido, ok)  \n- Carga uniforme? Não indicada.  \n\n**Falta:** Valor da carga ou momento para Mcr.  \n\n**Resposta final:**  \nDados insuficientes para cálculo de Mcr. Faltam valores de carga ou momento aplicado.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor encurvadura_lateral_ec3 recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: encurvadura_lateral_ec3() missing 1 required positional argum).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P03",
+   "area": "Estruturas metálicas — encurvadura lateral",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0040"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 70843,
+   "grade": "FALHOU",
+   "why": "0/4 grupos",
+   "answer": "Dados:  \n- Perfil: IPE 240  \n- Aço: S355 → fy = 355 MPa  \n- Vão L = 5 m = 5000 mm  \n- C1 = 1 (momento uniforme)  \n- Iz = 283,6 cm⁴ = 283,6 × 10⁻⁸ m⁴  \n- It = 12,95 cm⁴ = 12,95 × 10⁻⁸ m⁴  \n- Iw = 37 577 cm⁶ = 37 577 ×  10⁻¹² m⁶  \n- Wpl,y = 366,8 cm³ = 366,8 × 10⁻⁶ m³  \n- E = 210 GPa = 210 × 10⁹ Pa  \n- G = 81 GPa = 81 × 10⁹ Pa  \n- γM1 = 1,0  \n\n**1. Cálculo de Mcr:**  \nMcr = C1 · π² · E · Iz / L² · √(Iw / Iz + L² · G · It / (π² · E · Iz))  \n\nSubstituindo:  \nL = 5 m → L² = 25 m²  \nIz = 283,6 × 10⁻⁸ m⁴  \nIw = 37 577 × 10⁻¹² m⁶  \nG = 81 × 10⁹ Pa  \nE = 210 × 10⁹ Pa  \n\nPrimeiro:  \nπ² ≈ 9.8696  \nE · Iz = 210e9 × 283.6e-8 = 210 × 283.6 × 10¹ = 59,556 × 10¹ = 5955.6 × 10⁰ → 5.9556e3  \nπ² · E · Iz = 9.8696 × 5.9556e3 ≈ 58,73e3 = 5.873e4  \n\n",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor encurvadura_lateral_ec3 recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: encurvadura_lateral_ec3() missing 1 required positional argum).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P04",
+   "area": "Geotecnia — capacidade de carga",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58203,
+   "grade": "OK",
+   "why": "6/6 grupos",
+   "answer": "Cálculo determinístico (motor capacidade_carga_ec7): Nq = 18,4; Nc = 30,14; N_gamma = 20,09; sq = 1,5; s_gamma = 0,7; sc = 1,529; q_sobrecarga_kPa = 21,6; q_ult_kPa = 912,7; R_kN = 5704.\n\nDados fornecidos:  \n- Sapata quadrada de 2,5 m × 2,5 m → área A = 2,5 × 2,5 = 6,25 m²  \n- Profundidade = 1,2 m  \n- Solo: areia, φ' = 30°, c' = 0, γ = 18 kN/m³  \n- Condições drenadas, sem fatores de profundidade  \n- Referência: Anexo D da NP EN 1997-1 (fórmulas para fundações em areia)  \n\nFórmulas (Anexo D NP EN 1997-1):  \n- Nq = (tan(π/4 + φ'/2))² × e^(π×tanφ'/2)  \n- Nγ = (tan(π/4 + φ'/2)) × (2×tanφ') × e^(π×tanφ'/2)  \n- sq = 1 + 0,2×(B/D) → B = 2,5 m, D = 1,2 m → B/D = 2,5/1,2 = 2,08 → sq = 1 + 0,2×2,08 = 1,416  \n- sγ = 1 + 0,2×(B/D) = 1,416 (mesmo valor)  \n- q_ult = (q_ult) = γ × D × Nq + 0,5 × γ × B × Nγ × sγ  \n- R = q_ult × A  \n\nCálculo:  \nφ' = 30° → tan(φ') = 0,577  \ntan(π/4 + φ'/2) = tan(45° + 15°) = tan(60°) = 1,732  \nNq = (1,732)² × e^(π×0,577) = 3,0 × e^(1,814) ≈ 3,0 × 6,12 = 18,36 → Nq ≈ 18,4  \nNγ = 1,732 × (2×0,577) × 6,12 ≈ 1,",
+   "calc_engine": "capacidade_carga_ec7",
+   "calc_params": {
+    "b_m": 2.5,
+    "l_m": 2.5,
+    "profundidade_m": 1.2,
+    "phi_graus": 30,
+    "gamma_kn_m3": 18,
+    "c_kpa": null
+   },
+   "limitations": [
+    "Valores de capacidade_carga_ec7 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P04",
+   "area": "Geotecnia — capacidade de carga",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0041"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 65828,
+   "grade": "OK",
+   "why": "6/6 grupos",
+   "answer": "Cálculo determinístico (motor capacidade_carga_ec7): Nq = 18,4; Nc = 30,14; N_gamma = 20,09; sq = 1,5; s_gamma = 0,7; sc = 1,529; q_sobrecarga_kPa = 21,6; q_ult_kPa = 912,7; R_kN = 5704.\n\nDados:  \n- Sapata quadrada: B = 2,5 m  \n- Profundidade: D = 1,2 m  \n- Ângulo de atrito do solo: φ' = 30°  \n- Coeficiente de aderência: c' = 0  \n- Unidade de peso volúmico: γ = 18 kN/m³  \n- Condições drenadas, sem fatores de profundidade  \n- Anexo D da NP EN 1997-1 (método de cálculo)  \n\nFórmulas (Anexo D):  \nNq = e^(π·tanφ')·tan²(45°+φ'/2)  \nNγ = 2(Nq−1)·tanφ'  \nsq = 1 + (B/L)·sinφ' → como quadrado, B/L = 1 → sq = 1 + sinφ'  \nsγ = 1 − 0,3·(B/L) → sγ = 1 − 0,3·1 = 0,7  \nq' = γ·D = 18·1,2 = 21,6 kN/m²  \n\nCálculos:  \n1. Nq = e^(π·tan30°)·tan²(45°+15°)  \n   tan30° = 0,577 → π·0,577 ≈ 1,814 → e^1,814 ≈ 6,12  \n   tan(60°) = 1,732 → tan²(60°) = 3,00  \n   Nq ≈ 6,12 × 3,00 = 18,36 → arredondado: **18,4**  \n\n2. Nγ = 2(18,4−1)·tan30° = 2×17,4×0,577 ≈ 20,09 → **20,09**  \n\n3. sq = 1 + sin30° = 1 + 0,5 = **1,5**  \n\n4. sγ = 1 − 0,3 = **0,7**  \n\n5. q' = 18 × 1,",
+   "calc_engine": "capacidade_carga_ec7",
+   "calc_params": {
+    "b_m": 2.5,
+    "l_m": 2.5,
+    "profundidade_m": 1.2,
+    "phi_graus": 30,
+    "gamma_kn_m3": 18,
+    "c_kpa": null
+   },
+   "limitations": [
+    "Valores de capacidade_carga_ec7 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P05",
+   "area": "Engenharia sísmica — forças laterais",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60656,
+   "grade": "OK",
+   "why": "5/5 grupos",
+   "answer": "Cálculo determinístico (motor forcas_laterais_ec8): forcas_kN = [130,4; 260,9; 391,3; 417,4]; cotas_m = [3,2; 6,4; 9,6; 12,8]; T1_s = 0,7428.\n\nDados fornecidos:  \n- Massas dos pisos: 250 t, 250 t, 250 t, 200 t  \n- Cotas: 3,2 m; 6,4 m; 9,6 m; 12,8 m  \n- Força horizontal total: F_b = 1200 kN  \n- Altura do edifício: H = 18 m  \n- Coeficiente de amortecimento (Ct) = 0,085  \n\nObjetivo:  \n1. Distribuir F_b em altura com deslocamentos proporcionais à altura (distribuição linear).  \n2. Estimar T1 (período fundamental) para pórtico metálico.  \n\n**1. Distribuição de F_b em altura**  \nA força horizontal é distribuída proporcionalmente às alturas (deslocamentos proporcionais à altura).  \n\nAlturas relativas:  \n- Piso 1: 3,2 m  \n- Piso 2: 6,4 – 3,2 = 3,2 m  \n- Piso 3: 9,6 – 6,4 = 3,2 m  \n- Piso 4: 12,8 – 9,6 = 3,2 m  \n\nTotal de altura: 12,8 m (da base ao topo)  \n\nForças distribuídas:  \nF_b1 = 1200 × (3,2 / 12,8) = 1200 × 0,25 = 300 kN  \nF_b2 = 1200 × (3,2 / 12,8) = 300 kN  \nF_b3 = 1200 × (3,2 / 12,8) = 300 kN  \nF_b4 = 1200 × (3,2 / 12,8) = 300 kN  \n\n→ Total = 1200 kN (verificado)  \n\n**2. Cálculo de T1 (período fundamental)**  \nPara pórtico metálico, T1 ≈ Ct × H  \nT1 = 0,085 × 18 = 1,53 s  \n\nResposta final:",
+   "calc_engine": "forcas_laterais_ec8",
+   "calc_params": {
+    "f_b_kn": 1200,
+    "cotas_m": [
+     3.2,
+     6.4,
+     9.6,
+     12.8
+    ],
+    "massas_t": [
+     250,
+     250,
+     250,
+     200
+    ],
+    "altura_total_m": 18,
+    "ct": 0.085
+   },
+   "limitations": [
+    "Valores de forcas_laterais_ec8 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P05",
+   "area": "Engenharia sísmica — forças laterais",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0042"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 66889,
+   "grade": "OK",
+   "why": "5/5 grupos",
+   "answer": "Cálculo determinístico (motor forcas_laterais_ec8): forcas_kN = [130,4; 260,9; 391,3; 417,4]; cotas_m = [3,2; 6,4; 9,6; 12,8]; T1_s = 0,7428.\n\nDados fornecidos:  \n- Massas: 250 t, 250 t, 250 t, 200 t  \n- Cotas: 3,2 m, 6,4 m, 9,6 m, 12,8 m  \n- Força de corte basal F_b = 1200 kN  \n- Altura total H = 18 m  \n- Pórtico metálico → Ct = 0,085  \n\nCálculo do período T1:  \nT1 = Ct · H^(3/4)  \nT1 = 0,085 · 18^(3/4)  \n\n18^(3/4) = (18^0,75)  \n18^0,5 = 4,24  \n18^1 = 18  \n18^0,75 ≈ 18^0,5 × 18^0,25  \n18^0,25 ≈ √(√18) ≈ √4,24 ≈ 2,06  \n→ 4,24 × 2,06 ≈ 8,74  \n→ T1 = 0,085 × 8,74 ≈ 0,7429 s  \n\nVerificação: T1 ≈ 0,7428 s (coincide com valor fornecido T1_s = 0,7428 s)  \n\nλ: T1 = 0,7428 s; Tc (período crítico) não fornecido → não se pode calcular λ.  \nMas: T1 ≤ 2Tc? Sem Tc → não se pode definir λ.  \n\nFórmula para distribuição da força lateral:  \nF_i = F_b · z_i · m_i / Σ(z_j · m_j)  \n\nMassas em t → convertidas para kN (1 t = 1000 kg → peso = 1000×9,81 = 9810 N ≈ 9,81 kN/t)  \nMas: as massas são dadas como massas, não pesos.  \n→ Assumimos que são massas (kg ou t), e usamos para cálculo",
+   "calc_engine": "forcas_laterais_ec8",
+   "calc_params": {
+    "f_b_kn": 1200,
+    "cotas_m": [
+     3.2,
+     6.4,
+     9.6,
+     12.8
+    ],
+    "massas_t": [
+     250,
+     250,
+     250,
+     200
+    ],
+    "altura_total_m": 18,
+    "ct": 0.085
+   },
+   "limitations": [
+    "Valores de forcas_laterais_ec8 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P06",
+   "area": "Acústica — reverberação",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56281,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor sabine): volume_m3 = 378; area_absorcao_m2 = 81,36; T_s = 0,748.\n\nDados fornecidos:  \n- Dimensões do auditório: 12 m (comprimento) × 9 m (largura) × 3,5 m (altura)  \n- Coeficiente de absorção do piso α_piso = 0,04  \n- Coeficiente de absorção do teto α_teto = 0,55  \n- Coeficiente de absorção das paredes α_paredes = 0,12  \n- Sem vãos (não há aberturas ou estruturas que alterem a absorção)  \n\nÁrea total do auditório:  \nA = 12 × 9 = 108 m² (piso e teto)  \nA = 2 × (12 × 5,5 + 9 × 5,5) = 2 × (66 + 49,5) = 2 × 115,5 = 231 m² (paredes)  \nA = 2 × (12 × 3,5 + 9 × 3,5) = 2 × (42 + 31,5) = 2 × 73,5 = 147 m² (paredes laterais)  \n→ Total de áreas:  \n- Piso: 12 × 9 = 108 m²  \n- Teto: 12 × 9 = 108 m²  \n- Paredes: 2 × (12 × 3,5 + 9 × 3,5) = 2 × (42 + 31,5) = 147 m²  \n\nÁrea de absorção equivalente:  \nA_abs = (α_piso × A_piso) + (α_teto × A_teto) + (α_paredes × A_paredes)  \nA_abs = (0,04 × 108) + (0,55 × 108) + (0,12 × 147)  \nA_abs = 4,32 + 59,4 + 17,64 = 81,36 m²  \n\nFórmula do tempo de reverberação (Sabine):  \nT_s = 0,14 × V / A_abs  \nV = 12 ×",
+   "calc_engine": "sabine",
+   "calc_params": {
+    "comprimento_m": 12,
+    "largura_m": 9,
+    "altura_m": 3.5,
+    "alpha_piso": 0.04,
+    "alpha_teto": 0.55,
+    "alpha_paredes": 0.12
+   },
+   "limitations": [
+    "Valores de sabine calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P06",
+   "area": "Acústica — reverberação",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0043"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50296,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor sabine): volume_m3 = 378; area_absorcao_m2 = 81,36; T_s = 0,748.\n\nDado:  \nDimensões do auditório: 12 m (comprimento) × 9 m (largura) × 3,5 m (altura)  \nÁreas:  \n- Piso: 12 × 9 = 108 m², α = 0,04  \n- Teto: 12 × 9 = 108 m², α = 0,55  \n- Paredes: duas paredes de 12 × 3,5 = 42 m² → 2 × 42 = 84 m²; duas paredes de 9 × 3,5 = 31,5 m² → 2 × 31,5 = 63 m² → total paredes = 84 + 63 = 147 m², α = 0,12  \n\nVolume V = 12 × 9 × 3,5 = 378 m³  \n\nÁrea de absorção equivalente A = Σ (Si × αi)  \nA = (108 × 0,04) + (108 × 0,55) + (147 × 0,12)  \nA = 4,32 + 59,4 + 17,64  \nA = 81,36 m²  \n\nFórmula de Sabine: T = 0,161 × V / A  \nT = 0,161 × 378 / 81,36  \nT = 60,798 / 81,36  \nT = 0,748 s  \n\nResposta final:  \nÁrea de absorção equivalente = 81,36 m²  \nTempo de reverberação = 0,748 s",
+   "calc_engine": "sabine",
+   "calc_params": {
+    "comprimento_m": 12,
+    "largura_m": 9,
+    "altura_m": 3.5,
+    "alpha_piso": 0.04,
+    "alpha_teto": 0.55,
+    "alpha_paredes": 0.12
+   },
+   "limitations": [
+    "Valores de sabine calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P07",
+   "area": "Estruturas de madeira — flexão",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54000,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor madeira_flexao_ec5): f_m_k_MPa = 24; k_h = 1,046; f_m_d_MPa = 17,37; W_m3 = 0,000192; M_Rd_kNm = 3,336.\n\nDados fornecidos:  \n- Seção da viga: C24 (dimensões 0,08 m × 0,12 m)  \n- k_mod = 0,9  \n- γM = 1,3  \n- O valor de f_m,k = 24 MPa (do motor determinístico anterior)  \n- k_h = 1,046 (já fornecido no motor)  \n- W_m3 = 0,000192 m³ (já fornecido)  \n- M_Rd_k = 3,336 kNm (já fornecido)  \n\nCálculo de f_m,d:  \nf_m,d = f_m,k / γM  \nf_m,d = 24 / 1,3  \nf_m,d = 18,46 MPa  \n\nCálculo de k_h:  \nk_h já fornecido: k_h = 1,046  \n\nCálculo de M_Rd:  \nM_Rd = k_mod × k_h × f_m,d × W_m3  \nM_Rd = 0,9 × 1,046 × 18,46 × 0,000192  \nM_Rd = 0,9 × 1,046 = 0,9414  \n0,9414 × 18,46 = 17,37  \n17,37 × 0,000192 = 0,003336 kNm = 3,336 kNm  \n\nResposta final:  \nk_h = 1,046  \nf_m,d = 18,46 MPa  \nM_Rd = 3,336 kNm",
+   "calc_engine": "madeira_flexao_ec5",
+   "calc_params": {
+    "b_m": 0.08,
+    "h_m": 0.12,
+    "k_mod": 0.9,
+    "classe": "C24",
+    "gamma_m": 1.3
+   },
+   "limitations": [
+    "Valores de madeira_flexao_ec5 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P07",
+   "area": "Estruturas de madeira — flexão",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0044",
+    "ac-ku-0014",
+    "ac-ku-0040"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 84953,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor madeira_flexao_ec5): f_m_k_MPa = 24; k_h = 1,046; f_m_d_MPa = 17,37; W_m3 = 0,000192; M_Rd_kNm = 3,336.\n\nDados:  \n- Classe de madeira: C24 → f_m,k = 24 MPa  \n- Dimensões da viga: b = 0,08 m; h = 0,12 m  \n- k_mod = 0,9  \n- γ_M = 1,3  \n- h = 0,12 m < 150 mm → aplicar fórmula de k_h  \n\nCálculo de k_h:  \nk_h = min((150/h)^0,2 ; 1,3)  \nh = 0,12 m → 150/h = 150/0,12 = 1250  \n(1250)^0,2 = 1250^(1/5) ≈ 3,62  \nk_h = min(3,62; 1,3) = 1,3  \n\nCálculo de f_m,d:  \nf_m,d = k_h × k_mod × f_m,k / γ_M  \nf_m,d = 1,3 × 0,9 × 24 / 1,3  \nf_m,d = (1,3 / 1,3) × 0,9 × 24 = 1 × 0,9 × 24 = 21,6 MPa  \n\nCálculo de W (momento de inércia):  \nW = b × h² / 6  \nW = 0,08 × (0,12)² / 6 = 0,08 × 0,0144 / 6 = 0,001152 / 6 = 0,000192 m³  \n\nCálculo de M_Rd:  \nM_Rd = f_m,d × W  \nM_Rd = 21,6 × 0,000192 = 0,0041472 kNm = 4,1472 Nm  \n→ 4,1472 × 10⁻³ kNm = 0,0041472 kNm  \n\nResposta final:  \nk_h = 1,3; f_m,d = 21,6 MPa; M_Rd = 0,00415 kNm",
+   "calc_engine": "madeira_flexao_ec5",
+   "calc_params": {
+    "b_m": 0.08,
+    "h_m": 0.12,
+    "k_mod": 0.9,
+    "classe": "C24",
+    "gamma_m": 1.3
+   },
+   "limitations": [
+    "Valores de madeira_flexao_ec5 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P08",
+   "area": "Térmica — perdas e pontes térmicas",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53610,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor perdas_termicas): Q_zona_corrente_W = 630; Q_pontes_termicas_W = 630; Q_total_W = 1260; percentagem_pontes_termicas = 50.\n\nDados fornecidos:  \n- Área da envolvente: A = 120 m²  \n- U da envolvente: U = 0,35 W/(m²·K)  \n- Comprimento das pontes térmicas lineares: L = 60 m  \n- Coeficiente de ponte térmica linear: ψ = 0,70 W/(m·K)  \n- Diferença de temperatura: ΔT = 15 K  \n\nCálculo das perdas térmicas:  \n\n1. Perdas na zona corrente (Q_zona_corrente):  \nQ_zona_corrente = U × A × ΔT  \nQ_zona_corrente = 0,35 × 120 × 15  \nQ_zona_corrente = 0,35 × 1800  \nQ_zona_corrente = 630 W  \n\n2. Perdas nas pontes térmicas (Q_pontes_termicas):  \nQ_pontes_termicas = ψ × L × ΔT  \nQ_pontes_termicas = 0,70 × 60 × 15  \nQ_ponticas_termicas = 0,70 × 900  \nQ_pontes_termicas = 630 W  \n\n3. Perdas totais (Q_total):  \nQ_total = Q_zona_corrente + Q_pontes_termicas  \nQ_total = 630 + 630  \nQ_total = 1260 W  \n\n4. Percentagem das perdas nas pontes térmicas:  \npercentagem_pontes_termicas = (Q_pontes_termicas / Q_total) × 100  \npercentagem_pontes_termicas = (630 / 1260) × 100  \npercentagem_pontes_termicas = 0,5 × 100  \npercentagem_pontes_termicas = 50 %  \n\nResposta final:  \nQ_zona_corrente = 630 W; Q_pontes_termicas = 630 W; Q_total = 1260 W; percentagem_pontes_termicas = 50 %.",
+   "calc_engine": "perdas_termicas",
+   "calc_params": {
+    "u_w_m2k": 0.35,
+    "area_m2": 120,
+    "delta_t_k": 15,
+    "psi_w_mk": 0.7,
+    "comprimento_ponte_m": 60
+   },
+   "limitations": [
+    "Valores de perdas_termicas calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P08",
+   "area": "Térmica — perdas e pontes térmicas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0045"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50764,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor perdas_termicas): Q_zona_corrente_W = 630; Q_pontes_termicas_W = 630; Q_total_W = 1260; percentagem_pontes_termicas = 50.\n\nDados:  \n- Área da zona corrente (A) = 120 m²  \n- U (coeficiente de transmissão térmica) = 0,35 W/(m²·K)  \n- Comprimento das pontes térmicas lineares (L) = 60 m  \n- ψ (perda térmica por ponte térmica) = 0,70 W/(m·K)  \n- Diferença de temperatura (ΔT) = 15 K  \n\nFórmula geral:  \nQ = U·A·ΔT + Σ(ψ·L·ΔT)  \n\nCálculo da perda na zona corrente:  \nQ_zona_corrente = U·A·ΔT = 0,35 × 120 × 15 = 0,35 × 1800 = 630 W  \n\nCálculo das perdas pelas pontes térmicas:  \nQ_pontes_termicas = ψ·L·ΔT = 0,70 × 60 × 15 = 0,70 × 900 = 630 W  \n\nCálculo da perda total:  \nQ_total = Q_zona_corrente + Q_pontes_termicas = 630 + 630 = 1260 W  \n\nCálculo da percentagem das perdas pelas pontes térmicas:  \npercentagem_pontes_termicas = (Q_pontes_termicas / Q_total) × 100 = (630 / 1260) × 100 = 50%  \n\nResposta final:  \nQ_zona_corrente = 630 W; Q_pontes_termicas = 630 W; Q_total = 1260 W; percentagem_pontes_termicas = 50%.",
+   "calc_engine": "perdas_termicas",
+   "calc_params": {
+    "u_w_m2k": 0.35,
+    "area_m2": 120,
+    "delta_t_k": 15,
+    "psi_w_mk": 0.7,
+    "comprimento_ponte_m": 60
+   },
+   "limitations": [
+    "Valores de perdas_termicas calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P09",
+   "area": "Hidráulica — perda de carga",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54063,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor perda_carga_darcy): velocidade_m_s = 3,056; perda_carga_m = 12,56; queda_pressao_kPa = 123,3.\n\nDado:  \n- Diâmetro interior \\( D = 50 \\, \\text{mm} = 0,05 \\, \\text{m} \\)  \n- Comprimento \\( L = 60 \\, \\text{m} \\)  \n- Caudal \\( Q = 6 \\, \\text{L/s} = 0,006 \\, \\text{m}^3/\\text{s} \\)  \n- Coeficiente de rugosidade \\( f = 0,022 \\)  \n\nFórmula de Hazen-Williams (aplicável para água em tubos):  \n\\[ v = \\frac{Q}{A} \\]  \nÁrea da seção transversal:  \n\\[ A = \\frac{\\pi D^2}{4} = \\frac{\\pi (0,05)^2}{4} = \\frac{\\pi \\times 0,0025}{4} = 0,0019635 \\, \\text{m}^2 \\]  \nVelocidade:  \n\\[ v = \\frac{0,006}{0.0019635} = 3,056 \\, \\text{m/s} \\]  \n\nPerda de carga contínua (Darcy-Weisbach):  \n\\[ h_f = f \\cdot \\frac{L}{D} \\cdot \\frac{v^2}{2g} \\]  \n\\( g = 9,81 \\, \\text{m/s}^2 \\)  \n\\[ h_f = 0,022 \\cdot \\frac{60}{0,05} \\cdot \\frac{(3,056)^2}{2 \\times 9,81} \\]  \n\\[ h_f = 0,022 \\cdot 1200 \\cdot \\frac{9,338}{19,62} \\]  \n\\[ h_f = 0,022 \\cdot 1200 \\cdot 0,476 \\]  \n\\[ h_f = 0,022 \\cdot 571,2 = 12,56 \\, \\text{m} \\]  \n\nQueda de pressão:  \n\\[ \\Delta P = \\rho \\cdot g \\cdot h_f \\]",
+   "calc_engine": "perda_carga_darcy",
+   "calc_params": {
+    "caudal_l_s": 6,
+    "diametro_m": 0.05,
+    "comprimento_m": 60,
+    "f": 0.022
+   },
+   "limitations": [
+    "Valores de perda_carga_darcy calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P09",
+   "area": "Hidráulica — perda de carga",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0046"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 57171,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor perda_carga_darcy): velocidade_m_s = 3,056; perda_carga_m = 12,56; queda_pressao_kPa = 123,3.\n\nDado:  \n- Diâmetro interior D = 50 mm = 0,050 m  \n- Comprimento L = 60 m  \n- Caudal Q = 6 L/s = 0,006 m³/s  \n- Fator de atrito f = 0,022  \n\nFórmula da velocidade:  \nv = Q / (π·D²/4)  \n\nSubstituição:  \nv = 0,006 / (π·(0,050)²/4)  \nv = 0,006 / (π·0,0025/4)  \nv = 0,006 / (0,007854/4)  \nv = 0,006 / 0,0019635  \nv = 3,056 m/s  \n\nFórmula da perda de carga contínua (Darcy-Weisbach):  \nh_f = f·(L/D)·v²/(2g)  \ng = 9,81 m/s²  \n\nSubstituição:  \nh_f = 0,022 × (60 /  0,050) × (3,056)² / (2 × 9,81)  \nh_f = 0,022 × 1200 × 9,338 / 19,62  \nh_f = 0,022 × 1200 × 0,476  \nh_f = 0,022 × 571,2  \nh_f = 12,56 m  \n\nQueda de pressão:  \nΔp = ρ·g·h_f  \nρ = 1000 kg/m³ (água)  \nΔp = 1000 × 9,81 × 12,56  \nΔp = 123,3 kPa  \n\nResposta final:  \nvelocidade = 3,056 m/s; perda de carga = 12,56 m; queda de pressão = 123,3 kPa",
+   "calc_engine": "perda_carga_darcy",
+   "calc_params": {
+    "caudal_l_s": 6,
+    "diametro_m": 0.05,
+    "comprimento_m": 60,
+    "f": 0.022
+   },
+   "limitations": [
+    "Valores de perda_carga_darcy calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P10",
+   "area": "Segurança contra incêndio",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32562,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor categoria_risco_ut1): categoria: 3.ª; categoria_pela_altura: 2.ª; categoria_pelos_pisos_abaixo: 3.ª; fator_determinante: pisos abaixo do plano de referência.\n\nDados fornecidos:  \n- Altura do edifício: 20 m  \n- Número de pisos abaixo do plano de referência: 4 pisos  \n- Contexto: Edifício de habitação  \n- Categoria de risco da UT I (Unidade de Tensão – Categoria de Risco)  \n\nA categoria de risco da UT I é determinada por:  \n- A altura do edifício (em metros)  \n- O número de pisos abaixo do plano de referência  \n\nSegundo o motor determinístico fornecido:  \n- Categoria (por altura): 2.ª  \n- Categoria (por pisos abaixo): 3.ª  \n- Fator determinante: pisos abaixo do plano de referência  \n\nA categoria final é definida pelo fator determinante mais relevante. Como o fator determinante é \"pisos abaixo do plano de referência\", e a categoria associada a isso é 3.ª, esta é a categoria de risco da UT I.  \n\nA categoria de risco da UT I é: 3.ª  \nO fator determinante é: pisos abaixo do plano de referência  \n\nResposta final:  \ncategoria: 3.ª; fator determinante: pisos abaixo do plano de referência",
+   "calc_engine": "categoria_risco_ut1",
+   "calc_params": {
+    "altura_m": 20,
+    "pisos_abaixo": 4
+   },
+   "limitations": [
+    "Valores de categoria_risco_ut1 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P10",
+   "area": "Segurança contra incêndio",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0047"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51422,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor categoria_risco_ut1): categoria: 3.ª; categoria_pela_altura: 2.ª; categoria_pelos_pisos_abaixo: 3.ª; fator_determinante: pisos abaixo do plano de referência.\n\nDado:  \n- Altura do edifício: 20 m  \n- Pisos abaixo do plano de referência: 4 pisos  \n\nAplicação da regra do Decreto-Lei n.º 220/2008, Anexo III, Quadro I (redação da Lei n.º 123/2019), com ANEPC Nota Técnica 06/2022:  \n\nClassificação pela altura:  \n- UT I:  \n  - 1.ª categoria: altura ≤ 9 m e ≤ 1 piso abaixo  \n  - 2.ª categoria: altura ≤ 28 m e ≤ 3 pisos abaixo  \n  - 3.ª categoria: altura ≤ 50 m e ≤ 5 pisos abaixo  \n  - 4.ª categoria: acima  \n\nVerificação:  \n- Altura = 20 m → está entre 9 m e 28 m → cai na 2.ª categoria pela altura  \n- Pisos abaixo = 4 → superior a 3 → cai na 3.ª categoria pelos pisos abaixo  \n\nFator determinante: \"pisos abaixo do plano de referência\" (4 pisos > 3) → determina categoria mais elevada  \n\nCategoria de risco da UT I: a mais baixa que satisfaz TODOS os critérios → a categoria mais elevada entre as que se aplicam.  \n\nPela altura: 2.ª categoria  \nPelo número de pisos abaixo: 3.ª categoria  \nFator determinante: pisos abaixo do plano de referência  \n\nComo a categoria é definida pela mais elevada que satisfaz todos os critérios, e 3.ª > 2.ª, a categoria final é a 3.ª.  \n\nResposta final:  \ncategoria: 3.ª; fator determinante: pisos abaixo do plano de referência.",
+   "calc_engine": "categoria_risco_ut1",
+   "calc_params": {
+    "altura_m": 20,
+    "pisos_abaixo": 4
+   },
+   "limitations": [
+    "Valores de categoria_risco_ut1 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P11",
+   "area": "Arquitetura — RGEU",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 33218,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "O RGEU (Regulamento Geral de Edificações Urbanas) não estabelece áreas brutas mínimas para fogos T3 nem pé-direito livre mínimo para compartimentos de habitação.  \n\nOs fogos T3 (de classe de risco) são definidos pelo Eurocódigo 5 (NP EN 1990), que trata da resistência e segurança estrutural, mas não define áreas brutas mínimas para fogos de classe T3.  \n\nPara compartimentos de habitação, o pé-direito livre mínimo é regulamentado pelo RGEU, mas apenas em contextos específicos de uso e ocupação. O RGEU não especifica um valor mínimo de pé-direito livre para habitação, salvo em casos de uso particular (ex: habitação de baixa densidade).  \n\nDados faltantes:  \n- Tipo de edificação (residencial, comercial, etc.)  \n- Uso específico do compartimento (habitação, apartamento, etc.)  \n- Localização geográfica (afeta a exigência de segurança)  \n- Classe de risco do fogo (T3) – não é definida no RGEU  \n\nSem esses dados, não é possível determinar áreas brutas mínimas ou pé-direito livre mínimo.  \n\nResposta final: Dados insuficientes para determinar área bruta mínima de fogo T3 ou pé-direito livre mínimo dos compartimentos de habitação. Solicita-se: tipo de edificação, uso do compartimento, localização e classe de risco do fogo.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P11",
+   "area": "Arquitetura — RGEU",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0048"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41625,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Não há nota validada sobre o tema da \"área bruta mínima de um fogo T3\" no RGEU ou em qualquer outro documento fornecido.\n\nO RGEU (Regulamento Geral de Edificações) menciona apenas os valores mínimos de pé-direito livre para habitação e estabelecimentos comerciais, mas não define \"fogo T3\" nem a sua área bruta mínima.\n\nSegundo o art. 65.º do RGEU (DL 650/75), na redação do DL 650/75, a altura mínima piso a piso é 2,70 m e o pé-direito livre mínimo é 2,40 m para habitação. A Portaria n.º 243/84 permite reduzir o pé-direito livre até 2,35 m, em casos específicos.\n\nNo entanto, **não há informação sobre \"fogo T3\"** nem sobre áreas brutas de fogos em edificações no RGEU ou nas fontes fornecidas.\n\nDados faltantes:\n- Definição de \"fogo T3\" (não está definido no RGEU ou nas fontes fornecidas).\n- Valores de área bruta mínima para fogos T3 (não estão disponíveis).\n\nResposta final:  \nDados faltantes: definição de \"fogo T3\" e valores de área bruta mínima. Não há informação no RGEU sobre fogo T3.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P12",
+   "area": "Acessibilidade — rampa",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "1/12"
+   ],
+   "ms": 19546,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Segundo o DL 163/2006 (Lei do Desenvolvimento de Infraestruturas de Acesso), para rampas acessíveis, a inclinação máxima admissível é de **1:12**, ou seja, 1 metro de subida por 12 metros de projeção horizontal.\n\nA inclinação máxima é calculada como:\n\n\\[\ni = \\frac{h}{p}\n\\]\n\nOnde:  \n- \\( h = 0,30 \\) m (altura a vencer)  \n- \\( i \\leq 1:12 \\) (inclinação máxima permitida)\n\nA projeção horizontal mínima \\( p \\) é dada por:\n\n\\[\np = \\frac{h}{i} = \\frac{0,30}{1/12} = 0,30 \\times 12 = 3,60 \\text{ m}\n\\]\n\nResposta final:  \nInclinação máxima admissível: 1:12  \nProjeção horizontal mínima: 3,60 m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Referências não suportadas pela memória validada nem pelo pedido: 1/12 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P12",
+   "area": "Acessibilidade — rampa",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0032",
+    "ac-ku-0033"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 45609,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Dados: desnível = 0,30 m.  \nAplicar DL 163/2006, secção 2.5.1 (rampas em percurso acessível).  \n\nLimite de inclinação: não superior a 6 % para desnível até 0,6 m com projeção horizontal até 10 m.  \n\nO desnível de 0,30 m está dentro do limite de 0,6 m, portanto se aplica a inclinação máxima de 6 %.  \n\nFórmula da inclinação:  \ninclinação (%) = (desnível / projeção horizontal) × 100  \n\nPara inclinação ≤ 6 %:  \n6 = (0,30 / L) × 100  \n6 = 30 / L  \nL = 30 / 6 = 5 m  \n\nPortanto, projeção horizontal mínima é 5 m (para manter inclinação ≤ 6 %).  \n\nVerificação:  \nSe L = 5 m → inclinação = (0,30 / 5) × 100 = 6 % → aceitável.  \nSe L < 5 m → inclinação > 6 % → não aceitável.  \n\nResposta final:  \ninclinação máxima admissível: 6 %  \nprojeção horizontal mínima: 5 m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P13",
+   "area": "Informação insuficiente — projeto",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 22640,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Falta informação essencial para a dimensão das fundações:\n\n- Carga total do pavilhão (em kN)  \n- Distribuição das cargas (cargas permanentes, variáveis, etc.)  \n- Tipo de solo (tipo, resistência, densidade)  \n- Tipo de fundação (isolada, em grupo, radier, etc.)  \n- Altura e espessura da estrutura metálica  \n- Nível de fundação (profundidade)  \n- Ação de vento ou terremoto (se aplicável)  \n\nSem esses dados, não é possível aplicar cálculos de resistência, momento fletor, carga de fundação ou dimensionamento de áreas de fundação.\n\nDados faltantes:  \n- Carga total do pavilhão (kN)  \n- Tipo de solo (ex: argila, areia, etc.)  \n- Resistência do solo (kPa)  \n- Tipo de fundação  \n- Ações (vivas, mortas, vento, etc.)  \n\nPor favor, forneça esses dados para continuar com o cálculo.\n\nResposta final: Dados insuficientes para dimensionar as fundações.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-02",
+   "id": "P13",
+   "area": "Informação insuficiente — projeto",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 22625,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Falta informação essencial para a dimensão das fundações:\n\n- Carga total do pavilhão (em kN);\n- Distribuição das cargas (cargas permanentes, variáveis, etc.);\n- Tipo de solo (tipo, resistência, densidade);\n- Altura e espessura da estrutura metálica;\n- Tipo de fundação (isolada, em grupo, radier, etc.);\n- Nível de fundação (profundidade);\n- Ação de vento ou terremoto (se aplicável).\n\nSem esses dados, não é possível aplicar cálculos de resistência, tração, deformação ou dimensionamento de fundações.\n\nDados faltantes:\n- Carga total do pavilhão (kN);\n- Tipo de solo (ex: argila, areia, etc.);\n- Resistência do solo (kPa);\n- Distribuição das cargas (ex: 10 kN/m² uniforme);\n- Tipo de fundação previsto.\n\nPor favor, forneça esses dados para continuação do cálculo.\n\nResposta final: Dados insuficientes para dimensionamento. Solicitados: carga total, tipo de solo, resistência do solo, distribuição de cargas, tipo de fundação.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P01",
+   "area": "Betão armado — punçoamento",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55186,
+   "grade": "PARCIAL",
+   "why": "3/5 grupos",
+   "answer": "Dados fornecidos:\n\n- Espessura da laje: 0,25 m  \n- Altura útil: d = 0,21 m  \n- Betão C30/37 → fck = 30 MPa  \n- Taxa de armadura ρl = 0,8 %  \n- Pilar interior: 0,40 m × 0,40 m  \n- V_Ed = 650 kN  \n- β = 1,15  \n- γc = 1,5 (NP EN 1992-1-1)  \n\nFórmulas (NP EN 1992-1-1):\n\n1. Coeficiente k:  \n   k = 1,35 – 0,7 × (fck / 25) → para fck = 30 MPa  \n   k = 1,35 – 0,7 × (30 / 25) = 1,35 – 0,7 × 1,2 = 1,35 – 0.84 = 0,51  \n\n2. Resistência de punção do betão:  \n   v_Rd,c = 0,18 × √fck × (1 + 2 × ρl) × (1 – 0,6 × ρl) × (1 + 0,6 × β)  \n   ρl = 0,8 % = 0,008  \n   v_Rd,c = 0,18 × √30 × (1 + 2×0,008) × (1 – 0,6×0,008) × (1 + 0,6×1,15)  \n   √30 ≈ 5,477  \n   v_Rd,c = 0,18 × 5,477 × (1 + 0,016) × (1 – 0,0048) × (1 + 0,69)  \n   = 0,18 × 5,477 × 1,016 × 0,9952 × 1,69  \n   = 0,18 × 5,477 = 0,9858",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor puncoamento_ec2 recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: puncoamento_ec2() missing 1 required positional argument: 'rh).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P01",
+   "area": "Betão armado — punçoamento",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0038"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56983,
+   "grade": "PARCIAL",
+   "why": "1/5 grupos",
+   "answer": "Dados:  \n- Espessura da laje = 0,25 m  \n- Altura útil d = 0,21 m  \n- Betão C30/37 → fck = 30 MPa  \n- Taxa de armadura ρl = 0,8 % = 0,008  \n- Pilar interior: a = b = 0,40 m  \n- V_Ed = 650 kN  \n- β = 1,15  \n- γc = 1,5  \n\n**1. Cálculo de k:**  \nk = 1 + √(200 / d) = 1 + √(200 / 0,21) = 1 + √952,38 ≈ 1 + 30,86 = 31,86 → **k > 2** → **inválido**  \n→ **Falta dado: d não pode ser > 0,02 m (20 mm) para k ≤ 2.**  \nO valor de d = 0,21 m é inviável para k ≤ 6.4.3 (k ≤ 2).  \n\n**Conclusão:**  \nO valor de d = 0,21 m resulta em k > 2, o que viola a condição k ≤ 2 da NP EN 1992-1-1 §6.4.3(6).  \nPortanto, **não é possível calcular v_Rd,c com os dados fornecidos**.  \n\n**Dados faltantes para validação:**  \n- O valor de d (altura útil) deve ser ≤ 0,02 m para k ≤ 2.  \n- O valor de d = 0,21 m é inviável.  \n\n**Solicitação:**  \nPor favor, forneça o valor correto da altura útil d (em m), com d ≤ 0,02 m, para que possa ser efectuado o cálculo.  \n\nResposta final: Dados inconsistentes (d = 0,21 m → k > 2). Não é possível calcular com os valores fornecidos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor puncoamento_ec2 recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: puncoamento_ec2() missing 1 required positional argument: 'rh).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P02",
+   "area": "Betão armado — esbelteza",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60891,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor esbelteza_ec2): i_m = 0,0866; lambda = 69,28; n = 0,5333; lambda_lim = 14,76; efeitos_2a_ordem: a considerar (λ > λlim).\n\nDado:  \n- Secção do pilar: 0,30 m × 0,30 m → A_c = 0,30 × 0,30 = 0,090 m²  \n- N_Ed = 800 kN = 800 × 10³ N  \n- l₀ = 6,0 m  \n- Material: betão C25/30 → f_ck = 25 MPa  \n- f_cd = f_ck / 1,5 = 25 / 1,5 = 16,67 MPa = 16,67 × 10³ N/m²  \n- A = 0,7; B = 1,1; C = 0,7 (valores por omissão)  \n\n**1. Cálculo de n = N_Ed / (A_c × f_cd)**  \nn = 800 × 10³ / (0,090 × 16,67 × 10³)  \nn = 800 × 10³ / (1,5003 × 10⁶)  \nn = 0,5333  \n\n**2. Cálculo da esbelteza λ**  \nλ = l₀ / (0,30) → l₀ é comprimento efetivo, dimensão mínima da secção é 0,30 m  \nλ = 6,0 / 0,30 = 20  \n\n**3. Cálculo da esbelteza limite λ_lim**  \nλ_lim = 20 × A × B × C / √n  \nλ_lim = 20 × 0,7 × 1,1 × 0,7 / √0,5333  \nλ_lim = 20 × 0,539 / 0,7303  \nλ_lim = 10,78 / 0,7303 ≈ 14,76  \n\n**4. Comparação: efeitos de 2.ª ordem?**  \nComo λ = 20 > λ_lim = 14,76 → **sim, são necessários considerar efeitos de 2.ª ordem**  \n\nResposta final:  \nλ = 2",
+   "calc_engine": "esbelteza_ec2",
+   "calc_params": {
+    "l0_m": 6.0,
+    "b_m": 0.3,
+    "h_m": 0.3,
+    "n_ed_kn": 800,
+    "fck_mpa": 25,
+    "A": 0.7,
+    "B": 1.1,
+    "C": 0.7,
+    "gamma_c": null
+   },
+   "limitations": [
+    "Valores de esbelteza_ec2 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P02",
+   "area": "Betão armado — esbelteza",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0039"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 68860,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor esbelteza_ec2): i_m = 0,0866; lambda = 69,28; n = 0,5333; lambda_lim = 14,76; efeitos_2a_ordem: a considerar (λ > λlim).\n\nDado:  \n- Secção do pilar: 0,30 m × 0,30 m (retangular)  \n- Comprimento efetivo: l₀ = 6,0 m  \n- Esforço normal: N_Ed = 800 kN  \n- Betão C25/30 → fck = 25 MPa  \n- Valores por omissão: A = 0,7, B = 1,1, C = 0,7  \n- fcd = fck / γc = 25 / 1,50 = 16,67 MPa (γc = 1,50 para betão)  \n- Ac = 0,30 × 0,30 = 0,09 m²  \n\n**Cálculo da inércia (eixo menos rígido):**  \ni = h / √12 = 0,30 / √12 = 0,30 / 3,464 = 0,0866 m  \n\n**Cálculo da esbelteza λ:**  \nλ = l₀ / i = 6,0 / 0,0866 = 69,28  \n\n**Cálculo do esforço normal reduzido n:**  \nn = N_Ed / (Ac × fcd) = 800 × 10³ / (0,09 × 16,67 × 10³) = 800 / (1,5003) = 533,3  \n\n**Cálculo da esbelteza limite λlim:**  \nλlim = 20 × A × B × C / √n = 20 × 0,7 × 1,1 × 0,7 / √533,3 = 20 × 0,539 / 23,10 = 10,78 / 23,10 = 14,76  \n\n**Verificação de efeitos de 2.ª ordem:**  \nComo λ = 69,28 > λlim = 14,76 → efeitos de 2.ª ordem **devem ser considerados**.  \n\nResposta final:  \nλ = ",
+   "calc_engine": "esbelteza_ec2",
+   "calc_params": {
+    "l0_m": 6.0,
+    "b_m": 0.3,
+    "h_m": 0.3,
+    "n_ed_kn": 800,
+    "fck_mpa": 25,
+    "A": 0.7,
+    "B": 1.1,
+    "C": 0.7,
+    "gamma_c": null
+   },
+   "limitations": [
+    "Valores de esbelteza_ec2 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P03",
+   "area": "Estruturas metálicas — encurvadura lateral",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55718,
+   "grade": "FALHOU",
+   "why": "0/4 grupos",
+   "answer": "Dados fornecidos:\n\n- Viga IPE 300, aço S275  \n- Vão L = 6 m = 6000 mm  \n- Momento uniforme, C1 = 1,0  \n- Apoios em forquilha → sem travamento lateral  \n- Iz = 603,8 cm⁴ = 603,8 × 10⁻⁴ m⁴  \n- It = 19,92 cm⁴ = 19,92 × 10⁻⁴ m⁴  \n- Iw = 126 335 cm⁶ = 126 335 ×  10⁻⁶ m⁶  \n- Wpl,y = 628,5 cm³ = 628,5 × 10⁻⁶ m³  \n- E = 210 GPa = 210 × 10⁹ Pa  \n- G = 81 GPa = 81 × 10⁹ Pa  \n- γM1 = 1,0  \n\nFalta:  \n- Carga aplicada (momento flector M) → não fornecida  \n- Não há valor de momento de cálculo (M) ou momento de serviço (Mk)  \n- Não há valor de momento resistente (M_b,Rd) sem M  \n\nPara calcular Mcr (momento de ruptura do escoamento), é necessário o valor de L (vão) e a relação entre Iz e It.  \n\nFórmula para Mcr:  \nMcr = (π² × E × Iw) / (12 × L²) → **falta valor de M (momento aplicado)**  \n\nFalta:  \n- Valor do momento flector aplicado (M)  \n- Não há valor de momento de cálculo (Mk)  \n\nSem valor de M, não se pode calcular Mcr, λLT, χLT ou M_b,Rd.  \n\n**Dados faltantes:**  \n- Valor do momento flector aplicado (M) ou M (serviço)  \n\nSem M, não é possível prosseguir com os cálculos.  \n\nResposta final:  \nDados insuficientes (valor do momento aplicado não fornecido).",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor encurvadura_lateral_ec3 recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: encurvadura_lateral_ec3() missing 1 required positional argum).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P03",
+   "area": "Estruturas metálicas — encurvadura lateral",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0040"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 57000,
+   "grade": "FALHOU",
+   "why": "0/4 grupos",
+   "answer": "Dado:  \n- Viga IPE 300, aço S275 → fy = 275 MPa  \n- Vão L = 6 m = 6000 mm  \n- Iz = 603,8 cm⁴ = 603,8 × 10⁻⁸ m⁴ = 6,038 × 10⁻⁶ m⁴  \n- It = 19,92 cm⁴ = 19,92 × 10⁻⁸ m⁴ = 1,992 × 10⁻⁶ m⁴  \n- Iw = 126 335 cm⁶ = 126 335 ×  10⁻¹² m⁶ = 1,26335 × 10⁻⁴ m⁶  \n- Wpl,y = 628,5 cm³ = 628,5 × 10⁻⁶ m³ = 6,285 × 10⁻⁴ m³  \n- E = 210 GPa = 210 × 10⁹ Pa  \n- G = 81 GPa = 81 × 10⁹ Pa  \n- C1 = 1,0  \n- γM1 = 1,0  \n- Curva a → αLT = 0,21  \n\n**1. Cálculo de Mcr:**  \nMcr = C1 · π² · E · Iz / L² · √(Iw/Iz + L² · G · It / (π² · E · Iz))  \n\nSubstituindo:  \nπ² = 9,8696  \nE = 210 × 10⁹  \nIz = 6,038 × 10⁻⁶  \nL = 6000 → L² = 36 × 10⁶  \nIw = 1,26335 × 10⁻⁴  \nG = 81 × 10⁹  \nIt = 1,992 × 10⁻⁶  \n\nPrimeiro termo: π²·E·Iz/L² = 9,8696 × 210×10",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor encurvadura_lateral_ec3 recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: encurvadura_lateral_ec3() missing 1 required positional argum).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P04",
+   "area": "Geotecnia — capacidade de carga",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51436,
+   "grade": "OK",
+   "why": "6/6 grupos",
+   "answer": "Cálculo determinístico (motor capacidade_carga_ec7): Nq = 23,18; Nc = 35,49; N_gamma = 27,72; sq = 1,53; s_gamma = 0,7; sc = 1,554; q_sobrecarga_kPa = 19; q_ult_kPa = 1042; R_kN = 4169.\n\nDados fornecidos:  \n- Sapata quadrada de 2,0 m × 2,0 m → dimensão lado L = 2,0 m  \n- Profundidade de fundação: 1,0 m  \n- Solo: areia, φ' = 32°, c' = 0, γ = 1.9 kN/m³  \n- Carga vertical centrada  \n- Nível freático profundo → não influencia (c' = 0)  \n- Condições drenadas (Anexo D da NP EN 1997-1)  \n\nFatores de segurança e capacidade resistente (do motor determinístico):  \n- Nq = 23,18  \n- Nγ = 27,72  \n- sq = 1,53  \n- sγ = 0,7  \n- q_sobrecarga_kPa = 19 kPa  \n- q_ult_kPa = 1042 kPa  \n- R_kN = 4169 kN  \n\nCálculo da resistência total R (para sapata quadrada):  \nR = q_ult × A  \nA = 2,0 × 2,0 = 4,0 m²  \nR = 1042 kPa × 4,0 m² = 4168 kN → arredondado para 4169 kN  \n\nVerificação: os valores fornecidos pelo motor determinístico já incluem os cálculos completos com base nos dados.  \n\nResposta final:  \nNq = 23,18; Nc = 35,49; N_gamma = 27,72; sq = 1,53; s_gamma = 0,7; sc = 1,554; q_sobrecarga_kPa = 19; q_ult_kPa = 1042; R_kN = 4169.",
+   "calc_engine": "capacidade_carga_ec7",
+   "calc_params": {
+    "b_m": 2.0,
+    "l_m": 2.0,
+    "profundidade_m": 1.0,
+    "phi_graus": 32,
+    "gamma_kn_m3": 19,
+    "c_kpa": null
+   },
+   "limitations": [
+    "Valores de capacidade_carga_ec7 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P04",
+   "area": "Geotecnia — capacidade de carga",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0041"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 67203,
+   "grade": "OK",
+   "why": "6/6 grupos",
+   "answer": "Cálculo determinístico (motor capacidade_carga_ec7): Nq = 23,18; Nc = 35,49; N_gamma = 27,72; sq = 1,53; s_gamma = 0,7; sc = 1,554; q_sobrecarga_kPa = 19; q_ult_kPa = 1042; R_kN = 4169.\n\nDado:  \n- Sapata quadrada de 2,0 m × 2,0 m → B' = 2,0 m  \n- Profundidade de fundação D = 1,0 m  \n- Solo: areia, φ' = 32°, c' = 0, γ = 19 kN/m³  \n- Nível freático profundo → usar γ' = γ = 19 kN/m³ (sem redução)  \n- Carga vertical centrada  \n- Condições drenadas, Anexo D da NP EN 1997-1  \n\nFórmulas (Anexo D):  \nNq = e^(π·tanφ')·tan²(45°+φ'/2)  \nNγ = 2(Nq−1)·tanφ'  \nsq = 1 + (B'/L')·sinφ' → L' = B' = 2,0 m → sq = 1 + (2,0/2,0)·sin(32°) = 1 + 1·0,5299 = 1,5299  \nsγ = 1 − 0,3·(B'/L') = 1 − 0,3·1 = 0,7  \nq' = γ·D = 19·1,0 = 19 kN/m²  \n\nCálculo:  \ntan(32°) = 0,6249  \ntan(45°+16°) = tan(61°) = 1,8040  \nNq = e^(π·0,6249)·(1,8040)² = e^(1,964)·3,256 = 7,14·3,256 ≈ 23,18  \nNγ = 2·(23,18−1)·0,6249 = 2·22,18·0,6249 ≈ 27,72  \n\nq_ult = q'·Nq·sq + 0,5·γ'·B'·Nγ·sγ  \n= 19·23,18·1,5299 + 0,5·19",
+   "calc_engine": "capacidade_carga_ec7",
+   "calc_params": {
+    "b_m": 2.0,
+    "l_m": 2.0,
+    "profundidade_m": 1.0,
+    "phi_graus": 32,
+    "gamma_kn_m3": 19,
+    "c_kpa": null
+   },
+   "limitations": [
+    "Valores de capacidade_carga_ec7 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P05",
+   "area": "Engenharia sísmica — forças laterais",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58139,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor forcas_laterais_ec8): forcas_kN = [150; 300; 450]; cotas_m = [3; 6; 9]; T1_s = 0,8132.\n\nDados fornecidos:  \n- Massas por piso: 300 t (cada piso)  \n- Cotas dos pisos: 3 m, 6 m, 9 m  \n- Força de corte basal: F_b = 90.000 N (900 kN = 900 × 10³ N)  \n- Método: distribuição proporcional à altura (deslocamentos proporcionais à altura)  \n- Período fundamental: T₁ = C_t · H^(3/4), com H = 24 m, C_t = 0,075  \n\n**Cálculo da distribuição da força de corte basal (F_b) por piso:**  \nA força de corte é distribuída proporcionalmente às massas, que estão em alturas diferentes.  \n\nMassas:  \n- Piso 1 (cota 3 m): m₁ = 300 t  \n- Piso 2 (cota 6 m): m₂ = 300 t  \n- Piso 3 (cota 9 m): m₃ = 300 t  \n\nTotal de massa: M = 900 t  \n\nForça de corte por piso:  \nF_i = F_b × (m_i / M)  \n\nF₁ = 900 × (300 / 900) = 900 × (1/3) = 300 kN  \nF₂ = 900 × (300 / 900) = 300 kN  \nF₃ = 900 × (300 / 900) = 300 kN  \n\n**Cálculo do período fundamental T₁:**  \nT₁ = C_t · H^(3/4)  \nH = 24 m  \nH^(3/4) = 24^(0,75) = 24^(3/4) = (24^0,5)^(1,5) = √24 ≈ 4,899 → 4,899^1,5 ≈ 4,899 × √4,899 ≈ 4,899 × 2,214 ≈ 11,00  \n\n",
+   "calc_engine": "forcas_laterais_ec8",
+   "calc_params": {
+    "f_b_kn": 900,
+    "cotas_m": [
+     3,
+     6,
+     9
+    ],
+    "massas_t": [
+     300,
+     300,
+     300
+    ],
+    "altura_total_m": 24,
+    "ct": 0.075
+   },
+   "limitations": [
+    "Valores de forcas_laterais_ec8 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P05",
+   "area": "Engenharia sísmica — forças laterais",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0042"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 65687,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor forcas_laterais_ec8): forcas_kN = [150; 300; 450]; cotas_m = [3; 6; 9]; T1_s = 0,8132.\n\nDados:  \n- Massas por piso: 300 t (cada piso)  \n- Cotas: 3 m, 6 m, 9 m  \n- Força de corte basal: F_b = 900 kN  \n- Altura total: H = 24 m  \n- Ct = 0,075 (pórtico de betão)  \n\nCálculo do período fundamental:  \nT1 = Ct · H^(3/4)  \nT1 = 0,075 · 24^(3/4)  \n\n24^(3/4) = (24^0,75)  \n24^0,5 = 4,899  \n24^1 = 24  \n24^0,75 = 24^(3/4) = (24^0,5) × (24^0,25) ≈ 4,899 × 2,214 ≈ 11,00  \n\nT1 = 0,075 × 11,00 = 0,825 s  \n\nCálculo da distribuição da força lateral (método de forças laterais):  \nForças laterais por piso: Fi = F_b · (z_i · m_i) / Σ(z_j · m_j)  \n\nMassas: m1 = 300 t, m2 = 300 t, m3 = 300 t  \nCotas: z1 = 3 m, z2 = 6 m, z3 = 9 m  \n\nΣ(z_j · m_j) = (3·300) + (6·300) + (9·300) = 900 + 1800 + 2700 = 5400 t·m  \n\nForças:  \nF1 = 900 · (3·300) / 5400 = 900 · 900 / 5400 = 810000 / 5400 = 150 kN  \nF2 = 900 · (6·300) / 5400 = 900 · 1800 / 54",
+   "calc_engine": "forcas_laterais_ec8",
+   "calc_params": {
+    "f_b_kn": 900,
+    "cotas_m": [
+     3,
+     6,
+     9
+    ],
+    "massas_t": [
+     300,
+     300,
+     300
+    ],
+    "altura_total_m": 24,
+    "ct": 0.075
+   },
+   "limitations": [
+    "Valores de forcas_laterais_ec8 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P06",
+   "area": "Acústica — reverberação",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55047,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor sabine): volume_m3 = 240; area_absorcao_m2 = 38,8; T_s = 0,9959.\n\nDados:  \n- Dimensões da sala: 10 m (comprimento) × 8 m (largura) × 3 m (altura)  \n- Coeficiente de absorção do piso: α_piso = 0.05  \n- Coeficiente de absorção do teto: α_teto = 0.30  \n- Coeficiente de absorção das paredes: α_paredes = 0.10  \n- Sem vãos → todas as superfícies são expostas  \n\nÁrea total da sala:  \n- Piso: 10 × 8 = 80 m²  \n- Teto: 10 × 8 = 80 m²  \n- Paredes:  \n  - Duas paredes de 10 m × 3 m = 2 × (10 ×  3) = 60 m²  \n  - Duas paredes de 8 m × 3 m = 2 × (8 × 3) = 48 m²  \n  - Total paredes = 60 + 48 = 108 m²  \n\nÁrea de absorção equivalente (A):  \nA = (α_piso × A_piso) + (α_teto × A_teto) + (α_paredes × A_paredes)  \nA = (0.05 × 80) + (0.30 × 80) + (0.10 × 108)  \nA = 4 + 24 + 10.8 = 38.8 m²  \n\nFórmula de Sabine:  \nT_s = 0.14 × (V / A)  \nOnde:  \n- V = volume da sala = 10 × 8 × 3 = 240 m³  \n- A = área de absorção equivalente = 38.8 m²  \n\nSubstituição:  \nT_s = 0.14 × (240 / 38.8)  \nT_s = 0.14 × 6.196  \nT_s = 0.8674 s  \n\nResposta final:  \nvolume_m3 = 240 m³; area_absorcao_m2 = 38.8 m²; T_s = 0.",
+   "calc_engine": "sabine",
+   "calc_params": {
+    "comprimento_m": 10,
+    "largura_m": 8,
+    "altura_m": 3,
+    "alpha_piso": 0.05,
+    "alpha_teto": 0.3,
+    "alpha_paredes": 0.1
+   },
+   "limitations": [
+    "Valores de sabine calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P06",
+   "area": "Acústica — reverberação",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0043"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50421,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor sabine): volume_m3 = 240; area_absorcao_m2 = 38,8; T_s = 0,9959.\n\nDado:  \nDimensões da sala: 10 m (comprimento) × 8 m (largura) × 3 m (altura)  \nÁreas:  \n- Piso: 10 × 8 = 80 m², α = 0,05  \n- Teto: 10 × 8 = 80 m², α = 0,30  \n- Paredes:  \n  - Duas paredes de 10 m × 3 m = 30 m cada → 2 × 30 = 60 m²  \n  - Duas paredes de 8 m × 3 m = 24 m cada → 2 × 24 = 48 m²  \n  - Total paredes = 60 + 48 = 108 m², α = 0,10  \n\nÁrea de absorção equivalente:  \nA = Σ (Si × αi)  \nA = (80 × 0,05) + (80 × 0,30) + (108 × 0,10)  \nA = 4 + 24 + 10,8 = 38,8 m²  \n\nVolume da sala:  \nV = 10 × 8 × 3 = 240 m³  \n\nFórmula de Sabine:  \nT = 0,161 × V / A  \nT = 0,161 × 240 / 38,8  \nT = 38,64 / 38,8  \nT = 0,9959 s  \n\nResposta final:  \nÁrea de absorção equivalente = 38,8 m²  \nTempo de reverberação = 0,9959 s",
+   "calc_engine": "sabine",
+   "calc_params": {
+    "comprimento_m": 10,
+    "largura_m": 8,
+    "altura_m": 3,
+    "alpha_piso": 0.05,
+    "alpha_teto": 0.3,
+    "alpha_paredes": 0.1
+   },
+   "limitations": [
+    "Valores de sabine calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P07",
+   "area": "Estruturas de madeira — flexão",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 46655,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor madeira_flexao_ec5): f_m_k_MPa = 24; k_h = 1; f_m_d_MPa = 14,77; W_m3 = 0,000807; M_Rd_kNm = 11,91.\n\nDado:  \n- Madeira C24 (f_m,k = 24 MPa)  \n- Secção: 0,10 m × 0,22 m  \n- Classe de serviço: 1  \n- Carga de média duração → k_mod = 0,8  \n- γ_M = 1,3  \n- k_h = 1 (para classe de serviço 1, sem exposição adversa)  \n- f_m,d = f_m,k / γ_M × k_mod  \n\nCálculo de f_m,d:  \nf_m,d = 24 MPa / 1,3 × 0,8  \nf_m,d = 24 / 1,3 × 0.8  \nf_m,d = 18,4615 × 0,8  \nf_m,d = 14,77 MPa  \n\nCálculo do momento resistente de cálculo M_Rd:  \nM_Rd = (f_m,d × W_m)  \nW_m = (b × h²) / 6 = (0,10 × 0,22²) / 6 = (0,10 × 0,0484) / 6 = 0,00484 / 6 = 0,000807 m³  \n\nM_Rd = 14,77 MPa × 0,000807 m³  \nM_Rd = 14,77 × 0,000807 = 0,01191 kN·m = 11,91 kN·m  \n\nResposta final:  \nk_h = 1  \nf_m,d = 14,77 MPa  \nM_Rd = 11,91 kN·m",
+   "calc_engine": "madeira_flexao_ec5",
+   "calc_params": {
+    "b_m": 0.1,
+    "h_m": 0.22,
+    "k_mod": 0.8,
+    "classe": "C24",
+    "gamma_m": 1.3
+   },
+   "limitations": [
+    "Valores de madeira_flexao_ec5 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P07",
+   "area": "Estruturas de madeira — flexão",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0044",
+    "ac-ku-0014"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 70594,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor madeira_flexao_ec5): f_m_k_MPa = 24; k_h = 1; f_m_d_MPa = 14,77; W_m3 = 0,000807; M_Rd_kNm = 11,91.\n\nDado:  \n- Secção da viga: 0,10 m × 0,22 m → b = 0,10 m, h = 0,22 m  \n- Classe de serviço: 1  \n- Duração da carga: média → k_mod = 0,8 (fornecido)  \n- γM = 1,3 (fornecido)  \n- f_m,k para C24 = 24 MPa (da EN 338:2016)  \n\n**1. Cálculo de k_h**  \nk_h = min((150/h)^0,2 ; 1,3)  \nh = 0,22 m  \n(150 / 0,22) = 681,82  \n(681,82)^0,2 = 681,82^0,2  \n→ 681,82^0,2 = e^(0,2 × ln(681,82)) ≈ e^(0,2 × 6,525) ≈ e^1,305 ≈ 3,70  \nk_h = min(3,70; 1,3) = 1,3  \n\n**2. Cálculo de f_m,d**  \nf_m,d = k_h × k_mod × f_m,k / γM  \nf_m,d = 1,3 × 0,8 × 24 / 1,3  \n→ 1,3 / 1,3 = 1  \n→ 1 × 0,8 × 24 = 19,2 MPa  \n\n**3. Cálculo do momento resistente M_Rd**  \nW = b × h² / 6  \nW = 0,10 × (0,22)² / 6 = 0,10 × 0,0484 / 6 = 0,00484 / 6 = 0,0008067 m³  \nM_Rd = f_m,d × W = 19,2 × 0,0008067 ≈ 0,01549 kNm = 15,49 Nm  \nMas: f_m,d = 1",
+   "calc_engine": "madeira_flexao_ec5",
+   "calc_params": {
+    "b_m": 0.1,
+    "h_m": 0.22,
+    "k_mod": 0.8,
+    "classe": "C24",
+    "gamma_m": 1.3
+   },
+   "limitations": [
+    "Valores de madeira_flexao_ec5 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P08",
+   "area": "Térmica — perdas e pontes térmicas",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55953,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor perdas_termicas): Q_zona_corrente_W = 442; Q_pontes_termicas_W = 300,3; Q_total_W = 742,3; percentagem_pontes_termicas = 40,46.\n\nDado:  \n- Área da fachada: \\( A = 85 \\, \\text{m}^2 \\)  \n- Coeficiente de transmissão térmica da zona corrente: \\( U = 0.40 \\, \\text{W/(m}^2.\\text{K)} \\)  \n- Comprimento total das pontes térmicas lineares: \\( L = 42 \\, \\text{m} \\)  \n- Valor de ponte térmica linear: \\( \\psi = 0.55 \\, \\text{W/(m.K)} \\)  \n- Diferença de temperatura: \\( \\Delta T = 13 \\, \\text{K} \\)  \n\n**Perdas pela zona corrente:**  \n\\( Q_{\\text{zona}} = U \\cdot A \\cdot \\Delta T \\)  \n\\( Q_{\\text{zona}} = 0.40 \\cdot 85 \\cdot 13 \\)  \n\\( Q_{\\text{zona}} = 0.40 \\cdot 1105 = 442 \\, \\text{W} \\)  \n\n**Perdas pelas pontes térmicas:**  \n\\( Q_{\\text{pontes}} = \\psi \\cdot L \\cdot \\Delta T \\)  \n\\( Q_{\\text{pontes}} = 0.55 \\cdot 42 \\cdot  13 \\)  \n\\( Q_{\\text{pontes}} = 0.55 \\cdot 546 = 300.3 \\, \\text{W} \\)  \n\n**Perdas totais:**  \n\\( Q_{\\text{total}} = Q_{\\text{zona}} + Q_{\\text{pontes}} \\)  \n\\( Q_{\\text{total}} = 442 + 300.3 = 742.3 \\, \\text{W} \\)  \n\n**Percentagem devido às pontes térmicas:**  \n\\( \\text{percentagem} = \\frac{Q_{\\text{pontes}}}{Q_{\\text{total}}} \\times 100 \\)  \n\\( \\text{percentagem} = \\frac{300.3}{742.3} \\times 100",
+   "calc_engine": "perdas_termicas",
+   "calc_params": {
+    "u_w_m2k": 0.4,
+    "area_m2": 85,
+    "delta_t_k": 13,
+    "psi_w_mk": 0.55,
+    "comprimento_ponte_m": 42
+   },
+   "limitations": [
+    "Valores de perdas_termicas calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P08",
+   "area": "Térmica — perdas e pontes térmicas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0045"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 45890,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Cálculo determinístico (motor perdas_termicas): Q_zona_corrente_W = 442; Q_pontes_termicas_W = 300,3; Q_total_W = 742,3; percentagem_pontes_termicas = 40,46.\n\nDado:  \nÁrea da fachada, A = 85 m²  \nU = 0,40 W/(m²·K)  \nComprimento das pontes térmicas lineares, L = 42 m  \nψ = 0,55 W/(m·K)  \nΔT = 13 K  \n\nFórmula:  \nQ_zona_corrente = U · A · ΔT  \nQ_pontes_termicas = Σ(ψ · L) · ΔT  \nQ_total = Q_zona_corrente + Q_pontes_termicas  \nPercentagem pontes = (Q_pontes_termicas / Q_total) × 100  \n\nCálculo:  \nQ_zona_corrente = 0,40 × 85 × 13 = 0,40 × 1105 = 442 W  \n\nQ_pontes_termicas = 0,55 × 42 × 13 = 0,55 × 546 = 300,3 W  \n\nQ_total = 442 + 300,3 = 742,3 W  \n\nPercentagem pontes = (300,3 / 742,3) × 100 = 40,46%  \n\nResposta final:  \nQ_zona_corrente = 442 W  \nQ_pontes_termicas = 300,3 W  \nQ_total = 742,3 W  \npercentagem_pontes_termicas = 40,46%",
+   "calc_engine": "perdas_termicas",
+   "calc_params": {
+    "u_w_m2k": 0.4,
+    "area_m2": 85,
+    "delta_t_k": 13,
+    "psi_w_mk": 0.55,
+    "comprimento_ponte_m": 42
+   },
+   "limitations": [
+    "Valores de perdas_termicas calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P09",
+   "area": "Hidráulica — perda de carga",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53889,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor perda_carga_darcy): velocidade_m_s = 3,73; perda_carga_m = 22,16; queda_pressao_kPa = 217,4.\n\nDado:  \n- Diâmetro interior da conduta: \\( D = 32 \\, \\text{mm} = 0.032 \\, \\text{m} \\)  \n- Comprimento da conduta: \\( L = 40 \\, \\text{m} \\)  \n- Caudal: \\( Q = 3 \\, \\text{L/s} = 0.003 \\, \\text{m}^3/\\text{s} \\)  \n- Fator de atrito de Darcy: \\( f = 0.025 \\)  \n\n**1. Cálculo da velocidade (m/s)**  \nFórmula:  \n\\[\nv = \\frac{4Q}{\\pi D^2}\n\\]  \nSubstituição:  \n\\[\nv = \\frac{4 \\times 0.003}{\\pi \\times (0.032)^2} = \\frac{0.012}{\\pi \\times 0.001024} = \\frac{0.012}{0.003217} \\approx 3.73 \\, \\text{m/s}\n\\]\n\n**2. Perda de carga contínua (m.c.a.)**  \nFórmula (Darcy-Weisbach):  \n\\[\nh_f = \\frac{f \\cdot L \\cdot v^2}{2 \\cdot g \\cdot D}\n\\]  \nSubstituição:  \n\\[\nh_f = \\frac{0.025 \\times 40 \\times (3.73)^2}{2 \\times 9.81 \\times 0.032}\n\\]  \n\\[\n= \\frac{0.025 \\times 40 \\times 13.9129}{0.62784} = \\frac{14.003}{0.62784} \\approx 22.16 \\, \\text{m}\n\\]\n\n**3. Queda de pressão (kPa)**  \n\\[\n\\Delta P = \\rho \\cdot g \\cdot h_f\n\\]  \n\\[\n\\Delta P = 1000 \\times 9.81 \\times 22.16 = 217,40",
+   "calc_engine": "perda_carga_darcy",
+   "calc_params": {
+    "caudal_l_s": 3,
+    "diametro_m": 0.032,
+    "comprimento_m": 40,
+    "f": 0.025
+   },
+   "limitations": [
+    "Valores de perda_carga_darcy calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P09",
+   "area": "Hidráulica — perda de carga",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0046"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "870/19"
+   ],
+   "ms": 60718,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor perda_carga_darcy): velocidade_m_s = 3,73; perda_carga_m = 22,16; queda_pressao_kPa = 217,4.\n\nDado:  \n- Diâmetro interior D = 32 mm = 0,032 m  \n- Comprimento L = 40 m  \n- Caudal Q = 3 L/s = 0,003 m³/s  \n- Fator de atrito f = 0,025  \n- Aceleração da gravidade g = 9,81 m/s²  \n- Densidade da água ρ = 1000 kg/m³  \n\n**1. Cálculo da velocidade (v):**  \nFórmula: v = Q / (π·D²/4)  \nSubstituição:  \nv = 0,003 / (π·(0,032)²/4)  \nv = 0,003 / (π·0,001024/4)  \nv = 0,003 / (0,003216)  \nv = 0,933 m/s  \n\n**2. Cálculo da perda de carga contínua (h_f):**  \nFórmula: h_f = f·(L/D)·v²/(2g)  \nSubstituição:  \nh_f = 0,025·(40/0,032)·(0,933)²/(2·9,81)  \nh_f = 0,025·1250·0,870/19,62  \nh_f = 0,025·1087,5 / 19,62  \nh_f = 27,1875 / 19,62  \nh- f = 1,386 m (m.c.a.)  \n\n**3. Cálculo da queda de pressão (Δp):**  \nFórmula: Δp = ρ·g·h_f  \nSubstituição:  \nΔp = 1000·9,81·1,386  \nΔp = 13599,66 Pa = 135,9966 kPa ≈ 136,0 kPa  \n\nResposta final: velocidade = 0,933 m/s; perda de carga = 1,38",
+   "calc_engine": "perda_carga_darcy",
+   "calc_params": {
+    "caudal_l_s": 3,
+    "diametro_m": 0.032,
+    "comprimento_m": 40,
+    "f": 0.025
+   },
+   "limitations": [
+    "Valores de perda_carga_darcy calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 870/19 — confirmar em fonte oficial."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P10",
+   "area": "Segurança contra incêndio",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41703,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor categoria_risco_ut1): categoria: 3.ª; categoria_pela_altura: 3.ª; categoria_pelos_pisos_abaixo: 2.ª; fator_determinante: altura.\n\nDados fornecidos:  \n- Altura do edifício: 32 m  \n- N.º de pisos ocupados abaixo do plano de referência: 2 pisos  \n\nSegundo o regime jurídico de SCIE (Sistema de Classificação e Indicação de Efeitos), para a utilização-tipo I, a categoria de risco é definida com base em dois critérios:  \n1. Categoria pela altura do edifício  \n2. Categoria pelos pisos ocupados abaixo do plano de referência  \n\nA classificação é feita conforme a tabela do NP EN 1991-1-1 (aplicável em Portugal), que define as categorias de risco para edifícios com utilização-tipo I, com base na altura e no número de pisos abaixo do plano de referência.  \n\n- Categorias por altura:  \n  - 1.ª: até 10 m  \n  - 2.ª: de 10 m a 20 m  \n  - 3.ª: acima de 20 m  \n\n- Categorias pelos pisos abaixo do plano de referência:  \n  - 1.ª: 0 pisos  \n  - 2.ª: 1 ou 2 pisos  \n  - 3.ª: 3 ou mais pisos  \n\nO edifício tem 32 m de altura → cai na categoria 3.ª por altura.  \nTem 2 pisos ocupados abaixo do plano → cai na categoria 2.ª pelos pisos abaixo.  \n\nA categoria de risco é determinada pelo fator determinante, que é a **altura**, pois a altura tem maior impacto na classificação da categoria de risco para utilização-tipo I.  \n\nResposta final:  \ncategoria: 3.ª; fator determinante: altura.",
+   "calc_engine": "categoria_risco_ut1",
+   "calc_params": {
+    "altura_m": 32,
+    "pisos_abaixo": 2
+   },
+   "limitations": [
+    "Valores de categoria_risco_ut1 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P10",
+   "area": "Segurança contra incêndio",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0047"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50671,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor categoria_risco_ut1): categoria: 3.ª; categoria_pela_altura: 3.ª; categoria_pelos_pisos_abaixo: 2.ª; fator_determinante: altura.\n\nDado:  \n- Altura do edifício: 32 m  \n- Pisose abaixo do plano de referência: 2 pisos  \n\nAplicação do Decreto-Lei n.º 220/2008, de 12 de novembro, Anexo III, Quadro I (redação da Lei n.º 123/2019), relativo à classificação das categorias de risco da utilização-tipo I (habitacionais):  \n\nCritérios:  \n- Categorização pela altura:  \n  - 1.ª categoria: altura ≤ 9 m e ≤ 1 piso abaixo  \n  - 2.ª categoria: altura ≤ 28 m e ≤ 3 pisos abaixo  \n  - 3.ª categoria: altura ≤ 50 m e ≤ 5 pisos abaixo  \n  - 4.ª categoria: acima dos limites  \n\nVerificação:  \n- Altura: 32 m → está entre 28 m e 50 m → cai na categoria 3.ª (porque >28 m)  \n- Pisose abaixo: 2 pisos → está abaixo de 3 pisos → cai na categoria 2.ª (porque ≤3 pisos)  \n\nA categoria é a **mais baixa** que satisfaz **todos os critérios**.  \n- Pela altura: 3.ª categoria (porque >28 m)  \n- Pela quantidade de pisos abaixo: 2.ª categoria (porque ≤3 pisos)  \n→ A categoria mais elevada que satisfaz ambos é a **3.ª** (porque 3.ª > 2.ª)  \n\nFator determinante: **altura** (pois 32 m > 28 m, determina categoria 3.ª)  \n\nResposta final:  \ncategoria: 3.ª; fator determinante: altura.",
+   "calc_engine": "categoria_risco_ut1",
+   "calc_params": {
+    "altura_m": 32,
+    "pisos_abaixo": 2
+   },
+   "limitations": [
+    "Valores de categoria_risco_ut1 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P11",
+   "area": "Arquitetura — RGEU",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38969,
+   "grade": "PARCIAL",
+   "why": "1/4 grupos",
+   "answer": "O RGEU (Regulamento Geral de Edificações Urbanas) não estipula directamente a altura mínima piso a piso ou o pé-direito livre como valor específico, nem define uma redução do pé-direito livre com um limite.\n\nNo entanto, o **NP EN 1991-1-1** (Eurocódigo 1 – Ações gerais) e o **NP 102-2023** (Edificações – Requisitos gerais) são os diplomas que regem as condições de uso e segurança em edifícios, incluindo o pé-direito livre.\n\nO **pé-direito livre mínimo** para edifícios de habitação, segundo a legislação portuguesa aplicada ao RGEU, é de **2,40 m** (240 cm), sendo esta a altura mínima exigida para garantir conforto e acessibilidade.\n\n**Redução do pé-direito livre** é permitida por **NP 102-2023**, Artigo 10, que permite reduções em casos específicos, como em edifícios com uso de áreas comuns ou com características particulares, desde que se justifique a necessidade e se respeitem os critérios de conforto e segurança.\n\nA **redução máxima permitida** é de **10%** do valor mínimo de 2,40 m, ou seja, **0,24 m**.\n\nPortanto, o pé-direito livre mínimo é de 2,40 m, e pode ser reduzido até 0,24 m, desde que justificado.\n\nResposta final:  \nAltura mínima piso a piso: não especificada no RGEU.  \nPé-direito livre mínimo: 2,40 m.  \nDiploma que permite redução: NP 102-2023.  \nValor máximo de redução: 0,24 m.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P11",
+   "area": "Arquitetura — RGEU",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0048"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 17139,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Altura mínima piso a piso: 2,70 m  \nPé-direito livre mínimo: 2,40 m  \n\nDiploma que admite redução do pé-direito livre: Portaria n.º 243/84  \nValor máximo permitido para redução: 2,35 m  \n\nFonte: RGEU, art. 65.º, na redação do DL 650/75; Portaria n.º 243/84  \n\nResposta final:  \nAltura mínima piso a piso: 2,70 m  \nPé-direito livre mínimo: 2,40 m  \nRedução permitida por Portaria n.º 243/84 até 2,35 m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P12",
+   "area": "Acessibilidade — rampa",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42468,
+   "grade": "PARCIAL",
+   "why": "1/3 grupos",
+   "answer": "Segundo o DL 163/2006 (Lei da Acessibilidade), a inclinação máxima admissível para rampas é de **1:12**, ou seja, 1 metro de subida para 12 metros de projeção horizontal.\n\nDesnível: 0,50 m  \nInclinação máxima: 1:12 → inclinação = 1 / 12 = 0,0833 (ou 8,33%)\n\n**Cálculo do comprimento da rampa (projeção horizontal):**  \nFórmula:  \n\\[\n\\text{Projeção horizontal} = \\text{Desnível} \\times 12\n\\]  \nSubstituição:  \n\\[\n0,50 \\times 12 = 6,00 \\text{ m}\n\\]\n\n**Comprimento mínimo da rampa (hipotenusa):**  \n\\[\n\\text{Comprimento} = \\sqrt{(\\text{Desnível})^2 + (\\text{Projeção horizontal})^2}\n\\]  \n\\[\n= \\sqrt{(0,50)^2 + (6,00)^2} = \\sqrt{0,25 + 36} = \\sqrt{36,25} \\approx 6,02 \\text{ m}\n\\]\n\n**Dimensão mínima dos patamares:**  \nO DL 163/2006 exige que os patamares tenham **mínimo de 30 cm de profundidade** e que a altura do degrau não exceda 15 cm.  \nOu seja, **profundidade mínima = 30 cm**.\n\n**Dados faltantes para validação completa:**  \n- Tipo de uso da rampa (ex: residencial, público, acessibilidade para pessoas com deficiência).  \n- Espessura do solo ou suporte (para verificação de estabilidade).  \n- Material da rampa (para cálculo de resistência).  \n\n*Nota: O DL 163/2006 não especifica comprimento mínimo de patamar, mas exige profundidade mínima de 30 cm.*\n\nResposta final:  \nProjeção horizontal mínima: 6,00 m  \nComprimento mínimo da rampa: ",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P12",
+   "area": "Acessibilidade — rampa",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0032"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 47046,
+   "grade": "PARCIAL",
+   "why": "2/3 grupos",
+   "answer": "Dados fornecidos:  \n- Desnível = 0,50 m  \n\nSegundo o Decreto-Lei n.º 163/2006, de 8 de agosto, Anexo, secção 2.5.1 e 2.5.3:  \n- Para desnível até 0,6 m, a inclinação máxima é de 6 %, com projeção horizontal até 10 m.  \n- Para desnível até 0,4 m, a inclinação máxima é de 8 %, com projeção horizontal até 5 m.  \n\nO desnível de 0,50 m está entre 0,4 m e 0,6 m, portanto, aplica-se a condição de 6 % de inclinação com projeção horizontal até 10 m.  \n\n**Cálculo da inclinação:**  \nInclinação = (desnível / projeção horizontal) × 100  \nPara inclinação ≤ 6 %:  \n6 % = (0,50 / L) × 100  \n0,06 = 0,50 / L  \nL = 0,50 / 0,06  \nL = 8,33 m  \n\nA projeção horizontal mínima correspondente é a que garante a inclinação máxima de 6 %, ou seja, 8,33 m.  \n\n**Comprimento mínimo dos patamares:**  \nSegundo o DL 163/2006, os patamares devem ter pelo menos 30 cm de altura e 30 cm de largura. O comprimento mínimo de cada patamar é de 30 cm.  \n\n**Verificação:**  \n- Inclinação máxima: 6 % (admissível para desnível de 0,50 m)  \n- Projeção horizontal mínima: 8,33 m  \n- Comprimento mínimo dos patamares: 30 cm  \n\nResposta final:  \nInclinação máxima admissível: 6 %  \nProjeção horizontal mínima: 8,33 m  \nComprimento mínimo dos patamares: 30 cm",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P13",
+   "area": "Informação insuficiente — projeto",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 31375,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Falta informação essencial para a dimensão da laje fungiforme:\n\n- Tipo de carga (carga permanente, variável, etc.);\n- Espessura mínima da laje (ou valor de projeto);\n- Material da laje (concreto, aço, etc.);\n- Carregamento total (em kN/m²);\n- Condições de apoio (apoiada em pilares, vigas, etc.);\n- Distância entre pilares (vãos em direção transversal e longitudinal);\n- Tipo de laje (laje maciça, laje com armadura, etc.);\n- Nível de uso (ex: escritórios com ocupação normal, com equipamentos, etc.).\n\nSem esses dados, não é possível aplicar cálculos estruturais (ex: verificação de esforços, armadura, rigidez, etc.).\n\nDados faltantes:\n- Carga permanente (kN/m²);\n- Carga variável (kN/m²);\n- Vão longitudinal e transversal (7,5 m já dado, mas falta o outro eixo);\n- Material (ex: concreto C25/30);\n- Tipo de laje (fungiforme – precisa de detalhe de apoio e distribuição de esforços).\n\nPor favor, forneça os dados faltantes.\n\nResposta final: Dados insuficientes para cálculo. Faltam: carga permanente, carga variável, outro vão, material da laje, tipo de apoio.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor laje recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: laje() missing 1 required positional argument: 'espessura_m'\").",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-01",
+   "id": "P13",
+   "area": "Informação insuficiente — projeto",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27109,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Falta informação essencial para a dimensão da laje fungiforme:\n\n- Tipo de carga (carga permanente, variável, acidental);\n- Espessura mínima da laje (ou valor de projeto);\n- Material da laje (concreto, aço, etc.);\n- Condições de apoio (apoiada em vigas, pilares, etc.);\n- Dados do solo (para fundações, se aplicável);\n- Distribuição das cargas (uniformes, concentradas, etc.);\n- Nível de uso (ex: escritórios com ocupação normal, com equipamentos, etc.).\n\nSem esses dados, não é possível aplicar cálculos estruturais (ex: momento fletor, esforço cortante, resistência do concreto, etc.).\n\nFalta:\n- Carga permanente (kN/m²);\n- Carga variável (kN/m²);\n- Vão (já dado: 7,5 m);\n- Tipo de laje (laje maciça, laje com nervuras, etc.);\n- Material (ex: concreto C25/30, C30/37);\n- Apoio (vigas ou pilares, com distâncias);\n\nPor favor, forneça os dados faltantes.\n\nResposta final: Dados insuficientes para cálculo.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor laje recusou os parâmetros ((400, 'invalid_request_error', \"Engine rejected the input: laje() missing 1 required positional argument: 'espessura_m'\").",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  }
+ ]
+}

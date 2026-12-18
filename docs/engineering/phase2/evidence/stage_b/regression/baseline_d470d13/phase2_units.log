@@ -1,0 +1,223 @@
+/home/user/aurora-core/aurora_unified/app.py:576: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+/tmp/claude-0/s/148917314181/scratchpad/venv/lib/python3.12/site-packages/fastapi/applications.py:5039: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  return self.router.on_event(event_type)  # ty: ignore[deprecated]
+test_audit_reproduction_valid_key_survives_invalid_flood (test_p2_f01_auth.GuardIntegration.test_audit_reproduction_valid_key_survives_invalid_flood)
+Audit probe B: 31 invalid attempts, then a valid key. Before: 429. Now: 200. ... ok
+test_revoked_key_is_limited_per_key (test_p2_f01_auth.GuardIntegration.test_revoked_key_is_limited_per_key) ... ok
+test_spoofed_forwarding_header_cannot_reset_budget (test_p2_f01_auth.GuardIntegration.test_spoofed_forwarding_header_cannot_reset_budget) ... ok
+test_thousand_invalid_requests_do_not_affect_valid_key (test_p2_f01_auth.GuardIntegration.test_thousand_invalid_requests_do_not_affect_valid_key) ... ok
+test_cloudflared_setup_isolates_clients_and_ignores_direct_spoofing (test_p2_f01_auth.LimiterUnit.test_cloudflared_setup_isolates_clients_and_ignores_direct_spoofing)
+Documented setup: cloudflared on loopback, AUA_CLIENT_IP_HEADER=CF-Connecting-IP, AUA_TRUSTED_PROXIES=127.0.0.1,::1. ... ok
+test_flood_of_new_clients_does_not_reset_existing_counter (test_p2_f01_auth.LimiterUnit.test_flood_of_new_clients_does_not_reset_existing_counter) ... ok
+test_global_breaker (test_p2_f01_auth.LimiterUnit.test_global_breaker) ... ok
+test_header_ignored_unless_configured (test_p2_f01_auth.LimiterUnit.test_header_ignored_unless_configured) ... ok
+test_header_trusted_only_from_trusted_proxy (test_p2_f01_auth.LimiterUnit.test_header_trusted_only_from_trusted_proxy) ... ok
+test_ipv6_grouped_by_64 (test_p2_f01_auth.LimiterUnit.test_ipv6_grouped_by_64) ... ok
+test_per_client_limit_isolated (test_p2_f01_auth.LimiterUnit.test_per_client_limit_isolated) ... ok
+test_per_key_bucket (test_p2_f01_auth.LimiterUnit.test_per_key_bucket) ... ok
+test_window_expires (test_p2_f01_auth.LimiterUnit.test_window_expires) ... ok
+test_x_forwarded_for_chain_cannot_choose_identity (test_p2_f01_auth.LimiterUnit.test_x_forwarded_for_chain_cannot_choose_identity) ... ok
+test_engine_contract_bounds_unchanged (test_p2_f02_units.DirectApi.test_engine_contract_bounds_unchanged)
+Hard rejections are exactly the Core contract (server/lab_v6.py Volume), as before Phase 2. ... ok
+test_legitimate_uncommon_applications (test_p2_f02_units.DirectApi.test_legitimate_uncommon_applications) ... ok
+test_plausibility_is_a_warning_not_an_error (test_p2_f02_units.DirectApi.test_plausibility_is_a_warning_not_an_error)
+CHANGED ASSERTION (Gate A closure): 5000 cm used to be 400 input_out_of_range; it is mathematically valid, so it is ... ok
+test_rounding_is_reported (test_p2_f02_units.DirectApi.test_rounding_is_reported) ... ok
+test_unknown_context_element_is_reported_not_trusted (test_p2_f02_units.DirectApi.test_unknown_context_element_is_reported_not_trusted) ... ok
+test_18mm_needs_confirmation_then_gives_4_32 (test_p2_f02_units.EndToEnd.test_18mm_needs_confirmation_then_gives_4_32) ... ok
+test_audit_probe_F_old_llm_output_now_abstains (test_p2_f02_units.EndToEnd.test_audit_probe_F_old_llm_output_now_abstains)
+Audit probe F: text says 18 mm, LLM answered thickness_cm=18. Before: 43.2 m3 'deterministic'. Now: abstains. ... ok
+test_confirmation_is_not_a_bypass_for_the_old_llm_answer (test_p2_f02_units.EndToEnd.test_confirmation_is_not_a_bypass_for_the_old_llm_answer)
+confirm_out_of_range lifts ONLY the range check: the audit's unit-less LLM answer (thickness_cm=18 for '18 mm') ... ok
+test_correct_180mm (test_p2_f02_units.EndToEnd.test_correct_180mm) ... ok
+test_llm_wrong_unit_abstains (test_p2_f02_units.EndToEnd.test_llm_wrong_unit_abstains) ... ok
+test_llm_wrong_unit_abstains_even_when_confirmed (test_p2_f02_units.EndToEnd.test_llm_wrong_unit_abstains_even_when_confirmed) ... ok
+test_pt_format_end_to_end (test_p2_f02_units.EndToEnd.test_pt_format_end_to_end) ... ok
+test_routing_without_two_numbers_still_validates (test_p2_f02_units.EndToEnd.test_routing_without_two_numbers_still_validates) ... ok
+test_science_not_labelled_deterministic (test_p2_f02_units.EndToEnd.test_science_not_labelled_deterministic) ... ok
+test_thin_screed_end_to_end_without_confirmation (test_p2_f02_units.EndToEnd.test_thin_screed_end_to_end_without_confirmation) ... ok
+test_abstaining_step_clears_an_earlier_deterministic_result (test_p2_f02_units.FileAndChainPaths.test_abstaining_step_clears_an_earlier_deterministic_result) ... ok
+test_deterministic_flag_does_not_leak_into_a_later_chat_answer (test_p2_f02_units.FileAndChainPaths.test_deterministic_flag_does_not_leak_into_a_later_chat_answer) ... ok
+test_file_route_18mm_old_llm_answer_is_not_deterministic (test_p2_f02_units.FileAndChainPaths.test_file_route_18mm_old_llm_answer_is_not_deterministic) ... ok
+test_file_route_correct_reading_is_deterministic (test_p2_f02_units.FileAndChainPaths.test_file_route_correct_reading_is_deterministic) ... ok
+test_tolerant_numbers_for_old_callers (test_p2_f02_units.LegacyNumbersUnchanged.test_tolerant_numbers_for_old_callers) ... ok
+test_agree_as_written (test_p2_f02_units.LlmAgreement.test_agree_as_written) ... ok
+test_disagreements (test_p2_f02_units.LlmAgreement.test_disagreements) ... ok
+test_ambiguous_never_guessed (test_p2_f02_units.Numbers.test_ambiguous_never_guessed) ... ok
+test_invalid (test_p2_f02_units.Numbers.test_invalid) ... ok
+test_property_pt_and_en_round_trip (test_p2_f02_units.Numbers.test_property_pt_and_en_round_trip) ... ok
+test_valid (test_p2_f02_units.Numbers.test_valid) ... ok
+test_adversarial (test_p2_f02_units.Quantities.test_adversarial) ... ok
+test_abstain (test_p2_f02_units.Resolve.test_abstain) ... ok
+test_confirmation_never_lifts_a_non_range_abstention (test_p2_f02_units.Resolve.test_confirmation_never_lifts_a_non_range_abstention)
+Every non-range abstention code keeps the same code with confirm_out_of_range=True (Gate A closure decision). ... ok
+test_confirmation_overrides_range_only (test_p2_f02_units.Resolve.test_confirmation_overrides_range_only) ... ok
+test_element_specific_bands (test_p2_f02_units.Resolve.test_element_specific_bands)
+A thin screed is normal; a 1 cm slab still asks; two elements never get the lenient band. ... ok
+test_good (test_p2_f02_units.Resolve.test_good) ... ok
+test_property_unit_invariance (test_p2_f02_units.Resolve.test_property_unit_invariance)
+Same physical slab written in mm, cm or m (PT or EN decimals) -> identical exact volume. ... ok
+test_provenance (test_p2_f02_units.Resolve.test_provenance) ... ok
+test_chat_task_respects_model_list (test_p2_f03_authz.DirectPaths.test_chat_task_respects_model_list) ... ok
+test_compat_apis_and_streaming_respect_model_list (test_p2_f03_authz.DirectPaths.test_compat_apis_and_streaming_respect_model_list) ... ok
+test_documents_route_chain_is_checked_per_step (test_p2_f03_authz.DirectPaths.test_documents_route_chain_is_checked_per_step)
+/v1/documents/analyze has no forced chain, but every client-chosen step still needs its own scope. ... ok
+test_embeddings_model_list (test_p2_f03_authz.DirectPaths.test_embeddings_model_list) ... ok
+test_vision_alias_is_not_a_chat_or_embedding_model (test_p2_f03_authz.DirectPaths.test_vision_alias_is_not_a_chat_or_embedding_model)
+aurora-vision exists only for the worker's image step; on text paths it is a clean 4xx with nothing upstream. ... ok
+test_audit_probe_G_orchestrate_cannot_reach_free_chat (test_p2_f03_authz.OrchestratorPaths.test_audit_probe_G_orchestrate_cannot_reach_free_chat)
+Before: 200 with an upstream request to aurora-pro. Now: 403 and nothing upstream. ... ok
+test_chat_scope_and_model_restriction_hold_inside_run (test_p2_f03_authz.OrchestratorPaths.test_chat_scope_and_model_restriction_hold_inside_run) ... ok
+test_client_chain_cannot_replace_forced_image_chain (test_p2_f03_authz.OrchestratorPaths.test_client_chain_cannot_replace_forced_image_chain) ... ok
+test_documents_key_cannot_chat_through_text_file (test_p2_f03_authz.OrchestratorPaths.test_documents_key_cannot_chat_through_text_file) ... ok
+test_engine_allowlist_applies_per_step (test_p2_f03_authz.OrchestratorPaths.test_engine_allowlist_applies_per_step) ... ok
+test_explicit_chat_chain_needs_chat_scope (test_p2_f03_authz.OrchestratorPaths.test_explicit_chat_chain_needs_chat_scope) ... ok
+test_task_path_fails_fast (test_p2_f03_authz.OrchestratorPaths.test_task_path_fails_fast) ... ok
+test_unmapped_step_denied (test_p2_f03_authz.OrchestratorPaths.test_unmapped_step_denied) ... ok
+test_vision_model_requires_authorisation (test_p2_f03_authz.OrchestratorPaths.test_vision_model_requires_authorisation) ... ok
+test_deny_by_default (test_p2_f03_authz.PolicyUnit.test_deny_by_default) ... ok
+test_every_planned_step_is_mapped (test_p2_f03_authz.PolicyUnit.test_every_planned_step_is_mapped) ... ok
+test_integration_text_lists_only_chat_models (test_p2_f03_authz.PolicyUnit.test_integration_text_lists_only_chat_models)
+The admin 'integration' snippet must not advertise aurora-vision/embeddings as chat models. ... ok
+test_pick_model (test_p2_f03_authz.PolicyUnit.test_pick_model) ... ok
+test_every_route_has_an_explicit_rule (test_p2_f03_authz.RouteCoverage.test_every_route_has_an_explicit_rule)
+Deny by default at the route level: each mounted route is in ROUTES/DYN; only the four public probes need no scope. ... ok
+test_unknown_route_is_denied (test_p2_f03_authz.RouteCoverage.test_unknown_route_is_denied) ... ok
+test_no_or_wrong_token_is_401 (test_p2_internal_trust.WorkerToken.test_no_or_wrong_token_is_401) ... ok
+test_worker_refuses_to_start_without_token (test_p2_internal_trust.WorkerToken.test_worker_refuses_to_start_without_token) ... ok
+test_report (test_p2_key_migration.KeyMigration.test_report) ... [
+ {
+  "id": "k_orch",
+  "label": "orq",
+  "status": "active",
+  "scopes": [
+   "orchestrate"
+  ],
+  "models": [
+   "aurora-fast"
+  ],
+  "engines": "all",
+  "observed": {
+   "paths": {
+    "/v1/aurora/run": 2
+   },
+   "steps": {
+    "chat": 1,
+    "document": 1,
+    "extract:concrete": 1,
+    "concrete": 1
+   },
+   "denied": {}
+  },
+  "verdict": "needs_review",
+  "missing_scopes": [
+   "calc",
+   "chat",
+   "documents"
+  ],
+  "missing_models": [],
+  "evidence": [
+   "chat step used 1× (needs scope chat)",
+   "document step used 1× (needs scope documents)",
+   "extract:concrete step used 1× (needs scope documents)",
+   "concrete step used 1× (needs scope calc)"
+  ],
+  "suggested_patch": {
+   "scopes": [
+    "calc",
+    "chat",
+    "documents",
+    "orchestrate"
+   ]
+  },
+  "note": "Grant only after confirming with the key owner that this use is intended."
+ },
+ {
+  "id": "k_ok",
+  "label": "ok",
+  "status": "active",
+  "scopes": [
+   "chat",
+   "orchestrate"
+  ],
+  "models": "all",
+  "engines": "all",
+  "observed": {
+   "paths": {
+    "/v1/aurora/run": 1
+   },
+   "steps": {
+    "chat": 1
+   },
+   "denied": {}
+  },
+  "verdict": "unaffected",
+  "evidence": []
+ },
+ {
+  "id": "k_idle",
+  "label": "idle",
+  "status": "active",
+  "scopes": [
+   "orchestrate"
+  ],
+  "models": "all",
+  "engines": "all",
+  "verdict": "unknown",
+  "reason": "no usage recorded for this key: nothing is suggested"
+ },
+ {
+  "id": "k_img",
+  "label": "img",
+  "status": "active",
+  "scopes": [
+   "vision"
+  ],
+  "models": [
+   "aurora-fast"
+  ],
+  "engines": "all",
+  "observed": {
+   "paths": {
+    "/v1/images/analyze": 1
+   },
+   "steps": {
+    "image": 1
+   },
+   "denied": {}
+  },
+  "verdict": "needs_review",
+  "missing_scopes": [],
+  "missing_models": [
+   "aurora-vision"
+  ],
+  "evidence": [
+   "image step used 1× with an explicit model list"
+  ],
+  "suggested_patch": {
+   "models": [
+    "aurora-fast",
+    "aurora-vision"
+   ]
+  },
+  "note": "Grant only after confirming with the key owner that this use is intended."
+ }
+]
+ok
+
+----------------------------------------------------------------------
+Ran 71 tests in 1.685s
+
+OK
+rc=0

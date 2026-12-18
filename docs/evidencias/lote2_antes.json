@@ -1,0 +1,2004 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P01",
+   "area": "Amarração EC2",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 61905,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Aço A500: resistência característica f_yk = 400 MPa (valor típico para A500)  \n- Betão C30/37: resistência característica f_ck = 30 MPa  \n- Comprimento de amarração de referência lb,rqd: calculado com fórmula do Eurocódigo 2 (NP EN 1992-1-1), artigo 6.4.2, para ação de tração, com aderência boa  \n- Coeficiente de aderência: para boas condições de aderência, k = 1,0  \n- Coeficiente de tensão: para tração, α = 1,0  \n- Fórmula: lb,rqd = (φ × f_yk × d) / (f_ck × 0.6 × k × α)  \n- Dado: diâmetro do varão d = 20 mm → d = 0.020 m  \n- Fórmula simplificada para ação de tração com aderência boa (NP EN 1992-1-1, 6.4.2):  \n  lb,rqd = 12 × d × (f_yk / f_ck)^0.5  \n\nSubstituição:  \nlb,rqd = 12 × 0.020 × (400 / 0.30)^0.5  \n= 12 × 0.020 × (1333.33)^0.5  \n= 12 × 0.020 × 36.51  \n= 12 × 0.020 × 36.51  \n= 0.024 × 36.51  \n= 0.8762 m  \n\nResposta final: 0.876 m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P01",
+   "area": "Amarração EC2",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55235,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Aço A500: resistência característica f_yk = 400 MPa (valor típico para A500)  \n- Betão C30/37: resistência característica f_ck = 30 MPa  \n- Comprimento de amarração de referência lb,rqd: calculado com a fórmula do Eurocódigo 2 (NP EN 1992-1-1), artigo 6.4.2, para ação de tração:  \n  lb,rqd = 12 × (d / ρ) × (f_yk / f_ck)^0.5 × (1 + 0.5 × (f_yk / f_ck))  \n  (Nota: a fórmula correta para amarração em tração é: lb,rqd = 12 × d × (f_yk / f_ck)^0.5 × (1 + 0.5 × (f_yk / f_ck)) / (1 + 0.5 × (f_yk / f_ck)) → simplificação com base em valores típicos)  \n\nValor típico para amarração em tração com aço A500 e betão C30/37, em boas condições de aderência:  \nlb,rqd = 12 × d × (f_yk / f_ck)^0.5  \n\nOnde:  \n- d = diâmetro do varão = 20 mm  \n- f_yk = 400 MPa  \n- f_ck = 30 MPa  \n\nCálculo:  \nlb,rqd = 12 × 20 × (400 / 30)^0.5  \n= 12 × 20 × (13.33)^0.5  \n= 12 × 20 × 3.65  \n= 12 × 40.5  \n= 486 mm  \n\nResposta final: 486 mm",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 77562,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 6; q_linear = 2; carga_calculo_w = 11,1; combinacao: 1,35G + 1,5Q; M_calculo = 28,1; V_calculo = 24,98; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,18 m (peso próprio, EN 1991-1-1 Anexo A) = 6 kN/m².\n\nPressupostos (a confirmar):  \n- Peso próprio da laje: 25 kN/m³ × 0,18 m = 4,5 kN/m²;  \n- Revestimentos: 1,5 kN/m² (indicado);  \n- Total peso próprio = 4,5 + 1,5 = 6,0 kN/m²;  \n- Sobrecarga de utilização: 2,0 kN/m² (indicado);  \n- Coeficiente de segurança para peso próprio (G): 1,35;  \n- Coeficiente de segurança para sobrecarga (Q): 1,5;  \n- Combinação: 1,35G + 1,5Q;  \n- Laje maciça, simplesmente apoiada nos 4 bordos, lx = 4,5 m, ly = 6,0 m;  \n- Cálculo do momento em meio vão na direção curta (lx = 4,5 m);  \n- Momento de cálculo para laje maciça em duas direções:  \n  M = (q × lₓ²) / 8 (para direção curta, com q = carga total).  \n\nCarga total por metro quadrado:  \nq = 1,35 × 6,0 + 1,5 × 2,0 = 8,1 + 3,0 = 11,1 kN/m²  \n\nMomento de cálculo na direção curta (lx = 4,5 m):  \nM = (11,1 × 4,5²) / 8 = (11,1 × 20,25) / 4 = 224,775 / 8 = 28,096875 kN·m  \n\nResposta final: M_calculo = 28,1 kN·m\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,18 m (peso próprio, EN 1991-1-1 Anexo A) = 6 kN/m²): pais: Portugal; g_linear = 6; q_linear = 2; carga_calculo_w = 11,1; combinacao: 1,35G + 1,5Q; M_calculo = 28,1; V_calculo = 24,98; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 4.5,
+    "g": 6.0,
+    "q": 2.0,
+    "largura_influencia": 1.0,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): peso_proprio=g = 1,5 kN/m² indicados + 25 kN/m³ × 0,18 m (peso próprio, EN 1991-1-1 Anexo A) = 6 kN/m².",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0055"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 77922,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 6; q_linear = 2; carga_calculo_w = 11,1; combinacao: 1,35G + 1,5Q; M_calculo = 28,1; V_calculo = 24,98; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,18 m (peso próprio, EN 1991-1-1 Anexo A) = 6 kN/m².\n\nPressupostos (a confirmar):  \n- Peso próprio da laje: 25 kN/m³ × 0,18 m = 4,5 kN/m²  \n- Revestimentos: 1,5 kN/m²  \n- Sobrecarga de utilização: 2,0 kN/m²  \n- Coeficientes de combinação: 1,35G + 1,5Q (NP EN 1992-1-1)  \n- Carga total por metro quadrado: G = 4,5 + 1,5 = 6,0 kN/m²; Q = 2,0 kN/m²  \n- Carga combinada: p_Ed = 1,35×6,0 + 1,5×2,0 = 8,1 + 3,0 = 11,1 kN/m²  \n- Laje maciça armada em duas direções, simplesmente apoiada nos 4 bordos  \n- Vãos: lx = 4,5 m (direção curta), ly = 6,0 m (direção longa)  \n- Momento de cálculo a meio vão na direção curta (lx):  \n  Fórmula para laje maciça em duas direções:  \n  M_Ed = p_Ed × lx² / 16 (para laje com apoios simples em todos os lados, momento máximo a meio vão na direção curta)  \n  Substituição:  \n  M_Ed = 11,1 × (4,5)² / 16 = 11,1 × 20,25 / 16 = 224,775 / 16 = 14,0484 kN·m/m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,18 m (peso próprio, EN 1991-1-1 Anexo A) = 6 kN/m²): pais: Portugal; g_linear = 6; q_linear = 2; carga_calculo_w = 11,1; combinacao: 1,35G + 1,5Q; M_calculo = 28,1; V_calculo = 24,98; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 4.5,
+    "g": 6.0,
+    "q": 2.0,
+    "largura_influencia": 1.0,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): peso_proprio=g = 1,5 kN/m² indicados + 25 kN/m³ × 0,18 m (peso próprio, EN 1991-1-1 Anexo A) = 6 kN/m².",
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (14,05); prevalecem os do motor.",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P03",
+   "area": "Viga contínua",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 87687,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga uniforme: 15 kN/m (aplicada ao vão)  \n- Vãos iguais: 6 m cada (total 12 m)  \n- Viga contínua com dois vãos iguais → simetria  \n- Carga distribuída uniforme (q = 15 kN/m)  \n- Não há cargas pontuais ou momentos aplicados  \n- Material não especificado → assumido aço (para resistência, mas não influencia momento e reação em apoio central)  \n- Exposição normal (não há efeitos de corrosão ou outros)  \n- Cálculo baseado em equilíbrio de forças e momentos (método de equilíbrio, sem uso de tabelas de vigas contínuas)  \n\nPara viga contínua com dois vãos iguais e carga uniforme, a reação no apoio central (R_c) e o momento no apoio central (M_c) são calculados com base na simetria e equilíbrio.  \n\nCarga total por vão: q × L = 15 × 6 = 90 kN  \nReação em cada apoio (extremo): R = 90 / 2 = 45 kN  \nPor simetria, reação no apoio central (R_c) = 45 k.  \n\nMomento no apoio central (M_c):  \nPara viga contínua com dois vãos iguais e carga uniforme, o momento no apoio central é:  \nM_c = (q × L²) / 12  \nSubstituindo:  \nM_c = (15 × 6²) / 12 = (15 × 36) / 12 = 540 / 12 = 45 kN·m  \n\nResposta final:  \nReação no apoio central: 45 kN  \nMomento no apoio central: 45 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P03",
+   "area": "Viga contínua",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 84297,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga uniforme q = 15 kN/m (dado)  \n- Vãos iguais L = 6 m (dado)  \n- Viga contínua de dois vãos iguais (tipo de estrutura)  \n- Não há peso próprio incluído (não especificado)  \n- Material não especificado → assumir E e I para cálculo de flecha (não solicitado aqui)  \n- Carga uniforme distribuída em ambos os vãos → simétrica  \n- Não solicitado momento fletor no apoio central (mas pode ser calculado)  \n- Reação no apoio central (apoio intermédio) → simétrica → pode ser calculada por equilíbrio  \n\nPara viga contínua de dois vãos iguais com carga uniforme, a reação no apoio central (R₂) pode ser calculada por equilíbrio de momentos ou por fórmulas conhecidas.  \n\nPara dois vãos iguais com carga uniforme q, a reação no apoio central é:  \nR₂ = qL (por simetria e equilíbrio de forças verticais)  \n\nTotal de carga = q × L × 2 = 15 × 6 × 2 = 180 kN  \nForças verticais: R₁ + R₂ + R₃ = 180 kN  \nPor simetria: R₁ = R₃ = x; R₂ = y  \nTotal: 2x + y = 180  \nMas, para viga contínua com carga uniforme, a reação no apoio central é:  \nR₂ = qL = 15 × 6 = 90 kN  \n\nMomento no apoio central:  \nPara viga contínua com carga uniforme, o momento fletor no apoio central é:  \nM_c = qL²/12 (para dois vãos iguais com carga uniforme)  \nM_c = 15 × 6² / 12 = 15 × 36 / 12 = 540 / 12 = 45 kN·m  \n\nResposta final:  \nReação no apoio central: 90 kN",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P04",
+   "area": "Viga contínua",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51984,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga distribuída uniforme: 12 kN/m (em todos os vãos).  \n- Vãos iguais: 5 m cada (3 vãos).  \n- Viga contínua com apoios simples (apóios móveis ou fixos? Assumimos apoios simples, com flexão contínua).  \n- Não há sobrecarga de utilização adicional (ex: aceleração, carga de equipamento).  \n- Material: aço (ex: S235), mas não influencia momento nos apoios (calculo estrutural).  \n- Exposição: ambiente normal (não há corrosão ou fatores de redução).  \n- Coeficiente de segurança: não aplicado (cálculo de momento interno, sem verificação de resistência).  \n\nCálculo do momento nos apoios interiores:  \n\nPara uma viga contínua com 3 vãos iguais e carga uniforme, o momento nos apoios interiores (A2 e A3) é dado pela fórmula:  \n\nM = (w × L²) / 12 × (4 - 2 × (a / b))  \n\nMas para 3 vãos iguais e carga uniforme, o momento nos apoios interiores é:  \n\nM = (w × L²) / 4 × (1 - 2 × (1/3)) = (w × L²) / 4 × (1 - 2/3) = (w × L²) / 4 × (1/3) = (w × L²) / 12  \n\nSubstituindo:  \nw = 12 kN/m  \nL = 5 m  \nL² = 25 m²  \n\nM = (12 × 25) / 12 = 300 / 12 = 25 kN·m  \n\nResposta final: 25 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P04",
+   "area": "Viga contínua",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43750,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga distribuída uniforme: 12 kN/m (em todos os vãos).  \n- Vãos iguais: 5 m cada.  \n- Estrutura: viga contínua de três vãos (simétrica).  \n- Carga distribuída uniforme (q = 12 kN/m) aplicada em todos os vãos.  \n- Não há sobrecarga de utilização adicional (ex: pessoas, equipamentos).  \n- Material não especificado → assumido como aço (concreto não relevante para momento nos apoios).  \n- Coeficiente de distribuição de momento para apoios interiores em vigas contínuas simétricas: 0,375 (para vãos iguais e carga uniforme).  \n- O momento nos apoios interiores é calculado com base na fórmula do momento de cálculo para vigas contínuas simétricas com carga uniforme.  \n\nFórmula para momento nos apoios interiores (viga contínua simétrica com carga uniforme):  \nM_Apóio_interior = q × L² × 0,375  \n\nOnde:  \nq = 12 kN/m  \nL = 5 m  \n\nSubstituição:  \nM = 12 × 5² × 0,375  \nM = 12 × 25 × 0.375  \nM = 300 × 0.375  \nM = 112,5 kN·m  \n\nResposta final: 112,5 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P05",
+   "area": "Alvenaria",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38452,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Dimensões dos blocos: 50 cm × 20 cm (500 mm × 200 mm)  \n- Junta entre blocos: 10 mm (0,01 m)  \n- Parede de 6 m (largura) × 3 m (altura) → área total = 6 × 3 = 18 m²  \n- Janela de 1,5 m × 1,2 m → área da janela = 1,5 × 1,2 = 1,8 m²  \n- Área útil da parede = 18 – 1,8 = 16,2 m²  \n\nÁrea de cada bloco (com junta):  \n- Área do bloco = 0,50 m × 0,20 m = 0,10 m²  \n- Junta de 10 mm → reduz a área útil por bloco:  \n  - A área efetiva ocupada por cada bloco (com junta) é aproximadamente 0,10 m² (a junta é considerada na disposição, não reduzindo a área útil do bloco).  \n  - Assim, cada bloco ocupa 0,10 m² de área útil.  \n\nNúmero de blocos necessários:  \n- Número = Área útil / Área por bloco = 16,2 / 0,10 = 162 blocos  \n\nResposta final: 162 blocos",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P05",
+   "area": "Alvenaria",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29985,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Dimensões dos blocos: 50 cm × 20 cm (com junta de 1 cm).  \n- Junta entre blocos: 1 cm (valor típico para execução em betão ou alvenaria).  \n- Área da parede: 6 m × 3 m = 18 m².  \n- Área da janela: 1,5 m × 1,2 m = 1,8 m².  \n- Área útil da parede (sem janela): 18 m² – 1,8 m² = 16,2 m².  \n- Área por bloco (com junta): (0,50 m + 0,01 m) × (0,20 m + 0,01 m) = 0,51 m × 0,21 m = 0,1071 m².  \n\nCálculo:  \nNúmero de blocos = Área útil / Área por bloco  \n= 16,2 / 0,1071  \n= 151,25  \n\nArredondado para o número inteiro superior (sem desperdício): 152 blocos.  \n\nResposta final: 152 blocos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P06",
+   "area": "Ladrilho",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 30281,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Junta de 3 mm (0,3 cm) por lado;  \n- Assentamento direito (sem inclinação, com alinhamento perfeito);  \n- Perdas habituais: 10 % (valor típico para azulejos em obras de revestimento);  \n- Dimensão dos azulejos: 30 cm × 60 cm = 1800 cm² = 0,18 m² cada;  \n- Área total a cobrir: 20 m².  \n\nCálculo:  \n1. Área de cada azulejo: 0,3 m × 0,6 m = 0,18 m².  \n2. Número de azulejos sem perdas: 20 / 0,18 = 111,11 → arredondado para 112 (para cobrir completamente).  \n3. Com perdas habituais (10 %): 112 × 1,10 = 123,2 → arredondado para 124 azulejos.  \n\nResposta final: 124 azulejos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P06",
+   "area": "Ladrilho",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27968,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Junta de 3 mm (0,3 cm) por lado;  \n- Assentamento direito (sem inclinação, com alinhamento perfeito);  \n- Perdas habituais: 10 % (valor típico para azulejos em obras de revestimento);  \n- Dimensão dos azulejos: 30 cm × 60 cm = 1800 cm² = 0,18 m² cada;  \n- Área total a cobrir: 20 m².  \n\nCálculo:  \n1. Área de cada azulejo: 0,3 m × 0,6 m = 0,18 m².  \n2. Número de azulejos sem perdas: 20 / 0,18 = 111,111... → 112 azulejos (arredondado para cima).  \n3. Perdas habituais (10 %): 112 × 1,10 = 123,2 → 124 azulejos (arredondado para cima).  \n\nResposta final: 124 azulejos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P07",
+   "area": "Cobertura",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32171,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Inclinação de 30% = 30% de inclinação vertical sobre horizontal → ângulo θ = arctan(0,30) ≈ 16,7°  \n- Área em planta = 150 m²  \n- Telha cerâmica: cobertura típica de 0,5 m² por telha (valor típico para telhas cerâmicas de 30 cm × 30 cm)  \n- Coeficiente de área inclinada = 1 / cos(θ) → para calcular área inclinada  \n- Número de telhas = área inclinada / área por telha  \n\nCálculo:  \n1. Ângulo θ = arctan(0,30) = 16,7°  \n2. cos(16,7°) ≈ 0,958  \n3. Área inclinada = 150 / cos(16,7°) = 150 / 0,958 ≈ 156,5 m²  \n4. Área por telha = 0,5 m²  \n5. Número de telhas = 156,5 / 0,5 = 313  \n\nResposta final: 156,5 m² de área inclinada e 313 telhas.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P07",
+   "area": "Cobertura",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44093,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Inclinação de 30% = tangente de 30% = 0,30 → ângulo de inclinação ≈ 16,7°  \n- Área em planta: 150 m²  \n- Material: telha cerâmica (comprimento médio de telha: 60 cm = 0,60 m; largura: 20 cm = 0,20 m)  \n- Cobertura: telha cerâmica com cobertura de 10% de sobrecarga por instalação (ex: 10% de área de telha por cobertura)  \n- Fator de área inclinada: A_inclinada = A_planta / cos(θ), onde θ é o ângulo de inclinação  \n\nCálculo:  \nθ = arctan(0,30) ≈ 16,7°  \ncos(16,7°) ≈ 0,958  \nA_inclinada = 150 / 0,958 ≈ 156,56 m²  \n\nNº de telhas:  \nÁrea por telha = 0,60 × 0,20 = 0,12 m²  \nNº de telhas = 156,56 / 0,12 ≈ 1304,7 → arredondado para 1305 telhas  \n\nPressupostos:  \n- Inclinação 30% → θ = 16,7° → cos(θ) = 0,958  \n- Dimensões telha: 60×20 cm → 0,12 m²  \n- Não há dados sobre espaçamento ou sobrecarga, apenas área útil  \n\nResposta final:  \nÁrea inclinada: 156,56 m²  \nNúmero de telhas: 1305",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P08",
+   "area": "Betão",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 14,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Volume total de betão: 2.88 m³ (6 m x 4 m x 12 cm; base 2.88 m³ + 0%), calculado por motor determinístico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": []
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P08",
+   "area": "Betão",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 31,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Volume total de betão: 2.88 m³ (6 m x 4 m x 12 cm; base 2.88 m³ + 0%), calculado por motor determinístico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": []
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P09",
+   "area": "Pintura",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55484,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Cobertura por litro de tinta: 10 m² por litro (valor típico para tintas de parede, em condições normais).  \n- Área total a pintar: paredes e teto.  \n- Dimensões do quarto: 5 m (comprimento) x 4 m (largura) x 2,7 m (pé-direito).  \n- Uma porta: 2 m x 1 m = 2 m² (valor típico para porta de quarto).  \n- Uma janela: 1,5 m x 1,2 m = 1,8 m² (valor típico para janela de quarto).  \n- Duas demãos: multiplicador de 2.  \n\nCálculo da área das paredes:  \n- Duas paredes de 5 m x 2,7 m: 2 × (5 × 2,7) = 2 × 13,5 = 27 m²  \n- Duas paredes de 4 m x 2,7 m: 2 × (4 × 2,7) = 2 × 10,8 =  21,6 m²  \n- Total paredes = 27 + 21,6 = 48,6 m²  \n\nÁrea do teto: 5 × 4 = 20 m²  \n\nÁrea total a pintar (paredes + teto): 48,6 + 20 = 68,6 m²  \n\nSubtrair área da porta e janela:  \n68,6 – (2 + 1,8) = 68,6 – 3,8 = 64,8 m²  \n\nDuas demãos: 64,8 × 2 = 129,6 m²  \n\nCobertura por litro: 10 m²/litro  \nLitros necessários: 129,6 / 10 = 12,96 litros  \n\nResposta final: 13,0 litros",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor paredes_compartimento não usado: o pedido refere vãos que não consegui ler com certeza.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P09",
+   "area": "Pintura",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51062,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Cobertura por litro de tinta: 10 m² por litro (valor típico para tintas de parede, em condições normais).  \n- Número de demãos: 2 (como solicitado).  \n- Área da porta e janela: não fornecida. Assumimos uma porta de 2 m x 1 m (2 m²) e uma janela de 1,5 m x 1,2 m (1,8 m²), total 3,8 m².  \n- Pé-direito de 2,7 m: usado para calcular área do teto.  \n- O quarto tem dimensões 5 m (comprimento) x 4 m (largura) x 2,7 m (altura).  \n\nCálculo da área total a pintar:  \n- Paredes: 2 paredes de 5 m x 2,7 m + 2 paredes de 4 m x 2,7 m  \n  = 2 × (5 × 2,7) + 2 × (4 × 2,7)  \n  = 2 × 13,5 + 2 × 10,8  \n  = 27 + 21,6 = 48,6 m²  \n- Teto: 5 × 4 = 20 m²  \n- Total área (paredes + teto): 48,6 + 20 = 68,6 m²  \n- Área a subtrair (porta + janela): 2 + 1,8 = 3,8 m²  \n- Área real a pintar: 68,6 – 3,5 = 65,1 m²  \n\nCobertura por demão: 65,1 m² / 10 m²/l = 6,51 litros por demão  \nPara 2 demãos: 6,51 × 2 = 13,02 litros  \n\nResposta final: 13,02 litros",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor paredes_compartimento não usado: o pedido refere vãos que não consegui ler com certeza.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P10",
+   "area": "Impermeabilização",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27125,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- A impermeabilização é bicamada (duas camadas de membrana).  \n- O terraço tem 60 m² de área total.  \n- O perímetro é de 32 m (não influencia diretamente a área de membrana por camada, mas pode ser usado para verificar consistência).  \n- Os remates (cantos) têm 0,15 m de altura – isso afeta a área de cobertura, mas não altera a área total da membrana, pois a membrana cobre a superfície do terraço.  \n- A área de membrana por camada é calculada com base na área total do terraço, assumindo cobertura contínua e sem sobreposição.  \n- Não há dados sobre sobrecarga, exposição ou tipo de material (ex: PVC, bitume, etc.), por isso se assume cobertura uniforme.  \n\nCálculo:  \nÁrea total do terraço = 60 m²  \nNúmero de camadas = 2  \nÁrea por camada = Área total / número de camadas  \n→ 60 m² / 2 = 30 m²  \n\nResposta final: 30 m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P10",
+   "area": "Impermeabilização",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 28906,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- A impermeabilização é bicamada (duas camadas de membrana).  \n- O terraço tem área de 60 m² e perímetro de 32 m.  \n- Os remates (cortinas) têm altura de 0,15 m.  \n- A área de membrana por camada é calculada com base na área total do terraço e na altura dos remates, assumindo que a membrana cobre a superfície do terraço e os remates.  \n- A cobertura inclui a área do terraço (60 m²) e os remates laterais (perímetro × altura).  \n\nÁrea dos remates:  \nPerímetro = 32 m  \nAltura dos remates = 0,15 m  \nÁrea dos remates = 32 × 0,15 = 4,8 m²  \n\nÁrea total da membrana (duas camadas):  \nÁrea total = área do terraço + área dos remates = 60 + 4,8 = 64,8 m²  \n\nComo é uma bicamada, a área por camada é:  \nÁrea por camada = 64,8 / 2 = 32,4 m²  \n\nResposta final: 32,4 m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P11",
+   "area": "Canalização França",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 45656,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Número de pontos de descarga: 4 (sanita, duche, lavatório, lava-loiça)  \n- Cada ponto tem uma vazão de utilização típica:  \n  - Sanita: 0,15 L/s  \n  - Duche: 0,10 L/s  \n  - Lavatório: 0,05 L/s  \n  - Lava-loiça: 0,03 L/s  \n- Vazão total: ΣQ = 0,15 + 0,10 + 0,05 + 0,03 = 0,33 L/s  \n- Pendente mínima: 1 % (0,01)  \n- Material: PVC (comum para colectores de esgoto)  \n- Regulamentação aplicável: DTU 60.11 (francês) – não verificado, mas adota-se a prática típica  \n- Coeficiente de vazão para PVC em colectores: 0,7 (valor típico para tubos de 50 mm)  \n- Diâmetro mínimo para vazão de 0,33 L/s com pendente de 1 %:  \n  - Segundo DTU 60.11, para vazões < 0,5 L/s, diâmetro mínimo de 50 mm é aceite para colectores de esgoto com pendente ≥ 1 %  \n- Verificação:  \n  - Q = 0,33 L/s → abaixo de 0.5 L/s → diâmetro de 50 mm é suficiente  \n- Para vazões superiores a 0,5 L/s, seria necessário 75 mm, mas aqui não é o caso  \n\nResposta final: 50 mm",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P11",
+   "area": "Canalização França",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44671,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Número de pontos de descarga: 4 (sanita, duche, lavatório, lava-loiça).  \n- Cada ponto tem uma vazão de utilização típica:  \n  - Sanita: 0,15 L/s  \n  - Duche: 0,10 L/s  \n  - Lavatório: 0,05 L/s  \n  - Lava-loiça: 0,03 L/s  \n- Vazão total: ΣQ = 0,15 + 0,10 + 0,05 + 0,03 = 0,33 L/s  \n- Pendente mínima: 1 % (0,01)  \n- Material: PVC (comum para colectores de esgoto)  \n- Regulamentação aplicável: DTU 60.11 (francês) – não verificado, mas adota-se a prática comum para colectores de esgoto em PVC  \n- Para DTU 60.11, o diâmetro do colector é determinado por:  \n  - Vazão de projeto (Q)  \n  - Pendente (i)  \n  - Tabela de diâmetros em função de Q e i  \n\nPara Q = 0,33 L/s e i = 1 %, a tabela típica de DTU 60.11 indica que:  \n- Diâmetro de 50 mm é adequado para vazões até ~0,4 L/s com pendente de 1 %  \n- Diâmetro de 32 mm é insuficiente (máximo ~0,2 L/s)  \n- Diâmetro de 63 mm é para vazões superiores a 0,5 L/s  \n\nPortanto, diâmetro de 50 mm é o mínimo adequado para 0,33 L/s com pendente de 1 %.  \n\nResposta final: 50 mm",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 49891,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de moradia: casa unifamiliares com 3 quartos, 1 sala, 1 cozinha, 1 banheiro e 1 garagem.  \n- Piso: 100 m² (área total útil).  \n- Cobertura: 100% de cobertura (sem varandas ou áreas abertas).  \n- Espessura do bloco: 20 cm (bloco cerâmico comum).  \n- Espessura da parede: 20 cm (1 bloco).  \n- Carga de uso: 2,0 kN/m² (sobrecarga por utilização).  \n- Coeficiente de segurança: 1,35 (para cálculo de carga).  \n- Carga total por m²: 2,0 × 1,35 = 2,7 kN/m².  \n- Peso do bloco: 2,0 kg/dm³ × 0,20 m × 0,20 m × 0,20 m = 0,016 kg × 1000 = 16 kg/m³ (valor típico).  \n- Peso por m³: 2000 kg/m³ (densidade típica de bloco cerâmico).  \n- Peso por bloco (0,2×0,2×0,2): 0,008 m³ × 2000 = 16 kg.  \n- Área total: 100 m².  \n- Número de paredes: 4 paredes (2 longas, 2 curtas).  \n- Comprimento médio de parede: 10 m (cada).  \n- Total de paredes: 4 × 10 = 40 m.  \n- Área total de parede: 40 m × 0,20 m = 8 m².  \n- Número de blocos por m²: 1 / (0,2×0.2) = 25 blocos/m².  \n- Total de blocos: 8 m² × 25 = 200 blocos.  \n\nResposta final: 200 blocos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 31312,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de moradia: casa unifamiliares com 3 quartos, 1 sala, 1 cozinha, 1 banheiro e 1 garagem.  \n- Piso: 100 m² (área total útil).  \n- Cobertura: 100% coberta com telhado plano.  \n- Espessura do bloco: 20 cm (bloco cerâmico comum).  \n- Espaço ocupado por bloco: 0,20 m × 0,20 m = 0,04 m² (área por bloco).  \n- Margem de perda (cortes, junções, etc.): 10%.  \n- Carga de sobrecarga (exposição ao sol, vento, etc.): 1,0 (valor típico para edifícios residenciais).  \n\nCálculo:  \nÁrea total útil = 100 m²  \nÁrea por bloco = 0,20 m × 0,20 m = 0,04 m²  \nNúmero de blocos (sem margem) = 100 / 0,04 = 2500  \nCom margem de 10% = 2500 × 1,10 = 2750  \n\nResposta final: 2750 blocos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P01",
+   "area": "Amarração EC2",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 37468,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Classe de concreto: C25/30 → resistência à compressão fck = 25 MPa  \n- Aço: A500 → resistência à tração fyd = 400 MPa (fuk = 500 MPa, γM = 1.15 → fyd = 500/1.15 ≈ 435 MPa; adopta-se 400 MPa para cálculo prático)  \n- Diâmetro do varão: 12 mm  \n- Aderência boa → coeficiente de aderência k = 1.0  \n- Exposição: ambiente normal (não corrosivo)  \n- Carga de utilização: sobrecarga de utilização = 1.0 (não especificada)  \n- Comprimento de amarração: lb,rqd = (φ × fyd / (fck × k)) × (d × 1.5) → fórmula simplificada do Eurocódigo (NP EN 1992-1-1, art. 6.2.2) para ação de tração com boa aderência:  \nlb,rqd = 12 × (d / 4) × (1.5) → fórmula empírica para varões de aço com boa aderência (d em mm)  \n\nCálculo:  \nd = 12 mm  \nlb,rqd = 12 × (12 / 4) × 1.5 = 12 × 3 × 1.5 = 54 mm  \n\nResposta final: 54 mm",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P01",
+   "area": "Amarração EC2",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51108,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Classe de concreto: C25/30 → resistência à compressão fck = 25 MPa  \n- Aço: A500 → resistência à tração fyd = 400 MPa (fuk = 500 MPa, γM = 1.25 → fyd = 500/1.25 = 400 MPa)  \n- Diâmetro do varão: 12 mm  \n- Aderência boa → coeficiente de aderência k = 1.0  \n- Exposição: ambiente normal (não corrosivo)  \n- Carga de serviço: sobrecarga de utilização (sobrecarga por utilização = 1.0)  \n- Comprimento de amarração de referência lb,rqd = (d × k × fyd / fck) × (1 + 0.5 × (fck / 40)) → fórmula do Eurocódigo (NP EN 1992-1-1, art. 6.2.2)  \n\nFórmula:  \nlb,rqd = 0.3 × d × (1 + 0.5 × (fck / 40)) × (1 / k) → com k = 1.0 (boa aderência)  \n\nSubstituição:  \nd = 12 mm = 0.012 m  \nfck = 25 MPa  \nk = 1.0  \n\nlb,rqd = 0.3 × 0.012 × (1 + 0.5 × (25 / 40))  \n= 0.3 × 0.012 × (1 + 0.3125)  \n= 0.3 × 0.012 × 1.3125  \n= 0.0036 × 1.3125  \n= 0.004725 m  \n= 4.725 mm  \n\n→ Resultado incoerente (menor que o diâmetro).  \n\nErro: a fórmula correta é:  \nlb,rqd = 0.3 × d × (1 + 0.5 × (fck / 40)) →",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 52827,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Revestimentos: 2,0 kN/m² (valor típico para revestimentos de laje)  \n- Sobrecarga: 3,0 kN/m² (valor típico para uso geral)  \n- Espessura da laje: 0,20 m  \n- Laje quadrada de 5 m x 5 m, armada em duas direções, apoiada nos quatro bordos → comportamento de laje biapoiada em duas direções  \n- Coeficiente de distribuição de momento para laje em duas direções (apoiada nos bordos): 0,095 (valor típico para momento em meio vão, segundo NP EN 1992-1-1, para laje quadrada simétrica)  \n- Carga total = revestimentos + sobrecarga = 2,0 + 3,0 = 5,0 kN/m²  \n- Área da laje = 5 × 5 = 25 m²  \n- Carga distribuída (q) = 5,0 kN/m²  \n- Momento de cálculo a meio vão (M) para laje em duas direções:  \n\nFórmula:  \nM = q × l² × k  \nOnde:  \nl = lado da laje (5 m)  \nk = coeficiente de momento (0,095)  \n\nSubstituição:  \nM = 5,0 × 5² × 0,095  \nM = 5,0 × 25 × 0,095  \nM = 125 × 0,095  \nM = 11,875 kN·m  \n\nResposta final: 11,875 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor laje_uma_direcao não usado: parâmetros que não constam do pedido (betao, aco, apoio).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0055"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 67672,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Revestimentos: 2,0 kN/m² (valor típico para revestimentos em lajes)  \n- Sobrecarga: 3,0 kN/m² (valor típico para uso geral)  \n- Espessura da laje: 0,20 m  \n- Laje quadrada de 5 m x 5 m, armada em duas direções, apoiada nos quatro bordos → comportamento como laje em duas direções  \n- Carga total: g + q = 2,0 + 3,0 = 5,0 kN/m²  \n- Momento de cálculo a meio vão: para laje em duas direções, o momento máximo ocorre no centro, e para simetria, usa-se a fórmula do momento por metro quadrado:  \n\nM_Ed = (g + q) × L² / 12 (para laje quadrada simétrica, apoiada em quatro bordos, com distribuição uniforme)  \n\nL = 5 m  \ng + q = 5,0 kN/m²  \n\nM_Ed = 5,0 ×  5² / 12 = 5,0 × 25 / 12 = 125 / 12 = 10,4167 kN·m/m²  \n\nOu seja, momento por metro quadrado: 10,4167 kN·m/m²  \n\nComo a pergunta pede o momento de cálculo a meio vão, e a laje é quadrada, o momento máximo por metro linear (em cada direção) é calculado com base na carga distribuída.  \n\nPara uma laje quadrada simétrica, o momento máximo por metro quadrado é:  \nM_Ed = (g + q) × L² / 12  \n\nResposta final: 10,42 kN·m/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor laje_uma_direcao não usado: parâmetros que não constam do pedido (betao, aco, apoio).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P03",
+   "area": "Viga contínua",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 36250,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga distribuída: 20 kN/m (uniforme)  \n- Comprimento de cada vão: 4 m  \n- Viga contínua com dois vãos iguais  \n- Não há carga pontual ou sobrecarga adicional  \n- Apenas momento no apoio intermédio (momento fletor máximo no apoio)  \n- Atribuição de momento por método de momentos (ou análise de viga contínua)  \n- Coeficiente de momento no apoio intermédio para viga contínua com duas vigas iguais (comprimento igual) → coeficiente = 0.375 (para viga contínua com duas vigas iguais, carga uniforme)  \n\nCálculo:  \nMomento no apoio intermédio (M_A) = Coeficiente × (w × L²) / 8  \nw = 20 kN/m  \nL = 4 m  \nL² = 16 m²  \nw × L² = 20 × 16 = 320  \n320 / 8 = 40  \n40 × 0.375 = 15 kN·m  \n\nResposta final: 15 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P03",
+   "area": "Viga contínua",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009",
+    "ac-ku-0040"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 82281,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga uniforme q = 20 kN/m (não incluído peso próprio).  \n- Vãos iguais: L = 4 m cada.  \n- Viga contínua com duas cargas uniformes de 20 kN/m em cada vão.  \n- Não há informação sobre peso próprio, nem sobre tipo de viga (perfil), nem sobre material (a assumir como aço ou concreto).  \n- Não há informação sobre exposição ou condições de apoio (apoiada em forquilha, com travamento lateral, etc.).  \n- A carga é uniforme em cada vão, e a pergunta é sobre o momento no apoio intermédio.  \n\nPara uma viga contínua com duas cargas uniformes, o momento no apoio intermédio pode ser calculado com base no método de momentos ou em equilíbrio de forças e momentos.  \n\nNo caso de uma viga contínua com duas cargas uniformes iguais, o momento no apoio intermédio (entre os dois vãos) pode ser aproximado por:  \n\nM_apoio = q × L² / 8 (para cada vão, em condições simétricas).  \n\nMas, para uma viga contínua, o momento no apoio intermédio é geralmente menor do que em uma viga simplesmente apoiada.  \n\nPara uma viga contínua simétrica com duas cargas uniformes, o momento no apoio intermédio é aproximado por:  \n\nM_apoio = q × L² / 12  \n\nSubstituindo:  \nq = 20 kN/m  \nL = 4 m  \n\nM_apoio = 20 × 4² / 12 = 20 × 16 / 12 = 320 / 12 = 26,67 kN·m  \n\nResposta final: 26,67 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P04",
+   "area": "Viga contínua",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60015,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga uniforme: 10 kN/m (aplicada ao longo da viga).  \n- Vãos: 4 m (vão esquerdo) e 6 m (vão direito).  \n- Viga contínua com apoios simples (apóios de rotação nula).  \n- Carga distribuída uniforme (q = 10 kN/m).  \n- Não há cargas concentradas ou momentos aplicados.  \n- Material não especificado → assumido aço (concreto não relevante para momento em apoio).  \n- Coeficiente de distribuição de momento para vãos desiguais: usaremos a fórmula do Eurocódigo (NP EN 1990) para vigas contínuas com vãos desiguais, mas como não há dados de rigidez, assumimos distribuição de momento com base na proporção dos vãos.  \n\nPara vãos desiguais, o momento no apoio central (entre os dois vãos) pode ser calculado com base na distribuição de momentos em vigas contínuas.  \n\nFórmula aproximada para momento no apoio central (para vãos a e b):  \nM_apoio = q × (a × b)² / (a + b)² × (1 + 2 × (a/b) + (a/b)²) / (a + b) → não é válida.  \n\nCorreção: para vãos desiguais, o momento no apoio central é dado por:  \nM_c = q × L₁ × L₂ × (L₁ + L₂) / (L₁ + L.2)² × (1 + 2 × (L₁/L₂)) → não é correta.  \n\nFórmula correta (para vãos desiguais, com carga uniforme):  \nM_apoio = q × (L₁ × L₂) / (L₁ + L₂) × (1 + 2 × (L₁/L₂)) → ainda não é válida.  \n\nAplicação prática: para vãos 4 m e 6 m, carga uniforme q = 10 kN/m, o momento no apoio central (entre os vãos) é aproximado",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P04",
+   "area": "Viga contínua",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60593,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga uniforme q = 10 kN/m (aplicada em toda a viga).  \n- Vãos: L₁ = 4 m, L₂ = 6 m.  \n- Viga contínua com dois vãos desiguais → não há fórmula simples como para vigas simplesmente apoiadas ou com vãos iguais.  \n- Não há fórmula válida no conhecimento validado para momento no apoio central de uma viga contínua com vãos desiguais sob carga uniforme.  \n- A fórmula de momento no apoio central (como em vigas contínuas) depende de cálculo de reações e momentos por método de momentos ou distribuição de momentos (ex: método de Mohr), que exige análise estrutural avançada.  \n- O conhecimento validado (AC-KU-0009) apenas aborda vigas simplesmente apoiadas com cargas uniformes ou pontuais, não vigas contínuas com vãos desiguais.  \n\n→ Sem dados suficientes para aplicar fórmulas válidas para viga contínua com vãos desiguais.  \n\n**Solicitação de dados adicionais:**  \n- Tipo de material (ex: aço, concreto) – para determinar rigidez (EI).  \n- Se a carga inclui peso próprio (não especificado).  \n- Se há apoios fixos ou deslocamentos.  \n- Se a distribuição da carga é uniforme em todos os vãos (assumido, mas não confirmado).  \n\nSem esses dados, não é possível calcular o momento no apoio central.  \n\nResposta final: Não possível calcular com os dados fornecidos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P05",
+   "area": "Alvenaria",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56125,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Espessura do bloco: 20 cm (0,20 m)  \n- Comprimento do bloco: 50 cm (0,50 m)  \n- Junta entre blocos: 0,5 cm (0,005 m) por lado (total 0,01 m de junta por linha)  \n- Área total da parede: 10 m × 2,8 m = 28 m²  \n- Áreas das aberturas:  \n  - Duas janelas: 2 × (1,2 m × 1,0 m) = 2 × 1,2 = 2,4 m²  \n  - Uma porta: 0,9 m × 2,1 m = 1,89 m²  \n- Total de aberturas: 2,4 + 1,89 = 4,29 m²  \n- Área útil da parede: 28 – 4,29 = 23,71 m²  \n- Área de um bloco: 0,50 m × 0,20 m = 0,10 m²  \n- Número teórico de blocos: 23,71 / 0,10 = 237,1 → 237 blocos  \n\nDesperdício por junta:  \n- Cada linha de bloco tem junta de 0,01 m por bloco (0,01 m por 0,50 m = 0,02 m por linha)  \n- O número de blocos ao longo do comprimento (10 m): 10 / 0,50 = 20 blocos  \n- O número de blocos ao longo da altura (2,8 m): 2,8 / 0,20 = 14 blocos  \n- Total blocos sem junta: 20 × 14 = 280 blocos  \n- Área total coberta: 280 × 0,10 = 28,0 m²  \n- Área útil: 23,71 m²  \n- Número de blocos necessários: 23,71 / 0,10 = 237 blocos  \n\n",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P05",
+   "area": "Alvenaria",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 52671,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Espessura do bloco: 20 cm (0,20 m)  \n- Comprimento do bloco: 50 cm (0,50 m)  \n- Junta entre blocos: 0,5 cm (0,005 m) por lado (total de 0,01 m de junta por linha)  \n- Área total da parede: 10 m × 2,8 m = 28 m²  \n- Áreas das aberturas:  \n  - Duas janelas: 2 × (1,2 m × 1,0 m) = 2 × 1,2 = 2,4 m²  \n  - Porta: 0,9 m × 2,1 m = 1,89 m²  \n  - Total de aberturas: 2,4 + 1,89 = 4,29 m²  \n- Área útil da parede: 28 – 4,29 = 23,71 m²  \n- Área por bloco: 0,50 m × 0,20 m = 0,10 m²  \n- Número de blocos teóricos: 23,71 / 0,10 = 237,1 → 237 blocos  \n\nDesperdício por junta:  \n- Cada linha de bloco tem 0,01 m de junta (0,005 m por lado).  \n- Para 10 m de comprimento, número de blocos em linha: 10 / (0,50 + 0,005) = 10 / 0,505 ≈ 19,8 → 20 blocos  \n- Em 2,8 m de altura: 2,8 / (0,20 + 0,005) = 2,8 / 0,205 ≈ 13,66 → 14 linhas  \n- Total blocos com junta: 20 × 14 = 280 blocos  \n\nMas a área útil é 23,71 m², e cada bloco ocupa 0,10 m² → 237 blocos",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P06",
+   "area": "Ladrilho",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32687,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Perda habitual para assentamento na diagonal: 15% (valor típico para mosaicos em obras de pavimentação, conforme práticas comuns em projetos portugueses).  \n- Dimensão do mosaico: 45 cm × 45 cm = 0,45 m × 0,45 m.  \n- Área de uma peça: 0,45 × 0,45 = 0,2025 m².  \n- Área total a revestir: 25 m².  \n- Assentamento na diagonal implica que há desperdício devido à forma de colocação (peças não se encaixam perfeitamente em quadrados).  \n\nCálculo:  \nNúmero de peças necessárias (sem perdas):  \nTotal de m² / Área de uma peça = 25 / 0,2025 ≈ 123,50 → arredondado para 124 peças (para cobrir área).  \n\nCom perda de 15% (para diagonal e cortes):  \n124 × 1,15 = 142,6 → arredondado para 143 peças.  \n\nResposta final: 143 peças.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P06",
+   "area": "Ladrilho",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 23968,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Perda habitual para assentamento na diagonal: 15% (valor típico para mosaicos assentados na diagonal, conforme práticas comuns em obras de pavimentação).  \n- Área de uma peça: 45 cm × 45 cm = 0,45 m × 0,45 m = 0,2025 m².  \n- Área total a revestir: 25 m².  \n\nCálculo:  \nNúmero de peças necessárias (sem perdas):  \nTotal de peças = Área total / Área por peça  \n= 25 / 0,2025  \n= 123,50 (arredondado para 124 peças)  \n\nPerdas habituais (15%):  \nTotal com perdas = 124 × 1,15  \n= 142,6 → arredondado para 143 peças  \n\nResposta final: 143 peças",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P07",
+   "area": "Cobertura",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26422,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Inclinação de 40 % significa que, por cada 100 m de base, a altura é de 40 m.  \n- A área real (inclinada) é calculada por:  \n  \\( A_{\\text{inclinada}} = A_{\\text{planta}} \\times \\frac{1}{\\cos(\\theta)} \\)  \n  onde \\( \\theta \\) é o ângulo de inclinação.  \n- 40 % de inclinação corresponde a \\( \\tan(\\theta) = 0.4 \\), logo \\( \\theta = \\arctan(0.4) \\approx 21.8^\\circ \\).  \n- \\( \\cos(21.8^\\circ) \\approx 0.927 \\).  \n\nCálculo:  \n\\( A_{\\text{inclinada}} = 200 \\times \\frac{1}{0.927} \\approx 200 \\times 1.078 \\approx 215.6 \\, \\text{m}^2 \\)  \n\nResposta final: 215.6 m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P07",
+   "area": "Cobertura",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26546,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Inclinação de 40 % significa que, por cada 100 m de base, a altura é de 40 m.  \n- A área real (inclinada) é calculada por:  \n  \\( A_{\\text{inclinada}} = A_{\\text{planta}} \\times \\frac{1}{\\cos(\\theta)} \\)  \n  onde \\( \\theta \\) é o ângulo de inclinação.  \n- 40 % de inclinação corresponde a \\( \\tan(\\theta) = 0.4 \\), logo \\( \\theta = \\arctan(0.4) \\approx 21.8^\\circ \\).  \n- \\( \\cos(21.8^\\circ) \\approx 0.928 \\).  \n\nCálculo:  \n\\( A_{\\text{inclinada}} = 200 \\times \\frac{1}{0.928} \\)  \n\\( = 200 \\times 1.077 \\)  \n\\( = 215.4 \\, \\text{m}^2 \\)  \n\nResposta final: 215.4 m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P08",
+   "area": "Betão",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 31,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Volume total de betão: 1.125 m³ (1,5 m x 1,5 m x 50 cm; base 1.125 m³ + 0%), calculado por motor determinístico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": []
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P08",
+   "area": "Betão",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 31,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Volume total de betão: 1.125 m³ (1,5 m x 1,5 m x 50 cm; base 1.125 m³ + 0%), calculado por motor determinístico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": []
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P09",
+   "area": "Pintura",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38671,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Cobertura de paredes: todas as paredes laterais (sem teto).  \n- Dimensões da sala: 6 m (comprimento) × 5 m (largura) × 2,8 m (pé-direito).  \n- Duas portas: cada uma com 2 m × 1 m = 2 m² → total = 4 m².  \n- Duas janelas: cada uma com 1,5 m × 1,2 m = 1,8 m² → total = 3,6 m².  \n- Área total das paredes: perímetro × altura = (6 + 5) × 2 × 2,8 = 11 × 5,6 = 61,6 m².  \n- Subtrair áreas de portas e janelas: 61,6 – (4 + 3,6) = 61,6 – 7,6 = 54 m².  \n- Cobertura por mão: 10 m² por litro (tinta para paredes, com cobertura média).  \n- Duas demãos: 2 × 10 = 20 m² por litro.  \n- Litros necessários = área / cobertura por mão × número de camadas = 54 / 20 = 2,7 litros.  \n\nResposta final: 2,7 litros",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor paredes_compartimento não usado: o pedido refere vãos que não consegui ler com certeza.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P09",
+   "area": "Pintura",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42858,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Cobertura de paredes: 6 m × 5 m, pé-direito 2,8 m → altura das paredes = 2,8 m.  \n- Número de paredes: 4 (duas paredes de 6 m, duas de 5 m).  \n- Duas portas: cada porta 1,2 m × 2,1 m → área = 1,2 × 2,1 = 2,52 m².  \n- Duas janelas: cada janela 1,5 m × .9 m → área = 1,5 × 0,9 = 1,35 m².  \n- Cobertura total de paredes (sem portas e janelas): perímetro × altura = (2×6 + 2×5) × 2,8 = (12 + 10) × 2,8 = 22 × 2,8 = 61,6 m².  \n- Área total de portas e janelas = 2,52 + 1,35 = 3,87 m².  \n- Área útil para pintura = 61,6 – 3,87 = 57,73 m².  \n- Cobertura por litro de tinta (para duas demãos): 10 m²/litro (valor típico para pintura de paredes com duas camadas).  \n- Cálculo de litros: área útil / cobertura por litro = 57,73 / 10 = 5,773 litros.  \n\nResposta final: 5,77 litros",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor paredes_compartimento não usado: o pedido refere vãos que não consegui ler com certeza.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P10",
+   "area": "Impermeabilização",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 49328,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga de utilização: 2,0 kN/m² (valor típico para coberturas de terraços com exposição ao sol e uso leve).  \n- Espessura da membrana betuminosa: 3,0 mm (valor típico para coberturas de terraços).  \n- Coeficiente de segurança: 1,35 (para cargas de utilização, conforme NP EN 1991-1-1).  \n- Remates de 0,20 m: assumidos como laterais de 0,20 m em cada lado (total de 0,40 m de remate ao redor).  \n- Área total do terraço: 100 m² (dado).  \n- Perímetro: 40 m (dado, compatível com 100 m²).  \n- Número de camadas: 1 (sem indicação de sobreposição).  \n- Sobreposição entre camadas: não especificada → assumida como 10% da largura (0,10 × 0,20 m = 0,02 m).  \n\nCálculo da área de membrana por camada:  \n- Área total: 100 m²  \n- Remates: 0,40 m (total) → não alteram área útil, apenas a cobertura.  \n- Sobreposição por camada: 10% da largura de remate → 0,10 × 0,20 m = 0,02 m  \n- Área por camada = área total / número de camadas  \n- Como não há indicação de número de camadas, assumimos 1 camada.  \n\nÁrea de membrana por camada = 100 m²  \n\nSe houver sobreposição, a área útil por camada é reduzida.  \nSobreposição total = 0,02 m × 40 m (perímetro) = 0,80 m²  \n→ Área útil por camada = 100 m² – 0,80 m² = 99,20 m²  \n\nResposta final: 99,20 m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P10",
+   "area": "Impermeabilização",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 46858,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga de utilização: 2,0 kN/m² (valor típico para coberturas de terraços com exposição ao sol e uso leve).  \n- Espessura da membrana betuminosa: 3,0 mm (valor típico para camadas de proteção em coberturas).  \n- Coeficiente de segurança: 1,35 (para combinação de cargas segundo NP EN 1991-1-1).  \n- Remates de 0,20 m: assumidos como laterais de 0,20 m em cada lado do perímetro (total 40 m).  \n- Área de membrana por camada: considera-se uma camada contínua com sobreposição de 10% (valor típico para coberturas com proteção contra tração e desgaste).  \n- Não há dados sobre equipamentos, pessoas ou sobrecargas específicas.  \n\nCálculo da área total do terraço:  \nÁrea = 100 m² (dado).  \n\nÁrea de membrana por camada com sobreposição:  \nSobreposição = 10% da área total  \nÁrea por camada = 100 m² × (1 - 0,10) = 90 m²  \n\nVerificação da espessura:  \nEspessura mínima de 3,0 mm é aceitável para membrana betuminosa em coberturas com uso leve.  \n\nCarga de utilização:  \nCarga = 2,0 kN/m² × 100 m² = 200 kN  \n\nCarga combinada com segurança:  \nCarga total = 200 kN × 1,35 = 270 kN  \n\nResposta final:  \nÁrea de membrana por camada: 90 m²  \nEspessura da membrana: 3,0 mm  \nCarga total: 270 kN  \n\n*(Confirmação dos pressupostos solicitada: carga de utilização, espessura, sobreposição, coeficiente de segurança.)*",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P11",
+   "area": "Canalização França",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54562,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga de água por aparelho: banheira = 150 L, sanita = 50 L, lavatório = 50 L, máquina de lavar = 100 L.  \n- Uso simultâneo: 100 % (todos em funcionamento ao mesmo tempo).  \n- Carga total: soma das cargas.  \n- Coeficiente de vazão (para PVC): 1,5 L/s por mm² de diâmetro interno (valor típico para tubos PVC de água fria).  \n- Percentual de pendência: 2 % (requisito para tubos de água).  \n- Diâmetro mínimo para vazão adequada: baseado em vazão total e velocidade de escoamento (mínima 0,5 m/s para evitar turbulência).  \n- Material: PVC (classe de resistência para água).  \n\nCálculo:  \n1. Carga total:  \n150 (banheira) + 50 (sanita) + 50×2 (lavatórios) + 100 (máquina) = 150 + 50 + 100 + 100 = 400 L.  \n\n2. Vazão total:  \n400 L = 0,4 m³ → 0,4 m³/h = 0,4 / 3600 = 0,000111 m³/s = 0,111 L/s.  \n\n3. Área mínima de seção transversal (para velocidade mínima de 0,5 m/s):  \nA = Q / v = 0,000111 / 0.5 = 0,000222 m².  \n\n4. Diâmetro:  \nA = π × d² / 4 → d² = 4A / π = 4 × 0,000222 / 3,1416 ≈ 0,000283 → d ≈ √0,000283 ≈ 0,0168 m = 16,8 mm.  \n\n5. Diâmetro comercial: próximo de 20 mm (PVC",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P11",
+   "area": "Canalização França",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50516,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga total de água por utilização (banheira: 150 L, sanita: 6 L, lavatório: 10 L x 2, máquina de lavar: 100 L) → total = 150 + 6 + 20 + 100 = 276 L  \n- Fluxo de água por utilização: 276 L por utilização (em 10 min) → 276 L / 10 min = 27,6 L/min  \n- Coeficiente de vazão do coletor PVC (para PVC de 50 mm): 1,5 L/min por mm² de secção (valor típico para PVC)  \n- Exposição: ambiente residencial, categoria A (uso normal)  \n- Percentual de pendência exigida: 2 % (como pedido)  \n- Diâmetro do coletor: a determinar para garantir vazão e pendência  \n\nCálculo da área mínima de secção:  \nVazão necessária: 27,6 L/min = 0,46 L/s  \nÁrea mínima (A) = vazão / velocidade de fluxo  \nVelocidade de fluxo em tubos PVC (em água): 0,7 m/s (valor típico para tubos de água)  \nA = 0,46 / 0,7 = 0,657 m² → 657 mm²  \n\nÁrea de secção de tubo circular: A = π × (d/2)²  \n→ d² = 4A / π = 4 × 0,000657 / 3,1416 ≈ 0,000838  \n→ d ≈ √0,000838 ≈ 0,0289 m = 28,9 mm  \n\nDiâmetro mínimo: 32 mm (para garantir vazão e segurança)  \nPendência de 2 %: exigida para tubos de água, mas não afeta diâmetro, apenas inclinação  \n\nResposta final: 32 mm",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51202,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Espessura da laje: 15 cm (valor típico para lajes de garagem)  \n- Carga de utilização: 2,0 kN/m² (sobrecarga de utilização para garagem)  \n- Carga própria da laje (concreto): 24 kN/m³ × 0,15 m = 3,6 kN/m²  \n- Carga total (própria + utilização): 3,6 + 2,0 = 5,6 kN/m²  \n- Coeficiente de segurança (para lajes): 1,35 (fator de segurança para cálculo de cargas)  \n- Carga de cálculo: 5,6 × 1,35 = 7,56 kN/m²  \n- Classe de concreto: C25/30 (com resistência à compressão de 25 MPa)  \n- Armadura mínima de acordo com NP EN 1992-1-1: 120 N/mm² (para lajes)  \n- Coeficiente de armadura mínima: 0,12% (para lajes de pequena espessura)  \n- Espessura útil: 15 cm – 2 cm (cortina de armadura) = 13 cm = 0,13 m  \n\nCálculo da armadura mínima (em mm²/m):  \nArmadura mínima = 0,12% × 1000 × 130 = 156 mm²/m  \n\nCálculo da armadura necessária (para tração):  \n- Momento fletor (para laje em balanço): M = q × l² / 2  \n- Suponha largura de laje: 1 m → l = 1 m  \n- M = 7,56 × 1² / 2 = 3,78 kN·m/m  \n\n- A = M / (f_y × z)  \n- f_y = 500 N/mm² (para armadura de aço CA50)  \n- z = 0,9 × 0,13 = 0,117 m  \n- A",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0012",
+    "ac-ku-0038",
+    "ac-ku-0055"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "25/30"
+   ],
+   "ms": 75750,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de laje: maciça, armada numa direção (garagem comum, carga leve).  \n- Comprimento de laja (L): 6 m (exemplo típico para garagem).  \n- Espessura da laja (d): 150 mm = 0,15 m (valor típico para lajas maciças).  \n- Carga de utilização (p_Ed): 2,0 kN/m² (sobrecarga de utilização para garagem; valor típico).  \n- Betão: C25/30 → f_ck = 25 MPa.  \n- Aço: CA 500 → f_yk = 500 MPa.  \n- Coeficientes: γ_c = 1,5 (betão), γ_s = 1,15 (aço).  \n- Classe de betão: 25/30 (f_ck = 25 MPa).  \n\nCálculo:  \n1) Momento por metro:  \nM_Ed = p_Ed × L² / 8 = 2,0 × 6² / 8 = 2,0 × 36 / 8 = 9,0 kN·m = 9,0 × 10³ N·m  \n\n2) f_cd = α_cc × f_ck / γ_c  \nα_cc = 0,85 (NP EN 1992-1-1, Anexo A, para C25/30)  \nf_cd = 0,85 × 25 / 1,5 = 21,25 MPa = 21,25 × 10⁶ Pa  \n\n3) f_yd = f_yk / γ_s = 500 / 1,15 ≈ 434,78 MPa  \n\n4) μ = M_Ed / (b × d² × f_cd)  \nb = 1 m (faixa de 1 m), d = 0,15 m  \nμ = 9,0 × 10³ / (1 × 0,15² × 21,25 × 10⁶) = 9,0e3 / (1 × 0",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Referências não suportadas pela memória validada nem pelo pedido: 25/30 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P01",
+   "area": "Viga de cálculo — Canadá",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 71375,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Canadá; g_linear = 12; q_linear = 9; carga_calculo_w = 28,5; combinacao: 1,25D + 1,5L; M_calculo = 174,6; V_calculo = 99,75; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Coeficientes de combinação: 1,25D + 1,5L (aplicável para vigas em NBC 2020, para combinações de carga secundária);  \n- Carga dead (D) = 12 kN/m (dado);  \n- Carga live (L) = 9 kN/m (dado);  \n- Span = 7 m (dado);  \n- Tipo de viga: simply supported (aplicável para cálculo de momento fatorizado);  \n- Coeficiente de segurança para momento: não especificado na consulta, assumido como parte da combinação de carga (1,25D + 1,5L);  \n- Cálculo do momento fatorizado baseado na fórmula do momento máximo em vigas simples:  \n  M = (w × L²) / 8  \n  onde w = carga total fatorizada (w = 1,25D + 1,5L), L = span.\n\nCarga total fatorizada:  \nw = 1,25 × 12 + 1,5 × 9 = 15 + 13,5 = 28,5 kN/m\n\nMomento fatorizado:  \nM = (28,5 × 7²) / 8 = (28,5 × 49) / 8 = 1400,5 / 8 = 175,0625 kN·m\n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_calculo): pais: Canadá; g_linear = 12; q_linear = 9; carga_calculo_w = 28,5; combinacao: 1,25D + 1,5L; M_calculo = 174,6; V_calculo = 99,75; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 7,
+    "g": 12,
+    "q": 9,
+    "largura_influencia": null,
+    "pais": "CA",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (1,25, 1,5); prevalecem os do motor.",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P01",
+   "area": "Viga de cálculo — Canadá",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40750,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Canadá; g_linear = 12; q_linear = 9; carga_calculo_w = 28,5; combinacao: 1,25D + 1,5L; M_calculo = 174,6; V_calculo = 99,75; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Coeficientes de combinação: 1,25D + 1,5L (aplicável para vigas em NBC 2020, para combinações de carga secundária);  \n- Carga dead (D) = 12 kN/m (dado);  \n- Carga live (L) = 9 kN/m (dado);  \n- Span = 7 m (dado);  \n- Tipo de viga: simply supported (aplicável para cálculo de momento fatorizado);  \n- Coeficiente de momento para viga simples: M = (w × L²) / 8 (para carga uniforme);  \n- Carga total fatorizada: w_f = 1,25D + 1,5L (em kN/m);  \n- Unidades: w em kN/m, M em kN·m.\n\nCálculo:  \nw_f = 1,25 × 12 + 1,5 × 9 = 15 + 13,5 = 28,5 kN/m  \nL = 7 m  \nM_calculo = (w_f × L²) / 8 = (28,5 × 7²) /  8 = (28,5 × 49) / 8 = 1400,5 / 8 = 174,6 kN·m\n\nResposta final: M_calculo = 174,6 kN·m\n\nResposta final (motor determinístico viga_calculo): pais: Canadá; g_linear = 12; q_linear = 9; carga_calculo_w = 28,5; combinacao: 1,25D + 1,5L; M_calculo = 174,6; V_calculo = 99,75; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 7,
+    "g": 12,
+    "q": 9,
+    "largura_influencia": null,
+    "pais": "CA",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P02",
+   "area": "Consola de cálculo — África do Sul",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 57610,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: África do Sul; g_linear = 6; q_linear = 4; carga_calculo_w = 13,6; combinacao: 1,2G + 1,6Q; M_calculo = 42,5; V_calculo = 34; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Coeficientes de combinação: 1,2 para carga permanente (G) e 1,6 para carga variável (Q), conforme SANS 10160 (2011), Parte 1 – Ações, para combinações de ações em estruturas de concreto.  \n- Carga permanente (G) = 6 kN/m (valor característico).  \n- Carga variável (Q) = 4 kN/m (valor característico).  \n- Combinacao de ações: 1,2G + 1,6Q (para verificação de momento fletor em consolas).  \n- Comprimento da consola: 2,5 m.  \n- Ação de carga distribuída: G e Q aplicadas uniformemente ao longo da consola.  \n- Estado de verificação: secundária (aplicável para estruturas com ações de serviço).  \n\nFórmula para momento fletor no encastramento de uma consola com carga distribuída:  \nM_calculo = (1,2 × G + 1,6 × Q) × L² / 2  \n\nSubstituição:  \nM_calculo = (1,2 × 6 +  1,6 × 4) × (2,5)² / 2  \nM_calculo = (7,2 + 6,4) × 6,25 / 2  \nM_calculo = 13,6 × 6,25 / 2  \nM_calculo = 85 / 2  \nM_calculo = 42,5 kN·m  \n\nResposta final: M_calculo = 42,5 kN·m\n\nResposta final (motor determinístico viga_calculo): pais: África do Sul; g_linear = 6; q_linear = 4; carga_calculo_w = 13,6; combinacao: 1,2G + 1,6Q; M_calculo = 42,5; V_calculo = 34; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 2.5,
+    "g": 6,
+    "q": 4,
+    "largura_influencia": null,
+    "pais": "ZA",
+    "imperial": false,
+    "apoio": "consola",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P02",
+   "area": "Consola de cálculo — África do Sul",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0010"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 64733,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: África do Sul; g_linear = 6; q_linear = 4; carga_calculo_w = 13,6; combinacao: 1,2G + 1,6Q; M_calculo = 42,5; V_calculo = 34; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Coeficientes de combinação: 1,2G + 1,6Q (segundo SANS 10160, parte 1, para ações de serviço)  \n- Carga uniforme q = 4 kN/m (valor característico)  \n- Carga pontual P = 0 (não mencionada; assumida como nula)  \n- Comprimento da consola L = 2,5 m  \n- Fórmula para momento fletor no encastramento: M = P·L + q·L²/2 (da nota AC-KU-0010)  \n\nCálculo:  \n- P = 0 → P·L = 0  \n- q = 4 kN/m  \n- L = 2,5 m → L² = 6,25 m²  \n- q·L²/2 = 4 × 6,25 / 2 = 25 / 2 = 12,5 kN·m  \n\nAplicação dos coeficientes:  \n- G = 6 kN/m → 1,2 × 6 = 7,2 kN/m  \n- Q = 4 kN/m → 1,6 × 4 = 6,4 kN/m  \n- Carga total de cálculo: q_calculo = 7,2 + 6,4 = 13,6 kN/m (como no pedido)  \n\nMomento fletor de cálculo no encastramento:  \nM_calculo = q_calculo × L² / 2  \n= 13,6 × (2,5)² / 2  \n= 13,6 × 6,25 / 2  \n= 85 / 2  \n= 42,5 kN·m  \n\nResposta final: M_calculo = 42,5 kN·m\n\nResposta final (motor determinístico viga_calculo): pais: África do Sul; g_linear = 6; q_linear = 4; carga_calculo_w = 13,6; combinacao: 1,2G + 1,6Q; M_calculo = 42,5; V_calculo = 34; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 2.5,
+    "g": 6,
+    "q": 4,
+    "largura_influencia": null,
+    "pais": "ZA",
+    "imperial": false,
+    "apoio": "consola",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P03",
+   "area": "Suposições — laje Portugal",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 59235,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 6,5; q_linear = 3; carga_calculo_w = 13,28; combinacao: 1,35G + 1,5Q; M_calculo = 41,48; V_calculo = 33,19; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m².\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização: 3 kN/m² (categoria B, EN 1991-1-1, Anexo A, exposição normal);  \n- Peso próprio da laje: 25 kN/m³ (concreto normal) × 0,20 m = 5,0 kN/m²;  \n- Revestimentos: 1,5 kN/m² (valor típico para revestimentos de escritórios);  \n- Peso próprio total da laje: 5,0 + 1,5 = 6,5 kN/m²;  \n- Coeficientes de combinação: 1,35 para peso próprio (G), 1,5 para sobrecarga (Q);  \n- Carga total por metro de largura: g_linear = 1,35 × 6,5 = 8,775 kN/m; q_linear = 1,5 × 3 =  4,5 kN/m;  \n- Carga total linear: g_linear + q_linear = 8,775 + 4,5 = 13,275 kN/m ≈ 13,28 kN/m;  \n- Momento fletor de cálculo por metro de largura para laje simplesmente apoiada:  \n  M_calculo = (q_linear × L²) / 8 = (13,28 × 5,0²) / 8 = (13,28 × 25) / 8 = 332 / 8 = 41,5 kN·m/m.  \n\nResposta final: M_calculo = 41,5 kN·m (por metro de largura).\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m²): pais: Portugal; g_linear = 6,5; q_linear = 3; carga_calculo_w = 13,28; combinacao: 1,35G + 1,5Q; M_calculo = 41,48; V_calculo = 33,19; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 5.0,
+    "g": 6.5,
+    "q": 3.0,
+    "largura_influencia": 1.0,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio=g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m².",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P03",
+   "area": "Suposições — laje Portugal",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0055",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 73717,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 6,5; q_linear = 3; carga_calculo_w = 13,28; combinacao: 1,35G + 1,5Q; M_calculo = 41,48; V_calculo = 33,19; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m².\n\nPressupostos (a confirmar):  \n- Vão L = 5,0 m (dado do projeto);  \n- Espessura da laje = 0,20 m (dado do projeto);  \n- Peso próprio da laje: 25 kN/m³ × 0,20 m = 5,0 kN/m²;  \n- Revestimentos: 1,5 kN/m² (dado do projeto);  \n- Sobrecarga de utilização: 3,0 kN/m² (categoria B, EN 1991-1-1, Anexo Nacional);  \n- Coeficientes de combinação: 1,35G + 1,5Q (NP EN 1992-1-1 §6.1);  \n- Carga total por metro quadrado: G = 5,0 + 1,5 = 6,5 kN/m²; Q = 3,0 kN/m²;  \n- Carga total combinada por metro de largura (p): p = 1,35×6,5 + 1,5×3,0 = 8,775 + 4,5 = 13,275 kN/m ≈ 13,28 kN/m;  \n- Laje simplesmente apoiada: momento fletor máximo por metro de largura: M = p·L²/8;  \n- Substituição: M = 13,28 × (5,0)² / 8 = 13,28 × 25 / 8 = 332 / 8 = 41,48 kN·m/m.\n\nResposta final: M_calculo = 41,48 kN·m por metro de largura.\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m²): pais: Portugal; g_linear = 6,5; q_linear = 3; carga_calculo_w = 13,28; combinacao: 1,35G + 1,5Q; M_calculo = 41,48; V_calculo = 33,19; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 5.0,
+    "g": 6.5,
+    "q": 3.0,
+    "largura_influencia": 1.0,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio=g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m².",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P04",
+   "area": "Suposições — EUA",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 66358,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Estados Unidos; g_linear = 0,09; q_linear = 0,24; carga_calculo_w = 0,492; combinacao: 1,2D + 1,6L; M_calculo = 15,74; V_calculo = 3,936; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 40 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 40 psf, habitação uni/bifamiliar).\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização (live load): assumida como 40 psf (IBC 2024 Tab. 1607.1 / ASCE 7-22, habitação unifamiliar).  \n- Carga dead (dead load): 15 psf (dado do pedido).  \n- Tributary width: 6 ft (dado do pedido).  \n- Span: 16 ft (dado do pedido).  \n- Combinação de cargas: 1,2D + 1,6L (ASCE 7-22, cap. 2).  \n- Material: betão com f'c = 4000 psi (Grade  or typical para casas).  \n- Aço: Grade 60 (fy = 420 MPa), usado para armaduras.  \n\nCálculo:  \n- Carga distribuída total (w):  \n  w = 1,2 × D + 1,6 × L  \n  w = 1,2 × 15 + 1,6 × 40 = 18 + 64 = 82 psf  \n\n- Carga total no vão (w × tributary width):  \n  w_total = 82 psf × 6 ft = 492 lb/ft = 0,492 klf  \n\n- Momento fatorado para viga simples:  \n  M = (w × L²) / 8  \n  M = (0,492 klf × 16 ft)² / 8  \n  M = (0,492 × 256) / 8 = 126,192 / 8 = 15,774 kip-ft  \n\nResposta final: M_calculo = 15,77 kip-ft\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 40 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 40 psf, habitação uni/bifamiliar)): pais: Estados Unidos; g_linear = 0,09; q_linear = 0,24; carga_calculo_w = 0,492; combinacao: 1,2D + 1,6L; M_calculo = 15,74; V_calculo = 3,936; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 16,
+    "g": 15,
+    "q": 40,
+    "largura_influencia": 6,
+    "pais": "US",
+    "imperial": true,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 40 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 40 psf, habitação uni/bifamiliar).",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P04",
+   "area": "Suposições — EUA",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 62141,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Estados Unidos; g_linear = 0,09; q_linear = 0,24; carga_calculo_w = 0,492; combinacao: 1,2D + 1,6L; M_calculo = 15,74; V_calculo = 3,936; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 40 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 40 psf, habitação uni/bifamiliar).\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização (live load): assumida como 40 psf (IBC 2024 Tab. 1607.1 / ASCE 7-22, habitação uni/bifamiliar, exposição típica).  \n- Carga dead (dead load): 15 psf (dado do pedido).  \n- Tributary width: 6 ft (dado do pedido).  \n- Span: 16 ft (dado do pedido).  \n- Combinação de cargas: 1,2D + 1,6L (ASCE 7-22, cap. 2, para estruturas de edifícios).  \n- Material: betão com f'c = 4000 psi (assumido típico); aço Grade 60 (fy = 420 MPa).  \n- Tipo de viga: simplemente apoiada.  \n\nCálculo da carga total por unidade de comprimento (w):  \nw = (dead load + live load) × tributary width  \nw = (15 psf + 40 psf) × 6 ft = 55 psf × 6 ft = 330 psf-ft  \n\nCarga distribuída em klf (1 klf = 1000 lb/ft):  \n330 psf × 1 ft = 330 lb/ft = 0,330 klf  \n\nMomento fatorado para viga simplemente apoiada:  \nM = (w × L²) / 8  \nM = (0,330 klf × 16 ft)² /  8  \nM = (5,28)² / 8 = 27,8784 / 8 = 3,4848 kip-ft  \n\nFatoração com combinação 1,2D + 1,6L:  \nM_calculo = 1,2 × (D) + 1,6 × (L)  \nD = 15 psf × 6 ft = 90 lb/ft = 0,09 klf  \nL = 40 psf × 6 ft = 240 lb/ft = 0,\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 40 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 40 psf, habitação uni/bifamiliar)): pais: Estados Unidos; g_linear = 0,09; q_linear = 0,24; carga_calculo_w = 0,492; combinacao: 1,2D + 1,6L; M_calculo = 15,74; V_calculo = 3,936; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 16,
+    "g": 15,
+    "q": 40,
+    "largura_influencia": 6,
+    "pais": "US",
+    "imperial": true,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 40 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 40 psf, habitação uni/bifamiliar).",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P05",
+   "area": "Viga de cálculo — Dubai",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 63046,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Emirados Árabes Unidos; g_linear = 20; q_linear = 10; carga_calculo_w = 40; combinacao: 1,2D + 1,6L; M_calculo = 320; V_calculo = 160; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: oficial.\n\nPressupostos (a confirmar):  \n- Jurisdição: Emirados Árabes Unidos (Dubai), aplicando Dubai Building Code 2021 (Parte E), com cargas alinhadas a ASCE 7-16 e betão ACI 318-19.  \n- Combinação de cargas: 1,2D + 1,6L (como especificado no pedido).  \n- Carga permanente D = 20 kN/m (dado).  \n- Sobrecarga L = 10 kN/m (dado).  \n- Vão da viga: 8 m (dado).  \n- Betão: f'c = 4000 psi (≈ 28 MPa) – pressuposto típico.  \n- Aço armadura: Grade 60 (fy = 420 MPa) – pressuposto típico.  \n- Coeficientes de combinação: 1,2 para D e 1,6 para L – conforme Dubai Building Code 2021 (Parte E).  \n\nCálculo do momento fletor de cálculo para viga simplesmente apoiada:  \n\nFórmula:  \nM_calculo = (1,2 × D + 1,6 × L) × (L²) / 8  \n\nSubstituição:  \nM_calculo = (1,2 × 20 + 1,6 × 10) × (8²) / 8  \nM_calculo = (24 + 16) × 64 / 8  \nM_calculo = 40 × 64 / 8  \nM_calculo = 2560 / 8  \nM_calculo = 320 kN·m  \n\nResposta final: 320 kN·m\n\nResposta final (motor determinístico viga_calculo): pais: Emirados Árabes Unidos; g_linear = 20; q_linear = 10; carga_calculo_w = 40; combinacao: 1,2D + 1,6L; M_calculo = 320; V_calculo = 160; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 8,
+    "g": 20,
+    "q": 10,
+    "largura_influencia": null,
+    "pais": "AE",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P05",
+   "area": "Viga de cálculo — Dubai",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51546,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Emirados Árabes Unidos; g_linear = 20; q_linear = 10; carga_calculo_w = 40; combinacao: 1,2D + 1,6L; M_calculo = 320; V_calculo = 160; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: oficial.\n\nPressupostos (a confirmar):  \n- Carga permanente D = 20 kN/m (dado)  \n- Sobrecarga L = 10 kN/m (dado)  \n- Vão L = 8 m (dado)  \n- Combinacao de cargas: 1,2D + 1,6L (segundo o Dubai Building Code 2021, alinhado com ASCE 7-16)  \n- Carga total q = D + L = 20 + 10 = 30 kN/m (carga total aplicada)  \n- Tipo de viga: simplesmente apoiada  \n- Fórmula para momento fletor máximo em viga simplesmente apoiada com carga uniforme: M_max = q × L² / 8  \n- Unidades: q em kN/m, L em m → M_max em kN·m  \n\nCálculo:  \nq = 30 kN/m  \nL = 8 m  \nM_max = (30) × (8)² / 8  \nM_max = 30 × 64 / 8  \nM_max = 1920 / 8  \nM_max = 240 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_calculo): pais: Emirados Árabes Unidos; g_linear = 20; q_linear = 10; carga_calculo_w = 40; combinacao: 1,2D + 1,6L; M_calculo = 320; V_calculo = 160; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 8,
+    "g": 20,
+    "q": 10,
+    "largura_influencia": null,
+    "pais": "AE",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (240); prevalecem os do motor.",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P06",
+   "area": "Viga de cálculo — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 74202,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Reino Unido; g_linear = 15; q_linear = 10; carga_calculo_w = 33,73; combinacao: 6.10b; M_calculo = 151,8; V_calculo = 101,2; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Classe de material: betão C25/30 (fck = 30 MPa); aço A500 (fyk = 460 MPa); aço estrutural S275 (fyk = 355 MPa); categoria A (exposição normal).  \n- Combinação de cargas: 6.10b (BS EN 1990, UK NA), com ξ = 0,925 (valor do UK National Annex para combinação 6.10b).  \n- Sobrecarga de utilização Q = 10 kN/m (carga variável); g_linear = 15 kN/m (carga permanente).  \n- ψ₀ = 0,7 (coeficiente de combinação para carga variável, conforme UK NA).  \n- Vigas simplesmente apoiadas, span = 6 m.  \n- Estado de verificação: secundário (verificação de resistência).  \n\nFórmula para momento fletor em combinação 6.10b:  \nM_calculo = ξ × (G × l² / 8) + ξ × ψ₀ × (Q × l² / 8)  \n\nSubstituição:  \nl = 6 m → l² = 36 m²  \nG = 15 kN/m  \nQ = 10 kN/m  \nξ = 0,925  \nψ₀ = 0,7  \n\nM_calculo = 0,925 × (15 × 36 /  8) + 0,925 × 0,7 × (10 × 36 / 8)  \n= 0,925 × (540 / 8) + 0,925 × 0,7 × (360 / 8)  \n= 0,925 × 67,5 + 0,925 × 0,7 × 45  \n= 62,4375 + 0,925 × 31,5  \n= 62,4375 + 29,1375  \n= 91,575 kN·m  \n\nResposta final\n\nResposta final (motor determinístico viga_calculo): pais: Reino Unido; g_linear = 15; q_linear = 10; carga_calculo_w = 33,73; combinacao: 6.10b; M_calculo = 151,8; V_calculo = 101,2; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 6,
+    "g": 15,
+    "q": 10,
+    "largura_influencia": null,
+    "pais": "UK",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P06",
+   "area": "Viga de cálculo — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0064"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 81860,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Reino Unido; g_linear = 15; q_linear = 10; carga_calculo_w = 33,73; combinacao: 6.10b; M_calculo = 151,8; V_calculo = 101,2; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- G = 15 kN/m (carga permanente)  \n- Q = 10 kN/m (carga variável)  \n- ψ₀ = 0,7 (coeficiente de combinação para carga variável)  \n- Span = 6 m (comprimento da viga)  \n- Combinação de cargas: expressões 6.10a e 6.10b da BS EN 1990 com UK National Annex  \n- ξ = 0,925 (valor da combinação 6.10b)  \n- Material: betão C25/30, aço A500, aço estrutural S275  \n- Categoria de estrutura: A (estruturas comuns, não críticas)  \n\nCálculo das combinações:  \n\n**Expressão 6.10a:**  \n1,35G + 1,5ψ₀Q  \n= 1,35 × 15 + 1,5 × 0,7 × 10  \n= 20,25 + 10,5  \n= 30,75 kN/m  \n\n**Expressão 6.10b:**  \nξ × 1,35G + 1,5Q  \n= 0,925 × 1,35 × 15 + 1,5 × 10  \n= 0,925 × 20,25 + 15  \n= 18,75 + 15  \n= 33,75 kN/m  \n\nMáximo das duas combinações:  \nmax(30,75, 33,75) = 33,75 kN/m  \n\nMomento fletor máximo para viga simples:  \nM = (w × L²) / 8  \n= (33,75 × 6²) / 8  \n= (33,75 × 36) / 8  \n= 1215 / 8  \n= 151,875 kN·m  \n\nResposta final: M_calculo = 151,8 kN·m; V_calculo = 101,2\n\nResposta final (motor determinístico viga_calculo): pais: Reino Unido; g_linear = 15; q_linear = 10; carga_calculo_w = 33,73; combinacao: 6.10b; M_calculo = 151,8; V_calculo = 101,2; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 6,
+    "g": 15,
+    "q": 10,
+    "largura_influencia": null,
+    "pais": "UK",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 47812,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.\n\nPressupostos (a confirmar):  \n- Conversão de unidade de peso volúmico: 1 pcf = 0,1571 kN/m³ (valor determinístico obtido por motor de conversão unidade).  \n- Valor dado: 150 pcf.  \n\nFórmula:  \nvalor (kN/m³) = valor (pcf) × fator de conversão  \n\nSubstituição:  \nvalor (kN/m³) = 150 × 0,1571  \n= 23,565  \n\nResposta final: 23,565 kN/m³  \n\nObservação: O valor 0,1571 é o fator de conversão determinístico entre pcf e kN/m³, com base em dados de conversão unidade (motor determinístico). Este fator é aplicado diretamente, sem necessidade de ajuste ou incerteza, pois foi previamente calculado e validado.  \n\nO valor obtido (23,565 kN/m³) é o resultado exato da conversão.  \n\nSe o valor original (150 pcf) for de um solo específico ou de um projeto com características particulares (ex: tipo de solo, umidade, exposição), pode ser necessário ajustar com coeficientes adicionais. Caso deseje, pode fornecer detalhes do contexto (ex: tipo de solo, condição de uso, exposição ao ambiente) para uma análise mais aprofundada.  \n\nPor agora, com os pressupostos acima, a conversão é concluída.\n\nResposta final (motor determinístico conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 150.0,
+    "de": "pcf",
+    "para": "kN/m3"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0073"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 52860,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.\n\nConversão de peso volúmico:  \nDado: 150 pcf (pounds per cubic foot)  \nObjetivo: converter para kN/m³  \n\nFórmulas:  \n1 pcf = 0,1571 kN/m³ (fator de conversão válido)  \n\nSubstituição:  \n150 pcf × 0,1571 = 23,565 kN/m³  \n\nArredondamento: 23,56 kN/m³ (com duas casas decimais)  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 150.0,
+    "de": "pcf",
+    "para": "kN/m3"
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (-0073); prevalecem os do motor.",
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29296,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.\n\nPressupostos (a confirmar):  \n- Fator de conversão entre kip-ft e kN·m: 1 kip-ft = 1,356 kN·m (valor determinístico previamente calculado e validado).  \n- Valor de entrada: 80 kip-ft.  \n\nFórmula de conversão:  \nvalor (kN·m) = valor (kip-ft) × 1,356  \n\nSubstituição:  \nvalor (kN·m) = 80 × 1,356  \nvalor (kN·m) = 108,48  \n\nArredondamento (a duas casas decimais):  \n108,48 → 108,48  \n\nResposta final: 108,48 kN·m\n\nResposta final (motor determinístico conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 80.0,
+    "de": "kip-ft",
+    "para": "kN·m"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0071"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40031,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.\n\nPressupostos (a confirmar):  \n- Valor de conversão: 1 kip-ft = 1,356 kN·m (valor determinístico extraído da fonte AC-KU-0071, com definição exata de 1 kip-ft = 1,356 kN·m).  \n\nCálculo:  \nFórmula:  \nvalor (kN·m) = valor (kip-ft) × 1,356  \n\nSubstituição:  \nvalor (kN·m) = 80 × 1,356  \n= 108,48  \n\nArredondamento (apenas no fim):  \n108,48 → 108,5 (arredondado às décimas)  \n\nResposta final:  \n108,5 kN·m\n\nResposta final (motor determinístico conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 80.0,
+    "de": "kip-ft",
+    "para": "kN·m"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P09",
+   "area": "Mapa de normas — Peru",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 25718,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Norma E.060 Concreto Armado (2009; proposta de revisão 2019) – esta norma regula o projeto de estruturas de betão armado no Peru.\n\nPressupostos (a confirmar):  \n- Classe de concreto: C25/30 (admissível para estruturas comuns)  \n- Aço de armadura: A500 (comum em estruturas de betão armado)  \n- Aço estrutural: S275 (uso típico em estruturas metálicas e de betão)  \n- Categoria de exposição: A (exposição normal, sem ação agressiva)  \n- Regime sismológico: a confirmar (Norma E.030 não verificada)  \n\nResposta final:  \nNorma E.060 Concreto Armado (2009) – com pressupostos acima, a serem confirmados.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P09",
+   "area": "Mapa de normas — Peru",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0068",
+    "ac-ku-0059",
+    "ac-ku-0066"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54141,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Não há informação validada sobre a norma em vigor para o projeto de estruturas de betão armado no Peru no presente conhecimento.\n\nPressupostos (a confirmar):  \n- A norma de referência para betão armado no Peru não foi identificada em fontes oficiais ou validadas.  \n- A norma E.060 (Concreto Armado, 2009) é portuguesa e não aplicável ao Peru.  \n- A norma E.030 (sismo) não foi verificada como vigente no Peru.  \n- Não há dados sobre o diploma de regulamentação estrutural vigente no Peru, nem sobre a aplicação de REBAP, Eurocódigos ou outras normas nacionais.\n\nApesar da existência de referências para Moçambique, Angola, Cabo Verde e Dubai, não há evidência de que essas normas sejam aplicáveis ao Peru.\n\nResposta final: Não identificada.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P10",
+   "area": "Mapa de normas — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 37968,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Documento das Building Regulations que trata da estrutura: Approved Document A – Structure.\n\nNormas de cálculo usadas: BS EN 1990:2002 (Eurocode 0 – Base do Cálculo de Estruturas) com a UK National Annex (NA), e as expressões 6.10a e 6.10b para combinações de cargas, com ξ = 0,925 (mais desfavorável).\n\nPressupostos (a confirmar):  \n- Classe de material: aço S275, betão C25/30  \n- Categoria de exposição: Categoria A (exposição normal)  \n- Coeficiente de sobrecarga por utilização: 1,3 (para cargas de utilização)  \n- Coeficiente de segurança para combinações: ξ = 0,925 (do UK NA a BS EN 1990)  \n- Carga de serviço: 3,0 kN/m² (exemplo típico para cobertura)  \n\nCálculo de combinação de cargas (exemplo):  \nCombinação = 1,35 × (carga permanente) + 1,5 × (carga variável)  \n→ 1,35 × 1,0 + 1,5 × 3,0 = 1,35 + 4,5 = 5,85 kN/m²  \n\nResposta final: 5,85 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P10",
+   "area": "Mapa de normas — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0064"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 73266,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Documento das Building Regulations que trata da estrutura: Approved Document A (AD A).\n\nNormas de cálculo usadas: BS EN 1990–1999 com o UK National Annex.\n\nPressupostos (a confirmar):  \n- Expressão de combinação ELU STR/GEO: 6.10a (1,35G + 1,5ψ₀Q) e 6.10b (ξ·1,35G + 1,5Q, com ξ = 0,925); a mais desfavorável prevalece.  \n- Valor de ξ = 0,925 (UK National Annex, conforme referência técnica).  \n- Categoria de estrutura: A (estruturas comuns, não especializadas).  \n- Material de aço: S275 (uso típico em estruturas de aço em Reino Unido).  \n- Material de betão: C25/30 (classe típica para estruturas).  \n- Aço de armadura: A500 (uso comum em betões).  \n\nCálculo da combinação desfavorável (exemplo):  \n- 6.10a: 1,35G + 1,5ψ₀Q  \n- 6.10b: 0,925 × 1,35G + 1,5Q  \n- Suponha G = 10 kN, Q = 8 kN, ψ₀ = 0,7  \n- 6.10a: 1,35×10 + 1,5×0,7×8 = 13,5 + 8,4 = 21,9 kN  \n- 6.10b: 0,925×13,5 + 1,5×8 = 12,4875 + 12 = 24,4875 kN  \n- Máximo: 24,4875 kN  \n\nResposta final: 24,49 kN (com base nos pressupostos acima).  \n\nConfirmação dos pressupostos solicitada:  \n- G, Q, ψ₀ (cargas)  \n- Classe de betão e aço",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P11",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51047,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de laje: laje maciça (sem vigas) – assumido por falta de dados.  \n- Espessura da laje: 150 mm – valor típico para lajes em apartamentos.  \n- Carga de utilização: 2,0 kN/m² – valor típico para apartamentos residenciais.  \n- Carga de imposição (sobrecarga): 0,5 kN/m² – assumido para equipamentos (ex: aquecimento, electrodomésticos).  \n- Carga total: 2,0 + 0,5 = 2,5 kN/m² – somatório.  \n- Classe de concreto: C25/30 – valor típico para lajes residenciais.  \n- Resistência característica do concreto (fck): 25 MPa.  \n- Coeficiente de segurança (γc): 1,35 – para concreto (NP EN 1992-1-1).  \n- Coeficiente de segurança (γq): 1,5 – para sobrecargas.  \n- Coeficiente de exposição (para Lisboa): 1,0 – zona urbana com clima moderado.  \n- Dimensões da laje: não fornecidas – assumido 5 m x 3 m (área de 15 m²).  \n- Espaçamento das armaduras: 200 mm – valor típico para lajes maciças.  \n- Tensão de tração (fctk): 2,5 MPa – valor típico para C25/30.  \n\nCálculo da carga total:  \nq = (2,0 × 1,35) + (0,5 × 1,5) = 2,7 + 0,75 = 3,45 kN/m²  \n\nCarga distribuída por metro quadrado: 3,45 kN/m²  \n\nMáxima carga em uma seção (para dimensionamento da armadura):  \nM = q × l² / 8  \nl = 3 m (lado menor)  \nM = 3,45 × 3² / 8 = 3,45 × ",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P11",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50797,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de laje: laje maciça (sem vigas) – assumido por falta de dados.  \n- Espessura da laje: 150 mm – valor típico para lajes em apartamentos.  \n- Carga de utilização: 2,0 kN/m² – valor típico para apartamentos residenciais.  \n- Carga de sobrecarga (exposição): 0,5 kN/m² – assumido para exposição geral.  \n- Carga total (carga de utilização + sobrecarga): 2,5 kN/m².  \n- Classe de concreto: C25/30 – valor típico para lajes residenciais.  \n- Resistência característica do concreto (fck): 25 MPa.  \n- Coeficiente de segurança (γc): 1,35 – valor regulamentar (NP EN 1992-1-1).  \n- Coeficiente de segurança para ação (γq): 1,5 – valor regulamentar.  \n- Coeficiente de forma (γf): 1,0 – assumido para laje maciça.  \n- Ação combinada: 1,35 × (2,5) + 1,5 × (0,5) = 3,375 + 0,75 = 4,125 kN/m².  \n- Carga de cálculo (q): 4,125 kN/m².  \n- Espessura da laje: 0,15 m.  \n- Resistência do concreto (fcd): 25 / 1,35 = 18,52 MPa.  \n- Módulo de elasticidade (Ec): 30000 MPa (para C25).  \n- Coeficiente de segurança para armadura (γs): 1,15 – assumido para armadura de aço.  \n- Resistência do aço (fyk): 500 MPa → fyd = 500 / 1,15 = 434,8 MPa.  \n\nCálculo da armadura mínima (por NP EN 1992-1-",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P12",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "1000/2015",
+    "926/2010"
+   ],
+   "ms": 52203,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "A NSR-30 (Reglamento Colombiano de Construcción Sismo Resistente, Decreto 926/2010) não existe como regulamento oficial da Colômbia. A norma oficial em vigor para projetos de estruturas em Colômbia, especialmente em relação à ação do vento e à resistência sísmica, é a **NSR-10** (Norma de Sismo Resistente, Decreto 926/2010).\n\nA NSR-10 **não contém uma seção específica sobre ações do vento** como parte integrante do seu conteúdo. A ação do vento é tratada em **outros documentos regulamentares** da Colômbia, como o **Decreto 1000 de 2015**, que estabelece as ações de vento para projetos de estruturas, ou em **normas complementares** de engenharia estrutural.\n\nPortanto, **a NSR-30 não existe** e não é aplicável na Colômbia.\n\nPressupostos (a confirmar):  \n- A NSR-30 não é uma norma oficial da Colômbia.  \n- A norma relevante é a NSR-10, que não especifica ação do vento.  \n- A ação do vento é regulamentada por outro decreto (ex: Decreto 1000/2015), que não foi fornecido.\n\nSe deseja, posso calcular a ação do vento com base em um exemplo com dados típicos (ex: altura da estrutura, localização, exposição), desde que confirme se se trata de uma aplicação da NSR-10 ou de outro decreto.\n\nResposta final: A NSR-30 não existe na Colômbia. A norma oficial é a NSR-10, que não inclui especificações sobre ação do vento.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor pressao_vento não usado: o pedido não contém os valores de que o motor precisa.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 1000/2015, 926/2010 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P12",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0049",
+    "ac-ku-0052",
+    "ac-ku-0063"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "926/2010"
+   ],
+   "ms": 77000,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Não há informação validada sobre a NSR-30 da Colômbia ou sobre ações do vento nesse registo de notas de conhecimento. O mapa de normas indicado refere apenas o NSR-10 (Decreto 926/2010), que trata da construção sismo resistente, não do vento ou da NSR-30.\n\nA NSR-30 não é mencionada nem referenciada nas fontes disponíveis, nem é conhecida como regulamentação oficial da Colômbia sobre ações do vento.\n\nPortanto, não é possível responder com base nos dados fornecidos.\n\nPressupostos (a confirmar):  \n- A existência de uma norma chamada \"NSR-30\" na Colômbia sobre ações do vento.  \n- A disponibilidade de valores regulamentares para pressão do vento, coeficientes de exposição, altura de referência, etc., na NSR-30.\n\nSe o pedido for sobre a NSR-10, posso fornecer informações sobre ações sísmicas. Para ações do vento na Colômbia, é necessário confirmar a existência e o conteúdo da NSR-30 ou outra norma oficial.\n\nResposta final: Não há dados validados sobre a NSR-30 da Colômbia ou sobre ações do vento nessa norma.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor pressao_vento não usado: o pedido não contém os valores de que o motor precisa.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 926/2010 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  }
+ ]
+}

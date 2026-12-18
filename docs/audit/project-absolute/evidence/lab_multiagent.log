@@ -1,0 +1,20 @@
+test_abstention_does_not_save_partial_plan (test_rc_multiagent.MultiagentTests.test_abstention_does_not_save_partial_plan) ... ok
+test_budget_rejects_excess_steps (test_rc_multiagent.MultiagentTests.test_budget_rejects_excess_steps) ... ok
+test_credential_revoked_during_inference (test_rc_multiagent.MultiagentTests.test_credential_revoked_during_inference) ... ok
+test_duplicate_json_rejected (test_rc_multiagent.MultiagentTests.test_duplicate_json_rejected) ... ok
+test_http_isolation_backup_and_resume (test_rc_multiagent.MultiagentTests.test_http_isolation_backup_and_resume) ... ok
+test_http_revocation_during_team_proposal (test_rc_multiagent.MultiagentTests.test_http_revocation_during_team_proposal) ... ok
+test_internal_dependency_renamed (test_rc_multiagent.MultiagentTests.test_internal_dependency_renamed) ... ok
+test_librarian_missing_skill_stops_team (test_rc_multiagent.MultiagentTests.test_librarian_missing_skill_stops_team) ... ok
+test_proposal_separate_calls_and_no_tool_execution (test_rc_multiagent.MultiagentTests.test_proposal_separate_calls_and_no_tool_execution) ... ok
+test_real_tools_one_step_and_recovery (test_rc_multiagent.MultiagentTests.test_real_tools_one_step_and_recovery) ... ok
+test_reject_invalid_delegation_metadata (test_rc_multiagent.MultiagentTests.test_reject_invalid_delegation_metadata) ... ok
+test_scope_abstains_without_inference (test_rc_multiagent.MultiagentTests.test_scope_abstains_without_inference) ... ok
+test_separate_capability_schemas (test_rc_multiagent.MultiagentTests.test_separate_capability_schemas) ... ok
+test_specialist_cannot_use_another_roles_tool (test_rc_multiagent.MultiagentTests.test_specialist_cannot_use_another_roles_tool) ... ok
+test_unavailable_or_duplicate_role_rejected (test_rc_multiagent.MultiagentTests.test_unavailable_or_duplicate_role_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.607s
+
+OK

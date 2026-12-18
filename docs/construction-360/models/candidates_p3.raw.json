@@ -1,0 +1,854 @@
+{
+ "Qwen/Qwen3.8-27B": {
+  "sha": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "license_tag": "apache-2.0",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE,",
+  "gated": false,
+  "last_modified": "2026-11-07T04:42:17.000Z",
+  "params_total": 27781427952,
+  "dtypes": {
+   "BF16": 27781427952
+  },
+  "arch": [
+   "Qwen3_5ForConditionalGeneration"
+  ],
+  "layers": 64,
+  "hidden": 5120,
+  "heads": 24,
+  "kv_heads": 4,
+  "head_dim": 256,
+  "experts": null,
+  "experts_per_tok": null,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": null,
+  "max_pos": 262144,
+  "sliding_window": null,
+  "layer_types": [
+   "full_attention",
+   "linear_attention"
+  ],
+  "n_full_attn": 16,
+  "vision": true,
+  "weights_bytes": 55563006776,
+  "weights_files": 18,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "full",
+     "layers": 16,
+     "kv_heads": 4,
+     "head_dim": 256
+    },
+    {
+     "kind": "linear",
+     "layers": 48
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "sha256_normalised_eol": "f843da8c75d96e7303bc6dc92ebf88926921d16d6bd3b8c04d8cbe3de810821f",
+   "bytes": 11544,
+   "standard_marker_present": true,
+   "marker": "END OF TERMS AND CONDITIONS"
+  }
+ },
+ "Qwen/Qwen3.6-27B": {
+  "sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+  "license_tag": "apache-2.0",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE,",
+  "gated": false,
+  "last_modified": "2026-11-20T06:46:39.000Z",
+  "params_total": 27781427952,
+  "dtypes": {
+   "BF16": 27781427952
+  },
+  "arch": [
+   "Qwen3_5ForConditionalGeneration"
+  ],
+  "layers": 64,
+  "hidden": 5120,
+  "heads": 24,
+  "kv_heads": 4,
+  "head_dim": 256,
+  "experts": null,
+  "experts_per_tok": null,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": null,
+  "max_pos": 262144,
+  "sliding_window": null,
+  "layer_types": [
+   "full_attention",
+   "linear_attention"
+  ],
+  "n_full_attn": 16,
+  "vision": true,
+  "weights_bytes": 55563006400,
+  "weights_files": 15,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "full",
+     "layers": 16,
+     "kv_heads": 4,
+     "head_dim": 256
+    },
+    {
+     "kind": "linear",
+     "layers": 48
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+   "sha256_normalised_eol": "f843da8c75d96e7303bc6dc92ebf88926921d16d6bd3b8c04d8cbe3de810821f",
+   "bytes": 11343,
+   "standard_marker_present": true,
+   "marker": "END OF TERMS AND CONDITIONS"
+  }
+ },
+ "Qwen/Qwen3.6-35B-A3B": {
+  "sha": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+  "license_tag": "apache-2.0",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE,",
+  "gated": false,
+  "last_modified": "2026-11-07T04:41:52.000Z",
+  "params_total": 35951822704,
+  "dtypes": {
+   "BF16": 35951822704
+  },
+  "arch": [
+   "Qwen3_5MoeForConditionalGeneration"
+  ],
+  "layers": 40,
+  "hidden": 2048,
+  "heads": 16,
+  "kv_heads": 2,
+  "head_dim": 256,
+  "experts": 256,
+  "experts_per_tok": 8,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": null,
+  "max_pos": 262144,
+  "sliding_window": null,
+  "layer_types": [
+   "full_attention",
+   "linear_attention"
+  ],
+  "n_full_attn": 10,
+  "vision": true,
+  "weights_bytes": 71903776776,
+  "weights_files": 26,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "full",
+     "layers": 10,
+     "kv_heads": 2,
+     "head_dim": 256
+    },
+    {
+     "kind": "linear",
+     "layers": 30
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+   "sha256_normalised_eol": "f843da8c75d96e7303bc6dc92ebf88926921d16d6bd3b8c04d8cbe3de810821f",
+   "bytes": 11343,
+   "standard_marker_present": true,
+   "marker": "END OF TERMS AND CONDITIONS"
+  }
+ },
+ "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
+  "sha": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+  "license_tag": "apache-2.0",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE,",
+  "gated": false,
+  "last_modified": "2025-12-03T08:05:17.000Z",
+  "params_total": 30532122624,
+  "dtypes": {
+   "BF16": 30532122624
+  },
+  "arch": [
+   "Qwen3MoeForCausalLM"
+  ],
+  "layers": 48,
+  "hidden": 2048,
+  "heads": 32,
+  "kv_heads": 4,
+  "head_dim": 128,
+  "experts": 128,
+  "experts_per_tok": 8,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": null,
+  "max_pos": 262144,
+  "sliding_window": null,
+  "layer_types": null,
+  "n_full_attn": null,
+  "vision": false,
+  "weights_bytes": 61066575656,
+  "weights_files": 16,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "full",
+     "layers": 48,
+     "kv_heads": 4,
+     "head_dim": 128
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+   "sha256_normalised_eol": "fcd318ea28bf544aac8de0ac80fd648f74b05ac01f5bc95fdb8f426319edaf40",
+   "bytes": 11343,
+   "standard_marker_present": true,
+   "marker": "END OF TERMS AND CONDITIONS"
+  }
+ },
+ "google/gemma-4-31B-it": {
+  "sha": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "license_tag": "apache-2.0",
+  "license_file": [],
+  "license_head": null,
+  "gated": false,
+  "last_modified": "2026-07-20T16:42:18.000Z",
+  "params_total": 31273088876,
+  "dtypes": {
+   "BF16": 31273088876
+  },
+  "arch": [
+   "Gemma4ForConditionalGeneration"
+  ],
+  "layers": 60,
+  "hidden": 5376,
+  "heads": 32,
+  "kv_heads": 16,
+  "head_dim": 256,
+  "experts": null,
+  "experts_per_tok": null,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": null,
+  "max_pos": 262144,
+  "sliding_window": 1024,
+  "layer_types": [
+   "full_attention",
+   "sliding_attention"
+  ],
+  "n_full_attn": 10,
+  "vision": true,
+  "weights_bytes": 62546338248,
+  "weights_files": 2,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "full",
+     "layers": 10,
+     "kv_heads": 4,
+     "head_dim": 512
+    },
+    {
+     "kind": "sliding",
+     "layers": 50,
+     "kv_heads": 16,
+     "head_dim": 256,
+     "window": 1024
+    }
+   ],
+   "notes": [
+    "attention_k_eq_v: a runtime may cache K once; estimate keeps factor 2 (upper bound)"
+   ]
+  },
+  "licence_check": {
+   "file": null,
+   "status": "no LICENSE file at the pinned revision: tag only"
+  }
+ },
+ "google/gemma-4-26B-A4B-it": {
+  "sha": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+  "license_tag": "apache-2.0",
+  "license_file": [],
+  "license_head": null,
+  "gated": false,
+  "last_modified": "2026-07-20T16:42:12.000Z",
+  "params_total": 25805936206,
+  "dtypes": {
+   "BF16": 25805936206
+  },
+  "arch": [
+   "Gemma4ForConditionalGeneration"
+  ],
+  "layers": 30,
+  "hidden": 2816,
+  "heads": 16,
+  "kv_heads": 8,
+  "head_dim": 256,
+  "experts": 128,
+  "experts_per_tok": null,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": null,
+  "max_pos": 262144,
+  "sliding_window": 1024,
+  "layer_types": [
+   "full_attention",
+   "sliding_attention"
+  ],
+  "n_full_attn": 5,
+  "vision": true,
+  "weights_bytes": 51612009916,
+  "weights_files": 2,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "full",
+     "layers": 5,
+     "kv_heads": 2,
+     "head_dim": 512
+    },
+    {
+     "kind": "sliding",
+     "layers": 25,
+     "kv_heads": 8,
+     "head_dim": 256,
+     "window": 1024
+    }
+   ],
+   "notes": [
+    "attention_k_eq_v: a runtime may cache K once; estimate keeps factor 2 (upper bound)"
+   ]
+  },
+  "licence_check": {
+   "file": null,
+   "status": "no LICENSE file at the pinned revision: tag only"
+  }
+ },
+ "openai/gpt-oss-20b": {
+  "sha": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "license_tag": "apache-2.0",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE,",
+  "gated": false,
+  "last_modified": "2025-08-26T17:25:47.000Z",
+  "params_total": 20914757184,
+  "dtypes": {
+   "BF16": 1804459584,
+   "U8": 19110297600
+  },
+  "arch": [
+   "GptOssForCausalLM"
+  ],
+  "layers": 24,
+  "hidden": 2880,
+  "heads": 64,
+  "kv_heads": 8,
+  "head_dim": 64,
+  "experts": 32,
+  "experts_per_tok": 4,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": null,
+  "max_pos": 131072,
+  "sliding_window": 128,
+  "layer_types": [
+   "full_attention",
+   "sliding_attention"
+  ],
+  "n_full_attn": 12,
+  "vision": false,
+  "weights_bytes": 13761316904,
+  "weights_files": 4,
+  "weights_other_dirs": {
+   "original": 13761300984
+  },
+  "attention": {
+   "groups": [
+    {
+     "kind": "full",
+     "layers": 12,
+     "kv_heads": 8,
+     "head_dim": 64
+    },
+    {
+     "kind": "sliding",
+     "layers": 12,
+     "kv_heads": 8,
+     "head_dim": 64,
+     "window": 128
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+   "sha256_normalised_eol": "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b",
+   "bytes": 11357,
+   "standard_marker_present": true,
+   "marker": "END OF TERMS AND CONDITIONS"
+  }
+ },
+ "openai/gpt-oss-120b": {
+  "sha": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "license_tag": "apache-2.0",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE,",
+  "gated": false,
+  "last_modified": "2025-08-26T17:25:03.000Z",
+  "params_total": 116829156672,
+  "dtypes": {
+   "BF16": 2167371072,
+   "U8": 114661785600
+  },
+  "arch": [
+   "GptOssForCausalLM"
+  ],
+  "layers": 36,
+  "hidden": 2880,
+  "heads": 64,
+  "kv_heads": 8,
+  "head_dim": 64,
+  "experts": 128,
+  "experts_per_tok": 4,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": null,
+  "max_pos": 131072,
+  "sliding_window": 128,
+  "layer_types": [
+   "full_attention",
+   "sliding_attention"
+  ],
+  "n_full_attn": 18,
+  "vision": false,
+  "weights_bytes": 65248893184,
+  "weights_files": 22,
+  "weights_other_dirs": {
+   "original": 65248869800
+  },
+  "attention": {
+   "groups": [
+    {
+     "kind": "full",
+     "layers": 18,
+     "kv_heads": 8,
+     "head_dim": 64
+    },
+    {
+     "kind": "sliding",
+     "layers": 18,
+     "kv_heads": 8,
+     "head_dim": 64,
+     "window": 128
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+   "sha256_normalised_eol": "283ea6cc2997a1a70da0049e09adf9317bb60ca1b51279b65196b83a69e1996b",
+   "bytes": 11357,
+   "standard_marker_present": true,
+   "marker": "END OF TERMS AND CONDITIONS"
+  }
+ },
+ "zai-org/GLM-5.3-Flash": {
+  "sha": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+  "license_tag": "mit",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "MIT License Copyright (c) 2026 Z.AI Co., Ltd Permission is hereby granted,",
+  "gated": false,
+  "last_modified": "2026-10-15T06:32:52.000Z",
+  "params_total": 321323031390,
+  "dtypes": {
+   "BF16": 6926096640,
+   "F8_E4M3": 314396639232,
+   "F32": 295518
+  },
+  "arch": [
+   "Glm5NextForConditionalGeneration"
+  ],
+  "layers": 45,
+  "hidden": 4096,
+  "heads": 64,
+  "kv_heads": 64,
+  "head_dim": 0,
+  "experts": 288,
+  "experts_per_tok": 8,
+  "kv_lora_rank": 512,
+  "qk_rope_head_dim": 0,
+  "max_pos": 1048576,
+  "sliding_window": null,
+  "layer_types": [
+   "deepseek_sparse_attention",
+   "linear_attention"
+  ],
+  "n_full_attn": 0,
+  "vision": true,
+  "weights_bytes": 328337455672,
+  "weights_files": 62,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "compressed",
+     "layers": 45
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "30b85b6b9659f2e78aa259f8faf5d920a68dee7c9ced3fa6dba1f19f2bc4fca1",
+   "sha256_normalised_eol": "09434d7b638cd368ca3482edc62d587d49bf23bf34f2c258803c0536deb704a5",
+   "bytes": 1070,
+   "standard_marker_present": true,
+   "marker": "THE SOFTWARE IS PROVIDED \"AS IS\""
+  }
+ },
+ "zai-org/GLM-5.2": {
+  "sha": "cf457fa734ab149ffef225f80893eb38c6ff5cdc",
+  "license_tag": "mit",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "MIT License Copyright (c) 2026 Zhipu AI Permission is hereby granted, free",
+  "gated": false,
+  "last_modified": "2026-09-01T11:36:01.000Z",
+  "params_total": 753329940480,
+  "dtypes": {
+   "BF16": 753329921024,
+   "F32": 19456
+  },
+  "arch": [
+   "GlmMoeDsaForCausalLM"
+  ],
+  "layers": 78,
+  "hidden": 6144,
+  "heads": 64,
+  "kv_heads": 64,
+  "head_dim": 192,
+  "experts": 256,
+  "experts_per_tok": 8,
+  "kv_lora_rank": 512,
+  "qk_rope_head_dim": 64,
+  "max_pos": 1048576,
+  "sliding_window": null,
+  "layer_types": null,
+  "n_full_attn": null,
+  "vision": false,
+  "weights_bytes": 1506667387408,
+  "weights_files": 282,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "compressed",
+     "layers": 78
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "f4a18c6ae40b0a8e7d2b7667f52f6e1994e54a46430d2e172b73cb8c9b5eb0d7",
+   "sha256_normalised_eol": "5b37e02dde5b9b36ad61be59c581706357c25efd6517870938240bfc55179aa1",
+   "bytes": 1065,
+   "standard_marker_present": true,
+   "marker": "THE SOFTWARE IS PROVIDED \"AS IS\""
+  }
+ },
+ "deepseek-ai/DeepSeek-V4-Flash": {
+  "sha": "60d8d70770c6776ff598c94bb586a859a38244f1",
+  "license_tag": "mit",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "MIT License Copyright (c) 2023 DeepSeek Permission is hereby granted, free of",
+  "gated": false,
+  "last_modified": "2026-06-22T12:12:13.000Z",
+  "params_total": 290944616402,
+  "dtypes": {
+   "BF16": 1415259264,
+   "I64": 2327040,
+   "F32": 36168018,
+   "F8_E4M3": 6023020544,
+   "I8": 283467841536
+  },
+  "arch": [
+   "DeepseekV4ForCausalLM"
+  ],
+  "layers": 43,
+  "hidden": 4096,
+  "heads": 64,
+  "kv_heads": 1,
+  "head_dim": 512,
+  "experts": 256,
+  "experts_per_tok": 6,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": 64,
+  "max_pos": 1048576,
+  "sliding_window": 128,
+  "layer_types": null,
+  "n_full_attn": null,
+  "vision": false,
+  "weights_bytes": 159617149040,
+  "weights_files": 46,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "compressed",
+     "layers": 43
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+   "sha256_normalised_eol": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
+   "bytes": 1084,
+   "standard_marker_present": true,
+   "marker": "THE SOFTWARE IS PROVIDED \"AS IS\""
+  }
+ },
+ "deepseek-ai/DeepSeek-V4.1-Flash": {
+  "sha": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+  "license_tag": "mit",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "MIT License Copyright (c) 2023 DeepSeek Permission is hereby granted, free of",
+  "gated": false,
+  "last_modified": "2026-10-16T09:27:28.000Z",
+  "params_total": 763205315794,
+  "dtypes": {
+   "BF16": 1976441856,
+   "F32": 42307282,
+   "F8_E4M3": 204015223296,
+   "I8": 557171343360
+  },
+  "arch": [
+   "DeepseekV41ForCausalLM"
+  ],
+  "layers": 40,
+  "hidden": 5120,
+  "heads": 64,
+  "kv_heads": 1,
+  "head_dim": 512,
+  "experts": 384,
+  "experts_per_tok": 6,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": 64,
+  "max_pos": 1048576,
+  "sliding_window": 128,
+  "layer_types": null,
+  "n_full_attn": null,
+  "vision": true,
+  "weights_bytes": 510296708312,
+  "weights_files": 48,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "compressed",
+     "layers": 40
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+   "sha256_normalised_eol": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
+   "bytes": 1084,
+   "standard_marker_present": true,
+   "marker": "THE SOFTWARE IS PROVIDED \"AS IS\""
+  }
+ },
+ "deepseek-ai/DeepSeek-V4-Pro": {
+  "sha": "b5968e9190ef611bbf34a7229255be88a0e937c1",
+  "license_tag": "mit",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "MIT License Copyright (c) 2023 DeepSeek Permission is hereby granted, free of",
+  "gated": false,
+  "last_modified": "2026-06-22T12:12:50.000Z",
+  "params_total": 1598839674782,
+  "dtypes": {
+   "BF16": 2816899328,
+   "I64": 2327040,
+   "F32": 87776414,
+   "F8_E4M3": 23169335296,
+   "I8": 1572763336704
+  },
+  "arch": [
+   "DeepseekV4ForCausalLM"
+  ],
+  "layers": 61,
+  "hidden": 7168,
+  "heads": 128,
+  "kv_heads": 1,
+  "head_dim": 512,
+  "experts": 384,
+  "experts_per_tok": 6,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": 64,
+  "max_pos": 1048576,
+  "sliding_window": 128,
+  "layer_types": null,
+  "n_full_attn": null,
+  "vision": false,
+  "weights_bytes": 864721029744,
+  "weights_files": 64,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "compressed",
+     "layers": 61
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+   "sha256_normalised_eol": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
+   "bytes": 1084,
+   "standard_marker_present": true,
+   "marker": "THE SOFTWARE IS PROVIDED \"AS IS\""
+  }
+ },
+ "deepseek-ai/DeepSeek-OCR": {
+  "sha": "9f30c71f441d010e5429c532364a86705536c53a",
+  "license_tag": "mit",
+  "license_file": [
+   "LICENSE"
+  ],
+  "license_head": "MIT License Copyright (c) 2023 DeepSeek Permission is hereby granted, free of",
+  "gated": false,
+  "last_modified": "2025-11-04T02:36:12.000Z",
+  "params_total": 3336106240,
+  "dtypes": {
+   "BF16": 3336106240
+  },
+  "arch": [
+   "DeepseekOCRForCausalLM"
+  ],
+  "layers": 12,
+  "hidden": 1280,
+  "heads": 10,
+  "kv_heads": 10,
+  "head_dim": null,
+  "experts": 64,
+  "experts_per_tok": 6,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": 0,
+  "max_pos": 8192,
+  "sliding_window": null,
+  "layer_types": null,
+  "n_full_attn": null,
+  "vision": true,
+  "weights_bytes": 6672547120,
+  "weights_files": 1,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "compressed",
+     "layers": 12
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": "LICENSE",
+   "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+   "sha256_normalised_eol": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
+   "bytes": 1084,
+   "standard_marker_present": true,
+   "marker": "THE SOFTWARE IS PROVIDED \"AS IS\""
+  }
+ },
+ "baidu/Unlimited-OCR-2": {
+  "sha": "cb16b920ec2249c4b280f3aa67942e00b5099122",
+  "license_tag": "mit",
+  "license_file": [],
+  "license_head": null,
+  "gated": false,
+  "last_modified": "2026-11-16T05:30:59.000Z",
+  "params_total": 3343978497,
+  "dtypes": {
+   "I64": 257,
+   "BF16": 3343978240
+  },
+  "arch": [
+   "UnlimitedOCRForCausalLM"
+  ],
+  "layers": 12,
+  "hidden": 1280,
+  "heads": 10,
+  "kv_heads": 10,
+  "head_dim": null,
+  "experts": 64,
+  "experts_per_tok": 6,
+  "kv_lora_rank": null,
+  "qk_rope_head_dim": 0,
+  "max_pos": 131072,
+  "sliding_window": null,
+  "layer_types": null,
+  "n_full_attn": null,
+  "vision": true,
+  "weights_bytes": 6688305576,
+  "weights_files": 2,
+  "weights_other_dirs": {},
+  "attention": {
+   "groups": [
+    {
+     "kind": "compressed",
+     "layers": 12
+    }
+   ],
+   "notes": []
+  },
+  "licence_check": {
+   "file": null,
+   "status": "no LICENSE file at the pinned revision: tag only"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "seed": 59156,
+  "planned": 48,
+  "executed": 2,
+  "passed": 1,
+  "final_revision": 0,
+  "trace": [
+    {
+      "action": {
+        "op": "return",
+        "id": "r5"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 0,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r2",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 502,
+      "revision": null,
+      "passed": false
+    }
+  ]
+}

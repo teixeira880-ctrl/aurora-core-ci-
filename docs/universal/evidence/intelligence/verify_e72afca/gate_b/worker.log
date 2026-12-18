@@ -1,0 +1,17 @@
+PASS pdf native text native_text
+PASS pdf scanned -> OCR fallback TOTAL VOLUME 46.224 M3
+PASS pdf.search evidence with page + verified citation [{'source': 'p2-native', 'document_sha256': 'a1968a49ea22762b23f9266f0e51b7f6f57639a7d759e02a6849f70a808da436', 'start': 0, 'end': 42, 'quote': 'Struc
+PASS ocr image TOTAL VOLUME 46.224 M3
+PASS table exact sum 53.2 266/5
+PASS science exact derivative x^2 at 1 = 2 {'status': 'exact_interpolant', 'value': '2', 'engine': 'rc577_science'}
+PASS science exact integral x^2 0..2 = 8/3 {'status': 'exact_interpolant', 'value': '8/3', 'engine': 'rc577_science'}
+PASS floats rejected (exactness) 
+PASS research evidence 
+PASS memory isolation per owner 
+PASS memory owner traversal rejected 
+PASS memory name traversal rejected 
+PASS invalid PDF rejected 
+PASS plans: engine not built here -> 500 explicit (no simulation) FileNotFoundError: ifc engine is not built
+PASS no token -> 401 
+15 / 15
+rc=0

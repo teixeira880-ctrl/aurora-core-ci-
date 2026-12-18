@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "checks": {
+    "hash": true,
+    "minimum_runtime": true,
+    "duration_alignment": true,
+    "all_scene_samples": true
+  },
+  "movie_sha256": "db2bc750109e4fc5a198f2563ba577e930c17022dcbe7d1f94d4e70e61c856eb",
+  "video_seconds": 306.0,
+  "audio_seconds": 306.432,
+  "elapsed_verification_seconds": 2.484,
+  "scenes": [
+    {
+      "title": "Start with a traceable sample",
+      "sampled_bgr": [
+        198,
+        215,
+        101
+      ],
+      "narration_detected": true,
+      "planned_pause_detected": true,
+      "passed": true
+    },
+    {
+      "title": "Separate readings from notes",
+      "sampled_bgr": [
+        253,
+        182,
+        155
+      ],
+      "narration_detected": true,
+      "planned_pause_detected": true,
+      "passed": true
+    },
+    {
+      "title": "Preserve the visible evidence",
+      "sampled_bgr": [
+        144,
+        201,
+        254
+      ],
+      "narration_detected": true,
+      "planned_pause_detected": true,
+      "passed": true
+    },
+    {
+      "title": "Calculate within the evidence",
+      "sampled_bgr": [
+        202,
+        168,
+        240
+      ],
+      "narration_detected": true,
+      "planned_pause_detected": true,
+      "passed": true
+    },
+    {
+      "title": "Review with a second reader",
+      "sampled_bgr": [
+        166,
+        226,
+        183
+      ],
+      "narration_detected": true,
+      "planned_pause_detected": true,
+      "passed": true
+    },
+    {
+      "title": "Archive a reproducible record",
+      "sampled_bgr": [
+        129,
+        219,
+        255
+      ],
+      "narration_detected": true,
+      "planned_pause_detected": true,
+      "passed": true
+    }
+  ],
+  "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers",
+  "ffmpeg_gpl_enabled": true,
+  "platform": "Windows",
+  "logical_processors": 20,
+  "encoded_bytes": 4957490
+}

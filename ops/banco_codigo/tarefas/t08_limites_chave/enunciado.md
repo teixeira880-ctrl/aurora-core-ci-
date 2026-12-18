@@ -1,0 +1,2 @@
+`chaves.py` guarda chaves de API como dicionários. `atualizar(chave, **campos)` muda limites, mas aceita qualquer coisa: campos desconhecidos, texto, zero ou negativos, e até muda o `id`.
+Regras: só podem mudar `rate_chat`, `max_conc`, `rate_steps`, `daily_requests`; têm de ser inteiros (aceita string de dígitos como "60"); `rate_chat`, `max_conc` e `rate_steps` têm de ser ≥ 1; `daily_requests` ≥ 0 (0 = sem limite). Qualquer violação levanta `ValueError` e NÃO altera a chave (nem parcialmente). Devolve a chave atualizada.

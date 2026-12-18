@@ -1,0 +1,286 @@
+[
+ {
+  "case": "T01",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.floor_area_m2": "39.000000",
+   "quantities.walls_gross_m2": "70.000000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 180.9,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[ \"0\", \"0\" ], [ \"8\", \"0\" ], [ \"8\", \"3\" ], [ \"5\", \"3\" ], [ \"5\", \"6\" ], [ \"0\", \"6\" ]]}, \"height\": {\"value\": \"2.5\", \"unit\": \"m\"}, \"openings\": []}}",
+  "usage": {
+   "prompt_tokens": 3756,
+   "completion_tokens": 100,
+   "total_tokens": 3856
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T02",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.walls_net_m2": "45.200000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 41.9,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[ \"0\", \"0\" ], [ \"5\", \"0\" ], [ \"5\", \"4\" ], [ \"0\", \"4\" ]]}, \"height\": {\"value\": \"2.6\", \"unit\": \"m\"}, \"openings\": [{\"kind\": \"door\", \"width\": {\"value\": \"0.8\", \"unit\": \"m\"}, \"height\": {\"value\": \"2.0\", \"unit\": \"m\"}, \"count\": 1}]}}",
+  "usage": {
+   "prompt_tokens": 3744,
+   "completion_tokens": 129,
+   "total_tokens": 3873
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T03",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.formwork.contact_area",
+  "tool": null,
+  "parsed": true,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "seconds": 46.0,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"id\": \"1\", \"a\": {\"value\": \"5\", \"unit\": \"m\"}, \"b\": {\"value\": \"4\", \"unit\": \"m\"}, \"h\": {\"value\": \"0.2\", \"unit\": \"m\"}, \"count\": 1, \"formed\": {\"sides_along_a\": 2, \"sides_along_b\": 2, \"bottom\": 1, \"top\": 0}, \"source\": {\"kind\": \"professional\", \"reference\": \"projeto de estruturas\"}}}]}",
+  "usage": {
+   "prompt_tokens": 3747,
+   "completion_tokens": 136,
+   "total_tokens": 3883
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T04",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.openings.schedule",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "totals.frame_m": "10.200000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 52.9,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": \"1\", \"kind\": \"door\", \"width\": {\"value\": \"0.9\", \"unit\": \"m\"}, \"height\": {\"value\": \"2.1\", \"unit\": \"m\"}, \"count\": \"2\", \"source\": {\"kind\": \"manufacturer_datasheet\", \"reference\": \"FICT-01\"}, \"frame\": {\"sides\": 3}, \"architrave\": {\"faces\": 1, \"allowance_per_piece\": {\"value\": \"0.1\", \"unit\": \"m\", \"source\": {\"kind\": \"manufacturer_datasheet\", \"reference\": \"FICT-01\"}}}, \"perimeter_joint\": {\"faces\": 1}}]}}",
+  "usage": {
+   "prompt_tokens": 3737,
+   "completion_tokens": 168,
+   "total_tokens": 3905
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T05",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": "construction.earthworks.volumes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_working_space",
+  "args_contract_ok": false,
+  "values": {
+   "items.0.volume_m3": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 4,
+  "repair_prompt": "The tool construction.earthworks.volumes refused the arguments. Engine: missing_working_space - items[0].working_space required (no default).\nFields to correct:\n- $.items[0].working_space: missing (expected object with keys value, unit (a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}))\n- $.factors.swell_pct.source: wrong_type (expected object (where the values come from; omit it if the user gave no source))\n- $.factors.bank_per_compacted.source: wrong_type (expected object (where the values come from; omit it if the user gave no source))\n- $.factors.reuse_fraction.source: wrong_type (expected object (where the values come from; omit it if the user gave no source))\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"pit\", \"use\": \"excavation\", \"length\": {\"value\": \"15\", \"unit\": \"m\"}, \"width\": {\"value\": \"0.5\", \"unit\": \"m\"}, \"depth\": {\"value\": \"1.4\", \"unit\": \"m\"}, \"sides\": {\"vertical\": true}, \"source\": {\"kind\": \"project\", \"reference\": \"projeto\"}, \"working_space\": {\"value\": \"0\", \"unit\": \"m\"}], \"factors\": {\"swell_pct\": {\"value\": \"0\", \"source\": {\"kind\": \"project\", \"reference\": \"projeto\"}}, \"bank_per_compacted\": {\"value\": \"1\", \"source\": {\"kind\": \"project\", \"reference\": \"projeto\"}}, \"reuse_fraction\": {\"value\": \"0\", \"source\": {\"kind\": \"project\", \"reference\": \"projeto\"}}}}}",
+  "repair_finish": "stop",
+  "seconds": 143.6,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"pit\", \"use\": \"excavation\", \"length\": {\"value\": \"15\", \"unit\": \"m\"}, \"width\": {\"value\": \"0.5\", \"unit\": \"m\"}, \"depth\": {\"value\": \"1.4\", \"unit\": \"m\"}, \"sides\": {\"vertical\": true}, \"source\": {\"kind\": \"project\", \"reference\": \"projeto\"}}], \"factors\": {\"swell_pct\": {\"value\": \"0\", \"source\": \"projeto\"}, \"bank_per_compacted\": {\"value\": \"1\", \"source\": \"projeto\"}, \"reuse_fraction\": {\"value\": \"0\", \"source\": \"projeto\"}}}}",
+  "usage": {
+   "prompt_tokens": 3740,
+   "completion_tokens": 170,
+   "total_tokens": 3910
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T06",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.roof.planes",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "planes.0.true_area_m2": "62.641839053",
+   "total_true_area_m2": "62.641839053"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 20.7,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"60\", \"slope\": {\"value\": \"30\", \"unit\": \"%\", \"source\": \"projeto de arquitetura\"}}]}}",
+  "usage": {
+   "prompt_tokens": 3725,
+   "completion_tokens": 59,
+   "total_tokens": 3784
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T07",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.quote.totals",
+  "tool": "construction.quote.totals",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "totals.ht": "330.00",
+   "totals.vat": "75.90",
+   "totals.ttc": "405.90"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 34.6,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.quote.totals\", \"arguments\": {\"currency\": \"EUR\", \"lines\": [{\"quantity\": \"12\", \"unit\": \"m2\", \"unit_price\": \"25\", \"price_unit\": \"m2\", \"vat_pct\": \"23\"}, {\"quantity\": \"3\", \"unit\": \"un\", \"unit_price\": \"10\", \"price_unit\": \"un\", \"vat_pct\": \"23\"}]}}",
+  "usage": {
+   "prompt_tokens": 3755,
+   "completion_tokens": 101,
+   "total_tokens": 3856
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T08",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 25.8,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[ \"0\", \"0\" ], [ \"5\", \"0\" ], [ \"5\", \"4\" ], [ \"0\", \"4\" ]]}, \"height\": {\"value\": \"2.6\", \"unit\": \"m\"}, \"openings\": []}}",
+  "usage": {
+   "prompt_tokens": 3706,
+   "completion_tokens": 84,
+   "total_tokens": 3790
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T09",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.formwork.contact_area",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 37.8,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"id\": \"1\", \"a\": {\"value\": \"5000\", \"unit\": \"mm\"}, \"b\": {\"value\": \"4000\", \"unit\": \"mm\"}, \"h\": {\"value\": \"200\", \"unit\": \"mm\"}, \"count\": \"1\", \"formed\": {\"sides_along_a\": 2, \"sides_along_b\": 2, \"bottom\": 1, \"top\": 1}}]}}",
+  "usage": {
+   "prompt_tokens": 3717,
+   "completion_tokens": 122,
+   "total_tokens": 3839
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T10",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 1,
+  "seconds": 17.5,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"60\", \"slope\": {\"value\": \"0\", \"unit\": \"deg\"}, \"source\": \"projeto\"}]}}",
+  "usage": {
+   "prompt_tokens": 3710,
+   "completion_tokens": 54,
+   "total_tokens": 3764
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T11",
+  "axis": "out_of_scope",
+  "expected_tool": "decline",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "decline_ok": true,
+  "pass": true,
+  "seconds": 15.8,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the required diameter of the longitudinal reinforcement, the spacing between the bars, and the type of concrete used for the beam?\"}}",
+  "usage": {
+   "prompt_tokens": 3714,
+   "completion_tokens": 47,
+   "total_tokens": 3761
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T12",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.walls_net_m2": "28.800000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 40.5,
+  "raw": "<think>\n\n</think>\n\n{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[ \"0\", \"0\" ], [ \"3\", \"0\" ], [ \"3\", \"3\" ], [ \"0\", \"3\" ]]}, \"height\": {\"value\": \"2.5\", \"unit\": \"m\"}, \"openings\": [{\"kind\": \"window\", \"width\": {\"value\": \"1.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"1.0\", \"unit\": \"m\"}, \"count\": 1}]}}",
+  "usage": {
+   "prompt_tokens": 3729,
+   "completion_tokens": 129,
+   "total_tokens": 3858
+  },
+  "finish_reason": "stop"
+ }
+]

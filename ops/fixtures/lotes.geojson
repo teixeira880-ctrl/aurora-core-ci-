@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"artigo": "Lote 1", "area_m2": 412.5}, "geometry": null}, {"type": "Feature", "properties": {"artigo": "Lote 2", "area_m2": 388.0}, "geometry": null}, {"type": "Feature", "properties": {"artigo": "Lote 3", "area_m2": 501.25}, "geometry": null}]}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/user/aurora-core/aurora_unified/tests/worker_test_container.py", line 9, in <module>
+    c, r = run("pdf.read", data=b("native.pdf")); t("pdf native text", c == 200 and "18 cm" in r["result"]["pages"][0]["native_text"] and r["result"]["pages"][0]["status"] == "native_text", r["result"]["pages"][0]["status"] if c == 200 else r)
+                                ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/aurora_unified/tests/worker_test_container.py", line 8, in <lambda>
+    b = lambda f: base64.b64encode(open("fx/" + f, "rb").read()).decode()
+                                   ^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'fx/native.pdf'

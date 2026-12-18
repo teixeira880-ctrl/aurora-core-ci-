@@ -1,0 +1,10 @@
+smoke_clone            rc=0
+buffered_sse           rc=0
+revocation             rc=0
+admin_auth             rc=0
+phase2_units           rc=0
+lab                    Ran 97 tests in 7.514s  FAILED (errors=1) rc=1 
+supervisor SKIPPED: set FAKE_OLLAMA=<simulated ollama script>
+build_ifc              rc=0
+build_dwg              rc=0
+FAIL lines: 1

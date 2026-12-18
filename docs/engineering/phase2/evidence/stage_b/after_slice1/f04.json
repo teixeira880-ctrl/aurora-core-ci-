@@ -1,0 +1,138 @@
+{
+ "label": "after slice1 e6f4f93 STUB_DELAY=15",
+ "commit": "e6f4f93",
+ "tree_dirty": false,
+ "model": "SIMULATED (stub_ollama_v2_SIMULATED.py); not a model, not a GPU",
+ "stub_delay_s": "15",
+ "clients_keys": 9,
+ "calc_seconds_per_level": 5,
+ "chat_seconds_per_level": 20,
+ "started": "2026-12-04T03:59:10",
+ "f04": {
+  "calc_via_gateway": [
+   {
+    "status": 200,
+    "ms": 8.8,
+    "core_queue_ms": null,
+    "code": null,
+    "layer": null,
+    "wrong": false,
+    "chat_status": [
+     200,
+     200
+    ]
+   },
+   {
+    "status": 200,
+    "ms": 4.0,
+    "core_queue_ms": null,
+    "code": null,
+    "layer": null,
+    "wrong": false,
+    "chat_status": [
+     200,
+     200
+    ]
+   },
+   {
+    "status": 200,
+    "ms": 4.1,
+    "core_queue_ms": null,
+    "code": null,
+    "layer": null,
+    "wrong": false,
+    "chat_status": [
+     200,
+     200
+    ]
+   }
+  ],
+  "calc_direct_core": [
+   {
+    "status": 200,
+    "ms": 1.9,
+    "core_queue_ms": "0.1",
+    "code": null,
+    "layer": null,
+    "wrong": false,
+    "chat_status": [
+     200,
+     200
+    ]
+   },
+   {
+    "status": 200,
+    "ms": 8.8,
+    "core_queue_ms": "0.0",
+    "code": null,
+    "layer": null,
+    "wrong": false,
+    "chat_status": [
+     200,
+     200
+    ]
+   },
+   {
+    "status": 200,
+    "ms": 1.8,
+    "core_queue_ms": "0.0",
+    "code": null,
+    "layer": null,
+    "wrong": false,
+    "chat_status": [
+     200,
+     200
+    ]
+   }
+  ],
+  "calc_via_gateway_idle_50_sequential": {
+   "n": 50,
+   "ok": 50,
+   "error_rate": 0.0,
+   "status|code|layer": {
+    "200||": 50
+   },
+   "latency_s_ok": {
+    "n": 50,
+    "p50": 0.0028,
+    "p95": 0.0034,
+    "p99": 0.0044,
+    "max": 0.0044
+   },
+   "throughput_ok_per_s": 353.98,
+   "wall_s": 0.14,
+   "cross_or_wrong_results": 0
+  },
+  "resources": {
+   "cpu_percent_mean": 0.6,
+   "cpu_percent_max": 89.6,
+   "rss_mb_max": 196.4,
+   "host_cpus": 4
+  },
+  "core_exec": {
+   "/v1/chat/completions": {
+    "n": 12,
+    "max_concurrent_exec": 1,
+    "core_queue_ms": {
+     "p50": 15002.6,
+     "p95": 15009.6,
+     "max": 15009.6
+    }
+   },
+   "/v1/compute/concrete-volume": {
+    "n": 56,
+    "max_concurrent_exec": 1,
+    "core_queue_ms": {
+     "p50": 0.0,
+     "p95": 0.1,
+     "max": 0.1
+    }
+   }
+  },
+  "model_server_SIMULATED": {
+   "inflight": 0,
+   "max_inflight": 1,
+   "served": 12
+  }
+ }
+}

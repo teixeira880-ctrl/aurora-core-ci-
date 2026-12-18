@@ -1,0 +1,88 @@
+{
+  "passed": 3,
+  "total": 3,
+  "checks": {
+    "live_wasi_contract": {
+      "http": 200,
+      "draft": {
+        "id": "0c0da5de51674df8b325f0a425449d98",
+        "parent": null,
+        "task": "Write cumulative_totals, returning a list of running integer sums for a single-pass iterable. Empty input returns an empty list.",
+        "entry": "cumulative_totals",
+        "source": "def cumulative_totals(iterable):\n    result = []\n    total = 0\n    for item in iterable:\n        total += item\n        result.append(total)\n    return result\n",
+        "cases": [
+          {
+            "expected": [],
+            "input": [],
+            "label": "empty",
+            "one_pass": true
+          },
+          {
+            "expected": [
+              17,
+              -2,
+              48,
+              39
+            ],
+            "input": [
+              17,
+              -19,
+              50,
+              -9
+            ],
+            "label": "balances",
+            "one_pass": true
+          },
+          {
+            "expected": [
+              0,
+              0,
+              3
+            ],
+            "input": [
+              0,
+              0,
+              3
+            ],
+            "label": "repeated zero",
+            "one_pass": true
+          }
+        ],
+        "evidence": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "passed": 3,
+          "results": [
+            {
+              "issue": null,
+              "label": "empty",
+              "passed": true
+            },
+            {
+              "issue": null,
+              "label": "balances",
+              "passed": true
+            },
+            {
+              "issue": null,
+              "label": "repeated zero",
+              "passed": true
+            }
+          ],
+          "runtime_sha256": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763",
+          "source_sha256": "90cc4b731ba9ac49b668158a2463b930614217402ca440050fbe672877d91348",
+          "total": 3
+        },
+        "created_at": "2026-12-02T18:09:17.106581+00:00"
+      },
+      "passed": true
+    },
+    "owner_retrieval": {
+      "http": 200,
+      "passed": true
+    },
+    "peer_denial": {
+      "http": 404,
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,11 @@
+	FAIL scanned PDF -> OCR -> evidence Não foi possível ler o documento: o OCR falhou ou excedeu o tempo nas páginas 1. Isto não significa que o documento nã
+	FAIL scanned PDF -> OCR -> evidence Não foi possível ler o documento: o OCR falhou ou excedeu o tempo nas páginas 1. Isto não significa que o documento nã
+	FAIL scanned PDF -> OCR -> evidence Não foi possível ler o documento: o OCR falhou ou excedeu o tempo nas páginas 1. Isto não significa que o documento nã
+	FAIL scanned PDF -> OCR -> evidence Não foi possível ler o documento: o OCR falhou ou excedeu o tempo nas páginas 1. Isto não significa que o documento nã
+	FAIL image: vision(sim) + OCR(real) cross-check None 
+	FAIL scanned PDF -> OCR -> evidence Não foi possível ler o documento: o OCR falhou ou excedeu o tempo nas páginas 1. Isto não significa que o documento nã
+	FAIL image: vision(sim) + OCR(real) cross-check None 
+	FAIL scanned PDF -> OCR -> evidence Não foi possível ler o documento: o OCR falhou ou excedeu o tempo nas páginas 1. Isto não significa que o documento nã
+	FAIL image: vision(sim) + OCR(real) cross-check None 
+	FAIL scanned PDF -> OCR -> evidence Não foi possível ler o documento: o OCR falhou ou excedeu o tempo nas páginas 1. Isto não significa que o documento nã
+	FAIL scanned PDF -> OCR -> evidence Não foi possível ler o documento: o OCR falhou ou excedeu o tempo nas páginas 1. Isto não significa que o documento nã

@@ -1,0 +1,226 @@
+{
+  "seed": 5901,
+  "python": "3.12.10",
+  "system": "Windows",
+  "passed": 43,
+  "total": 43,
+  "median_ms": 12.7622,
+  "p95_ms": 24.8781,
+  "rows": [
+    {
+      "group": "exact_derivative",
+      "ms": 13.615,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 2.8233,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 1.1391,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 13.8968,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 12.7622,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 12.0558,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 2.598,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 1.6796,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 14.5759,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 14.8081,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 14.5838,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 15.0426,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 2.4608,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 2.9937,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 2.8408,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 2.7969,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 13.678,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 13.5663,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 13.9956,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 13.9437,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 7.476,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 13.4458,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 5.8288,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 12.3437,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 8.0084,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 24.8781,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 17.7454,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 18.9478,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 19.7977,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 3.8267,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 3.9939,
+      "passed": true
+    },
+    {
+      "group": "exact_derivative",
+      "ms": 2.613,
+      "passed": true
+    },
+    {
+      "group": "bounded_integral",
+      "ms": 25.9287,
+      "passed": true
+    },
+    {
+      "group": "bounded_integral",
+      "ms": 14.8197,
+      "passed": true
+    },
+    {
+      "group": "bounded_integral",
+      "ms": 14.4309,
+      "passed": true
+    },
+    {
+      "group": "bounded_integral",
+      "ms": 1.2802,
+      "passed": true
+    },
+    {
+      "group": "bounded_integral",
+      "ms": 16.3296,
+      "passed": true
+    },
+    {
+      "group": "bounded_integral",
+      "ms": 15.7021,
+      "passed": true
+    },
+    {
+      "group": "bounded_integral",
+      "ms": 2.8915,
+      "passed": true
+    },
+    {
+      "group": "bounded_integral",
+      "ms": 27.0317,
+      "passed": true
+    },
+    {
+      "group": "skills_read",
+      "ms": 2.6367,
+      "passed": true
+    },
+    {
+      "group": "wrong_scope",
+      "ms": 1.0567,
+      "passed": true
+    },
+    {
+      "group": "revoked_skill",
+      "ms": 1.4042,
+      "passed": true
+    }
+  ]
+}

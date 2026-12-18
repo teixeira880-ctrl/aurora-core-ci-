@@ -1,0 +1,11 @@
+from leitura import acertou, numeros
+assert acertou("arredondar para cima: **1.042 blocos**", 1042)
+assert acertou("80{,}90 × 12{,}5 = 1.011{,}25 blocos", 1011.25)
+assert acertou("1\\,341{,}25 × 1{,}08 → 1\\,449 blocs", 1449)
+assert acertou("Total: 36,45 m²", 36.45)
+assert acertou("ratio 2.5", 2.5)
+assert acertou("Compra 1 042 blocos.", 1042)
+assert acertou("12,15 m²", 12.15)
+assert not acertou("18,55 cm", 18)
+assert acertou("1.144 m", 1.144)
+print("OK")

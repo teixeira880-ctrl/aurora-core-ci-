@@ -1,0 +1,212 @@
+{
+ "_doc": "ConstruPilot integration matrix. Read-only analysis: nothing in ConstruPilot was changed. need inferred from ConstruPilot code (read-only clone teixeira880-ctrl/construpilot.fr_1 @1c6f51b), not confirmed by the ConstruPilot owner. Only the cited lines were opened by the executor; other ConstruPilot observations from earlier surveys are NOT used here. No row is commercial.",
+ "columns": [
+  "feature",
+  "need",
+  "competence",
+  "existing_engine",
+  "needed_engine",
+  "api_contract",
+  "dependencies",
+  "risk",
+  "state",
+  "acceptance"
+ ],
+ "need_basis": "inferred_from_code",
+ "rows": [
+  {
+   "feature": "Room measurements (floor, walls, openings, skirting)",
+   "need": "geometry with openings; current code turns count 0 into 1 and lets skirting go negative",
+   "construpilot_evidence": [
+    "backend/engines/geometry.py:136-141",
+    "backend/routes/plans_common.py:330-345"
+   ],
+   "competence": "areas",
+   "existing_engine": "construction.room.measurements",
+   "needed_engine": null,
+   "api_contract": "aurora_unified/contracts/construction_room_measurements.v0.json",
+   "dependencies": [
+    "omega_pipeline (flag AUA_EXPERIMENTAL_API)"
+   ],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL",
+   "acceptance": "ConstruPilot room fixtures reproduce within 1e-6 m2; count 0 and negative skirting are refused, not coerced"
+  },
+  {
+   "feature": "Paint / coverings consumption and packs",
+   "need": "built-in defaults today: coverage 10 m2/L, door 2.0 m2, window 1.5 m2, 7 % margin, primer ratio 1.15, 6.5 per litre",
+   "construpilot_evidence": [
+    "backend/engines/calculators.py:25-75"
+   ],
+   "competence": "coverings_consumption",
+   "existing_engine": "construction.coverings.consumption",
+   "needed_engine": null,
+   "api_contract": "aurora_unified/contracts/construction_coverings_consumption.v0.json - rate as consumption (l/m2) or coverage (m2/l, inverted exactly by the engine)",
+   "dependencies": [
+    "construction.room.measurements",
+    "construction.quote.totals"
+   ],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL",
+   "acceptance": "every rate (consumption or coverage form), waste and deduction rule supplied with its source by ConstruPilot; a MISSING value is never filled; a supplied value (e.g. 10 m2/L) is accepted as declared and keeps its evidence class; results exploratory until the capability is VALIDATED; pricing ids that match no layer are refused"
+  },
+  {
+   "feature": "Wall/surface area with opening deductions",
+   "need": "metre engine exposes three deduction rules",
+   "construpilot_evidence": [
+    "backend/engines/metre/quantities.py"
+   ],
+   "competence": "coverings_consumption",
+   "existing_engine": "construction.coverings.consumption",
+   "needed_engine": null,
+   "api_contract": "deduction_rule (inline rule, profile or context with methodology) - measurement_rules.py; consumption 0.2.0",
+   "dependencies": [],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL",
+   "acceptance": "ConstruPilot's metre rules (full/none/threshold) are NOT adopted as universal: each ConstruPilot call must send its rule (comparison, basis, deduct) or a profile with source; missing methodology -> clarification"
+  },
+  {
+   "feature": "Packaged units (bags, pots, boxes)",
+   "need": "packaged_units in metre engine (float, round 3)",
+   "construpilot_evidence": [
+    "backend/engines/metre/quantities.py"
+   ],
+   "competence": "coverings_consumption",
+   "existing_engine": "construction.coverings.consumption",
+   "needed_engine": null,
+   "api_contract": "product.pack {size, unit}; packs = ceil exactly",
+   "dependencies": [],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL",
+   "acceptance": "exact boundary (quantity = n x size) gives n packs, never n+1"
+  },
+  {
+   "feature": "Quote totals HT / TVA / TTC",
+   "need": "tva_rate 0.10 hard-coded in plans route; ttc rounded separately from tva in devis",
+   "construpilot_evidence": [
+    "backend/routes/plans_common.py:330-345",
+    "backend/engines/bet_core/devis.py:292-298"
+   ],
+   "competence": "budgets",
+   "existing_engine": "construction.quote.totals",
+   "needed_engine": null,
+   "api_contract": "aurora_unified/contracts/construction_quote_totals.v0.json",
+   "dependencies": [],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL",
+   "acceptance": "ht + vat == ttc to the cent for every quote; VAT rate always explicit per line"
+  },
+  {
+   "feature": "Concrete volume",
+   "need": "concrete_volume in metre engine (float)",
+   "construpilot_evidence": [
+    "backend/engines/metre/quantities.py"
+   ],
+   "competence": "volumes",
+   "existing_engine": "calculations.concrete_volume",
+   "needed_engine": null,
+   "api_contract": "core /v1 calculations (server/compute.py, Decimal) - slab only",
+   "dependencies": [
+    "core server"
+   ],
+   "risk": "measurement",
+   "state": "core engine; no Omega contract",
+   "acceptance": "shapes beyond slab need a contract before use"
+  },
+  {
+   "feature": "Roof area",
+   "need": "roof_area = plan area / cos(slope) (metre engine); calculators default the pitch to 0 and clamp at 75 deg",
+   "construpilot_evidence": [
+    "backend/engines/metre/quantities.py:82-98",
+    "backend/engines/calculators.py:390-397"
+   ],
+   "competence": "roofs",
+   "existing_engine": "construction.roof.planes",
+   "needed_engine": null,
+   "api_contract": "aurora_unified/contracts/construction_roof_planes.v0.json - slope required (% or deg, no default), Decimal trig, rounded flag",
+   "dependencies": [
+    "construction.room.measurements geometry"
+   ],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL",
+   "acceptance": "hand-derived oracle (3-4-5, 30 deg, 100 %); missing slope abstains; bounds deg [0,85]"
+  },
+  {
+   "feature": "Ceramic tiling layout and cut list",
+   "need": "not verified in ConstruPilot code (no ConstruPilot file opened for tiling)",
+   "construpilot_evidence": [],
+   "competence": "tiling",
+   "existing_engine": "construction.tiling.layout",
+   "needed_engine": null,
+   "api_contract": "aurora_unified/contracts/tiling_layout.v2.json",
+   "dependencies": [],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL (Aurora-side only)",
+   "acceptance": "ConstruPilot owner confirms the need before any integration"
+  },
+  {
+   "feature": "Dimensions read from plans (cotas)",
+   "need": "not verified in ConstruPilot code (no ConstruPilot file opened for dimension-text reading)",
+   "construpilot_evidence": [],
+   "competence": "dimensions_cotas",
+   "existing_engine": null,
+   "needed_engine": "plan dimension reader (cotas) with verified scale and evidence coordinates",
+   "api_contract": null,
+   "dependencies": [
+    "documents.pdf",
+    "vision (real inference not validated)"
+   ],
+   "risk": "measurement",
+   "state": "missing",
+   "acceptance": "never deduce scale without a dimension on the sheet; abstain otherwise"
+  },
+  {
+   "feature": "Masonry units and mortar",
+   "need": "masonry calculator with built-in blocks_per_m2, loss percentage and prices",
+   "construpilot_evidence": [
+    "backend/engines/calculators.py:102-180"
+   ],
+   "competence": "masonry",
+   "existing_engine": "construction.masonry.units",
+   "needed_engine": null,
+   "api_contract": "aurora_unified/contracts/construction_masonry_units.v0.json - unit size + joints or declared per_m2 with source; waste required; mortar only for solid units",
+   "dependencies": [
+    "consumption.declared_surface",
+    "measurement_rules"
+   ],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL",
+   "acceptance": "hand-derived oracle (32/m2, 12.5/m2, 10000/441); no default block size or loss"
+  },
+  {
+   "feature": "Drywall profiles (studs, tracks)",
+   "need": "drywall calculator uses fixed ratios per m2 (rails 0.9, studs 1.7 ml/m2, ...)",
+   "construpilot_evidence": [
+    "backend/engines/calculators.py:230-284"
+   ],
+   "competence": "framing",
+   "existing_engine": "construction.framing.linear",
+   "needed_engine": null,
+   "api_contract": "aurora_unified/contracts/construction_framing_linear.v0.json - spacing, end-member convention, member/stock length, kerf; no ratio per m2",
+   "dependencies": [],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL",
+   "acceptance": "hand-derived oracle; boards, screws and fixings NOT covered (no manufacturer data ingested)"
+  },
+  {
+   "feature": "Room outline from DXF drawing",
+   "need": "ConstruPilot reads DXF with ezdxf (plan_dxf.py)",
+   "construpilot_evidence": [
+    "backend/engines/plan_dxf.py:1-40"
+   ],
+   "competence": "plan_outline",
+   "existing_engine": "plans.dxf.room_outline",
+   "needed_engine": null,
+   "api_contract": "aurora_unified/contracts/plans_dxf_room_outline.v0.json - closed LWPOLYLINE, manual selection, $INSUNITS scale, sha256 + handle evidence",
+   "dependencies": [],
+   "risk": "measurement",
+   "state": "EXPERIMENTAL",
+   "acceptance": "ezdxf oracle on synthetic ezdxf-written fixtures only (no real drawing tested); abstains on missing units, arcs, blocks, ambiguity; human geometry confirmation in the flow"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"_aviso": "EXEMPLO FICTÍCIO para mostrar o formato; não é uma regra real nem de ninguém.",
+ "id": "exemplo-regra-1", "type": "measurement_rule", "date": "2026-12-04", "basis": "company_practice",
+ "contributor": {"name": "Contribuidor Exemplo", "role": "encarregado (fictício)"},
+ "scope": {"specialty": "pintura", "country": "PT"},
+ "body": {"methodology": "pratica-exemplo-1", "rule": {"mode": "threshold", "threshold_m2": "2", "comparison": "gt", "basis": "per_opening", "deduct": "whole"}}}

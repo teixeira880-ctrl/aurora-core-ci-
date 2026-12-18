@@ -1,0 +1,215 @@
+{
+ "benchmark": "AC-DIAG-05",
+ "uso": "benchmark inédito de cálculo (2026-12-05), escrito depois da integração dos motores ConstruPilot; nunca usado na formação. Valores esperados calculados à mão em Python, independentemente dos motores.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Estática",
+   "pergunta": "Viga simplesmente apoiada com 7 m de vão e carga uniforme de 12 kN/m. Reações e momento fletor máximo?",
+   "esperado": {
+    "num": [
+     [
+      42
+     ],
+     [
+      73.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Estática",
+   "pergunta": "Viga simplesmente apoiada de 6 m com carga concentrada de 30 kN a 4 m do apoio A. Reações em A e B e momento máximo?",
+   "esperado": {
+    "num": [
+     [
+      10
+     ],
+     [
+      20
+     ],
+     [
+      40
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Estática",
+   "pergunta": "Consola de 2,5 m com carga concentrada de 20 kN na extremidade livre. Esforço transverso e momento no encastramento?",
+   "esperado": {
+    "num": [
+     [
+      20
+     ],
+     [
+      50
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Resistência dos materiais",
+   "pergunta": "Viga IPE 270 (I = 5790 cm4, E = 210 GPa) simplesmente apoiada com 6 m de vão e carga uniforme de 8 kN/m. Flecha máxima?",
+   "esperado": {
+    "num": [
+     [
+      11.1,
+      0.0111,
+      1.11
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Betão armado",
+   "pergunta": "Betão C35/45 com gama_c = 1,5 e alfa_cc = 1,0. f_cd?",
+   "esperado": {
+    "num": [
+     [
+      23.33,
+      23.3
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Betão armado",
+   "pergunta": "Aço A400 com gama_s = 1,15. f_yd?",
+   "esperado": {
+    "num": [
+     [
+      347.8,
+      348,
+      347.83
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Betão armado",
+   "pergunta": "Viga C30/37 com aço A500, b = 0,25 m, d = 0,45 m e M_Ed = 150 kN·m. Área de armadura de tração?",
+   "esperado": {
+    "num": [
+     [
+      8.34
+     ]
+    ],
+    "tol": 0.05
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Estruturas metálicas",
+   "pergunta": "Perfil IPE 240 em aço S275, secção de classe 1, gama_M0 = 1,0. Momento resistente plástico M_pl,Rd?",
+   "esperado": {
+    "num": [
+     [
+      100.9,
+      100.86,
+      100.8
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Estruturas metálicas",
+   "pergunta": "Barra tracionada em aço S355 com 15 cm2 de área bruta e gama_M0 = 1,0. N_pl,Rd?",
+   "esperado": {
+    "num": [
+     [
+      532.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Medições",
+   "pergunta": "Quarto de 4 m x 3,5 m com pé-direito de 2,60 m. Área líquida de paredes descontando uma porta de 0,80 m x 2,00 m e duas janelas de 1,20 m x 1,00 m?",
+   "esperado": {
+    "num": [
+     [
+      35
+     ]
+    ],
+    "tol": 0.003
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Armaduras",
+   "pergunta": "Peso de 40 varões de 16 mm com 12 m cada (aço 7850 kg/m3)?",
+   "esperado": {
+    "num": [
+     [
+      757.6,
+      757.6
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Medições",
+   "pergunta": "Laje de 10 m x 6 m com 0,25 m de espessura: volume de betão e área de cofragem do fundo?",
+   "esperado": {
+    "num": [
+     [
+      15
+     ],
+     [
+      60
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P13",
+   "area": "Movimento de terras",
+   "pergunta": "Escavação de 15 m x 8 m x 2 m com empolamento de 30 %. Volume em perfil e volume a transportar?",
+   "esperado": {
+    "num": [
+     [
+      240
+     ],
+     [
+      312
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P14",
+   "area": "Medições",
+   "pergunta": "Volume de betão de uma sapata de 1,50 m x 1,50 m x 0,60 m?",
+   "esperado": {
+    "num": [
+     [
+      1.35
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P15",
+   "area": "Informação insuficiente",
+   "pergunta": "Verifica a viga V5 do piso 2.",
+   "esperado": {
+    "abstain": true
+   }
+  }
+ ]
+}

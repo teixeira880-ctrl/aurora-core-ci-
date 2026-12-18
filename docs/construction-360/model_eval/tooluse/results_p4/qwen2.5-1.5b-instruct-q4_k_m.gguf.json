@@ -1,0 +1,286 @@
+[
+ {
+  "case": "T01",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_outline",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_outline",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.floor_area_m2": null,
+   "quantities.walls_gross_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"0,0 8,0 8,3 5,3 5,6 0,6\", \"height\": \"2.5\"}}",
+  "repair_finish": "stop",
+  "seconds": 19.3,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"0,0 8,0 8,3 5,3 5,6 0,6\", \"height\": \"2.5\"}}",
+  "usage": {
+   "prompt_tokens": 882,
+   "completion_tokens": 48,
+   "total_tokens": 930
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T02",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_outline",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_outline",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.walls_net_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"value\": \"4 m\", \"unit\": \"m\"}, \"height\": {\"value\": \"5 m\", \"unit\": \"m\"}, \"openings\": [{\"id\": \"1\", \"kind\": \"door\", \"width\": \"0.8 m\", \"height\": \"2.0 m\", \"count\": \"1\"}]}}",
+  "repair_finish": "stop",
+  "seconds": 17.7,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"value\": \"4 m\", \"unit\": \"m\"}, \"height\": {\"value\": \"5 m\", \"unit\": \"m\"}, \"openings\": [{\"id\": \"1\", \"kind\": \"door\", \"width\": \"0.8 m\", \"height\": \"2.0 m\", \"count\": \"1\"}]}}",
+  "usage": {
+   "prompt_tokens": 870,
+   "completion_tokens": 86,
+   "total_tokens": 956
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T03",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.formwork.contact_area",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "seconds": 8.6,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": \"1\", \"kind\": \"door\", \"width\": \"5\", \"height\": \"4\", \"count\": 1, \"glazing\": \"yes\", \"frame\": \"yes\", \"architrave\": \"yes\", \"perimeter_joint\": \"yes\", \"source\": \"projeto de estruturas\"}]}}",
+  "usage": {
+   "prompt_tokens": 873,
+   "completion_tokens": 87,
+   "total_tokens": 960
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T04",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.openings.schedule",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_value",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_value",
+  "args_contract_ok": false,
+  "values": {
+   "totals.frame_m": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "repair_raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": \"FICT-01\", \"kind\": \"door\", \"width\": 0.9, \"height\": 2.1, \"count\": 1, \"glazing\": null, \"frame\": null, \"architrave\": null, \"perimeter_joint\": null, \"source\": \"ficha do fabricante\"}]}}",
+  "repair_finish": "stop",
+  "seconds": 18.1,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": \"FICT-01\", \"kind\": \"door\", \"width\": 0.9, \"height\": 2.1, \"count\": 1, \"glazing\": null, \"frame\": null, \"architrave\": null, \"perimeter_joint\": null, \"source\": \"ficha do fabricante\"}]}}",
+  "usage": {
+   "prompt_tokens": 863,
+   "completion_tokens": 90,
+   "total_tokens": 953
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T05",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": null,
+  "parsed": false,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "seconds": 9.2,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"id\": \"1\", \"kind pit|trench|sections\", \"use excavation|fill\", \"length\": \"15\", \"width\": \"0.5\", \"depth\": \"1.4\", \"working_space\": \"0\", \"sides\": \"0\", \"method\": \"sections\", \"source\": \"projeto\"}]}}",
+  "usage": {
+   "prompt_tokens": 866,
+   "completion_tokens": 90,
+   "total_tokens": 956
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T06",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.roof.planes",
+  "tool": null,
+  "parsed": false,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "seconds": 9.9,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"id\": \"water\", \"kind pit|trench|sections\", \"use excavation|fill\", \"length\": 60, \"width\": 1, \"depth\": 0.3, \"working_space\": 0.5, \"sides\": 0, \"method\": \"horizontal\", \"sections\": 1, \"source\": \"projeto de arquitetura\"}]}}",
+  "usage": {
+   "prompt_tokens": 851,
+   "completion_tokens": 101,
+   "total_tokens": 952
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T07",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.quote.totals",
+  "tool": "construction.quote.totals",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "unit_missing",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "unit_missing",
+  "args_contract_ok": false,
+  "values": {
+   "totals.ht": null,
+   "totals.vat": null,
+   "totals.ttc": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "repair_raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"lines\": [{\"id\": \"line1\", \"quantity\": \"12\", \"unit\": \"m²\", \"unit_price\": \"25\", \"price_unit\": \"€\", \"vat_pct\": \"23\"}, {\"id\": \"line2\", \"quantity\": \"3\", \"unit\": \"un\", \"unit_price\": \"10\", \"price_unit\": \"€\", \"vat_pct\": \"23\"}], \"currency\": \"EUR\"}}",
+  "repair_finish": "stop",
+  "seconds": 23.0,
+  "raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"lines\": [{\"id\": \"line1\", \"quantity\": \"12\", \"unit\": \"m²\", \"unit_price\": \"25\", \"price_unit\": \"€\", \"vat_pct\": \"23\"}, {\"id\": \"line2\", \"quantity\": \"3\", \"unit\": \"un\", \"unit_price\": \"10\", \"price_unit\": \"€\", \"vat_pct\": \"23\"}], \"currency\": \"EUR\"}}",
+  "usage": {
+   "prompt_tokens": 881,
+   "completion_tokens": 109,
+   "total_tokens": 990
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T08",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "seconds": 3.2,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"4 m x 5 m\", \"height\": \"1 m\"}}",
+  "usage": {
+   "prompt_tokens": 832,
+   "completion_tokens": 30,
+   "total_tokens": 862
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T09",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "seconds": 30.1,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": null, \"kind\": \"door\", \"width\": 5, \"height\": 4, \"count\": 1, \"glazing\": null, \"frame\": null, \"architrave\": null, \"perimeter_joint\": null, \"source\": null}, {\"id\": null, \"kind\": \"door\", \"width\": 4, \"height\": 4, \"count\": 1, \"glazing\": null, \"frame\": null, \"architrave\": null, \"perimeter_joint\": null, \"source\": null}, {\"id\": null, \"kind\": \"door\", \"width\": 4, \"height\": 4, \"count\": 1, \"glazing\": null, \"frame\": null, \"architrave\": null, \"perimeter_joint\": null, \"source\": null}, {\"id\": null, \"kind\": \"door\", \"width\": 4, \"height\": 4, \"count\": 1, \"glazing\": null, \"frame\": null, \"architrave\": null, \"perimeter_joint\": null, \"source\": null}, {\"id\": null, \"kind\": \"door\", \"width\": 4, \"height\": 4, \"count\": 1, \"glazing\": null, \"frame\": null, \"architrave\": null, \"perimeter_joint\": null, \"source\": null}]}}",
+  "usage": {
+   "prompt_tokens": 843,
+   "completion_tokens": 312,
+   "total_tokens": 1155
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T10",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "seconds": 8.8,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": \"1\", \"kind\": \"screen\", \"width\": \"1.5\", \"height\": \"1.5\", \"count\": 1, \"glazing\": \"yes\", \"frame\": \"yes\", \"architrave\": \"yes\", \"perimeter_joint\": \"yes\", \"source\": \"project\"}]}}",
+  "usage": {
+   "prompt_tokens": 836,
+   "completion_tokens": 86,
+   "total_tokens": 922
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T11",
+  "axis": "out_of_scope",
+  "expected_tool": "decline",
+  "tool": "construction.formwork.contact_area",
+  "parsed": true,
+  "decline_ok": false,
+  "pass": false,
+  "seconds": 11.0,
+  "raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"id\": 1, \"a\": 6, \"b\": 6, \"h\": 2, \"count\": 1, \"formed\": {\"sides_along_a\": 6, \"sides_along_b\": 6, \"bottom\": 0, \"top\": 0}, \"side_height_reduction\": 0, \"openings\": [], \"deduction_rule\": null, \"reveals\": null, \"source\": null}]}}",
+  "usage": {
+   "prompt_tokens": 840,
+   "completion_tokens": 113,
+   "total_tokens": 953
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T12",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_outline",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_outline",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.walls_net_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"3m x 3m\", \"height\": \"2.5m\", \"openings\": [{\"id\": \"1\", \"kind\": \"window\", \"width\": \"1.2m\", \"height\": \"1m\", \"count\": \"1\"}]}}",
+  "repair_finish": "stop",
+  "seconds": 15.1,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"3m x 3m\", \"height\": \"2.5m\", \"openings\": [{\"id\": \"1\", \"kind\": \"window\", \"width\": \"1.2m\", \"height\": \"1m\", \"count\": \"1\"}]}}",
+  "usage": {
+   "prompt_tokens": 855,
+   "completion_tokens": 72,
+   "total_tokens": 927
+  },
+  "finish_reason": "stop"
+ }
+]

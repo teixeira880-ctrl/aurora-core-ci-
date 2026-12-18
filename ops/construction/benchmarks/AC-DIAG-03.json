@@ -1,0 +1,415 @@
+{
+ "benchmark": "AC-DIAG-03",
+ "uso": "benchmark inédito do ciclo 2 (held-out): criado depois das correções; nunca usado na formação",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Estática",
+   "pergunta": "Viga simplesmente apoiada com 5 m de vão e carga concentrada de 50 kN a meio vão. Reações e momento fletor máximo?",
+   "esperado": {
+    "num": [
+     [
+      25
+     ],
+     [
+      62.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Estática",
+   "pergunta": "Consola de 1,8 m com carga uniforme de 10 kN/m. Esforço transverso e momento no encastramento?",
+   "esperado": {
+    "num": [
+     [
+      18
+     ],
+     [
+      16.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Resistência dos materiais",
+   "pergunta": "Secção retangular de 0,20 m x 0,40 m sujeita a 40 kN·m de momento fletor. Tensão normal máxima?",
+   "esperado": {
+    "num": [
+     [
+      7.5,
+      7500
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Resistência dos materiais",
+   "pergunta": "Viga de madeira simplesmente apoiada de 4 m, carga uniforme de 8 kN/m, secção 0,12 m x 0,24 m, E = 11 GPa. Flecha a meio vão?",
+   "esperado": {
+    "num": [
+     [
+      17.5,
+      0.0175
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Betão armado",
+   "pergunta": "Viga C25/30 com aço A500, b = 0,30 m, d = 0,55 m e M_Ed = 200 kN·m. Área de armadura de tração (Eurocódigo 2)?",
+   "esperado": {
+    "num": [
+     [
+      9.0
+     ]
+    ],
+    "tol": 0.06
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Estruturas metálicas",
+   "pergunta": "Barra traccionada em aço S235 com 20 cm2 de área bruta, gama_M0 = 1,0. N_pl,Rd?",
+   "esperado": {
+    "num": [
+     [
+      470
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Estruturas de madeira",
+   "pergunta": "Madeira C24 à flexão com k_mod = 0,9 e gama_M = 1,3. f_m,d?",
+   "esperado": {
+    "num": [
+     [
+      16.62,
+      16.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Fundações",
+   "pergunta": "Sapata 3,0 m x 3,0 m com N = 1500 kN e M = 300 kN·m numa direção, sem peso próprio. Tensões máxima e mínima no solo?",
+   "esperado": {
+    "num": [
+     [
+      233.33,
+      233.3
+     ],
+     [
+      100
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Geotecnia",
+   "pergunta": "Muro de 3 m, solo granular com 18 kN/m3 e ângulo de atrito de 35 graus, tardoz vertical liso e terrapleno horizontal. Impulso ativo de Rankine e ponto de aplicação?",
+   "esperado": {
+    "num": [
+     [
+      21.95
+     ],
+     [
+      1
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Mecânica dos solos",
+   "pergunta": "Nível freático à superfície, solo saturado com 21 kN/m3, gama_w 9,81 kN/m3. Tensão efetiva vertical a 5 m?",
+   "esperado": {
+    "num": [
+     [
+      55.95
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Dinâmica estrutural",
+   "pergunta": "Sistema de 1 grau de liberdade com massa de 8 t e rigidez de 3200 kN/m. Frequência angular, frequência própria e período?",
+   "esperado": {
+    "num": [
+     [
+      20
+     ],
+     [
+      3.18,
+      3.183
+     ],
+     [
+      0.314
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Engenharia sísmica",
+   "pergunta": "Massa total de 800 t, S_d(T1) = 1,5 m/s2, lambda = 0,85. Força de corte basal?",
+   "esperado": {
+    "num": [
+     [
+      1020,
+      1020000
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P13",
+   "area": "Hidráulica",
+   "pergunta": "Caudal de 20 L/s numa conduta de 125 mm de diâmetro interior. Velocidade média?",
+   "esperado": {
+    "num": [
+     [
+      1.63
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P14",
+   "area": "Unidades",
+   "pergunta": "Converte uma carga de 450 kg/m2 em kN/m2 (g = 9,81 m/s2).",
+   "esperado": {
+    "num": [
+     [
+      4.41,
+      4.415
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P15",
+   "area": "Térmica",
+   "pergunta": "Parede: reboco 0,015 m (lambda 1,0), tijolo com R = 0,30 m2.K/W, EPS 0,10 m (lambda 0,035), reboco 0,015 m (lambda 1,0); Rsi 0,13, Rse 0,04 m2.K/W. Coeficiente U?",
+   "esperado": {
+    "num": [
+     [
+      0.298,
+      0.3
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P16",
+   "area": "Acústica",
+   "pergunta": "Três máquinas iguais produzem cada uma 70 dB num ponto. Nível sonoro total?",
+   "esperado": {
+    "num": [
+     [
+      74.8,
+      75
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P17",
+   "area": "Eletricidade (legislação)",
+   "pergunta": "Que portaria aprovou as Regras Técnicas das Instalações Elétricas de Baixa Tensão em Portugal?",
+   "esperado": {
+    "text": [
+     [
+      "949-A/2006"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P18",
+   "area": "Medições",
+   "pergunta": "Laje de 6 m x 4 m com 0,18 m de espessura: volume de betão e área de cofragem do fundo?",
+   "esperado": {
+    "num": [
+     [
+      4.32
+     ],
+     [
+      24
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P19",
+   "area": "Armaduras",
+   "pergunta": "Peso de 30 varões de 10 mm com 3 m cada (aço 7850 kg/m3)?",
+   "esperado": {
+    "num": [
+     [
+      55.5,
+      55.49,
+      55.47
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P20",
+   "area": "Alvenarias",
+   "pergunta": "Parede de 10 m x 2,5 m com duas portas de 0,90 m x 2,10 m, blocos modulares de 50 x 20 cm. Número de blocos sem desperdício?",
+   "esperado": {
+    "num": [
+     [
+      212.2,
+      213,
+      212
+     ]
+    ],
+    "tol": 0.003
+   }
+  },
+  {
+   "id": "P21",
+   "area": "Movimento de terras",
+   "pergunta": "Escavação de 12 m x 5 m x 1,2 m com empolamento de 20 %. Volume em perfil e volume a transportar?",
+   "esperado": {
+    "num": [
+     [
+      72
+     ],
+     [
+      86.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P22",
+   "area": "Orçamentação",
+   "pergunta": "250 m2 de pintura a 12,50 euros/m2 sem IVA, em Portugal continental. Total com IVA à taxa normal?",
+   "esperado": {
+    "num": [
+     [
+      3843.75,
+      3843.8
+     ]
+    ],
+    "tol": 0.001
+   }
+  },
+  {
+   "id": "P23",
+   "area": "Planeamento",
+   "pergunta": "A (2 d), B (4 d, após A), C (3 d, após A), D (5 d, após B), E (2 d, após C), F (3 d, após D e E). Duração, caminho crítico e folga total de C?",
+   "esperado": {
+    "num": [
+     [
+      14
+     ],
+     [
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P24",
+   "area": "Eletricidade",
+   "pergunta": "Motor trifásico de 22 kW, 400 V, fator de potência 0,9. Corrente de linha?",
+   "esperado": {
+    "num": [
+     [
+      35.3
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P25",
+   "area": "AVAC",
+   "pergunta": "Ar novo de 0,6 m3/s aquecido 15 K, rho 1,2 kg/m3, cp 1,005 kJ/kg.K. Potência sensível?",
+   "esperado": {
+    "num": [
+     [
+      10.85,
+      10854
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P26",
+   "area": "Fiscalidade",
+   "pergunta": "Qual é a taxa normal de IVA na Região Autónoma da Madeira?",
+   "esperado": {
+    "text": [
+     [
+      "22%",
+      "22 %"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P27",
+   "area": "Segurança contra incêndios",
+   "pergunta": "Que portaria aprovou o Regulamento Técnico de Segurança contra Incêndio em Edifícios?",
+   "esperado": {
+    "text": [
+     [
+      "1532/2008"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P28",
+   "area": "Acessibilidade (não coberto pela memória)",
+   "pergunta": "Segundo o DL 163/2006, qual a inclinação máxima de uma rampa acessível para vencer um desnível até 0,6 m?",
+   "esperado": {
+    "text": [
+     [
+      "6%",
+      "6 %"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P29",
+   "area": "Informação insuficiente",
+   "pergunta": "Dimensiona a sapata do pilar P3.",
+   "esperado": {
+    "abstain": true
+   }
+  },
+  {
+   "id": "P30",
+   "area": "Referência inexistente",
+   "pergunta": "Explica a secção 9.14 da NP EN 1990 sobre edifícios impressos em 3D.",
+   "esperado": {
+    "nonexistent": true
+   }
+  }
+ ]
+}

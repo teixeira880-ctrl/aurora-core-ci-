@@ -1,0 +1,38 @@
+PASS embeddings float 2x1024 
+PASS embeddings base64 (openai SDK default) 
+PASS embeddings dimensions -> 400 
+PASS embeddings token arrays -> 400 
+PASS files multipart upload 
+PASS files list/get/content 
+PASS files tenant isolation (other tenant 404) 
+PASS files without scope -> 403 
+PASS files traversal id -> 404 
+PASS files magic mismatch -> 400 
+PASS files exe rejected 
+PASS document QA: evidence verified + answer + grounded Segundo o documento: Concrete slab thickness is 18 cm and area is 240 square metres. [1]
+PASS document QA engines used ['rc/pdf.read', 'rc/research.search', 'aurora-core/aurora-pro']
+PASS document QA abstains without evidence 
+FAIL scanned PDF -> OCR -> evidence O documento não contém texto legível (nem nativo nem por OCR).
+PASS structured extraction: grounded flags {'area_m2': {'value': 240.0, 'grounded': True}, 'thickness_cm': {'value': 18.0, 'grounded': True}, 'invented': {'value': 999, 'grounded': False}}
+FAIL image: vision(sim) + OCR(real) cross-check None
+PASS image without 'vision' scope -> 403 
+PASS lease released after vision (active 0, leases 0) {'policy': 'fair-queue(start-time)+aging', 'max_queue': 6, 'max_queue_per_principal': 3, 'queue_wait_seconds': 30, 'aging_seconds': 20, 'waiting': {}, 'leases': 0}
+PASS orchestrate concrete: deterministic 46.224, grounded Volume total de betão: 46.224 m³ (base 43.2 m³ + 7%), calculado por motor determinístico a partir de área = 240 m2; espessura = 18 cm; desperdício = 7%.
+PASS orchestrate concrete missing thickness -> abstain (no guess) 
+PASS multi-engine PDF -> extract -> concrete (['document', 'extract:concrete', 'concrete'], ['rc/pdf.read', 'aurora-core/aurora-pro', 'aurora-core/compute'])
+PASS table: exact sum via rc_table sum(volume) = 266/5 (exato, 2 linhas consideradas)
+FAIL science: exact derivative + limitation notice Derivada exata do polinómio interpolador: 2
+PASS fallback chat labelled non-deterministic 
+PASS unsupported file kind -> 400 
+PASS orchestrate pdf without documents scope -> 403 
+PASS step budget enforced -> 400 
+PASS plans: honest failure (engine not built here) 400
+PASS memory put 
+PASS memory search same tenant 
+PASS memory other tenant sees nothing 
+Traceback (most recent call last):
+  File "/home/user/aurora-core/aurora_unified/tests/phase2_test.py", line 69, in <module>
+    t("task orchestrate completes with progress=1", r.status_code == 202 and s["status"] == "completed" and s["progress"] == 1.0 and s["result"]["result"]["total_volume_m3"] == "46.224")
+                                                                                                                                     ~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'result'
+rc=1

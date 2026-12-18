@@ -1,0 +1,13 @@
+[Unit]
+Description=Aurora qwen4 (aurora-pro) no vLLM, INT4 AutoRound, porta 8802 (a ponte 11437 traduz a API do Ollama)
+After=docker.service
+Requires=docker.service
+[Service]
+ExecStartPre=-/usr/bin/docker rm -f aurora-qwen4
+ExecStart=/usr/bin/docker run --rm --init --name aurora-qwen4 --gpus all --ipc=host --network host -v /scratch/vllm_qwen4/modelo:/modelo:ro -e HF_HUB_OFFLINE=1 -e VLLM_NO_USAGE_STATS=1 vllm/vllm-openai:qwen4 /modelo --served-model-name qwen4:latest --host 127.0.0.1 --port 8802 --trust-remote-code --enable-prefix-caching --engram-config.cpu_offload true --gpu-memory-utilization 0.355 --max-model-len 98304 --max-num-seqs 16 --kv-cache-dtype fp8 --enable-auto-tool-choice --tool-call-parser qwen4 --reasoning-parser qwen4 --limit-mm-per-prompt '{"image":16,"video":0}'
+ExecStop=/usr/bin/docker stop -t 60 aurora-qwen4
+Restart=on-failure
+RestartSec=20
+TimeoutStartSec=600
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,248 @@
+{
+ "label": "after final 185b779 STUB_DELAY=10 STUB_VISION_DELAY=15",
+ "commit": "185b779",
+ "tree_dirty": false,
+ "model": "SIMULATED (stub_ollama_v2_SIMULATED.py); not a model, not a GPU",
+ "stub_delay_s": "10",
+ "clients_keys": 9,
+ "calc_seconds_per_level": 10.0,
+ "chat_seconds_per_level": 20,
+ "started": "2026-12-04T04:42:24",
+ "calc_backoff_0_5s": {
+  "64": {
+   "n": 4144,
+   "ok": 4144,
+   "error_rate": 0.0,
+   "status|code|layer": {
+    "200||": 4144
+   },
+   "latency_s_ok": {
+    "n": 4144,
+    "p50": 0.1535,
+    "p95": 0.1763,
+    "p99": 0.1941,
+    "max": 1.1946
+   },
+   "throughput_ok_per_s": 410.09,
+   "wall_s": 10.11,
+   "cross_or_wrong_results": 0,
+   "resources": {
+    "cpu_percent_mean": 128.7,
+    "cpu_percent_max": 149.5,
+    "rss_mb_max": 185.0,
+    "host_cpus": 4
+   },
+   "core_exec": {
+    "/v1/compute/concrete-volume": {
+     "n": 1024,
+     "max_concurrent_exec": 1,
+     "core_queue_ms": {
+      "p50": 0.0,
+      "p95": 0.1,
+      "max": 0.3
+     }
+    }
+   },
+   "model_server_SIMULATED": {
+    "inflight": 0,
+    "max_inflight": 0,
+    "served": 0
+   }
+  },
+  "100": {
+   "n": 3935,
+   "ok": 3255,
+   "error_rate": 0.173,
+   "status|code|layer": {
+    "200||": 3255,
+    "503|server_overloaded|gateway-lane:calc": 680
+   },
+   "latency_s_ok": {
+    "n": 3255,
+    "p50": 0.2009,
+    "p95": 0.2456,
+    "p99": 0.2568,
+    "max": 0.2679
+   },
+   "throughput_ok_per_s": 309.51,
+   "wall_s": 10.52,
+   "cross_or_wrong_results": 0,
+   "resources": {
+    "cpu_percent_mean": 121.0,
+    "cpu_percent_max": 171.0,
+    "rss_mb_max": 191.8,
+    "host_cpus": 4
+   },
+   "core_exec": {
+    "/v1/compute/concrete-volume": {
+     "n": 1024,
+     "max_concurrent_exec": 1,
+     "core_queue_ms": {
+      "p50": 0.0,
+      "p95": 0.1,
+      "max": 0.1
+     }
+    }
+   },
+   "model_server_SIMULATED": {
+    "inflight": 0,
+    "max_inflight": 0,
+    "served": 0
+   }
+  }
+ },
+ "worker": {
+  "table_direct": {
+   "status": 200,
+   "s": 0.071
+  },
+  "pdf_read_direct": {
+   "status": 200,
+   "s": 0.185
+  },
+  "memory_via_gateway": {
+   "status": 200,
+   "s": 0.006,
+   "code": null,
+   "layer": null
+  },
+  "admin_keys_core": {
+   "status": 200,
+   "s": 0.043
+  },
+  "vision_job": {
+   "status": 200,
+   "s": 15.26,
+   "code": null
+  }
+ },
+ "reverse": {
+  "calc_load": {
+   "n": 5484,
+   "ok": 521,
+   "error_rate": 0.905,
+   "status|code|layer": {
+    "503|server_overloaded|gateway-lane:calc": 4963,
+    "200||": 521
+   },
+   "latency_s_ok": {
+    "n": 521,
+    "p50": 1.3256,
+    "p95": 1.8227,
+    "p99": 2.0473,
+    "max": 2.4702
+   },
+   "throughput_ok_per_s": 51.31,
+   "wall_s": 10.15,
+   "cross_or_wrong_results": 0
+  },
+  "chat": {
+   "n": 2,
+   "ok": 2,
+   "error_rate": 0.0,
+   "status|code|layer": {
+    "200||": 2
+   },
+   "latency_s_ok": {
+    "n": 2,
+    "p50": 10.152,
+    "p95": 10.152,
+    "p99": 10.152,
+    "max": 10.152
+   },
+   "throughput_ok_per_s": 0.2,
+   "wall_s": 10.15
+  },
+  "ready": {
+   "n": 26,
+   "ok": 26,
+   "error_rate": 0.0,
+   "status|code|layer": {
+    "200||": 26
+   },
+   "latency_s_ok": {
+    "n": 26,
+    "p50": 0.1702,
+    "p95": 0.2593,
+    "p99": 1.0346,
+    "max": 1.0346
+   },
+   "throughput_ok_per_s": 2.56,
+   "wall_s": 10.15
+  },
+  "admin": {
+   "n": 50,
+   "ok": 50,
+   "error_rate": 0.0,
+   "status|code|layer": {
+    "200||": 50
+   },
+   "latency_s_ok": {
+    "n": 50,
+    "p50": 0.0052,
+    "p95": 0.0087,
+    "p99": 0.0115,
+    "max": 0.0115
+   },
+   "throughput_ok_per_s": 4.92,
+   "wall_s": 10.15
+  },
+  "leak_calc_without_scope": {
+   "n": 67,
+   "ok": 0,
+   "error_rate": 1.0,
+   "status|code|layer": {
+    "403|permission_denied|": 67
+   },
+   "latency_s_ok": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "p99": null,
+    "max": null
+   },
+   "throughput_ok_per_s": 0.0,
+   "wall_s": 10.15
+  },
+  "leak_chat_without_scope": {
+   "n": 67,
+   "ok": 0,
+   "error_rate": 1.0,
+   "status|code|layer": {
+    "403|permission_denied|": 67
+   },
+   "latency_s_ok": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "p99": null,
+    "max": null
+   },
+   "throughput_ok_per_s": 0.0,
+   "wall_s": 10.15
+  },
+  "leaks_200": 0
+ },
+ "tasks": {
+  "slow_chat_tasks_submitted": [
+   202,
+   202,
+   202,
+   202
+  ],
+  "calc_task_submit": 202,
+  "calc_task_submit_code": null,
+  "calc_task_final": {
+   "status": "completed",
+   "seconds": 0.059
+  },
+  "calc_task_result_matches_inputs": true
+ },
+ "free_text_hung": {
+  "status": 503,
+  "code": "server_overloaded",
+  "seconds": 20.01,
+  "run_status": null,
+  "deterministic": null
+ }
+}

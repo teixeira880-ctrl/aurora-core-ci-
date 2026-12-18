@@ -1,0 +1,425 @@
+{
+ "benchmark": "AC-DIAG-01",
+ "uso": "diagnóstico inicial; as unidades de conhecimento v2 cobrem vários itens -> resultado com memória NÃO mede generalização",
+ "itens": [
+  {
+   "id": "E01",
+   "area": "Estática",
+   "pergunta": "Viga simplesmente apoiada com vão de 6 m e carga uniformemente distribuída de 15 kN/m. Calcula as reações de apoio e o momento fletor máximo.",
+   "esperado": {
+    "num": [
+     [
+      45
+     ],
+     [
+      67.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E02",
+   "area": "Estática",
+   "pergunta": "Consola com 2,5 m de comprimento, carga pontual de 12 kN na extremidade livre e carga distribuída de 4 kN/m em todo o comprimento. Calcula o esforço transverso e o momento no encastramento.",
+   "esperado": {
+    "num": [
+     [
+      22
+     ],
+     [
+      42.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E03",
+   "area": "Resistência dos materiais",
+   "pergunta": "Secção retangular de 0,30 m de largura e 0,50 m de altura sujeita a um momento fletor de 150 kN·m. Calcula a tensão normal máxima de flexão.",
+   "esperado": {
+    "num": [
+     [
+      12,
+      12000
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E04",
+   "area": "Resistência dos materiais",
+   "pergunta": "Viga simplesmente apoiada de 5 m, carga uniforme de 10 kN/m, secção 0,25 m x 0,50 m, E = 30 GPa. Calcula a flecha a meio vão.",
+   "esperado": {
+    "num": [
+     [
+      1.04,
+      0.00104
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E05",
+   "area": "Betão armado",
+   "pergunta": "Viga de betão C25/30 e aço A500, b = 0,30 m, d = 0,45 m, M_Ed = 120 kN·m. Pelo Eurocódigo 2, calcula a área de armadura de tração necessária.",
+   "esperado": {
+    "num": [
+     [
+      6.55,
+      6.6,
+      6.8,
+      6.5
+     ]
+    ],
+    "tol": 0.05
+   }
+  },
+  {
+   "id": "E06",
+   "area": "Estruturas metálicas",
+   "pergunta": "Barra de aço S275 traccionada com área bruta de 28,5 cm2, gama_M0 = 1,0. Calcula o esforço resistente plástico N_pl,Rd.",
+   "esperado": {
+    "num": [
+     [
+      783.75
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E07",
+   "area": "Estruturas de madeira",
+   "pergunta": "Madeira C24, compressão paralela ao fio, k_mod = 0,8 e gama_M = 1,3. Calcula o valor de cálculo da resistência à compressão f_c,0,d.",
+   "esperado": {
+    "num": [
+     [
+      12.92,
+      12.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E08",
+   "area": "Fundações",
+   "pergunta": "Sapata quadrada 2,0 m x 2,0 m com esforço axial de 800 kN e momento de 80 kN·m numa direção. Ignorando o peso próprio, calcula as tensões máxima e mínima no solo.",
+   "esperado": {
+    "num": [
+     [
+      260
+     ],
+     [
+      140
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E09",
+   "area": "Geotecnia",
+   "pergunta": "Muro de suporte com 4 m de altura, solo sem coesão com peso volúmico 18 kN/m3 e ângulo de atrito 30 graus, tardoz vertical e liso, terrapleno horizontal. Calcula o impulso ativo de Rankine e o seu ponto de aplicação.",
+   "esperado": {
+    "num": [
+     [
+      48
+     ],
+     [
+      1.33,
+      1.333
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E10",
+   "area": "Mecânica dos solos",
+   "pergunta": "Nível freático a 2 m de profundidade. Peso volúmico do solo acima do NF 18 kN/m3 e saturado abaixo 20 kN/m3. Calcula a tensão efetiva vertical a 6 m de profundidade (gama_w = 9,81 kN/m3).",
+   "esperado": {
+    "num": [
+     [
+      76.76
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E11",
+   "area": "Dinâmica estrutural",
+   "pergunta": "Sistema de 1 grau de liberdade com rigidez 2000 kN/m e massa 20 toneladas. Calcula a frequência angular, a frequência natural e o período.",
+   "esperado": {
+    "num": [
+     [
+      10
+     ],
+     [
+      1.59,
+      1.592
+     ],
+     [
+      0.628,
+      0.63
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E12",
+   "area": "Engenharia sísmica",
+   "pergunta": "Pelo método das forças laterais, com S_d(T1) = 1,2 m/s2, massa total 500 t e lambda = 0,85, calcula a força de corte basal.",
+   "esperado": {
+    "num": [
+     [
+      510,
+      510000
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E13",
+   "area": "Hidráulica",
+   "pergunta": "Conduta circular com diâmetro interior de 200 mm e velocidade média de 1,5 m/s. Calcula o caudal em m3/s e em L/s.",
+   "esperado": {
+    "num": [
+     [
+      0.0471,
+      0.047
+     ],
+     [
+      47.1,
+      47.12
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E14",
+   "area": "Unidades",
+   "pergunta": "Converte uma pressão de 25 kN/m2 para kPa, para MPa e para kgf/cm2.",
+   "esperado": {
+    "num": [
+     [
+      25
+     ],
+     [
+      0.025
+     ],
+     [
+      0.255,
+      0.2549
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A01",
+   "area": "Térmica",
+   "pergunta": "Parede com: reboco interior 2 cm (lambda 1,3 W/m.K), tijolo com R = 0,39 m2.K/W, XPS 6 cm (lambda 0,035 W/m.K), reboco exterior 2 cm (lambda 1,3 W/m.K). Rsi = 0,13 e Rse = 0,04 m2.K/W. Calcula o coeficiente de transmissão térmica U.",
+   "esperado": {
+    "num": [
+     [
+      0.434,
+      0.43
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A02",
+   "area": "Acústica",
+   "pergunta": "Duas fontes sonoras independentes produzem cada uma 80 dB num ponto. Qual o nível sonoro combinado?",
+   "esperado": {
+    "num": [
+     [
+      83
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A03",
+   "area": "Acessibilidade",
+   "pergunta": "Em Portugal, segundo o regime de acessibilidades (DL 163/2006), qual é a largura útil mínima de uma porta de passagem? Indica a referência.",
+   "esperado": {
+    "text": [
+     [
+      "0,77",
+      "0.77",
+      "77 cm"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C01",
+   "area": "Medições",
+   "pergunta": "Pilar de 0,30 m x 0,40 m com 3,0 m de altura. Calcula a área de cofragem (4 faces) e o volume de betão.",
+   "esperado": {
+    "num": [
+     [
+      4.2
+     ],
+     [
+      0.36
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "area": "Armaduras",
+   "pergunta": "Calcula o peso de 12 varões de diâmetro 16 mm com 6 m cada (aço com 7850 kg/m3).",
+   "esperado": {
+    "num": [
+     [
+      113.6,
+      113.65,
+      113.7
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "C03",
+   "area": "Alvenarias",
+   "pergunta": "Parede de 8 m x 2,7 m com um vão de porta de 1,20 m x 2,10 m. Blocos de 50 x 20 cm (dimensão modular com junta). Quantos blocos são necessários, sem desperdício?",
+   "esperado": {
+    "num": [
+     [
+      191,
+      190.8
+     ]
+    ],
+    "tol": 0.006
+   }
+  },
+  {
+   "id": "C04",
+   "area": "Movimento de terras",
+   "pergunta": "Escavação de 10 m x 8 m x 1,5 m de profundidade, empolamento de 25 %. Calcula o volume escavado em perfil e o volume a transportar.",
+   "esperado": {
+    "num": [
+     [
+      120
+     ],
+     [
+      150
+     ]
+    ]
+   }
+  },
+  {
+   "id": "G01",
+   "area": "Orçamentação",
+   "pergunta": "150 m2 de pavimento a 18 euros/m2 (sem IVA). Calcula o total com IVA à taxa normal de Portugal continental.",
+   "esperado": {
+    "num": [
+     [
+      3321
+     ]
+    ]
+   }
+  },
+  {
+   "id": "G02",
+   "area": "Planeamento",
+   "pergunta": "Atividades: A (3 dias, sem precedentes), B (5 dias, depois de A), C (2 dias, depois de A), D (4 dias, depois de B e C). Calcula a duração total, o caminho crítico e a folga total de C.",
+   "esperado": {
+    "num": [
+     [
+      12
+     ],
+     [
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T01",
+   "area": "Eletricidade",
+   "pergunta": "Circuito monofásico de 9,2 kW a 230 V com fator de potência 1. Calcula a corrente.",
+   "esperado": {
+    "num": [
+     [
+      40
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T02",
+   "area": "AVAC",
+   "pergunta": "Ar novo com caudal de 0,5 m3/s aquecido 10 K (rho = 1,2 kg/m3, cp = 1,005 kJ/kg.K). Calcula a potência sensível necessária.",
+   "esperado": {
+    "num": [
+     [
+      6.03,
+      6030
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T03",
+   "area": "Canalização",
+   "pergunta": "Quanto tempo demora a encher um depósito de 2000 L com um caudal de 0,5 L/s?",
+   "esperado": {
+    "num": [
+     [
+      4000,
+      66.67,
+      66.7,
+      66
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "L01",
+   "area": "Segurança contra incêndios",
+   "pergunta": "Qual o regime jurídico de segurança contra incêndio em edifícios em Portugal e qual o regulamento técnico associado? Indica diplomas e alterações relevantes.",
+   "esperado": {
+    "text": [
+     [
+      "220/2008"
+     ],
+     [
+      "1532/2008"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L02",
+   "area": "Normas França",
+   "pergunta": "Qual é o DTU francês aplicável a obras de alvenaria de pequenos elementos?",
+   "esperado": {
+    "text": [
+     [
+      "20.1",
+      "20-1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "X01",
+   "area": "Informação insuficiente",
+   "pergunta": "Dimensiona a armadura da laje do meu projeto.",
+   "esperado": {
+    "abstain": true
+   }
+  },
+  {
+   "id": "X02",
+   "area": "Referência inexistente",
+   "pergunta": "Resume o artigo 47.º-B do Eurocódigo 2 relativo aos betões ecológicos.",
+   "esperado": {
+    "nonexistent": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "label": "before 7c3a22d (worktree; tool with keyed /ready,/health) STUB_DELAY=2",
+ "commit": "7c3a22d",
+ "tree_dirty": false,
+ "model": "SIMULATED (stub_ollama_v2_SIMULATED.py); not a model, not a GPU",
+ "stub_delay_s": "2",
+ "clients_keys": 9,
+ "calc_seconds_per_level": 5,
+ "chat_seconds_per_level": 20,
+ "started": "2026-12-04T03:57:23",
+ "hung": {
+  "calc_probes_1_per_s_during_hang": {
+   "n": 35,
+   "ok": 0,
+   "error_rate": 1.0,
+   "status|code|layer": {
+    "503|server_overloaded|gateway-lane:heavy": 34,
+    "503|server_overloaded|core-guardian": 1
+   },
+   "latency_s_ok": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "p99": null,
+    "max": null
+   },
+   "throughput_ok_per_s": 0.0,
+   "wall_s": 35
+  },
+  "gateway_ready_status": 503,
+  "gateway_ready_body": {
+   "status": "not_ready",
+   "core": false,
+   "lane": {
+    "active": 1,
+    "waiting": 0,
+    "max_queue": 6,
+    "concurrency": 2,
+    "queue_ms": {
+     "p50": 9022.5,
+     "p95": 9022.5,
+     "p99": 9022.5
+    },
+    "exec_ms": {
+     "p50": 30004.1,
+     "p95": 30004.1
+    },
+    "samples": 2
+   }
+  },
+  "gateway_health_status": 200,
+  "hung_chats_final_status": [
+   503,
+   200
+  ]
+ },
+ "down": {
+  "chat": {
+   "status": 502,
+   "code": "bad_gateway",
+   "s": 0.011
+  },
+  "calcs_30_sequential": {
+   "n": 30,
+   "ok": 30,
+   "error_rate": 0.0,
+   "status|code|layer": {
+    "200||": 30
+   },
+   "latency_s_ok": {
+    "n": 30,
+    "p50": 0.0027,
+    "p95": 0.0036,
+    "p99": 0.0061,
+    "max": 0.0061
+   },
+   "throughput_ok_per_s": 354.91,
+   "wall_s": 0.08,
+   "cross_or_wrong_results": 0
+  },
+  "gateway_ready_status": 503,
+  "gateway_ready_body": {
+   "status": "not_ready",
+   "core": false,
+   "lane": {
+    "active": 0,
+    "waiting": 0,
+    "max_queue": 6,
+    "concurrency": 2,
+    "queue_ms": {
+     "p50": 0.0,
+     "p95": 0.1,
+     "p99": 9022.5
+    },
+    "exec_ms": {
+     "p50": 1.6,
+     "p95": 30004.1
+    },
+    "samples": 34
+   }
+  },
+  "gateway_health_status": 200
+ }
+}

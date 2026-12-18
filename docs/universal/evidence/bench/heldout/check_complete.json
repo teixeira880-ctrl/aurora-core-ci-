@@ -1,0 +1,26 @@
+[
+ {
+  "arm": "direct-fast",
+  "expected": 360,
+  "records": 360,
+  "missing": [],
+  "duplicates": [],
+  "unexpected": [],
+  "unanswered_errors": [],
+  "code_timeouts": [],
+  "code_resource_errors": [],
+  "clean": true
+ },
+ {
+  "arm": "direct-pro",
+  "expected": 360,
+  "records": 360,
+  "missing": [],
+  "duplicates": [],
+  "unexpected": [],
+  "unanswered_errors": [],
+  "code_timeouts": [],
+  "code_resource_errors": [],
+  "clean": true
+ }
+]

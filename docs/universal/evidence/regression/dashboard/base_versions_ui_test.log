@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/148917314181/scratchpad/uni/aurora_unified/channels.py", line 29, in git
+    try: p = subprocess.run(["git", *a], cwd=str(cwd or ROOT), capture_output=True, text=True, timeout=120)
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 555, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1040, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1992, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/s/148917314181/scratchpad/uni/dev'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/148917314181/scratchpad/uni/aurora_unified/tests/versions_ui_test.py", line 6, in <module>
+    _ap = ch._read(ch.REL / "approvals.json", {}); _ap.pop(ch.head(ch.DEV), None); ch._write(ch.REL / "approvals.json", _ap)     # test setup: this commit starts un-approved
+                                                           ~~~~~~~^^^^^^^^
+  File "/tmp/claude-0/s/148917314181/scratchpad/uni/aurora_unified/channels.py", line 71, in head
+    def head(path=ROOT): return git("rev-parse", "HEAD", cwd=path)
+                                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/148917314181/scratchpad/uni/aurora_unified/channels.py", line 30, in git
+    except FileNotFoundError: raise ChannelError("git não está instalado")
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+channels.ChannelError: git não está instalado

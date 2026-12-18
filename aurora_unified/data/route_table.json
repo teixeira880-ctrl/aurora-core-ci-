@@ -1,0 +1,102 @@
+{
+ "version": "measured-20261209",
+ "default": [
+  "aurora-pro",
+  "aurora-fast"
+ ],
+ "routes": {
+  "code": {
+   "models": [
+    "aurora-pro",
+    "aurora-fast"
+   ],
+   "basis": "calibration: no target significantly better than aurora-pro (alpha 0.05); baseline kept"
+  },
+  "math": {
+   "models": [
+    "aurora-pro",
+    "exact:aurora-pro",
+    "aurora-fast",
+    "exact:aurora-fast"
+   ],
+   "basis": "calibration: no target significantly better than aurora-pro (alpha 0.05); baseline kept"
+  },
+  "knowledge": {
+   "models": [
+    "aurora-pro",
+    "aurora-fast"
+   ],
+   "basis": "calibration: no target significantly better than aurora-pro (alpha 0.05); baseline kept"
+  }
+ },
+ "decisions": {
+  "code": {
+   "aurora-fast": {
+    "n": 120,
+    "correct": 69,
+    "only_target": 8,
+    "only_baseline": 25,
+    "p_vs_baseline": 0.0046
+   },
+   "aurora-pro": {
+    "n": 120,
+    "correct": 86,
+    "only_target": 0,
+    "only_baseline": 0,
+    "p_vs_baseline": null
+   }
+  },
+  "math": {
+   "aurora-fast": {
+    "n": 60,
+    "correct": 43,
+    "only_target": 1,
+    "only_baseline": 13,
+    "p_vs_baseline": 0.0018
+   },
+   "exact:aurora-fast": {
+    "n": 60,
+    "correct": 29,
+    "only_target": 0,
+    "only_baseline": 26,
+    "p_vs_baseline": 0.0
+   },
+   "aurora-pro": {
+    "n": 60,
+    "correct": 55,
+    "only_target": 0,
+    "only_baseline": 0,
+    "p_vs_baseline": null
+   },
+   "exact:aurora-pro": {
+    "n": 60,
+    "correct": 53,
+    "only_target": 1,
+    "only_baseline": 3,
+    "p_vs_baseline": 0.625
+   }
+  },
+  "knowledge": {
+   "aurora-fast": {
+    "n": 120,
+    "correct": 73,
+    "only_target": 12,
+    "only_baseline": 28,
+    "p_vs_baseline": 0.0166
+   },
+   "aurora-pro": {
+    "n": 120,
+    "correct": 89,
+    "only_target": 0,
+    "only_baseline": 0,
+    "p_vs_baseline": null
+   }
+  }
+ },
+ "evidence": {
+  "protocol": "general-v4",
+  "calibration": "docs/universal/evidence/bench/calib",
+  "rule": "pre-registered, see ops/bench/general/build_route_table.py",
+  "heldout": "docs/universal/evidence/bench/heldout"
+ }
+}

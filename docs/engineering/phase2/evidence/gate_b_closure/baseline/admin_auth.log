@@ -1,0 +1,45 @@
+PASS sem palavra-passe configurada 
+PASS código de configuração criado localmente 
+PASS não existe palavra-passe predefinida (login vazio/'admin' recusado) 
+PASS setup com código errado -> 401 
+PASS palavra-passe fraca recusada (400) {"detail":"a palavra-passe deve ter pelo menos 12 caracteres"}
+PASS setup com Origin externa -> 403 
+PASS setup com código correto -> 200 {"ok":true,"csrf":"JM2A_l5woiVPTNTJPncrX-f63_lxg3pl"}
+PASS cookie HttpOnly + SameSite=strict + path /admin aurora_admin=vpwikgeg54_w_dc_ui7espeozuvrr0edxjszlvefize; httponly; max-age=600; path=/admin; samesite=strict
+PASS código de uso único consumido 
+PASS só hash guardado (sem palavra-passe em claro) 
+PASS sessão aberta após setup 
+PASS setup repetido sem novo código recusado 
+PASS sessões não sobrevivem ao reinício (memória) e a palavra-passe persiste 
+PASS chave do núcleo já NÃO entra na dashboard (credenciais independentes) 
+PASS palavra-passe errada -> 401 
+PASS login com a palavra-passe 
+PASS POST sem CSRF -> 403 
+PASS POST com Origin externa -> 403 
+PASS Host falso (DNS rebinding) -> 403 
+PASS cabeçalhos de proxy/Cloudflare -> 403 
+PASS chave de cliente nunca administra (401) 
+PASS chave de cliente também não acede ao núcleo 
+PASS proxy do núcleo: /health e /v1/stats com sessão (sem expor a chave) 
+PASS proxy recusa endpoints fora da lista 
+PASS proxy sem sessão -> 401 
+PASS alterar com palavra-passe atual errada -> 401 
+PASS alterar para palavra-passe fraca -> 400 
+PASS alterar palavra-passe -> 200 
+PASS sessão antiga (outra) terminada após alteração 
+PASS sessão atual mantém-se 
+PASS palavra-passe antiga deixa de funcionar 
+PASS proteção contra tentativas repetidas (429 após 5 falhas, mesmo com palavra-passe certa) 429
+PASS Retry-After presente 
+PASS logout -> 200 e cookie apagado 
+PASS após logout a sessão não é válida 
+PASS recuperação local: novo código gerado sem apagar a palavra-passe atual 
+PASS persistência: palavra-passe mantém-se após reinício 
+PASS recuperação: novo código define nova palavra-passe 
+PASS palavra-passe anterior deixou de valer; a nova entra 
+PASS sessão válida 
+PASS sessão expira por inatividade 
+PASS nenhuma palavra-passe, código ou chave nos logs/auditoria 
+PASS auditoria regista ações (login, setup, alteração, logout) 
+43/43
+rc=0

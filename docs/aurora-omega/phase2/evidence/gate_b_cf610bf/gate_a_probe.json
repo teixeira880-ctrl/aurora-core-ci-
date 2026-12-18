@@ -1,0 +1,136 @@
+{
+ "classification": "SIMULATED model (scripted stub on 11434); real Core/Gateway/worker processes; no real inference",
+ "F02_audit_probe_F_old_llm_answer_18mm": {
+  "http": 200,
+  "status": "abstained",
+  "deterministic": null,
+  "total_volume_m3": null,
+  "reason": "out_of_range",
+  "answer": "thickness_m fora da faixa habitual [0.03, 3.00] (concrete.layer.thickness, heurística Aurora); confirme o valor (é frequente trocar mm, cm e m)."
+ },
+ "F02_correct_180mm": {
+  "http": 200,
+  "status": "completed",
+  "deterministic": true,
+  "total_volume_m3": "43.2",
+  "reason": null,
+  "answer": "Volume total de betão: 43.2 m³ (base 43.2 m³ + 0%), calculado por motor determinístico a partir de área = 240 m2; espessura = 180 mm; desperdício = não indicado no texto; assumido 0 %."
+ },
+ "F02_llm_wrong_unit": {
+  "http": 200,
+  "status": "abstained",
+  "deterministic": null,
+  "total_volume_m3": null,
+  "reason": "llm_disagreement",
+  "answer": "A leitura dos dados não é inequívoca (o modelo e o leitor determinístico divergem). Indique explicitamente área (m²) e espessura com unidade."
+ },
+ "F02_18mm_new_schema": {
+  "http": 200,
+  "status": "abstained",
+  "deterministic": null,
+  "total_volume_m3": null,
+  "reason": "out_of_range",
+  "answer": "thickness_m fora da faixa habitual [0.03, 3.00] (concrete.layer.thickness, heurística Aurora); confirme o valor (é frequente trocar mm, cm e m)."
+ },
+ "F02_18mm_new_schema_confirmed": {
+  "http": 200,
+  "status": "completed",
+  "deterministic": true,
+  "total_volume_m3": "4.32",
+  "reason": null,
+  "answer": "Volume total de betão: 4.32 m³ (base 4.32 m³ + 0%), calculado por motor determinístico a partir de área = 240 m2; espessura = 18 mm; desperdício = não indicado no texto; assumido 0 %."
+ },
+ "F02_old_llm_answer_18mm_confirmed_must_not_bypass": {
+  "http": 200,
+  "status": "abstained",
+  "deterministic": null,
+  "total_volume_m3": null,
+  "reason": "llm_disagreement",
+  "answer": "A leitura dos dados não é inequívoca (o modelo e o leitor determinístico divergem). Indique explicitamente área (m²) e espessura com unidade."
+ },
+ "F02_pt_ambiguous_1.240": {
+  "http": 200,
+  "status": "abstained",
+  "deterministic": null,
+  "total_volume_m3": null,
+  "reason": "ambiguous_number",
+  "answer": "O número «1.240 m2» é ambíguo (milhares ou decimal?). Escreva, por exemplo, 1240 ou 1,24."
+ },
+ "F02_direct_5000cm_warning_not_error": {
+  "http": 200,
+  "total_volume_m3": "500",
+  "warnings": [
+   "concrete.layer.thickness"
+  ]
+ },
+ "F03_audit_probe_G": {
+  "direct_chat_aurora_pro": 403,
+  "aurora_run": 403,
+  "error_code": "permission_denied",
+  "upstream_models_requested": []
+ },
+ "F01_audit_probe_B": {
+  "valid_before": 200,
+  "invalid_401": 30,
+  "invalid_429": 1,
+  "valid_key_after": 200
+ },
+ "default_key_12_parallel_valid_inputs": {
+  "200": 3,
+  "429": 9
+ },
+ "F02_direct_1cm_confirmed": {
+  "http": 200,
+  "total_volume_m3": "0.01"
+ },
+ "F02_direct_formerly_200_vectors_with_confirm": [
+  {
+   "inputs": [
+    1,
+    1,
+    0
+   ],
+   "http": 200,
+   "total_volume_m3": "0.01",
+   "independent_expected": "0.01",
+   "exact_match": true
+  },
+  {
+   "inputs": [
+    0.1,
+    0.1,
+    0
+   ],
+   "http": 200,
+   "total_volume_m3": "0.0001",
+   "independent_expected": "0.0001",
+   "exact_match": true
+  },
+  {
+   "inputs": [
+    1000000.0,
+    30,
+    10
+   ],
+   "http": 200,
+   "total_volume_m3": "330000.00",
+   "independent_expected": "330000.00",
+   "exact_match": true
+  },
+  {
+   "inputs": [
+    10,
+    5000,
+    0
+   ],
+   "http": 200,
+   "total_volume_m3": "500",
+   "independent_expected": "500",
+   "exact_match": true
+  }
+ ],
+ "E_calc_during_slow_chat_UNCHANGED_stage_B": {
+  "status": 200,
+  "ms": 8
+ }
+}

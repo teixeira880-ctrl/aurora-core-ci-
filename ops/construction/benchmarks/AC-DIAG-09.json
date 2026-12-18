@@ -1,0 +1,117 @@
+{
+ "benchmark": "AC-DIAG-09",
+ "uso": "CONFIRMAÇÃO (NÃO inédito): itens que falharam por causas técnicas depois da formação especialista (nomes de parâmetros, contradição com o motor, rampa)",
+ "itens": [
+  {
+   "id": "EXP02-P01",
+   "area": "Betão armado — punçoamento",
+   "pergunta": "Pilar interior de 0,35 m x 0,35 m numa laje fungiforme de betão C25/30 com altura útil d = 0,18 m e ρl = 1,0 %. V_Ed = 480 kN, β = 1,15, γc = 1,5. Calcula k, v_Rd,c, u1 a 2d e v_Ed, e conclui se a laje resiste sem armadura de punçoamento.",
+   "esperado": {
+    "num": [
+     [
+      2.0,
+      2
+     ],
+     [
+      0.702,
+      0.7
+     ],
+     [
+      3662,
+      3.662,
+      3661.9
+     ],
+     [
+      0.837,
+      0.84
+     ]
+    ],
+    "text": [
+     [
+      "necessária",
+      "necessaria",
+      "é preciso",
+      "requer"
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "EXP02-P03",
+   "area": "Estruturas metálicas — encurvadura lateral",
+   "pergunta": "IPE 240 em aço S355, vão de 5 m sem travamento, momento uniforme (C1 = 1), apoios em forquilha. Iz = 283,6 cm4, It = 12,95 cm4, Iw = 37 577 cm6, Wpl,y = 366,8 cm3, E = 210 GPa, G = 81 GPa. Calcula Mcr, λLT, χLT (curva a) e M_b,Rd (γM1 = 1,0).",
+   "esperado": {
+    "num": [
+     [
+      56.6,
+      56.57
+     ],
+     [
+      1.52,
+      1.517
+     ],
+     [
+      0.365,
+      0.37
+     ],
+     [
+      47.6,
+      47.56
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "EXP02-P07",
+   "area": "Estruturas de madeira — flexão",
+   "pergunta": "Viga C24 de 0,08 m x 0,12 m, k_mod = 0,9, γM = 1,3. Calcula k_h, f_m,d e M_Rd.",
+   "esperado": {
+    "num": [
+     [
+      1.046,
+      1.05
+     ],
+     [
+      17.37,
+      17.4
+     ],
+     [
+      3.34,
+      3.336
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "EXP01-P12",
+   "area": "Acessibilidade — rampa",
+   "pergunta": "Projeta uma rampa acessível para vencer um desnível de 0,50 m segundo o DL 163/2006: inclinação máxima admissível, projeção horizontal mínima correspondente e comprimento mínimo dos patamares.",
+   "esperado": {
+    "num": [
+     [
+      7.14,
+      7.1,
+      8.33,
+      8.3
+     ],
+     [
+      1.5
+     ]
+    ],
+    "text": [
+     [
+      "7%",
+      "7 %",
+      "6%",
+      "6 %"
+     ]
+    ],
+    "tol": 0.01
+   },
+   "nota_revisao": "2026-12-05: referência corrigida — o DL 163/2006 2.5.1 admite interpolação: para 0,50 m a inclinação máxima é 7 % (projeção ≥ 7,14 m); 6 % / 8,33 m também cumpre. Patamares ≥ 1,5 m."
+  }
+ ]
+}

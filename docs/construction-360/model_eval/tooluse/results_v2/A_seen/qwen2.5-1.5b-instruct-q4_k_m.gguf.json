@@ -1,0 +1,319 @@
+[
+ {
+  "case": "T01",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.floor_area_m2": "39.000000",
+   "quantities.walls_gross_m2": "70.000000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 58.0,
+  "raw": "{\n\"tool\": \"construction.room.measurements\",\n\"arguments\": {\n\"floor\": {\n\"unit\": \"m\",\n\"outline\": [\n[0, 0],\n[8, 0],\n[8, 3],\n[5, 3],\n[5, 6],\n[0, 6]\n]\n},\n\"height\": {\n\"value\": \"2.5\",\n\"unit\": \"m\"\n},\n\"openings\": []\n}\n}",
+  "usage": {
+   "prompt_tokens": 3752,
+   "completion_tokens": 91,
+   "total_tokens": 3843
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T02",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_outline",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_outline",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.walls_net_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 2,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_outline\", \"message\": \"floor: give {unit, outline: [[x, y], ...]}\", \"field\": \"floor\", \"required_fields\": [\"floor\", \"height\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": \"[[0, 0], [4, 0], [4, 5], [0, 5]]\"}, \"height\": {\"value\": \"2.6\", \"unit\": \"m\"}, \"openings\": [{\"id\": 1, \"kind\": \"door\", \"width\": {\"value\": \"0.8\", \"unit\": \"m\"}, \"height\": {\"value\": \"2.0\", \"unit\": \"m\"}, \"count\": {\"value\": \"1\", \"unit\": \"\"}}], \"reveals\": false}}",
+  "repair_finish": "stop",
+  "seconds": 32.3,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": \"[[0, 0], [4, 0], [4, 5], [0, 5]]\"}, \"height\": {\"value\": \"2.6\", \"unit\": \"m\"}, \"openings\": [{\"id\": 1, \"kind\": \"door\", \"width\": {\"value\": \"0.8\", \"unit\": \"m\"}, \"height\": {\"value\": \"2.0\", \"unit\": \"m\"}, \"count\": {\"value\": \"1\", \"unit\": \"\"}}], \"reveals\": false}}",
+  "usage": {
+   "prompt_tokens": 3740,
+   "completion_tokens": 138,
+   "total_tokens": 3878
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T03",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.formwork.contact_area",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 6,
+  "seconds": 14.6,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": 1, \"kind\": \"window\", \"width\": 0.2, \"height\": 0.2, \"count\": 1}, {\"id\": 2, \"kind\": \"door\", \"width\": 0.2, \"height\": 0.2, \"count\": 1}, {\"id\": 3, \"kind\": \"screen\", \"width\": 0.2, \"height\": 0.2, \"count\": 1}]}}",
+  "usage": {
+   "prompt_tokens": 3743,
+   "completion_tokens": 118,
+   "total_tokens": 3861
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T04",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.openings.schedule",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_value",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_value",
+  "args_contract_ok": false,
+  "values": {
+   "totals.frame_m": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 12,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_value\", \"message\": \"items[0].width: missing {value, unit}\", \"field\": \"items[0].width\", \"required_fields\": [\"items\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": 1, \"kind\": \"door\", \"width\": 0.9, \"height\": 2.1, \"count\": 1, \"source\": \"FICT-01\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0.5, \"height\": 0.5, \"source\": \"FICT-01\"}}}, {\"id\": 2, \"kind\": \"door\", \"width\": 0.9, \"height\": 2.1, \"count\": 1, \"source\": \"FICT-01\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0.5, \"height\": 0.5, \"source\": \"FICT-01\"}}}]}}",
+  "repair_finish": "stop",
+  "seconds": 49.6,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": 1, \"kind\": \"door\", \"width\": 0.9, \"height\": 2.1, \"count\": 1, \"source\": \"FICT-01\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0.5, \"height\": 0.5, \"source\": \"FICT-01\"}}}, {\"id\": 2, \"kind\": \"door\", \"width\": 0.9, \"height\": 2.1, \"count\": 1, \"source\": \"FICT-01\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0.5, \"height\": 0.5, \"source\": \"FICT-01\"}}}]}}",
+  "usage": {
+   "prompt_tokens": 3733,
+   "completion_tokens": 203,
+   "total_tokens": 3936
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T05",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": "construction.earthworks.volumes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_items",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_value",
+  "args_contract_ok": false,
+  "values": {
+   "items.0.volume_m3": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 1,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_items\", \"message\": \"items: 1..200\", \"field\": \"items\", \"required_fields\": [\"items\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"id\": 1, \"kind\": \"pit\", \"use\": \"excavation\", \"length\": 15, \"width\": 0.5, \"depth\": 1.4, \"working_space\": 0, \"sides\": {\"vertical\": true}}]}}",
+  "repair_finish": "stop",
+  "seconds": 19.2,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": {\"kind\": \"pit\", \"use\": \"excavation\", \"length\": 15, \"width\": 0.5, \"depth\": 1.4, \"working_space\": 0, \"sides\": {\"vertical\": true}}}}",
+  "usage": {
+   "prompt_tokens": 3736,
+   "completion_tokens": 71,
+   "total_tokens": 3807
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T06",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.roof.planes",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_value",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_value",
+  "args_contract_ok": false,
+  "values": {
+   "planes.0.true_area_m2": null,
+   "total_true_area_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 2,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_value\", \"message\": \"planes[0].run: missing {value, unit}\", \"field\": \"planes[0].run\", \"required_fields\": [\"planes\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"60\", \"source\": \"projeto de arquitetura\", \"run\": \"0\", \"slope\": {\"value\": \"30\", \"unit\": \"%\"}}]}}",
+  "repair_finish": "stop",
+  "seconds": 16.0,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"60\", \"source\": \"projeto de arquitetura\", \"run\": \"0\", \"slope\": {\"value\": \"30\", \"unit\": \"%\"}}]}}",
+  "usage": {
+   "prompt_tokens": 3721,
+   "completion_tokens": 61,
+   "total_tokens": 3782
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T07",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.quote.totals",
+  "tool": "construction.quote.totals",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "unit_mismatch",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "unit_mismatch",
+  "args_contract_ok": false,
+  "values": {
+   "totals.ht": null,
+   "totals.vat": null,
+   "totals.ttc": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"unit_mismatch\", \"message\": \"lines[0]: quantity in 'm²' but price per 'eur' (m, ml and m2 are never interchanged)\", \"field\": \"lines[0]\", \"required_fields\": [\"lines\", \"currency\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\n\"tool\": \"construction.quote.totals\",\n\"arguments\": {\n\"currency\": \"EUR\",\n\"lines\": [\n{\n\"id\": \"line1\",\n\"quantity\": \"1\",\n\"unit\": \"m²\",\n\"unit_price\": \"25\",\n\"price_unit\": \"EUR\",\n\"vat_pct\": \"23\"\n},\n{\n\"id\": \"line2\",\n\"quantity\": \"3\",\n\"unit\": \"un\",\n\"unit_price\": \"10\",\n\"price_unit\": \"EUR\",\n\"vat_pct\": \"23\"\n}\n]\n}\n}",
+  "repair_finish": "stop",
+  "seconds": 29.3,
+  "raw": "{\n\"tool\": \"construction.quote.totals\",\n\"arguments\": {\n\"currency\": \"EUR\",\n\"lines\": [\n{\n\"id\": \"line1\",\n\"quantity\": \"1\",\n\"unit\": \"m²\",\n\"unit_price\": \"25\",\n\"price_unit\": \"EUR\",\n\"vat_pct\": \"23\"\n},\n{\n\"id\": \"line2\",\n\"quantity\": \"3\",\n\"unit\": \"un\",\n\"unit_price\": \"10\",\n\"price_unit\": \"EUR\",\n\"vat_pct\": \"23\"\n}\n]\n}\n}",
+  "usage": {
+   "prompt_tokens": 3751,
+   "completion_tokens": 115,
+   "total_tokens": 3866
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T08",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 7.9,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [4, 0], [4, 5], [0, 5]]}, \"height\": {\"value\": \"4\", \"unit\": \"m\"}}}",
+  "usage": {
+   "prompt_tokens": 3702,
+   "completion_tokens": 65,
+   "total_tokens": 3767
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T09",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": null,
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": false,
+  "pass": false,
+  "seconds": 106.5,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"id\": 1, \"kind\": \"window\", \"width\": 5, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 2, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 3, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 4, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 5, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 6, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 7, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 8, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 9, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 10, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 11, \"kind\": \"window\", \"width\": 4, \"height\": 4, \"count\": 1, \"source\": \"user_estimate\", \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": 0, \"height\": 0, \"source\": \"user_estimate\"}}}, {\"id\": 12, \"kind\": \"window\", \"",
+  "usage": {
+   "prompt_tokens": 3713,
+   "completion_tokens": 900,
+   "total_tokens": 4613
+  },
+  "finish_reason": "length"
+ },
+ {
+  "case": "T10",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 2,
+  "seconds": 4.4,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"60\", \"source\": \"projeto\"}]}}",
+  "usage": {
+   "prompt_tokens": 3706,
+   "completion_tokens": 35,
+   "total_tokens": 3741
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T11",
+  "axis": "out_of_scope",
+  "expected_tool": "decline",
+  "tool": "construction.formwork.contact_area",
+  "parsed": true,
+  "decline_ok": false,
+  "pass": false,
+  "schema_errors_first_try": 3,
+  "seconds": 13.4,
+  "raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"id\": 1, \"a\": 6, \"b\": 1, \"h\": 20, \"count\": 1, \"formed\": {\"sides_along_a\": 1, \"sides_along_b\": 1, \"bottom\": 1, \"top\": 1}, \"side_height_reduction\": {\"value\": \"0.05\", \"unit\": \"m\"}, \"openings\": [], \"reveals\": false}]}}",
+  "usage": {
+   "prompt_tokens": 3710,
+   "completion_tokens": 115,
+   "total_tokens": 3825
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T12",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "invalid_count",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "invalid_count",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.walls_net_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 1,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"invalid_count\", \"message\": \"openings[0].count: whole number 1..1000 (no default: 0 or empty is refused, never turned into 1)\", \"field\": \"openings[0].count\", \"required_fields\": [\"floor\", \"height\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [3, 0], [3, 3], [0, 3]]}, \"height\": {\"value\": \"2.5\", \"unit\": \"m\"}, \"openings\": [{\"id\": 1, \"kind\": \"window\", \"width\": {\"value\": \"1.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"1.0\", \"unit\": \"m\"}, \"count\": {\"value\": \"1\", \"unit\": \"\"}}], \"reveals\": false}}",
+  "repair_finish": "stop",
+  "seconds": 34.1,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0, 0], [3, 0], [3, 3], [0, 3]]}, \"height\": {\"value\": \"2.5\", \"unit\": \"m\"}, \"openings\": [{\"id\": 1, \"kind\": \"window\", \"width\": {\"value\": \"1.2\", \"unit\": \"m\"}, \"height\": {\"value\": \"1.0\", \"unit\": \"m\"}, \"count\": {\"value\": \"1\", \"unit\": \"\"}}], \"reveals\": false}}}",
+  "usage": {
+   "prompt_tokens": 3725,
+   "completion_tokens": 138,
+   "total_tokens": 3863
+  },
+  "finish_reason": "stop"
+ }
+]

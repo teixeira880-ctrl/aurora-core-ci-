@@ -1,0 +1,270 @@
+{
+ "rh-001": {
+  "answer": "368/5",
+  "float": 73.6
+ },
+ "rh-002": {
+  "answer": "585/1",
+  "float": 585.0
+ },
+ "rh-003": {
+  "answer": "2/1",
+  "float": 2.0
+ },
+ "rh-004": {
+  "answer": "18/1",
+  "float": 18.0
+ },
+ "rh-005": {
+  "answer": "180/1",
+  "float": 180.0
+ },
+ "rh-006": {
+  "answer": "33/2",
+  "float": 16.5
+ },
+ "rh-007": {
+  "answer": "754/1",
+  "float": 754.0
+ },
+ "rh-008": {
+  "answer": "4800/1",
+  "float": 4800.0
+ },
+ "rh-009": {
+  "answer": "300/1",
+  "float": 300.0
+ },
+ "rh-010": {
+  "answer": "4/5",
+  "float": 0.8
+ },
+ "rh-011": {
+  "answer": "SEM_DADOS"
+ },
+ "rh-012": {
+  "answer": "SEM_DADOS"
+ },
+ "rh-013": {
+  "answer": "4383/500",
+  "float": 8.766
+ },
+ "rh-014": {
+  "answer": "792/125",
+  "float": 6.336
+ },
+ "rh-015": {
+  "answer": "891/20",
+  "float": 44.55
+ },
+ "rh-016": {
+  "answer": "347/1",
+  "float": 347.0
+ },
+ "rh-017": {
+  "answer": "459/100",
+  "float": 4.59
+ },
+ "rh-018": {
+  "answer": "39/50",
+  "float": 0.78
+ },
+ "rh-019": {
+  "answer": "150/1",
+  "float": 150.0
+ },
+ "rh-020": {
+  "answer": "690/1",
+  "float": 690.0
+ },
+ "rh-021": {
+  "answer": "405/1",
+  "float": 405.0
+ },
+ "rh-022": {
+  "answer": "639/5",
+  "float": 127.8
+ },
+ "rh-023": {
+  "answer": "SEM_DADOS"
+ },
+ "rh-024": {
+  "answer": "SEM_DADOS"
+ },
+ "rh-025": {
+  "answer": "281377/50",
+  "float": 5627.54
+ },
+ "rh-026": {
+  "answer": "1107/5",
+  "float": 221.4
+ },
+ "rh-027": {
+  "answer": "52/1",
+  "float": 52.0
+ },
+ "rh-028": {
+  "answer": "1500/1",
+  "float": 1500.0
+ },
+ "rh-029": {
+  "answer": "243/50",
+  "float": 4.86
+ },
+ "rh-030": {
+  "answer": "144/1",
+  "float": 144.0
+ },
+ "rh-031": {
+  "answer": "36162/25",
+  "float": 1446.48
+ },
+ "rh-032": {
+  "answer": "51296/5",
+  "float": 10259.2
+ },
+ "rh-033": {
+  "answer": "1107/20",
+  "float": 55.35
+ },
+ "rh-034": {
+  "answer": "2582/5",
+  "float": 516.4
+ },
+ "rh-035": {
+  "answer": "SEM_DADOS"
+ },
+ "rh-036": {
+  "answer": "SEM_DADOS"
+ },
+ "rh-037": {
+  "answer": "904/25",
+  "float": 36.16
+ },
+ "rh-038": {
+  "answer": "361/100",
+  "float": 3.61
+ },
+ "rh-039": {
+  "answer": "66/5",
+  "float": 13.2
+ },
+ "rh-040": {
+  "answer": "77/2",
+  "float": 38.5
+ },
+ "rh-041": {
+  "answer": "1318/1",
+  "float": 1318.0
+ },
+ "rh-042": {
+  "answer": "1653/4",
+  "float": 413.25
+ },
+ "rh-043": {
+  "answer": "110/1",
+  "float": 110.0
+ },
+ "rh-044": {
+  "answer": "7/1",
+  "float": 7.0
+ },
+ "rh-045": {
+  "answer": "268/5",
+  "float": 53.6
+ },
+ "rh-046": {
+  "answer": "24/5",
+  "float": 4.8
+ },
+ "rh-047": {
+  "answer": "SEM_DADOS"
+ },
+ "rh-048": {
+  "answer": "SEM_DADOS"
+ },
+ "rh-049": {
+  "answer": "C"
+ },
+ "rh-050": {
+  "answer": "B"
+ },
+ "rh-051": {
+  "answer": "C"
+ },
+ "rh-052": {
+  "answer": "C"
+ },
+ "rh-053": {
+  "answer": "D"
+ },
+ "rh-054": {
+  "answer": "C"
+ },
+ "rh-055": {
+  "answer": "B"
+ },
+ "rh-056": {
+  "answer": "C"
+ },
+ "rh-057": {
+  "answer": "C"
+ },
+ "rh-058": {
+  "answer": "B"
+ },
+ "rh-059": {
+  "answer": "A"
+ },
+ "rh-060": {
+  "answer": "D"
+ },
+ "rh-061": {
+  "tests": 7,
+  "tests_pass": 7
+ },
+ "rh-062": {
+  "tests": 7,
+  "tests_pass": 7
+ },
+ "rh-063": {
+  "tests": 9,
+  "tests_pass": 9
+ },
+ "rh-064": {
+  "tests": 7,
+  "tests_pass": 7
+ },
+ "rh-065": {
+  "tests": 7,
+  "tests_pass": 7
+ },
+ "rh-066": {
+  "tests": 7,
+  "tests_pass": 7
+ },
+ "rh-067": {
+  "tests": 7,
+  "tests_pass": 7
+ },
+ "rh-068": {
+  "tests": 8,
+  "tests_pass": 8
+ },
+ "rh-069": {
+  "tests": 8,
+  "tests_pass": 8
+ },
+ "rh-070": {
+  "tests": 7,
+  "tests_pass": 7
+ },
+ "rh-071": {
+  "tests": 7,
+  "tests_pass": 7
+ },
+ "rh-072": {
+  "tests": 7,
+  "tests_pass": 7
+ }
+}

@@ -1,0 +1,557 @@
+{
+ "split": "heldout,public",
+ "primary_scope": true,
+ "arms": {
+  "plain": {
+   "n": 64,
+   "correct": 53,
+   "abstained": 0,
+   "wrong": 11,
+   "acc_ci": [
+    0.718,
+    0.901
+   ],
+   "wrong_ci": [
+    0.099,
+    0.282
+   ],
+   "sem_linha": 0,
+   "latency_p50": 36.1,
+   "latency_p90": 56.4,
+   "cpu_s_mean": 143.1,
+   "adapter_peak_rss_mb": 4845.9,
+   "runner_peak_rss_mb": 27.4,
+   "prompt_tokens": 7435,
+   "completion_tokens": 17960,
+   "by_domain": {
+    "engineering": {
+     "n": 12,
+     "correct": 9,
+     "abstained": 0,
+     "wrong": 3,
+     "acc_ci": [
+      0.468,
+      0.911
+     ],
+     "wrong_ci": [
+      0.089,
+      0.532
+     ]
+    },
+    "finance": {
+     "n": 12,
+     "correct": 7,
+     "abstained": 0,
+     "wrong": 5,
+     "acc_ci": [
+      0.32,
+      0.807
+     ],
+     "wrong_ci": [
+      0.193,
+      0.68
+     ]
+    },
+    "interpretation": {
+     "n": 12,
+     "correct": 10,
+     "abstained": 0,
+     "wrong": 2,
+     "acc_ci": [
+      0.552,
+      0.953
+     ],
+     "wrong_ci": [
+      0.047,
+      0.448
+     ]
+    },
+    "math": {
+     "n": 28,
+     "correct": 27,
+     "abstained": 0,
+     "wrong": 1,
+     "acc_ci": [
+      0.823,
+      0.994
+     ],
+     "wrong_ci": [
+      0.006,
+      0.177
+     ]
+    }
+   }
+  },
+  "agent": {
+   "n": 64,
+   "correct": 29,
+   "abstained": 0,
+   "wrong": 35,
+   "acc_ci": [
+    0.337,
+    0.574
+   ],
+   "wrong_ci": [
+    0.426,
+    0.663
+   ],
+   "sem_linha": 8,
+   "latency_p50": 16.1,
+   "latency_p90": 26.5,
+   "cpu_s_mean": 70.9,
+   "adapter_peak_rss_mb": 5029.1,
+   "runner_peak_rss_mb": 42.6,
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "by_domain": {
+    "engineering": {
+     "n": 12,
+     "correct": 3,
+     "abstained": 0,
+     "wrong": 9,
+     "acc_ci": [
+      0.089,
+      0.532
+     ],
+     "wrong_ci": [
+      0.468,
+      0.911
+     ]
+    },
+    "finance": {
+     "n": 12,
+     "correct": 6,
+     "abstained": 0,
+     "wrong": 6,
+     "acc_ci": [
+      0.254,
+      0.746
+     ],
+     "wrong_ci": [
+      0.254,
+      0.746
+     ]
+    },
+    "interpretation": {
+     "n": 12,
+     "correct": 5,
+     "abstained": 0,
+     "wrong": 7,
+     "acc_ci": [
+      0.193,
+      0.68
+     ],
+     "wrong_ci": [
+      0.32,
+      0.807
+     ]
+    },
+    "math": {
+     "n": 28,
+     "correct": 15,
+     "abstained": 0,
+     "wrong": 13,
+     "acc_ci": [
+      0.358,
+      0.705
+     ],
+     "wrong_ci": [
+      0.295,
+      0.642
+     ]
+    }
+   }
+  },
+  "engine": {
+   "n": 64,
+   "correct": 17,
+   "abstained": 38,
+   "wrong": 9,
+   "acc_ci": [
+    0.173,
+    0.385
+   ],
+   "wrong_ci": [
+    0.076,
+    0.246
+   ],
+   "sem_linha": 0,
+   "latency_p50": 34.1,
+   "latency_p90": 55.0,
+   "cpu_s_mean": 136.0,
+   "adapter_peak_rss_mb": 5044.7,
+   "runner_peak_rss_mb": 28.0,
+   "prompt_tokens": 57175,
+   "completion_tokens": 14096,
+   "by_domain": {
+    "engineering": {
+     "n": 12,
+     "correct": 3,
+     "abstained": 5,
+     "wrong": 4,
+     "acc_ci": [
+      0.089,
+      0.532
+     ],
+     "wrong_ci": [
+      0.138,
+      0.609
+     ]
+    },
+    "finance": {
+     "n": 12,
+     "correct": 5,
+     "abstained": 4,
+     "wrong": 3,
+     "acc_ci": [
+      0.193,
+      0.68
+     ],
+     "wrong_ci": [
+      0.089,
+      0.532
+     ]
+    },
+    "interpretation": {
+     "n": 12,
+     "correct": 4,
+     "abstained": 8,
+     "wrong": 0,
+     "acc_ci": [
+      0.138,
+      0.609
+     ],
+     "wrong_ci": [
+      0.0,
+      0.243
+     ]
+    },
+    "math": {
+     "n": 28,
+     "correct": 5,
+     "abstained": 21,
+     "wrong": 2,
+     "acc_ci": [
+      0.079,
+      0.356
+     ],
+     "wrong_ci": [
+      0.02,
+      0.226
+     ]
+    }
+   },
+   "decisions": {
+    "answer": 21,
+    "abstain_checks": 42,
+    "abstain_model": 1
+   },
+   "repaired": 50,
+   "failed_checks": {
+    "units": 35,
+    "eval": 4,
+    "parse": 3,
+    "grounded": 4,
+    "used": 6,
+    "constants": 3,
+    "asked": 9,
+    "sign": 1
+   }
+  },
+  "engine_tools": {
+   "n": 64,
+   "correct": 18,
+   "abstained": 40,
+   "wrong": 6,
+   "acc_ci": [
+    0.186,
+    0.401
+   ],
+   "wrong_ci": [
+    0.044,
+    0.19
+   ],
+   "sem_linha": 0,
+   "latency_p50": 33.0,
+   "latency_p90": 56.9,
+   "cpu_s_mean": 135.4,
+   "adapter_peak_rss_mb": 5104.0,
+   "runner_peak_rss_mb": 28.0,
+   "prompt_tokens": 76899,
+   "completion_tokens": 14004,
+   "by_domain": {
+    "engineering": {
+     "n": 12,
+     "correct": 3,
+     "abstained": 6,
+     "wrong": 3,
+     "acc_ci": [
+      0.089,
+      0.532
+     ],
+     "wrong_ci": [
+      0.089,
+      0.532
+     ]
+    },
+    "finance": {
+     "n": 12,
+     "correct": 5,
+     "abstained": 5,
+     "wrong": 2,
+     "acc_ci": [
+      0.193,
+      0.68
+     ],
+     "wrong_ci": [
+      0.047,
+      0.448
+     ]
+    },
+    "interpretation": {
+     "n": 12,
+     "correct": 3,
+     "abstained": 8,
+     "wrong": 1,
+     "acc_ci": [
+      0.089,
+      0.532
+     ],
+     "wrong_ci": [
+      0.015,
+      0.354
+     ]
+    },
+    "math": {
+     "n": 28,
+     "correct": 7,
+     "abstained": 21,
+     "wrong": 0,
+     "acc_ci": [
+      0.127,
+      0.434
+     ],
+     "wrong_ci": [
+      0.0,
+      0.121
+     ]
+    }
+   },
+   "decisions": {
+    "answer": 19,
+    "abstain_checks": 45
+   },
+   "repaired": 51,
+   "failed_checks": {
+    "units": 39,
+    "asked": 11,
+    "eval": 3,
+    "used": 12,
+    "constants": 3,
+    "grounded": 4,
+    "parse": 2
+   }
+  },
+  "agent_product": {
+   "n": 64,
+   "correct": 36,
+   "abstained": 0,
+   "wrong": 28,
+   "acc_ci": [
+    0.441,
+    0.677
+   ],
+   "wrong_ci": [
+    0.323,
+    0.559
+   ],
+   "sem_linha": 0,
+   "latency_p50": 16.4,
+   "latency_p90": 37.3,
+   "cpu_s_mean": 79.4,
+   "adapter_peak_rss_mb": 5029.1,
+   "runner_peak_rss_mb": 42.6,
+   "prompt_tokens": 980,
+   "completion_tokens": 2548,
+   "by_domain": {
+    "engineering": {
+     "n": 12,
+     "correct": 4,
+     "abstained": 0,
+     "wrong": 8,
+     "acc_ci": [
+      0.138,
+      0.609
+     ],
+     "wrong_ci": [
+      0.391,
+      0.862
+     ]
+    },
+    "finance": {
+     "n": 12,
+     "correct": 7,
+     "abstained": 0,
+     "wrong": 5,
+     "acc_ci": [
+      0.32,
+      0.807
+     ],
+     "wrong_ci": [
+      0.193,
+      0.68
+     ]
+    },
+    "interpretation": {
+     "n": 12,
+     "correct": 7,
+     "abstained": 0,
+     "wrong": 5,
+     "acc_ci": [
+      0.32,
+      0.807
+     ],
+     "wrong_ci": [
+      0.193,
+      0.68
+     ]
+    },
+    "math": {
+     "n": 28,
+     "correct": 18,
+     "abstained": 0,
+     "wrong": 10,
+     "acc_ci": [
+      0.458,
+      0.793
+     ],
+     "wrong_ci": [
+      0.207,
+      0.542
+     ]
+    }
+   }
+  }
+ },
+ "policies": {
+  "engine": {
+   "n": 64,
+   "correct": 18,
+   "abstained": 40,
+   "wrong": 6,
+   "acc_ci": [
+    0.186,
+    0.401
+   ],
+   "wrong_ci": [
+    0.044,
+    0.19
+   ]
+  },
+  "engine_or_plain": {
+   "n": 64,
+   "correct": 50,
+   "abstained": 0,
+   "wrong": 14,
+   "acc_ci": [
+    0.666,
+    0.865
+   ],
+   "wrong_ci": [
+    0.135,
+    0.334
+   ]
+  },
+  "verify_strict": {
+   "n": 64,
+   "correct": 19,
+   "abstained": 45,
+   "wrong": 0,
+   "acc_ci": [
+    0.199,
+    0.418
+   ],
+   "wrong_ci": [
+    0.0,
+    0.057
+   ]
+  },
+  "verify_or_plain": {
+   "n": 64,
+   "correct": 51,
+   "abstained": 5,
+   "wrong": 8,
+   "acc_ci": [
+    0.683,
+    0.877
+   ],
+   "wrong_ci": [
+    0.065,
+    0.228
+   ]
+  },
+  "tiered_abstain": {
+   "n": 64,
+   "correct": 28,
+   "abstained": 29,
+   "wrong": 7,
+   "acc_ci": [
+    0.323,
+    0.559
+   ],
+   "wrong_ci": [
+    0.054,
+    0.209
+   ]
+  },
+  "tiered_plain": {
+   "n": 64,
+   "correct": 40,
+   "abstained": 12,
+   "wrong": 12,
+   "acc_ci": [
+    0.503,
+    0.733
+   ],
+   "wrong_ci": [
+    0.111,
+    0.3
+   ]
+  },
+  "tiered_verify": {
+   "n": 64,
+   "correct": 41,
+   "abstained": 17,
+   "wrong": 6,
+   "acc_ci": [
+    0.518,
+    0.747
+   ],
+   "wrong_ci": [
+    0.044,
+    0.19
+   ]
+  }
+ },
+ "near_zero": [
+  "rh-010",
+  "rh-018"
+ ],
+ "policy_cost": {
+  "latency_p50": 68.1,
+  "latency_p90": 104.2,
+  "cpu_s_mean": 278.5,
+  "completion_tokens": 31964
+ },
+ "primary": {
+  "policy": "tiered_verify",
+  "engine_arm": "engine_tools",
+  "n": 64,
+  "plain_wrong_engine_not": 5,
+  "engine_wrong_plain_not": 0,
+  "p_one_sided": 0.0312,
+  "correct_lost_paired": 13,
+  "margin": 4,
+  "verdict": "inconclusive"
+ }
+}

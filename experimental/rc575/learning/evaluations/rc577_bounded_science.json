@@ -1,0 +1,308 @@
+{
+  "passed": 28,
+  "total": 28,
+  "rows": [
+    {
+      "function": "sin",
+      "operation": "derivative",
+      "measured_error": 0.0016658299999999793,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "99833417/100000000",
+        "absolute_error_bound": "2500001/50000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "sin",
+      "operation": "integral",
+      "measured_error": 0.0008042375818602121,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "-9177869131/20000000000",
+        "absolute_error_bound": "5500003/3000000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "sin",
+      "operation": "derivative",
+      "measured_error": 0.0016326278412416295,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "19568679/20000000",
+        "absolute_error_bound": "5000001/100000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "sin",
+      "operation": "integral",
+      "measured_error": 0.0007323060573614093,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "-7453237819/20000000000",
+        "absolute_error_bound": "6250003/3750000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "sin",
+      "operation": "derivative",
+      "measured_error": 0.00024233946388363403,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "2325763/4000000",
+        "absolute_error_bound": "1250001/50000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "sin",
+      "operation": "integral",
+      "measured_error": 1.2472622101952768e-05,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "-7666018361/320000000000",
+        "absolute_error_bound": "1562503/60000000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "sin",
+      "operation": "derivative",
+      "measured_error": 0.041138444131860186,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "2325763/4000000",
+        "absolute_error_bound": "2500001/50000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "sin",
+      "operation": "integral",
+      "measured_error": 0.0,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "0",
+        "absolute_error_bound": "0"
+      },
+      "passed": true
+    },
+    {
+      "function": "sin",
+      "operation": "strict_tolerance",
+      "response": {
+        "status": "abstained",
+        "reason": "error bound exceeds tolerance",
+        "absolute_error_bound": "1/20"
+      },
+      "passed": true
+    },
+    {
+      "function": "exp",
+      "operation": "derivative",
+      "measured_error": 0.05170918000000002,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "52585459/50000000",
+        "absolute_error_bound": "7500001/50000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "exp",
+      "operation": "integral",
+      "measured_error": 0.0030505890409548986,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "-688532967/400000000",
+        "absolute_error_bound": "5500001/1000000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "exp",
+      "operation": "derivative",
+      "measured_error": 0.0020366918398302403,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "24468789/20000000",
+        "absolute_error_bound": "15000001/100000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "exp",
+      "operation": "integral",
+      "measured_error": 0.0027474315686979445,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "-27143592493/20000000000",
+        "absolute_error_bound": "6250001/1250000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "exp",
+      "operation": "derivative",
+      "measured_error": 0.0010775106841540705,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "258678717/100000000",
+        "absolute_error_bound": "3750001/50000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "exp",
+      "operation": "integral",
+      "measured_error": 4.297814419144952e-05,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "-6599010323/80000000000",
+        "absolute_error_bound": "1562501/20000000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "exp",
+      "operation": "derivative",
+      "measured_error": 0.13149465845904507,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "258678717/100000000",
+        "absolute_error_bound": "7500001/50000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "exp",
+      "operation": "integral",
+      "measured_error": 0.0,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "0",
+        "absolute_error_bound": "0"
+      },
+      "passed": true
+    },
+    {
+      "function": "exp",
+      "operation": "strict_tolerance",
+      "response": {
+        "status": "abstained",
+        "reason": "error bound exceeds tolerance",
+        "absolute_error_bound": "3/20"
+      },
+      "passed": true
+    },
+    {
+      "function": "log1p",
+      "operation": "derivative",
+      "measured_error": 0.0468982,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "4765509/5000000",
+        "absolute_error_bound": "2500001/50000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "log1p",
+      "operation": "integral",
+      "measured_error": 0.0009381682698905713,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "-7707123857/20000000000",
+        "absolute_error_bound": "5500003/3000000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "log1p",
+      "operation": "derivative",
+      "measured_error": 0.0019370866666665876,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "41763521/50000000",
+        "absolute_error_bound": "5000001/100000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "log1p",
+      "operation": "integral",
+      "measured_error": 0.000840555442792823,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "-627681261/2000000000",
+        "absolute_error_bound": "6250003/3750000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "log1p",
+      "operation": "derivative",
+      "measured_error": 0.00011243717948716814,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "10258659/20000000",
+        "absolute_error_bound": "1250001/50000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "log1p",
+      "operation": "integral",
+      "measured_error": 1.1604841416414102e-05,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "-3241493689/160000000000",
+        "absolute_error_bound": "1562503/60000000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "log1p",
+      "operation": "derivative",
+      "measured_error": 0.012932950000000054,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "10258659/20000000",
+        "absolute_error_bound": "2500001/50000000"
+      },
+      "passed": true
+    },
+    {
+      "function": "log1p",
+      "operation": "integral",
+      "measured_error": 0.0,
+      "response": {
+        "status": "bounded_estimate",
+        "value": "0",
+        "absolute_error_bound": "0"
+      },
+      "passed": true
+    },
+    {
+      "function": "log1p",
+      "operation": "strict_tolerance",
+      "response": {
+        "status": "abstained",
+        "reason": "error bound exceeds tolerance",
+        "absolute_error_bound": "1/20"
+      },
+      "passed": true
+    },
+    {
+      "operation": "extrapolation",
+      "response": {
+        "status": "abstained",
+        "reason": "integration limits lie outside the sample interval"
+      },
+      "passed": true
+    }
+  ]
+}

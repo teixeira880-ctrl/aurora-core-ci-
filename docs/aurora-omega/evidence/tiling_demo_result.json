@@ -1,0 +1,197 @@
+{
+ "ok": true,
+ "contract": "construction.tiling.area_estimate",
+ "contract_version": "1.0.0",
+ "method": "area_based_estimate",
+ "status": "EXPERIMENTAL",
+ "deterministic": true,
+ "layout": "straight",
+ "surfaces": [
+  {
+   "id": "pavimento",
+   "kind": "floor",
+   "gross_m2": "4.4400",
+   "openings_m2": "0.8100",
+   "net_m2": "3.6300",
+   "openings": [
+    {
+     "id": "base-duche",
+     "area_m2": "0.8100"
+    }
+   ]
+  },
+  {
+   "id": "parede-norte",
+   "kind": "wall",
+   "gross_m2": "5.2800",
+   "openings_m2": "0.3000",
+   "net_m2": "4.9800",
+   "openings": [
+    {
+     "id": "janela",
+     "area_m2": "0.3000"
+    }
+   ]
+  }
+ ],
+ "net_area_m2": "8.6100",
+ "tile_area_m2": "0.1800",
+ "module_area_m2": "0.181804",
+ "waste_pct": "10",
+ "pieces_without_waste": 48,
+ "pieces": 53,
+ "pieces_per_box": 8,
+ "boxes": 7,
+ "purchased_area_m2": "10.0800",
+ "inputs": [
+  {
+   "field": "tile.a",
+   "value": "60",
+   "unit": "cm",
+   "si_value": "0.60",
+   "si_unit": "m",
+   "conversion": "60 cm x 0.01 = 0.60 m"
+  },
+  {
+   "field": "tile.b",
+   "value": "30",
+   "unit": "cm",
+   "si_value": "0.30",
+   "si_unit": "m",
+   "conversion": "30 cm x 0.01 = 0.30 m"
+  },
+  {
+   "field": "joint",
+   "value": "2",
+   "unit": "mm",
+   "si_value": "0.002",
+   "si_unit": "m",
+   "conversion": "2 mm x 0.001 = 0.002 m"
+  },
+  {
+   "field": "pavimento.a",
+   "value": "2.40",
+   "unit": "m",
+   "si_value": "2.40",
+   "si_unit": "m",
+   "conversion": "2.40 m x 1 = 2.40 m"
+  },
+  {
+   "field": "pavimento.b",
+   "value": "1.85",
+   "unit": "m",
+   "si_value": "1.85",
+   "si_unit": "m",
+   "conversion": "1.85 m x 1 = 1.85 m"
+  },
+  {
+   "field": "pavimento.openings[0].a",
+   "value": "90",
+   "unit": "cm",
+   "si_value": "0.90",
+   "si_unit": "m",
+   "conversion": "90 cm x 0.01 = 0.90 m"
+  },
+  {
+   "field": "pavimento.openings[0].b",
+   "value": "90",
+   "unit": "cm",
+   "si_value": "0.90",
+   "si_unit": "m",
+   "conversion": "90 cm x 0.01 = 0.90 m"
+  },
+  {
+   "field": "parede-norte.a",
+   "value": "2.40",
+   "unit": "m",
+   "si_value": "2.40",
+   "si_unit": "m",
+   "conversion": "2.40 m x 1 = 2.40 m"
+  },
+  {
+   "field": "parede-norte.b",
+   "value": "2.20",
+   "unit": "m",
+   "si_value": "2.20",
+   "si_unit": "m",
+   "conversion": "2.20 m x 1 = 2.20 m"
+  },
+  {
+   "field": "parede-norte.openings[0].a",
+   "value": "60",
+   "unit": "cm",
+   "si_value": "0.60",
+   "si_unit": "m",
+   "conversion": "60 cm x 0.01 = 0.60 m"
+  },
+  {
+   "field": "parede-norte.openings[0].b",
+   "value": "50",
+   "unit": "cm",
+   "si_value": "0.50",
+   "si_unit": "m",
+   "conversion": "50 cm x 0.01 = 0.50 m"
+  }
+ ],
+ "warnings": [],
+ "limitations": [
+  "area-based estimate: pieces_without_waste is a lower bound that assumes every offcut is reused; cut layout and per-surface cut losses are not modelled",
+  "the waste percentage is the user's allowance for cuts and breakage; the engine does not check that it is sufficient",
+  "openings are deducted only when listed; their position and overlap are not checked",
+  "no adhesive, grout, skirting, trims or labour",
+  "not a professional take-off; regulatory conformity and professional approval: not_assessed"
+ ],
+ "levels": {
+  "mathematical": "checked",
+  "dimensional": "checked",
+  "plausibility": "within_bands",
+  "regulatory": "not_assessed",
+  "professional_approval": "not_assessed"
+ },
+ "validation": {
+  "ok": true,
+  "method": "Fraction arithmetic, own unit table, shoelace areas, inequality invariants",
+  "checks": [
+   {
+    "check": "net_area_matches",
+    "ok": true
+   },
+   {
+    "check": "per_surface_net_matches",
+    "ok": true
+   },
+   {
+    "check": "net_area_positive",
+    "ok": true
+   },
+   {
+    "check": "pieces_cover_need",
+    "ok": true
+   },
+   {
+    "check": "pieces_minimal",
+    "ok": true
+   },
+   {
+    "check": "pieces_without_waste_minimal",
+    "ok": true
+   },
+   {
+    "check": "waste_never_reduces",
+    "ok": true
+   },
+   {
+    "check": "boxes_cover_pieces",
+    "ok": true
+   },
+   {
+    "check": "purchased_area_matches",
+    "ok": true
+   },
+   {
+    "check": "tile_area_le_module",
+    "ok": true
+   }
+  ]
+ }
+}

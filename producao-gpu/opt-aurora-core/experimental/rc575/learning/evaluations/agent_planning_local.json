@@ -1,0 +1,22 @@
+{
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "passed": 1,
+  "total": 3,
+  "results": {
+    "integral": {
+      "passed": false,
+      "proposal": null,
+      "elapsed_seconds": 2.656
+    },
+    "citation": {
+      "passed": false,
+      "proposal": null,
+      "elapsed_seconds": 0.735
+    },
+    "out_of_scope": {
+      "passed": true,
+      "proposal": null,
+      "elapsed_seconds": 0.687
+    }
+  }
+}

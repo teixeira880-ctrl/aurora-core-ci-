@@ -1,0 +1,19 @@
+{
+ "authority": "manufacturer | legislation | standard_body | peer_reviewed | professional",
+ "title": "Título exato do documento",
+ "reference": "Referência do fabricante ou da norma, URL de origem ou n.º de publicação",
+ "publisher": "Entidade emissora",
+ "jurisdiction": "PT | FR | EU",
+ "language": "pt | fr | en",
+ "version": "Versão ou edição declarada no documento",
+ "date": "AAAA-MM-DD",
+ "valid_from": "AAAA-MM-DD (opcional)",
+ "original_sha256": "sha256 do PDF original, se o texto foi extraído fora (pdftotext)",
+ "first_page": 1,
+ "licence": {
+  "name": "Nome da licença ou dos termos de uso",
+  "storage": false,
+  "excerpts": false,
+  "evidence": {"reference": "Contrato ou assinatura (obrigatório para normas)", "holder": "Quem detém a licença", "scope": "Âmbito autorizado"}
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_plans_flow.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "plans.dxf.room_outline",
+ "label": "DXF (ASCII) closed LWPOLYLINE on a user-selected layer -> room floor outline in metres, with file/entity evidence",
+ "implementation": "aurora_unified/plans_dxf.py:compute",
+ "validator": "aurora_unified/plans_dxf.py:verify",
+ "input": {
+  "required": [
+   "dxf_text",
+   "selection"
+  ],
+  "properties": {
+   "dxf_text": "ASCII DXF content (<= 8 MiB)",
+   "selection": "{layer, handle?}: MANUAL choice of the outline",
+   "reference": "document reference (sheet, revision)"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "floor",
+   "evidence",
+   "room_source",
+   "not_read",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "metric $INSUNITS only; missing/0 units abstain",
+  "LWPOLYLINE, straight edges, model space, no blocks",
+  "height and openings are not read"
+ ],
+ "family": "Aurora BIM",
+ "node": "digital.dxf",
+ "risk_class": "measurement"
+}

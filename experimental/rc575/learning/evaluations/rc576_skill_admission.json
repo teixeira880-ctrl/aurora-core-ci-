@@ -1,0 +1,27 @@
+{
+  "merge_intervals": {
+    "id": "52bdc382f6559ee64e97c69a4b0385bef42345990c2da94a04166532374c8fc4",
+    "cases": 2,
+    "recovered": true
+  },
+  "running_totals": {
+    "id": "da1f8eb8336afca26166478c3170afc299b38d2021ef3bf2504e4f57e626aad5",
+    "cases": 2,
+    "recovered": true
+  },
+  "top_frequencies": {
+    "id": "5c31e67661feb9eb7836f59023902559798f1cf3adc81b28ce1b2f9d77f51d27",
+    "cases": 2,
+    "recovered": true
+  },
+  "unique_in_order": {
+    "id": "806986b0aefd3d6694e07f03ce94f74860136305f1ae147cbab2a9b0eaf250a7",
+    "cases": 2,
+    "recovered": true
+  },
+  "group_ranges": {
+    "id": "36e3d3433b89e0a621050e17372b0c3b2234b092857d262ee5e0f24bf9942685",
+    "cases": 3,
+    "recovered": true
+  }
+}

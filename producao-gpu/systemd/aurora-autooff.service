@@ -1,0 +1,5 @@
+[Unit]
+Description=Aurora: desliga a máquina (Scaleway poweroff) após inatividade
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/aurora/autooff.py

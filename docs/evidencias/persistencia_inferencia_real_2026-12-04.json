@@ -1,0 +1,129 @@
+{
+ "phase": "verificar",
+ "time": "2026-12-04 16:14:40",
+ "list": {
+  "notes": [
+   "ac-ku-0001",
+   "ac-ku-0002",
+   "ac-ku-0003",
+   "ac-ku-0004",
+   "ac-ku-0005",
+   "ac-ku-0006"
+  ]
+ },
+ "probes": [
+  {
+   "note": "ac-ku-0004",
+   "memory": true,
+   "question": "Em Portugal, qual é o diploma base do licenciamento de obras, isto é, do regime jurídico da urbanização e edificação?",
+   "expected": "555/99",
+   "ms": 21171,
+   "memory_used": [
+    "ac-ku-0004"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "contains_expected": true,
+   "passed": true,
+   "answer": "O diploma base do licenciamento de obras, isto é, do regime jurídico da urbanização e edificação em Portugal, é o **Decreto-Lei n.º 555/99, de 16 de dezembro**, na redação atual, resultado da reforma Simplex pelo **Decreto-Lei n.º 10/2024, de 8 de janeiro**."
+  },
+  {
+   "note": "ac-ku-0004",
+   "memory": false,
+   "question": "Em Portugal, qual é o diploma base do licenciamento de obras, isto é, do regime jurídico da urbanização e edificação?",
+   "expected": "555/99",
+   "ms": 34047,
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "104/2008"
+   ],
+   "contains_expected": false,
+   "passed": false,
+   "answer": "Em Portugal, o **diploma base** do licenciamento de obras, isto é, do **regime jurídico da urbanização e edificação**, é o **Decreto-Lei n.º 104/2008, de 27 de Agosto**.\n\nEste Decreto-Lei estabelece o **regime jurídico da urbanização e da edificação**, definindo os princípios, os procedimentos e os diplomas que regulam a **licenciamento de obras**, incluindo a **urbanização**, a **construção**, a **reforma** e a **reutilização de edifícios**.\n\n### Principais aspectos do Decreto-Lei n.º 104/2008:\n- Define o **regime de licenciamento de obras** em edifícios e em áreas urbanas.\n- Estabelece os **critérios de avaliação** e **procedimentos** para a concessão de licenças.\n- Integra e atualiza o **Código da Construção e do Edifício**, que é o fundamento do regime jurídico da edificação.\n- Regula a **responsabilidade civil**, a **segurança**, a **qualidade** e a **sustentabilidade** das obras.\n- Estabelece a **organização do processo de licenciamento**, com a divisão entre **licenciamento de obras** e **licenciamento de urbanização**.\n\n### Importância:\nO Decreto-Lei n.º 104/2008 é o **instrumento legal fundamental** que estrutura o licenciamento de obras em Portugal, sendo o **diploma base** do regime jurídico da urbanização e edificação.\n\n---\n\n✅ **Resposta final: O Decreto-Lei n.º 104/2008, de 27 de Agosto.**"
+  },
+  {
+   "note": "ac-ku-0001",
+   "memory": true,
+   "question": "Num percurso acessível, que largura útil mínima devem ter os vãos de porta?",
+   "expected": "0,77",
+   "ms": 17281,
+   "memory_used": [
+    "ac-ku-0001"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "contains_expected": true,
+   "passed": true,
+   "answer": "Num percurso acessível, os vãos de porta devem ter largura útil não inferior a 0,77 m; em portas de batente/pivotantes mede-se com a porta aberta a 90°.\n\nFonte: Decreto-Lei n.º 163/2006, de 8 de agosto, Anexo, secção 4.9.1."
+  },
+  {
+   "note": "ac-ku-0001",
+   "memory": false,
+   "question": "Num percurso acessível, que largura útil mínima devem ter os vãos de porta?",
+   "expected": "0,77",
+   "ms": 32172,
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "contains_expected": false,
+   "passed": false,
+   "answer": "Em um percurso acessível, conforme estabelecido pelas normas de acessibilidade (como a **NBR 9635** – Norma Brasileira para acessibilidade em edificações, ou a **NBR 14250** – para acessibilidade em edificações públicas), os **vãos de porta** devem ter uma **largura útil mínima** para garantir o acesso de pessoas com deficiência, incluindo cadeirantes, pessoas com mobilidade reduzida, etc.\n\nA **largura útil mínima** para vãos de portas em um percurso acessível é:\n\n> **90 cm (90 centímetros)**\n\nEssa largura é considerada mínima para que pessoas com deficiência, especialmente cadeirantes, possam passar com segurança e conforto, sem necessidade de abrir a porta ou de se deslocar com dificuldade.\n\n### Observações importantes:\n- A **largura útil** refere-se à distância entre os lados da porta, medida no plano do piso, e inclui o espaço necessário para a passagem de pessoas com mobilidade reduzida.\n- Em portas com abertura de 90 cm, é recomendado que haja **um espaço de 15 cm de largura** (ou mais) para que a pessoa com cadeira de rodas possa passar com segurança.\n- Em locais com uso frequente, como corredores, salas de espera, ou áreas de acesso, a largura mínima de 90 cm é obrigatória para cumprir a norma de acessibilidade.\n\n✅ **Resposta final: 90 cm**.  \nPortanto, os vãos de porta devem ter **largura útil mínima de 90 cm** em um percurso acessível."
+  },
+  {
+   "note": "ac-ku-0002",
+   "memory": true,
+   "question": "Quais são o regime jurídico e o regulamento técnico de segurança contra incêndio em edifícios?",
+   "expected": "220/2008",
+   "ms": 55452,
+   "memory_used": [
+    "ac-ku-0002"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "contains_expected": true,
+   "passed": true,
+   "answer": "O regime jurídico e o regulamento técnico de segurança contra incêndio em edifícios (SCIE) em Portugal são definidos pelos seguintes diplomas na redação atual:\n\n- **Regime Jurídico da Segurança contra Incêndio em Edifícios (RJ-SCIE)**: Decreto-Lei n.º 220/2008, de 12 de novembro, na redação atual.  \n  Este diploma estabelece o quadro jurídico geral da segurança contra incêndio em edifícios, incluindo os princípios, obrigações e responsabilidades dos proprietários, ocupantes e construtores.\n\n- **Regulamento Técnico de Segurança contra Incêndio em Edifícios (RT-SCIE)**: Portaria n.º 1532/2008, de 29 de dezembro, na redação atual.  \n  Este regulamento estabelece as exigências técnicas específicas para a concepção, construção, utilização e manutenção de edifícios com vistas à prevenção e combate de incêndios.\n\n**Alterações conhecidas**:\n- Ao Decreto-Lei n.º 220/2008:  \n  - Decreto-Lei n.º 224/2015 (republica),  \n  - Decreto-Lei n.º 95/2019,  \n  - Lei n.º 123/2019,  \n  - Decreto-Lei n.º 9/2021.  \n\n- Ao Regulamento Técnico de Segurança contra Incêndio em Edifícios (RT-SCIE):  \n  - Lei n.º 13/2013,  \n  - Portaria n.º 135/2020,  \n  - Despacho n.º 8591/2022 (segundo lista da OE).\n\nOs diplomas mencionados estão integrados no **Diploma de Referência (DRE) consolidado** da Segurança contra Incêndio em Edifícios, publicado pela Ordem dos Engenheiros e atualizado conforme as alterações legislativas"
+  },
+  {
+   "note": "ac-ku-0002",
+   "memory": false,
+   "question": "Quais são o regime jurídico e o regulamento técnico de segurança contra incêndio em edifícios?",
+   "expected": "220/2008",
+   "ms": 42140,
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "14/2004",
+    "236/2001",
+    "600/1998"
+   ],
+   "contains_expected": false,
+   "passed": false,
+   "answer": "O **regime jurídico** e o **regulamento técnico de segurança contra incêndio em edifícios** no Brasil são definidos por uma série de normas e leis que visam prevenir, prevenir e combater incêndios, garantindo a segurança das pessoas e a integridade de edificações. Abaixo, apresento uma explicação clara e estruturada sobre esses dois aspectos:\n\n---\n\n## 🔹 1. **Regime Jurídico de Segurança Contra Incêndio em Edifícios**\n\nO regime jurídico é composto por **normas legais e regulamentares** que estabelecem obrigações e responsabilidades para os proprietários, gestores e construtores de edifícios.\n\n### ✅ Principais normas jurídicas:\n\n#### 1. **Lei nº 9.600/1998 – Lei de Segurança Contra Incêndio**\n- É a **base legal** do sistema de segurança contra incêndio no Brasil.\n- Estabelece que **todos os edifícios devem ter um sistema de segurança contra incêndio**, com planejamento, projeto, construção e manutenção adequados.\n- Define **obrigações dos proprietários e gestores** de edifícios em relação à prevenção de incêndios.\n\n#### 2. **Decreto nº 3.236/2001 – Regulamenta a Lei 9.600/1998**\n- Define os **requisitos técnicos** para a instalação e funcionamento de sistemas de segurança contra incêndio.\n- Estabelece **obrigações de projeto, construção, manutenção e inspeção** de edifícios.\n- Aplica-se a **todos os tipos de edifícios**, incluindo residenciais, comerciais, industriais e públicos.\n\n#### 3. **Resolução nº 14/2004 – do Conselho de Segurança do Ministério da Fazenda (CNS)**\n- Regulamenta a **aplicação da Lei 9.600/1998** em edifícios de uso comum.\n- Define **critérios para a classificação de risc"
+  }
+ ],
+ "calc": [
+  {
+   "question": "Calcula o volume de betão de uma sapata isolada de 1,80 m x 1,80 m x 0,50 m.",
+   "expected": "1.62",
+   "total": "1.62",
+   "ms": 15,
+   "passed": true,
+   "answer": "Volume total de betão: 1.62 m³ (1,80 m x 1,80 m x 0,50 m; base 1.62 m³ + 0%), calculado por motor determinístico."
+  },
+  {
+   "question": "Volume de betão para 4 sapatas de 1,20 x 1,20 x 0,40 m",
+   "expected": "2.304",
+   "total": "2.304",
+   "ms": 15,
+   "passed": true,
+   "answer": "Volume total de betão: 2.304 m³ (4 elementos de 1,20 m x 1,20 m x 0,40 m; base 2.304 m³ + 0%), calculado por motor determinístico."
+  }
+ ],
+ "summary": {
+  "persistencia_com_memoria": "3/3",
+  "sem_memoria": "0/3",
+  "calculo": "2/2"
+ }
+}

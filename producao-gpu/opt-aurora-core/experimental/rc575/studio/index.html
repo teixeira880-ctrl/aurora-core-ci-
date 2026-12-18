@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurora Studio</title>
+  <link rel="stylesheet" href="/studio.css">
+  <script src="/studio.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="mark" aria-hidden="true">✷</span><strong>Aurora <span>Studio</span></strong></div>
+    <nav aria-label="Áreas de trabalho">
+      <button type="button" class="selected" data-panel="project" aria-current="page"><span aria-hidden="true">▦</span> Empréstimos</button>
+      <button type="button" data-panel="science"><span aria-hidden="true">∑</span> Ciência</button>
+      <button type="button" data-panel="research"><span aria-hidden="true">⌕</span> Investigação</button>
+      <button type="button" data-panel="memory"><span aria-hidden="true">◈</span> Memória</button>
+      <button type="button" data-panel="code" hidden><span aria-hidden="true">⌘</span> Programação</button>
+      <button type="button" data-panel="chat" hidden><span aria-hidden="true">◌</span> Conversa</button>
+      <button type="button" data-panel="agents" hidden><span aria-hidden="true">◎</span> Planos</button>
+    </nav>
+    <div class="side-footer"><i id="service-dot" aria-hidden="true"></i><span id="service">A verificar o serviço</span></div>
+  </aside>
+  <main>
+    <header class="topbar"><span id="area">Projetos / Empréstimos</span><button type="button" class="button secondary" id="access">Configurar acesso</button><button type="button" class="button secondary" id="signout" hidden>Sair</button></header>
+    <section class="view" id="project">
+      <div class="hero"><h1>Empréstimos</h1><p>Consulte o inventário e registe a entrega e a devolução de equipamento.</p></div>
+      <div class="workspace">
+        <div class="column">
+          <section class="card">
+            <div class="card-header"><h2>Inventário</h2><button class="button quiet" id="refresh" type="button">Atualizar</button></div>
+            <div id="inventory" class="inventory"><p class="placeholder">Configure o acesso de projetos para consultar o inventário.</p></div>
+          </section>
+          <section class="card">
+            <div class="card-header"><h2>Empréstimos ativos</h2><span class="subtle" id="revision"></span></div>
+            <div id="loans"><p class="placeholder">O registo aparece após ligar ao projeto.</p></div>
+          </section>
+        </div>
+        <section class="card action-card">
+          <h2>Novo empréstimo</h2>
+          <form id="checkout">
+            <label>Equipamento<select name="sku" id="sku" required disabled><option value="">Consultar inventário</option></select></label>
+            <label>Responsável<input name="borrower" maxlength="40" placeholder="Nome de quem recebe" required></label>
+            <button type="submit" class="button primary" disabled>Registar empréstimo</button>
+          </form>
+          <p class="status" id="project-status" role="status"></p>
+        </section>
+      </div>
+    </section>
+    <section class="view" id="science" hidden>
+      <div class="hero"><h1>Ciência</h1><p>Calcule uma derivada ou um integral exato do polinómio interpolador.</p></div>
+      <div class="workspace">
+        <section class="card">
+          <h2>Dados e operação</h2>
+          <form id="calculate">
+            <label>Operação<select name="operation" id="operation"><option value="derivative">Derivada</option><option value="integral">Integral</option></select></label>
+            <div class="fields"><label>Nós<input name="nodes" value="0, 1, 2" required></label><label>Valores<input name="values" value="0, 1, 4" required></label></div>
+            <div class="fields" id="derivative-fields"><label>Ponto<input name="point" value="1"></label><label>Ordem<input name="order" type="number" min="1" value="1"></label></div>
+            <label id="bounds-field" hidden>Limites<input name="bounds" value="0, 2"></label>
+            <button class="button primary" type="submit">Calcular</button>
+          </form>
+        </section>
+        <section class="card result-card"><h2>Resultado</h2><output id="science-result" class="result" aria-live="polite">Introduza os dados para calcular.</output></section>
+      </div>
+    </section>
+    <section class="view" id="research" hidden>
+      <div class="hero"><h1>Investigação</h1><p>Encontre excertos verificáveis nas fontes locais do laboratório.</p></div>
+      <section class="card">
+        <form id="search" class="inline"><label>Termos de pesquisa<input name="query" placeholder="Ex. memória transacionais" required maxlength="240"></label><button class="button primary" type="submit">Pesquisar</button></form>
+      </section>
+      <div id="research-result" class="result-list" aria-live="polite"></div>
+    </section>
+    <section class="view" id="memory" hidden>
+      <div class="hero"><h1>Memória</h1><p>Consulte uma competência e a sua evidência de validação.</p></div>
+      <section class="card">
+        <form id="lookup" class="inline"><label>Identificador da competência<input name="id" pattern="[a-fA-F0-9]{64}" maxlength="64" required></label><button class="button primary" type="submit">Consultar</button></form>
+      </section>
+      <div id="memory-result" class="result-list" aria-live="polite"></div>
+    </section>
+    <section class="view" id="code" hidden>
+      <div class="hero"><h1>Programação</h1><p>Gere uma função Python e verifique o seu comportamento num ambiente isolado.</p></div>
+      <div class="workspace">
+        <div class="column">
+          <section class="card">
+            <h2>Novo rascunho</h2>
+            <form id="draft-form">
+              <label>Tarefa<textarea name="task" rows="3" maxlength="1200" placeholder="Descreva a função e as regras da entrada." required></textarea></label>
+              <label>Nome da função<input name="entry" pattern="[a-zA-Z_][a-zA-Z_0-9]{0,47}" maxlength="48" placeholder="nome_da_funcao" required></label>
+              <label>Casos em JSON<textarea name="cases" rows="5" spellcheck="false" maxlength="6000" required>[{"label":"exemplo","input":[1,2],"expected":3}]</textarea></label>
+              <p class="subtle">Use uma lista em input. Os resultados esperados ficam no verificador local.</p>
+              <button type="submit" class="button primary">Gerar e verificar</button>
+            </form>
+          </section>
+          <section class="card">
+            <h2>Consultar rascunho</h2>
+            <form id="open-draft" class="inline"><label>Identificador<input name="id" maxlength="32" pattern="[a-f0-9]{32}" required></label><button type="submit" class="button secondary">Abrir</button></form>
+          </section>
+        </div>
+        <section class="card">
+          <h2>Verificação</h2>
+          <div id="draft-details"><p class="placeholder">O rascunho e os resultados aparecem aqui.</p></div>
+          <button id="repair-draft" type="button" class="button secondary" disabled>Tentar corrigir</button>
+          <p id="draft-status" class="status" role="status"></p>
+        </section>
+      </div>
+    </section>
+    <section class="view" id="chat" hidden>
+      <div class="hero"><h1>Conversa</h1><p>Converse com o modelo local. O histórico pertence ao seu espaço.</p></div>
+      <section class="card">
+        <h2>Histórico</h2>
+        <div id="chat-history" class="transcript" aria-live="polite"><p class="placeholder">Ainda não há mensagens.</p></div>
+        <form id="chat-form" class="inline">
+          <label>Mensagem<textarea name="message" rows="2" maxlength="1000" required></textarea></label>
+          <button type="submit" class="button primary">Enviar</button>
+        </form>
+        <p id="chat-status" class="status" role="status"></p>
+      </section>
+    </section>
+    <section class="view" id="agents" hidden>
+      <div class="hero"><h1>Planos</h1><p>Reveja uma proposta e autorize cada etapa antes de a executar.</p></div>
+      <div class="workspace">
+        <div class="column">
+          <section class="card">
+            <h2>Novo plano</h2>
+            <form id="propose-plan"><label>Objetivo<textarea name="goal" rows="3" maxlength="500" required></textarea></label><label>Modo<select name="mode"><option value="single">Plano individual</option><option value="team">Delegação entre especialistas</option></select></label><button type="submit" class="button primary">Propor plano</button></form>
+          </section>
+          <section class="card">
+            <h2>Retomar plano</h2>
+            <form id="resume-plan" class="inline"><label>Identificador<input name="id" maxlength="32" pattern="[a-f0-9]{32}" required></label><button type="submit" class="button secondary">Abrir</button></form>
+          </section>
+        </div>
+        <section class="card">
+          <h2>Proposta e execução</h2>
+          <div id="plan-details"><p class="placeholder">Os passos aparecem aqui para revisão.</p></div>
+          <div class="plan-controls"><button id="save-plan" class="button secondary" type="button" disabled>Guardar plano</button><button id="advance-plan" class="button primary" type="button" disabled>Executar próxima etapa</button></div>
+          <p id="plan-status" class="status" role="status"></p>
+        </section>
+      </div>
+    </section>
+  </main>
+  <dialog id="access-dialog" aria-labelledby="access-title">
+    <form method="dialog" id="tokens">
+      <h2 id="access-title">Configurar acesso local</h2>
+      <p id="scope-help">Introduza os tokens das áreas a usar. A sessão guarda-os apenas em memória.</p>
+      <label id="identity-field" hidden>Token de identidade<input name="identity" type="password" maxlength="43" autocomplete="off"></label>
+      <div id="scope-fields">
+      <label>Empréstimos<input name="project" type="password" autocomplete="off"></label>
+      <label>Ciência<input name="science" type="password" autocomplete="off"></label>
+      <label>Investigação<input name="research" type="password" autocomplete="off"></label>
+      <label>Memória<input name="memory" type="password" autocomplete="off"></label>
+      </div>
+      <p id="access-status" class="status" role="status"></p>
+      <div class="dialog-actions"><button class="button secondary" value="cancel">Cancelar</button><button class="button primary" id="connect" value="connect">Ligar</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

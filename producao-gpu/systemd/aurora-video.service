@@ -1,0 +1,11 @@
+[Unit]
+Description=Aurora - gerador de videos (Wan 2.2 TI2V-5B, local)
+After=network.target
+[Service]
+Environment=HF_HOME=/opt/aurora-video/hf
+Environment=HF_HUB_OFFLINE=1
+Environment=PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+ExecStart=/opt/aurora-video/venv/bin/python /opt/aurora-video/servico_video.py
+Restart=on-failure
+[Install]
+WantedBy=multi-user.target

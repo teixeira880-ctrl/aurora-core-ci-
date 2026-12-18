@@ -1,0 +1,10 @@
+{
+  "profile": "reviewed hybrid reference",
+  "source_roles": {
+    "app": "local-model facade with an AST-normalized error dictionary",
+    "primitives": "trusted validation helper",
+    "policy.checkout": "authored repair for incorrect tuple ordering and loan state structure",
+    "policy.return_item": "reviewed implementation preserving loan-copy and delete behavior"
+  },
+  "autonomous_model_acceptance": false
+}

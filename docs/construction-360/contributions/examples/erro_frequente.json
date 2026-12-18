@@ -1,0 +1,9 @@
+{"_aviso": "EXEMPLO FICTÍCIO.",
+ "id": "exemplo-erro-1", "type": "frequent_error", "date": "2026-12-04", "basis": "individual_experience",
+ "contributor": {"name": "Contribuidor Exemplo", "role": "medidor (fictício)"},
+ "scope": {"specialty": "pintura"},
+ "body": {"capability": "construction.room.measurements",
+          "input": {"floor": {"unit": "m", "outline": [["0","0"],["4","0"],["4","3"],["0","3"]]}, "height": {"value": "2.5", "unit": "m"},
+                    "openings": [{"id": "porta", "kind": "door", "width": {"value": "0.9", "unit": "m"}, "height": {"value": "2.7", "unit": "m"}, "count": 1}]},
+          "expected_reason": "opening_taller_than_wall",
+          "explanation": "porta com altura de vão maior do que o pé-direito (erro de transcrição frequente)"}}

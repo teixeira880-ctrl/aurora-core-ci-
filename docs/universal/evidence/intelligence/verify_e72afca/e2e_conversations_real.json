@@ -1,0 +1,132 @@
+{
+ "runtime_label": "real weights, CPU 4 vCPU container, llama-cpp-python dev adapter, non-production runtime",
+ "started": "2026-12-09T02:22:16",
+ "checks": {
+  "ready": 200,
+  "context_recalled_47": true,
+  "edit_branch_answer_has_42": true,
+  "regenerate_status": 200,
+  "messages_kept": 7,
+  "other_key_get": 404,
+  "other_key_list_empty": true,
+  "pro_model_answered": true,
+  "engineering_has_46.224": true,
+  "cancel_status": "cancelled",
+  "runtime_aborted_generation": true,
+  "after_cancel_roles": [
+   "user",
+   "assistant",
+   "user"
+  ],
+  "after_cancel_next_turn_ok": true,
+  "after_cancel_next_turn_seconds": 1.63,
+  "gateway_restart_ready": 200,
+  "after_restart_messages": 7
+ },
+ "turns": [
+  {
+   "q": "O meu número da sorte é 47. Diz-me apenas: entendido.",
+   "status": 200,
+   "seconds": 1.47,
+   "answer": "Entendido.",
+   "model": "aurora-fast",
+   "mode": "fast",
+   "engines": null,
+   "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 6,
+    "total_tokens": 45
+   },
+   "core_request_id": "1ec8fe7de448413b862c97663a2804ed",
+   "message_id": "msg_cdbe56f2cc6edadbc1b8",
+   "user_message_id": "msg_4cbe7df15b8f084957ad"
+  },
+  {
+   "q": "Qual é o meu número da sorte? Responde só com o número.",
+   "status": 200,
+   "seconds": 0.9,
+   "answer": "47",
+   "model": "aurora-fast",
+   "mode": "fast",
+   "engines": null,
+   "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 4,
+    "total_tokens": 65
+   },
+   "core_request_id": "c06166aa960241009656eedb7a149b28",
+   "message_id": "msg_dd34804ee5658bd80208",
+   "user_message_id": "msg_cb91c3a84a6e5f0c2ba7"
+  },
+  {
+   "q": "Quanto é 6 vezes 7? Responde só com o número.",
+   "status": 200,
+   "seconds": 0.85,
+   "answer": "42.",
+   "model": "aurora-fast",
+   "mode": "fast",
+   "engines": null,
+   "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 5,
+    "total_tokens": 66
+   },
+   "core_request_id": "d0cb7f1fe7d045fc8dbf86ddc4771e98",
+   "message_id": "msg_6390cdef36e8c5349671",
+   "user_message_id": "msg_adb8e915fc419454c1c2"
+  },
+  {
+   "q": "Explica numa frase o que é o betão armado.",
+   "status": 200,
+   "seconds": 8.81,
+   "answer": "O betão armado é um material de construção composto por betão com armadura metálica inserida, utilizado para aumentar a resistência à tracção.",
+   "model": "aurora-pro",
+   "mode": "auto",
+   "engines": null,
+   "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 43,
+    "total_tokens": 60
+   },
+   "core_request_id": "b9f057342762456e80275b2598404393",
+   "message_id": "msg_4902ace3410dbb41a22f",
+   "user_message_id": "msg_e99fb4634269bbf918dc"
+  },
+  {
+   "q": "Volume de betão de uma laje com 240 m2 e 18 cm de espessura, com 7% de desperdício",
+   "status": 200,
+   "seconds": 11.16,
+   "answer": "Volume total de betão: 46.224 m³ (base 43.2 m³ + 7%), calculado por motor determinístico a partir de área = 240 m2; espessura = 18 cm; desperdício = 7%.",
+   "model": null,
+   "mode": "engineering",
+   "engines": [
+    "concrete"
+   ],
+   "usage": {
+    "input_tokens": 160,
+    "output_tokens": 55
+   },
+   "core_request_id": null,
+   "message_id": "msg_b4bd7296f4a63d6ba2e6",
+   "user_message_id": "msg_0ec489c2491c1158729c"
+  },
+  {
+   "q": "Depois de cancelar: quanto é 2 + 2? Responde só com o número.",
+   "status": 200,
+   "seconds": 1.63,
+   "answer": "4",
+   "model": "aurora-pro",
+   "mode": "auto",
+   "engines": null,
+   "usage": {
+    "prompt_tokens": 75,
+    "completion_tokens": 7,
+    "total_tokens": 82
+   },
+   "core_request_id": "0063ee33779d477c8cbd90dbfc532b9c",
+   "message_id": "msg_8f0ca37d206face3fff1",
+   "user_message_id": "msg_75faf2067c3daba5473a"
+  }
+ ],
+ "finished": "2026-12-09T02:22:49"
+}

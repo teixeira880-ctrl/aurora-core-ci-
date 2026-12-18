@@ -1,0 +1,1724 @@
+[
+ {
+  "id": "acadsharp",
+  "role": "code",
+  "type": "nuget",
+  "ref": "acadsharp/3.8.35"
+ },
+ {
+  "id": "acadsharp",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/DomCR/ACadSharp/90c6f871ff6f37a66170316ebd7a736c1b1ca828/LICENSE"
+ },
+ {
+  "id": "geometrygymifc",
+  "role": "code",
+  "type": "nuget",
+  "ref": "geometrygymifc_core/26.9.23"
+ },
+ {
+  "id": "geometrygymifc",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/GeometryGym/GeometryGymIFC/7fd30e21cdf34a6224ece09b8bf6a77aa2b7bd75/LICENSE"
+ },
+ {
+  "id": "system-memory",
+  "role": "code",
+  "type": "nuget",
+  "ref": "system.memory/4.6.3"
+ },
+ {
+  "id": "system-text-encoding-codepages",
+  "role": "code",
+  "type": "nuget",
+  "ref": "system.text.encoding.codepages/9.0.6"
+ },
+ {
+  "id": "dotnet-runtime",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/dotnet/runtime/main/LICENSE.TXT"
+ },
+ {
+  "id": "ollama",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE"
+ },
+ {
+  "id": "tesseract",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/main/LICENSE"
+ },
+ {
+  "id": "tessdata",
+  "role": "data-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/tesseract-ocr/tessdata/main/LICENSE"
+ },
+ {
+  "id": "tessdata-fast",
+  "role": "data-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/LICENSE"
+ },
+ {
+  "id": "cloudflared",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/cloudflare/cloudflared/master/LICENSE"
+ },
+ {
+  "id": "cpython",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/python/cpython/3.12/LICENSE"
+ },
+ {
+  "id": "wasm-language-runtimes",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/vmware-labs/webassembly-language-runtimes/main/LICENSE"
+ },
+ {
+  "id": "bge-m3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "BAAI/bge-m3"
+ },
+ {
+  "id": "granite-3.3-2b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-3.3-2b-instruct"
+ },
+ {
+  "id": "granite-3.3-8b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-3.3-8b-instruct"
+ },
+ {
+  "id": "mistral-7b-instruct-v0.3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "mistralai/Mistral-7B-Instruct-v0.3"
+ },
+ {
+  "id": "qwen2.5-coder-7b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen2.5-Coder-7B-Instruct"
+ },
+ {
+  "id": "qwen2.5-7b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen2.5-7B-Instruct"
+ },
+ {
+  "id": "qwen3-vl-4b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-VL-4B-Instruct"
+ },
+ {
+  "id": "qwen3-4b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-4B"
+ },
+ {
+  "id": "qwen3-4b-instruct-2507",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-4B-Instruct-2507"
+ },
+ {
+  "id": "spdx-MIT",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+ },
+ {
+  "id": "spdx-Apache-2.0",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/Apache-2.0.txt"
+ },
+ {
+  "id": "spdx-BSD-3-Clause",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/BSD-3-Clause.txt"
+ },
+ {
+  "id": "spdx-BSD-2-Clause",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/BSD-2-Clause.txt"
+ },
+ {
+  "id": "spdx-ISC",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/ISC.txt"
+ },
+ {
+  "id": "spdx-PostgreSQL",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/PostgreSQL.txt"
+ },
+ {
+  "id": "spdx-MPL-2.0",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MPL-2.0.txt"
+ },
+ {
+  "id": "spdx-LGPL-2.1-only",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/LGPL-2.1-only.txt"
+ },
+ {
+  "id": "spdx-LGPL-3.0-only",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/LGPL-3.0-only.txt"
+ },
+ {
+  "id": "spdx-GPL-2.0-only",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-2.0-only.txt"
+ },
+ {
+  "id": "spdx-GPL-3.0-only",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-3.0-only.txt"
+ },
+ {
+  "id": "spdx-AGPL-3.0-only",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/AGPL-3.0-only.txt"
+ },
+ {
+  "id": "spdx-PSF-2.0",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/PSF-2.0.txt"
+ },
+ {
+  "id": "spdx-CC-BY-4.0",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-4.0.txt"
+ },
+ {
+  "id": "spdx-CC-BY-NC-4.0",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-NC-4.0.txt"
+ },
+ {
+  "id": "spdx-CC-BY-SA-4.0",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-SA-4.0.txt"
+ },
+ {
+  "id": "spdx-EPL-2.0",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/EPL-2.0.txt"
+ },
+ {
+  "id": "spdx-BSL-1.0",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/BSL-1.0.txt"
+ },
+ {
+  "id": "spdx-Zlib",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/Zlib.txt"
+ },
+ {
+  "id": "spdx-MIT-CMU",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT-CMU.txt"
+ },
+ {
+  "id": "spdx-0BSD",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/0BSD.txt"
+ },
+ {
+  "id": "spdx-CC0-1.0",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC0-1.0.txt"
+ },
+ {
+  "id": "spdx-Unlicense",
+  "role": "canonical",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/Unlicense.txt"
+ },
+ {
+  "id": "bge-m3",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/FlagOpen/FlagEmbedding/master/LICENSE"
+ },
+ {
+  "id": "granite-3.3-2b-instruct",
+  "role": "code-text",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/ibm-granite/granite-3.3-language-models/main/LICENSE"
+ },
+ {
+  "id": "sam2.1-hiera-large",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/sam2.1-hiera-large"
+ },
+ {
+  "id": "sam3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/sam3"
+ },
+ {
+  "id": "sam3.1",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/sam3.1"
+ },
+ {
+  "id": "grounding-dino-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "IDEA-Research/grounding-dino-base"
+ },
+ {
+  "id": "dinov3-vitl16-pretrain-lvd1689m",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/dinov3-vitl16-pretrain-lvd1689m"
+ },
+ {
+  "id": "dinov2-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/dinov2-base"
+ },
+ {
+  "id": "florence-2-large",
+  "role": "weights",
+  "type": "hf",
+  "ref": "microsoft/Florence-2-large"
+ },
+ {
+  "id": "paddleocr-vl-1.8",
+  "role": "weights",
+  "type": "hf",
+  "ref": "PaddlePaddle/PaddleOCR-VL-1.8"
+ },
+ {
+  "id": "pp-ocrv5_server_rec",
+  "role": "weights",
+  "type": "hf",
+  "ref": "PaddlePaddle/PP-OCRv5_server_rec"
+ },
+ {
+  "id": "pp-doclayoutv3_safetensors",
+  "role": "weights",
+  "type": "hf",
+  "ref": "PaddlePaddle/PP-DocLayoutV3_safetensors"
+ },
+ {
+  "id": "deepseek-ocr-2",
+  "role": "weights",
+  "type": "hf",
+  "ref": "deepseek-ai/DeepSeek-OCR-2"
+ },
+ {
+  "id": "deepseek-ocr",
+  "role": "weights",
+  "type": "hf",
+  "ref": "deepseek-ai/DeepSeek-OCR"
+ },
+ {
+  "id": "glm-ocr",
+  "role": "weights",
+  "type": "hf",
+  "ref": "zai-org/GLM-OCR"
+ },
+ {
+  "id": "granite-docling-v2-2b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-docling-v2-2b"
+ },
+ {
+  "id": "granite-docling-258m",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-docling-258M"
+ },
+ {
+  "id": "docling-layout-heron",
+  "role": "weights",
+  "type": "hf",
+  "ref": "docling-project/docling-layout-heron"
+ },
+ {
+  "id": "docling-models",
+  "role": "weights",
+  "type": "hf",
+  "ref": "docling-project/docling-models"
+ },
+ {
+  "id": "olmocr-2-7b-1025",
+  "role": "weights",
+  "type": "hf",
+  "ref": "allenai/olmOCR-2-7B-1025"
+ },
+ {
+  "id": "mineru2.5-pro-2605-1.2b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "opendatalab/MinerU2.5-Pro-2605-1.2B"
+ },
+ {
+  "id": "mineru2.5-2509-1.2b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "opendatalab/MinerU2.5-2509-1.2B"
+ },
+ {
+  "id": "dots.ocr",
+  "role": "weights",
+  "type": "hf",
+  "ref": "dots-studio/dots.ocr"
+ },
+ {
+  "id": "hunyuanocr",
+  "role": "weights",
+  "type": "hf",
+  "ref": "tencent/HunyuanOCR"
+ },
+ {
+  "id": "trocr-base-printed",
+  "role": "weights",
+  "type": "hf",
+  "ref": "microsoft/trocr-base-printed"
+ },
+ {
+  "id": "lightonocr-3-1b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "lightonai/LightOnOCR-3-1B"
+ },
+ {
+  "id": "lightonocr-2-1b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "lightonai/LightOnOCR-2-1B"
+ },
+ {
+  "id": "unlimited-ocr-2",
+  "role": "weights",
+  "type": "hf",
+  "ref": "baidu/Unlimited-OCR-2"
+ },
+ {
+  "id": "chandra-ocr-2",
+  "role": "weights",
+  "type": "hf",
+  "ref": "datalab-to/chandra-ocr-2"
+ },
+ {
+  "id": "surya-ocr-2.5",
+  "role": "weights",
+  "type": "hf",
+  "ref": "datalab-to/surya-ocr-2.5"
+ },
+ {
+  "id": "nvidia-nemotron-parse-2.0",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nvidia/NVIDIA-Nemotron-Parse-2.0"
+ },
+ {
+  "id": "got-ocr-2.0-hf",
+  "role": "weights",
+  "type": "hf",
+  "ref": "stepfun-ai/GOT-OCR-2.0-hf"
+ },
+ {
+  "id": "vggt-1b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/VGGT-1B"
+ },
+ {
+  "id": "vggt-1b-commercial",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/VGGT-1B-Commercial"
+ },
+ {
+  "id": "map-anything-apache-v1",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/map-anything-apache-v1"
+ },
+ {
+  "id": "map-anything-v1",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/map-anything-v1"
+ },
+ {
+  "id": "dust3r_vitlarge_basedecoder_512_dpt",
+  "role": "weights",
+  "type": "hf",
+  "ref": "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt"
+ },
+ {
+  "id": "mast3r_vitlarge_basedecoder_512_catmlpdpt_metric",
+  "role": "weights",
+  "type": "hf",
+  "ref": "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric"
+ },
+ {
+  "id": "blast3r-matcher",
+  "role": "weights",
+  "type": "hf",
+  "ref": "naver/blast3r-matcher"
+ },
+ {
+  "id": "moge-3-vitl",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Ruicheng/moge-3-vitl"
+ },
+ {
+  "id": "moge-2-vitl-normal",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Ruicheng/moge-2-vitl-normal"
+ },
+ {
+  "id": "da3metric-large",
+  "role": "weights",
+  "type": "hf",
+  "ref": "depth-anything/DA3METRIC-LARGE"
+ },
+ {
+  "id": "da3-giant-1.1",
+  "role": "weights",
+  "type": "hf",
+  "ref": "depth-anything/DA3-GIANT-1.1"
+ },
+ {
+  "id": "depth-anything-v2-small-hf",
+  "role": "weights",
+  "type": "hf",
+  "ref": "depth-anything/Depth-Anything-V2-Small-hf"
+ },
+ {
+  "id": "depth-anything-v2-large",
+  "role": "weights",
+  "type": "hf",
+  "ref": "depth-anything/Depth-Anything-V2-Large"
+ },
+ {
+  "id": "depthpro2-l",
+  "role": "weights",
+  "type": "hf",
+  "ref": "apple/DepthPro2-L"
+ },
+ {
+  "id": "bge-reranker-v2-m3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "BAAI/bge-reranker-v2-m3"
+ },
+ {
+  "id": "qwen3-embedding-0.6b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-Embedding-0.6B"
+ },
+ {
+  "id": "qwen3-embedding-8b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-Embedding-8B"
+ },
+ {
+  "id": "qwen3-reranker-0.6b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-Reranker-0.6B"
+ },
+ {
+  "id": "qwen3-reranker-8b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-Reranker-8B"
+ },
+ {
+  "id": "qwen3-vl-embedding-2b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-VL-Embedding-2B"
+ },
+ {
+  "id": "qwen3-vl-reranker-2b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-VL-Reranker-2B"
+ },
+ {
+  "id": "colqwen2-v1.0",
+  "role": "weights",
+  "type": "hf",
+  "ref": "vidore/colqwen2-v1.0"
+ },
+ {
+  "id": "colpali-v1.3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "vidore/colpali-v1.3"
+ },
+ {
+  "id": "colqwen2.5-v0.2",
+  "role": "weights",
+  "type": "hf",
+  "ref": "vidore/colqwen2.5-v0.2"
+ },
+ {
+  "id": "nomic-embed-text-v2-moe",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nomic-ai/nomic-embed-text-v2-moe"
+ },
+ {
+  "id": "gte-multilingual-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Alibaba-NLP/gte-multilingual-base"
+ },
+ {
+  "id": "snowflake-arctic-embed-l-v2.0",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Snowflake/snowflake-arctic-embed-l-v2.0"
+ },
+ {
+  "id": "jina-embeddings-v3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "jinaai/jina-embeddings-v3"
+ },
+ {
+  "id": "jina-reranker-v3.5",
+  "role": "weights",
+  "type": "hf",
+  "ref": "jinaai/jina-reranker-v3.5"
+ },
+ {
+  "id": "mistral-multimodal-embed-1b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "mistralai/Mistral-Multimodal-Embed-1B"
+ },
+ {
+  "id": "embeddinggemma-2",
+  "role": "weights",
+  "type": "hf",
+  "ref": "google/embeddinggemma-2"
+ },
+ {
+  "id": "nemotron-3.5-rerank-1b-bf16",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nvidia/Nemotron-3.5-Rerank-1B-BF16"
+ },
+ {
+  "id": "mxbai-rerank-large-v2",
+  "role": "weights",
+  "type": "hf",
+  "ref": "mixedbread-ai/mxbai-rerank-large-v2"
+ },
+ {
+  "id": "gte-moderncolbert-v1",
+  "role": "weights",
+  "type": "hf",
+  "ref": "lightonai/GTE-ModernColBERT-v1"
+ },
+ {
+  "id": "qwen3.8-27b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3.8-27B"
+ },
+ {
+  "id": "qwen3.8-flash-next",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3.8-Flash-Next"
+ },
+ {
+  "id": "qwen4-35b-a3b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen4-35B-A3B"
+ },
+ {
+  "id": "qwen3.5-9b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3.5-9B"
+ },
+ {
+  "id": "qwen3-vl-8b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-VL-8B-Instruct"
+ },
+ {
+  "id": "deepseek-v4.1-flash",
+  "role": "weights",
+  "type": "hf",
+  "ref": "deepseek-ai/DeepSeek-V4.1-Flash"
+ },
+ {
+  "id": "deepseek-v4-pro-0813",
+  "role": "weights",
+  "type": "hf",
+  "ref": "deepseek-ai/DeepSeek-V4-Pro-0813"
+ },
+ {
+  "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
+ },
+ {
+  "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4"
+ },
+ {
+  "id": "nvidia-nemotron-nano-9b-v2",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nvidia/NVIDIA-Nemotron-Nano-9B-v2"
+ },
+ {
+  "id": "kimi-k3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "moonshotai/Kimi-K3"
+ },
+ {
+  "id": "kimi-linear-48b-a3b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "moonshotai/Kimi-Linear-48B-A3B-Instruct"
+ },
+ {
+  "id": "gpt-oss-20b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "openai/gpt-oss-20b"
+ },
+ {
+  "id": "gpt-oss-120b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "openai/gpt-oss-120b"
+ },
+ {
+  "id": "glm-5.3-flash",
+  "role": "weights",
+  "type": "hf",
+  "ref": "zai-org/GLM-5.3-Flash"
+ },
+ {
+  "id": "glm-5.3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "zai-org/GLM-5.3"
+ },
+ {
+  "id": "mistral-small-3.2-24b-instruct-2506",
+  "role": "weights",
+  "type": "hf",
+  "ref": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+ },
+ {
+  "id": "mistral-large-4-1t-a52b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "mistralai/Mistral-Large-4-1T-A52B"
+ },
+ {
+  "id": "mistral-medium-3.5-128b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "mistralai/Mistral-Medium-3.5-128B"
+ },
+ {
+  "id": "minimax-m3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "MiniMaxAI/MiniMax-M3"
+ },
+ {
+  "id": "granite-4.2-8b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-4.2-8b"
+ },
+ {
+  "id": "granite-4.2-30b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-4.2-30b"
+ },
+ {
+  "id": "granite-vision-5.0-4b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-vision-5.0-4b"
+ },
+ {
+  "id": "gemma-4-e4b-it",
+  "role": "weights",
+  "type": "hf",
+  "ref": "google/gemma-4-E4B-it"
+ },
+ {
+  "id": "gemma-4-31b-it",
+  "role": "weights",
+  "type": "hf",
+  "ref": "google/gemma-4-31B-it"
+ },
+ {
+  "id": "phi-4",
+  "role": "weights",
+  "type": "hf",
+  "ref": "microsoft/phi-4"
+ },
+ {
+  "id": "phi-4-mini-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "microsoft/Phi-4-mini-instruct"
+ },
+ {
+  "id": "aion-1.0-instruct-2.3b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "microsoft/Aion-1.0-Instruct-2.3B"
+ },
+ {
+  "id": "olmo-3-7b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "allenai/Olmo-3-7B-Instruct"
+ },
+ {
+  "id": "molmo3-8b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "allenai/Molmo3-8B"
+ },
+ {
+  "id": "aya-expanse-8b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "CohereLabs/aya-expanse-8b"
+ },
+ {
+  "id": "tiny-aya-global",
+  "role": "weights",
+  "type": "hf",
+  "ref": "CohereLabs/tiny-aya-global"
+ },
+ {
+  "id": "command-a-plus-05-2026-bf16",
+  "role": "weights",
+  "type": "hf",
+  "ref": "CohereLabs/command-a-plus-05-2026-bf16"
+ },
+ {
+  "id": "lfm3-1.7b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "LiquidAI/LFM3-1.7B"
+ },
+ {
+  "id": "lfm3-vl-2b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "LiquidAI/LFM3-VL-2B"
+ },
+ {
+  "id": "internvl3_5-8b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "OpenGVLab/InternVL3_5-8B"
+ },
+ {
+  "id": "minicpm-v-4.7-1b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "openbmb/MiniCPM-V-4.7-1B"
+ },
+ {
+  "id": "minicpm5-15b-a2.5b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "openbmb/MiniCPM5-15B-A2.5B"
+ },
+ {
+  "id": "ernie-5.5-flash-preview",
+  "role": "weights",
+  "type": "hf",
+  "ref": "baidu/ERNIE-5.5-Flash-Preview"
+ },
+ {
+  "id": "llama-4-scout-17b-16e-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "meta-llama/Llama-4-Scout-17B-16E-Instruct"
+ },
+ {
+  "id": "hy3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "tencent/Hy3"
+ },
+ {
+  "id": "step-3.7-flash",
+  "role": "weights",
+  "type": "hf",
+  "ref": "stepfun-ai/Step-3.7-Flash"
+ },
+ {
+  "id": "seed-oss-36b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ByteDance-Seed/Seed-OSS-36B-Instruct"
+ },
+ {
+  "id": "flux.2-klein-4b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "black-forest-labs/FLUX.2-klein-4B"
+ },
+ {
+  "id": "flux.2-dev",
+  "role": "weights",
+  "type": "hf",
+  "ref": "black-forest-labs/FLUX.2-dev"
+ },
+ {
+  "id": "z-image-turbo",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Tongyi-MAI/Z-Image-Turbo"
+ },
+ {
+  "id": "wan2.2-ti2v-5b-diffusers",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
+ },
+ {
+  "id": "trellis.2-4b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "microsoft/TRELLIS.2-4B"
+ },
+ {
+  "id": "whisper-large-v3-turbo",
+  "role": "weights",
+  "type": "hf",
+  "ref": "openai/whisper-large-v3-turbo"
+ },
+ {
+  "id": "qwen3-tts-12hz-1.7b-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+ },
+ {
+  "id": "hunyuan3d-2.1",
+  "role": "weights",
+  "type": "hf",
+  "ref": "tencent/Hunyuan3D-2.1"
+ },
+ {
+  "id": "cosmos3-nano",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nvidia/Cosmos3-Nano"
+ },
+ {
+  "id": "gr00t-n1.7-3b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nvidia/GR00T-N1.7-3B"
+ },
+ {
+  "id": "cosmos-reason2-2b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nvidia/Cosmos-Reason2-2B"
+ },
+ {
+  "id": "pypi-ifcopenshell",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "ifcopenshell"
+ },
+ {
+  "id": "pypi-pythonocc-core",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "pythonocc-core"
+ },
+ {
+  "id": "pypi-shapely",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "shapely"
+ },
+ {
+  "id": "pypi-open3d",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "open3d"
+ },
+ {
+  "id": "pypi-trimesh",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "trimesh"
+ },
+ {
+  "id": "pypi-ezdxf",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "ezdxf"
+ },
+ {
+  "id": "pypi-manifold3d",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "manifold3d"
+ },
+ {
+  "id": "pypi-gmsh",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "gmsh"
+ },
+ {
+  "id": "pypi-openseespy",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "openseespy"
+ },
+ {
+  "id": "pypi-sympy",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "sympy"
+ },
+ {
+  "id": "pypi-scipy",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "scipy"
+ },
+ {
+  "id": "pypi-numpy",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "numpy"
+ },
+ {
+  "id": "pypi-ortools",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "ortools"
+ },
+ {
+  "id": "pypi-z3-solver",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "z3-solver"
+ },
+ {
+  "id": "pypi-highspy",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "highspy"
+ },
+ {
+  "id": "pypi-cvxpy",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "cvxpy"
+ },
+ {
+  "id": "pypi-pint",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "pint"
+ },
+ {
+  "id": "pypi-docling",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "docling"
+ },
+ {
+  "id": "pypi-paddleocr",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "paddleocr"
+ },
+ {
+  "id": "pypi-python-doctr",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "python-doctr"
+ },
+ {
+  "id": "pypi-rapidocr",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "rapidocr"
+ },
+ {
+  "id": "pypi-mineru",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "mineru"
+ },
+ {
+  "id": "pypi-qdrant-client",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "qdrant-client"
+ },
+ {
+  "id": "pypi-pymilvus",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "pymilvus"
+ },
+ {
+  "id": "pypi-pgvector",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "pgvector"
+ },
+ {
+  "id": "pypi-graphiti-core",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "graphiti-core"
+ },
+ {
+  "id": "pypi-graphrag",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "graphrag"
+ },
+ {
+  "id": "pypi-openhands-ai",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "openhands-ai"
+ },
+ {
+  "id": "pypi-browser-use",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "browser-use"
+ },
+ {
+  "id": "pypi-langgraph",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "langgraph"
+ },
+ {
+  "id": "pypi-smolagents",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "smolagents"
+ },
+ {
+  "id": "pypi-dspy",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "dspy"
+ },
+ {
+  "id": "pypi-crewai",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "crewai"
+ },
+ {
+  "id": "pypi-pydantic-ai",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "pydantic-ai"
+ },
+ {
+  "id": "pypi-crawl4ai",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "crawl4ai"
+ },
+ {
+  "id": "pypi-mcp",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "mcp"
+ },
+ {
+  "id": "pypi-langfuse",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "langfuse"
+ },
+ {
+  "id": "pypi-unsloth",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "unsloth"
+ },
+ {
+  "id": "pypi-axolotl",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "axolotl"
+ },
+ {
+  "id": "pypi-trl",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "trl"
+ },
+ {
+  "id": "pypi-peft",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "peft"
+ },
+ {
+  "id": "pypi-nemo-toolkit",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "nemo-toolkit"
+ },
+ {
+  "id": "pypi-deepspeed",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "deepspeed"
+ },
+ {
+  "id": "pypi-torch",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "torch"
+ },
+ {
+  "id": "pypi-transformers",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "transformers"
+ },
+ {
+  "id": "pypi-vllm",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "vllm"
+ },
+ {
+  "id": "pypi-sglang",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "sglang"
+ },
+ {
+  "id": "pypi-tensorrt-llm",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "tensorrt-llm"
+ },
+ {
+  "id": "pypi-llama-cpp-python",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "llama-cpp-python"
+ },
+ {
+  "id": "pypi-ray",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "ray"
+ },
+ {
+  "id": "pypi-triton",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "triton"
+ },
+ {
+  "id": "pypi-onnxruntime",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "onnxruntime"
+ },
+ {
+  "id": "pypi-flash-attn",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "flash-attn"
+ },
+ {
+  "id": "pypi-bitsandbytes",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "bitsandbytes"
+ },
+ {
+  "id": "pypi-accelerate",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "accelerate"
+ },
+ {
+  "id": "pypi-lerobot",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "lerobot"
+ },
+ {
+  "id": "pypi-nvidia-physicsnemo",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "nvidia-physicsnemo"
+ },
+ {
+  "id": "pypi-eppy",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "eppy"
+ },
+ {
+  "id": "pypi-newton-physics",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "newton-physics"
+ },
+ {
+  "id": "pypi-sentence-transformers",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "sentence-transformers"
+ },
+ {
+  "id": "pypi-pillow",
+  "role": "code-meta",
+  "type": "pypi",
+  "ref": "pillow"
+ },
+ {
+  "id": "freecad",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/LICENSE"
+ },
+ {
+  "id": "openfoam",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/OpenFOAM/OpenFOAM-dev/master/COPYING"
+ },
+ {
+  "id": "lean4",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/leanprover/lean4/master/LICENSE"
+ },
+ {
+  "id": "blender",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/blender/blender/main/COPYING"
+ },
+ {
+  "id": "libredwg",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/LibreDWG/libredwg/master/COPYING"
+ },
+ {
+  "id": "cgal",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/CGAL/cgal/master/LICENSE.md"
+ },
+ {
+  "id": "calculix",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/Dhondtguido/CalculiX/master/LICENSE"
+ },
+ {
+  "id": "energyplus",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/NREL/EnergyPlus/develop/LICENSE.txt"
+ },
+ {
+  "id": "isaaclab",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/LICENSE"
+ },
+ {
+  "id": "qdrant",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/qdrant/qdrant/master/LICENSE"
+ },
+ {
+  "id": "milvus",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/milvus-io/milvus/master/LICENSE"
+ },
+ {
+  "id": "pgvector-ext",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/pgvector/pgvector/master/LICENSE"
+ },
+ {
+  "id": "apache-age",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/apache/age/master/LICENSE"
+ },
+ {
+  "id": "llama.cpp",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/LICENSE"
+ },
+ {
+  "id": "deerflow",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/bytedance/deer-flow/main/LICENSE"
+ },
+ {
+  "id": "code-aster",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/aster-solver/code_aster/main/LICENSE"
+ },
+ {
+  "id": "ifcopenshell-src",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/IfcOpenShell/IfcOpenShell/v0.8.0/COPYING.LESSER"
+ },
+ {
+  "id": "occt",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/master/LICENSE_LGPL_21.txt"
+ },
+ {
+  "id": "occt-exception",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/master/OCCT_LGPL_EXCEPTION.txt"
+ },
+ {
+  "id": "mineru-src",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/opendatalab/MinerU/master/LICENSE.md"
+ },
+ {
+  "id": "smolagents-src",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/huggingface/smolagents/main/LICENSE"
+ },
+ {
+  "id": "dspy-src",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/stanfordnlp/dspy/main/LICENSE"
+ },
+ {
+  "id": "crewai-src",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/crewAIInc/crewAI/main/LICENSE"
+ },
+ {
+  "id": "axolotl-src",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/axolotl-ai-cloud/axolotl/main/LICENSE"
+ },
+ {
+  "id": "colmap",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/colmap/colmap/main/LICENSE.txt"
+ },
+ {
+  "id": "ros2-rclcpp",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/ros2/rclcpp/rolling/LICENSE"
+ },
+ {
+  "id": "dolfinx",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/FEniCS/dolfinx/main/COPYING.LESSER"
+ },
+ {
+  "id": "openseespy-src",
+  "role": "code",
+  "type": "raw",
+  "ref": "https://raw.githubusercontent.com/OpenSees/OpenSees/master/LICENSE.md"
+ },
+ {
+  "id": "base-vidore--colqwen2-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "vidore/colqwen2-base"
+ },
+ {
+  "id": "base-vidore--colqwen2.5-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "vidore/colqwen2.5-base"
+ },
+ {
+  "id": "base-ibm-granite--granite-4.0-1b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-4.0-1b"
+ },
+ {
+  "id": "base-alibaba-nlp--gte-modernbert-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Alibaba-NLP/gte-modernbert-base"
+ },
+ {
+  "id": "base-facebook--dinov2-large",
+  "role": "weights",
+  "type": "hf",
+  "ref": "facebook/dinov2-large"
+ },
+ {
+  "id": "base-nomic-ai--nomic-embed-text-v2-moe-unsupervised",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nomic-ai/nomic-embed-text-v2-moe-unsupervised"
+ },
+ {
+  "id": "base-qwen--qwen2.5-vl-7b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen2.5-VL-7B-Instruct"
+ },
+ {
+  "id": "base-paddlepaddle--pp-doclayoutv3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "PaddlePaddle/PP-DocLayoutV3"
+ },
+ {
+  "id": "base-qwen--qwen3-0.6b-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-0.6B-Base"
+ },
+ {
+  "id": "base-qwen--qwen3-8b-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-8B-Base"
+ },
+ {
+  "id": "base-qwen--qwen3-vl-2b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-VL-2B-Instruct"
+ },
+ {
+  "id": "base-baidu--ernie-5.5-flash-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "baidu/ERNIE-5.5-Flash-Base"
+ },
+ {
+  "id": "base-ibm-granite--granite-4.1-30b-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-4.1-30b-base"
+ },
+ {
+  "id": "base-ibm-granite--granite-4.1-8b-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-4.1-8b-base"
+ },
+ {
+  "id": "base-ibm-granite--granite-4.1-3b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-4.1-3b"
+ },
+ {
+  "id": "base-google--siglip2-so400m-patch16-384",
+  "role": "weights",
+  "type": "hf",
+  "ref": "google/siglip2-so400m-patch16-384"
+ },
+ {
+  "id": "base-opengvlab--internvl3_5-8b-mpo",
+  "role": "weights",
+  "type": "hf",
+  "ref": "OpenGVLab/InternVL3_5-8B-MPO"
+ },
+ {
+  "id": "base-mistralai--mistral-small-3.1-24b-base-2503",
+  "role": "weights",
+  "type": "hf",
+  "ref": "mistralai/Mistral-Small-3.1-24B-Base-2503"
+ },
+ {
+  "id": "base-qwen--qwen3-8b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-8B"
+ },
+ {
+  "id": "base-google--siglip2-so400m-patch14-384",
+  "role": "weights",
+  "type": "hf",
+  "ref": "google/siglip2-so400m-patch14-384"
+ },
+ {
+  "id": "base-allenai--olmo-3-7b-instruct-dpo",
+  "role": "weights",
+  "type": "hf",
+  "ref": "allenai/Olmo-3-7B-Instruct-DPO"
+ },
+ {
+  "id": "base-qwen--qwen3.5-9b-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3.5-9B-Base"
+ },
+ {
+  "id": "base-openai--whisper-large-v3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "openai/whisper-large-v3"
+ },
+ {
+  "id": "base-qwen--qwen2.5-vl-3b-instruct",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen2.5-VL-3B-Instruct"
+ },
+ {
+  "id": "base-nomic-ai--nomic-xlm-2048",
+  "role": "weights",
+  "type": "hf",
+  "ref": "nomic-ai/nomic-xlm-2048"
+ },
+ {
+  "id": "base-baidu--ernie-4.5-0.3b-pt",
+  "role": "weights",
+  "type": "hf",
+  "ref": "baidu/ERNIE-4.5-0.3B-PT"
+ },
+ {
+  "id": "base-ibm-granite--granite-3.3-2b-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-3.3-2b-base"
+ },
+ {
+  "id": "base-ibm-granite--granite-3.3-8b-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "ibm-granite/granite-3.3-8b-base"
+ },
+ {
+  "id": "base-mistralai--mistral-7b-v0.3",
+  "role": "weights",
+  "type": "hf",
+  "ref": "mistralai/Mistral-7B-v0.3"
+ },
+ {
+  "id": "base-qwen--qwen2.5-7b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen2.5-7B"
+ },
+ {
+  "id": "base-qwen--qwen2.5-coder-7b",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen2.5-Coder-7B"
+ },
+ {
+  "id": "base-qwen--qwen3-4b-base",
+  "role": "weights",
+  "type": "hf",
+  "ref": "Qwen/Qwen3-4B-Base"
+ }
+]

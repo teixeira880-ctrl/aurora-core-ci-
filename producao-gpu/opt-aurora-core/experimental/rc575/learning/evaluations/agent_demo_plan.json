@@ -1,0 +1,26 @@
+{
+  "goal": "Recuperar uma passagem do roadmap e verificar um cálculo racional em dois passos",
+  "steps": [
+    {
+      "id": "evidence",
+      "tool": "research_search",
+      "arguments": {"query": "memória transacionais", "limit": 1}
+    },
+    {
+      "id": "area",
+      "tool": "science_exact",
+      "arguments": {"operation": "integral", "nodes": [0, 2], "values": [0, 2], "bounds": [0, 2]}
+    },
+    {
+      "id": "slope",
+      "tool": "science_exact",
+      "arguments": {
+        "operation": "derivative",
+        "nodes": [0, 1, 2],
+        "values": [0, 1, 4],
+        "order": 1,
+        "point": {"from_step": "area", "field": "value"}
+      }
+    }
+  ]
+}

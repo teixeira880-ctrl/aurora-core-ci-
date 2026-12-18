@@ -1,0 +1,128 @@
+{
+  "seed": 59120,
+  "source_sha256": "7dd98bffe306975b566629dfaa55855e048623a5683b5b4178ff9c12429f4189",
+  "total": 15,
+  "passed": 15,
+  "rows": [
+    {
+      "operation": "sum",
+      "plant": "Iris",
+      "expected": "24403/100",
+      "observed": "24403/100",
+      "matched_count": 19,
+      "passed": true
+    },
+    {
+      "operation": "minimum",
+      "plant": "Iris",
+      "expected": "-29/10",
+      "observed": "-29/10",
+      "matched_count": 19,
+      "passed": true
+    },
+    {
+      "operation": "maximum",
+      "plant": "Iris",
+      "expected": "2957/100",
+      "observed": "2957/100",
+      "matched_count": 19,
+      "passed": true
+    },
+    {
+      "operation": "mean",
+      "plant": "Iris",
+      "expected": "24403/1900",
+      "observed": "24403/1900",
+      "matched_count": 19,
+      "passed": true
+    },
+    {
+      "operation": "count",
+      "plant": "Iris",
+      "expected": "19",
+      "observed": "19",
+      "matched_count": 19,
+      "passed": true
+    },
+    {
+      "operation": "sum",
+      "plant": "Tulip",
+      "expected": "7231/50",
+      "observed": "7231/50",
+      "matched_count": 15,
+      "passed": true
+    },
+    {
+      "operation": "minimum",
+      "plant": "Tulip",
+      "expected": "-22/5",
+      "observed": "-22/5",
+      "matched_count": 15,
+      "passed": true
+    },
+    {
+      "operation": "maximum",
+      "plant": "Tulip",
+      "expected": "1403/50",
+      "observed": "1403/50",
+      "matched_count": 15,
+      "passed": true
+    },
+    {
+      "operation": "mean",
+      "plant": "Tulip",
+      "expected": "7231/750",
+      "observed": "7231/750",
+      "matched_count": 15,
+      "passed": true
+    },
+    {
+      "operation": "count",
+      "plant": "Tulip",
+      "expected": "15",
+      "observed": "15",
+      "matched_count": 15,
+      "passed": true
+    },
+    {
+      "operation": "sum",
+      "plant": "Fern",
+      "expected": "1541/4",
+      "observed": "1541/4",
+      "matched_count": 26,
+      "passed": true
+    },
+    {
+      "operation": "minimum",
+      "plant": "Fern",
+      "expected": "-403/100",
+      "observed": "-403/100",
+      "matched_count": 26,
+      "passed": true
+    },
+    {
+      "operation": "maximum",
+      "plant": "Fern",
+      "expected": "727/25",
+      "observed": "727/25",
+      "matched_count": 26,
+      "passed": true
+    },
+    {
+      "operation": "mean",
+      "plant": "Fern",
+      "expected": "1541/104",
+      "observed": "1541/104",
+      "matched_count": 26,
+      "passed": true
+    },
+    {
+      "operation": "count",
+      "plant": "Fern",
+      "expected": "26",
+      "observed": "26",
+      "matched_count": 26,
+      "passed": true
+    }
+  ]
+}

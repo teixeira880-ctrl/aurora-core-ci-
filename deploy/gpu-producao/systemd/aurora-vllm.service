@@ -1,0 +1,11 @@
+[Unit]
+Description=Aurora vLLM (modelo rápido aurora-4b, mesmo GGUF do Ollama)
+After=network.target ollama.service
+[Service]
+Environment=HF_HUB_OFFLINE=1
+Environment=VLLM_NO_USAGE_STATS=1
+ExecStart=/opt/aurora-vllm/venv-gguf/bin/vllm serve /opt/aurora-vllm/aurora-4b.gguf --tokenizer /opt/aurora-vllm/tokenizer --hf-config-path /opt/aurora-vllm/tokenizer --served-model-name aurora-4b --host 127.0.0.1 --port 8799 --gpu-memory-utilization 0.18 --max-model-len 32768 --enable-prefix-caching --disable-log-requests
+Restart=on-failure
+RestartSec=20
+[Install]
+WantedBy=multi-user.target

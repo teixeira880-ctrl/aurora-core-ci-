@@ -1,0 +1,7 @@
+FAIL disconnect kills job child AND grandchild 1
+PASS worker counts the cancellation {'pid': None, 'cancelled': 1, 'timeouts': 0, 'completed': 0, 'by_class': {'cpu': {'pid': None, 'busy': False}, 'gpu': {'pid': None, 'busy': False}, 'audio': {'pid': None, 'busy': False}}}
+PASS worker accepts new work right after cancel (lock released) 422
+FAIL job deadline -> 504 and tree killed (504, 1)
+PASS isolated op returns normally (table.analyze) 200
+3 / 5
+rc=1

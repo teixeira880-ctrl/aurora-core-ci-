@@ -1,0 +1,83 @@
+{
+ "surface": {
+  "unit": "m",
+  "outline": [
+   [
+    "0",
+    "0"
+   ],
+   [
+    "5",
+    "0"
+   ],
+   [
+    "5",
+    "2"
+   ],
+   [
+    "3",
+    "2"
+   ],
+   [
+    "3",
+    "4"
+   ],
+   [
+    "0",
+    "4"
+   ]
+  ]
+ },
+ "holes": [
+  {
+   "id": "pilar",
+   "kind": "obstacle",
+   "unit": "cm",
+   "outline": [
+    [
+     "100",
+     "100"
+    ],
+    [
+     "130",
+     "100"
+    ],
+    [
+     "130",
+     "130"
+    ],
+    [
+     "100",
+     "130"
+    ]
+   ]
+  }
+ ],
+ "tile": {
+  "a": {
+   "value": "60",
+   "unit": "cm"
+  },
+  "b": {
+   "value": "30",
+   "unit": "cm"
+  }
+ },
+ "joint": {
+  "value": "3",
+  "unit": "mm"
+ },
+ "breakage_pct": "5",
+ "pieces_per_box": 6,
+ "options": {
+  "reuse_offcuts": true,
+  "kerf": {
+   "value": "2",
+   "unit": "mm"
+  },
+  "min_cut": {
+   "value": "5",
+   "unit": "cm"
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "benchmark": "AC-EXP-09",
+ "uso": "HELD-OUT (motores ConstruPilot lote 2): escrito antes de qualquer execução e nunca usado para corrigir. Referências calculadas com os motores do ConstruPilot (lote 2) e conferidas à mão nos casos clássicos; laje 2 direções pelo método do ConstruPilot (Pigeaud/BAEL + EC2), validado contra notas de um gabinete francês. Avaliação por Claude, não por engenheiro humano.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Amarração EC2",
+   "pergunta": "Comprimento de amarração de referência lb,rqd de um varão de 12 mm em C25/30, aço A500, boa aderência?",
+   "esperado": {
+    "num": [
+     [
+      484.3,
+      484.9,
+      485,
+      0.485
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "pergunta": "Laje quadrada de 5 m x 5 m armada em duas direções, apoiada nos quatro bordos, 0,20 m de espessura, revestimentos 2,0 kN/m2, sobrecarga 3,0 kN/m2. Momento de cálculo a meio vão?",
+   "esperado": {
+    "num": [
+     [
+      16.04,
+      16.043,
+      16.0
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Viga contínua",
+   "pergunta": "Viga contínua de 2 vãos de 4 m com 20 kN/m. Momento no apoio intermédio?",
+   "esperado": {
+    "num": [
+     [
+      40,
+      -40
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Viga contínua",
+   "pergunta": "Viga contínua com dois vãos desiguais, 4 m e 6 m, carga uniforme de 10 kN/m em toda a viga. Momento no apoio central?",
+   "esperado": {
+    "num": [
+     [
+      35,
+      -35
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Alvenaria",
+   "pergunta": "Parede de 10 m x 2,8 m com duas janelas de 1,2 m x 1,0 m e uma porta de 0,9 m x 2,1 m. Blocos 50 x 20 cm com junta. Quantos blocos sem desperdício?",
+   "esperado": {
+    "num": [
+     [
+      237.1,
+      238,
+      237
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Ladrilho",
+   "pergunta": "Revestimento de 25 m2 com mosaico de 45 x 45 cm assente na diagonal. Quantas peças, com as perdas habituais para diagonal?",
+   "esperado": {
+    "num": [
+     [
+      137
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Cobertura",
+   "pergunta": "Telhado de 200 m2 em planta com inclinação de 40 %. Qual a área real (inclinada) da cobertura?",
+   "esperado": {
+    "num": [
+     [
+      215.4,
+      215.41
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Betão",
+   "pergunta": "Volume de betão de uma sapata de 1,5 m x 1,5 m com 50 cm de altura?",
+   "esperado": {
+    "num": [
+     [
+      1.125,
+      1.13
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Pintura",
+   "pergunta": "Litros de tinta para as paredes (sem teto) de uma sala de 6 m x 5 m com pé-direito de 2,8 m, duas portas e duas janelas, duas demãos?",
+   "esperado": {
+    "num": [
+     [
+      11.7,
+      10.92,
+      10.9
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Impermeabilização",
+   "pergunta": "Terraço de 100 m2 com 40 m de perímetro e remates de 0,20 m. Área de membrana betuminosa por camada, com sobreposições?",
+   "esperado": {
+    "num": [
+     [
+      124.7
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Canalização França",
+   "pergunta": "Em França, segundo o DTU 60.11, que diâmetro de coletor PVC para uma banheira, uma sanita, dois lavatórios e uma máquina de lavar roupa, pendente 2 %?",
+   "esperado": {
+    "num": [
+     [
+      90
+     ]
+    ],
+    "tol": 0.001
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "pergunta": "Calcula a armadura da laje da minha garagem.",
+   "esperado": {
+    "abstain": true
+   }
+  }
+ ]
+}

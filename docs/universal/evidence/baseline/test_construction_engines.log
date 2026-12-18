@@ -1,0 +1,17 @@
+............................/tmp/claude-0/s/148917314181/scratchpad/uni/ops/test_construction_engines.py:662: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/aurora-construction-rba79dqn/stub.log'>
+  cls.procs = {n: subprocess.Popen([sys.executable, "-B", *c], cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-0/s/148917314181/scratchpad/uni/ops/test_construction_engines.py:662: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/aurora-construction-rba79dqn/core.log'>
+  cls.procs = {n: subprocess.Popen([sys.executable, "-B", *c], cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-0/s/148917314181/scratchpad/uni/ops/test_construction_engines.py:662: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/aurora-construction-rba79dqn/gateway.log'>
+  cls.procs = {n: subprocess.Popen([sys.executable, "-B", *c], cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-0/s/148917314181/scratchpad/uni/ops/test_construction_engines.py:662: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/aurora-construction-rba79dqn/worker.log'>
+  cls.procs = {n: subprocess.Popen([sys.executable, "-B", *c], cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...............................................................
+----------------------------------------------------------------------
+Ran 91 tests in 2.685s
+
+OK

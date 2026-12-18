@@ -1,0 +1,11 @@
+[Unit]
+Description=Aurora voz Sopro (PT-PT, voz da Sofia Seabra) 127.0.0.1:8811
+After=network.target
+[Service]
+WorkingDirectory=/opt/aurora-sopro
+Environment=HOME=/root PYTHONUNBUFFERED=1 SOPRO_PORTA=8811
+ExecStart=/scratch/vozteste/venv/bin/python /opt/aurora-sopro/servico_sopro.py
+Restart=always
+RestartSec=10
+[Install]
+WantedBy=multi-user.target

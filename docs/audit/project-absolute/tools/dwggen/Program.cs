@@ -1,0 +1,10 @@
+using ACadSharp; using ACadSharp.IO; using ACadSharp.Entities; using ACadSharp.Tables; using CSMath;
+var doc = new CadDocument();
+var layer = new Layer("PAREDES"); doc.Layers.Add(layer);
+doc.Entities.Add(new Line { StartPoint = new XYZ(0,0,0), EndPoint = new XYZ(5,0,0), Layer = layer });
+var pl = new LwPolyline { IsClosed = true, Layer = layer };
+foreach (var (x,y) in new[]{(0.0,0.0),(4.0,0.0),(4.0,3.0),(0.0,3.0)}) pl.Vertices.Add(new LwPolyline.Vertex(new XY(x,y)));
+doc.Entities.Add(pl);
+doc.Entities.Add(new Circle { Center = new XYZ(10,10,0), Radius = 1.5 });
+using (var w = new DwgWriter(args[0], doc)) w.Write();
+Console.WriteLine("ok");

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/148917314181/scratchpad/uni/aurora_unified/tests/supervisor_test.py", line 45, in <module>
+    start_sv(); c = httpx.Client(base_url=B, timeout=30)
+    ^^^^^^^^^^
+  File "/tmp/claude-0/s/148917314181/scratchpad/uni/aurora_unified/tests/supervisor_test.py", line 19, in start_sv
+    sv = subprocess.Popen([sys.executable, "-m", "supervisor.service"], cwd="/home/claude/core", stdout=open(L + "/supervisor.out", "ab"), stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, start_new_session=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/core'
+rc=1

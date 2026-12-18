@@ -1,0 +1,647 @@
+{
+ "protocol": "memory-recall-v1",
+ "method": "worker.recall (lexical)",
+ "summary": {
+  "lexical": {
+   "n": 27,
+   "hit_at_3": 25,
+   "top1": 25,
+   "queries_with_wrong_notes": 1
+  },
+  "paraphrase": {
+   "n": 17,
+   "hit_at_3": 2,
+   "top1": 2,
+   "queries_with_wrong_notes": 0
+  },
+  "negative": {
+   "n": 8,
+   "abstained": 6,
+   "top1": 6,
+   "queries_with_wrong_notes": 2
+  }
+ },
+ "rows": [
+  {
+   "q": "Como se chama o meu cão?",
+   "kind": "lexical",
+   "gold": [
+    "n01"
+   ],
+   "got": [
+    "n01"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que idade tem o Tejo?",
+   "kind": "lexical",
+   "gold": [
+    "n01"
+   ],
+   "got": [
+    "n01"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o nome do meu animal de estimação?",
+   "kind": "paraphrase",
+   "gold": [
+    "n01"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "A que sou alérgico?",
+   "kind": "lexical",
+   "gold": [
+    "n02"
+   ],
+   "got": [
+    "n02"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Posso comer marisco num jantar de grupo?",
+   "kind": "paraphrase",
+   "gold": [
+    "n02"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Qual é a minha profissão?",
+   "kind": "paraphrase",
+   "gold": [
+    "n03"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Em que cidade fica a empresa onde trabalho?",
+   "kind": "lexical",
+   "gold": [
+    "n03"
+   ],
+   "got": [
+    "n03"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "O que estuda a minha filha Inês?",
+   "kind": "lexical",
+   "gold": [
+    "n04"
+   ],
+   "got": [
+    "n04"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Em que universidade anda a mais velha?",
+   "kind": "paraphrase",
+   "gold": [
+    "n04"
+   ],
+   "got": [
+    "n04"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "A que horas prefiro reuniões?",
+   "kind": "lexical",
+   "gold": [
+    "n05"
+   ],
+   "got": [
+    "n05"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Posso marcar-te uma chamada às 18h?",
+   "kind": "paraphrase",
+   "gold": [
+    "n05"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Que carro tenho?",
+   "kind": "lexical",
+   "gold": [
+    "n06"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "O meu automóvel é elétrico?",
+   "kind": "paraphrase",
+   "gold": [
+    "n06"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Quando faço anos?",
+   "kind": "lexical",
+   "gold": [
+    "n07"
+   ],
+   "got": [
+    "n07"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é a data do meu aniversário?",
+   "kind": "paraphrase",
+   "gold": [
+    "n07"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Há quantos anos sou vegetariano?",
+   "kind": "lexical",
+   "gold": [
+    "n08"
+   ],
+   "got": [
+    "n08"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que restaurante me recomendas, tendo em conta que não como carne?",
+   "kind": "paraphrase",
+   "gold": [
+    "n08"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Qual é o meu clube de futebol?",
+   "kind": "lexical",
+   "gold": [
+    "n09"
+   ],
+   "got": [
+    "n09"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Por que equipa torço?",
+   "kind": "paraphrase",
+   "gold": [
+    "n09"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Em que andar moro em Matosinhos?",
+   "kind": "lexical",
+   "gold": [
+    "n10"
+   ],
+   "got": [
+    "n10"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "A minha casa tem elevador?",
+   "kind": "paraphrase",
+   "gold": [
+    "n10"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Quando é a entrega da obra da Rua das Flores?",
+   "kind": "lexical",
+   "gold": [
+    "n11"
+   ],
+   "got": [
+    "n11"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o prazo do projeto da Rua das Flores?",
+   "kind": "paraphrase",
+   "gold": [
+    "n11"
+   ],
+   "got": [
+    "n11"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o fornecedor de betão habitual?",
+   "kind": "lexical",
+   "gold": [
+    "n12"
+   ],
+   "got": [
+    "n12"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "A quem costumo encomendar o betão pronto?",
+   "kind": "paraphrase",
+   "gold": [
+    "n12"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Que Eurocódigo uso para vigas?",
+   "kind": "lexical",
+   "gold": [
+    "n13"
+   ],
+   "got": [
+    "n13"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que norma sigo no dimensionamento de vigas de betão?",
+   "kind": "paraphrase",
+   "gold": [
+    "n13"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Como se chama a minha mulher?",
+   "kind": "lexical",
+   "gold": [
+    "n14"
+   ],
+   "got": [
+    "n14",
+    "n04"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": [
+    "n04"
+   ]
+  },
+  {
+   "q": "Qual é a profissão da Marta?",
+   "kind": "lexical",
+   "gold": [
+    "n14"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Prefiro ir de avião ou de comboio para Lisboa?",
+   "kind": "paraphrase",
+   "gold": [
+    "n15"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Qual é o código do portão da obra de Gaia?",
+   "kind": "lexical",
+   "gold": [
+    "n16"
+   ],
+   "got": [
+    "n16"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Como bebo o café?",
+   "kind": "lexical",
+   "gold": [
+    "n17"
+   ],
+   "got": [
+    "n17"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Ponho açúcar no café?",
+   "kind": "lexical",
+   "gold": [
+    "n17"
+   ],
+   "got": [
+    "n17"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que instrumento toco?",
+   "kind": "paraphrase",
+   "gold": [
+    "n18"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Quem é o meu médico de família?",
+   "kind": "lexical",
+   "gold": [
+    "n19"
+   ],
+   "got": [
+    "n19"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Para onde envio as faturas da empresa?",
+   "kind": "lexical",
+   "gold": [
+    "n20"
+   ],
+   "got": [
+    "n20"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que estilo de resposta prefiro?",
+   "kind": "lexical",
+   "gold": [
+    "n21"
+   ],
+   "got": [
+    "n21"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o orçamento máximo da cozinha?",
+   "kind": "lexical",
+   "gold": [
+    "n22"
+   ],
+   "got": [
+    "n22"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quanto posso gastar a remodelar a cozinha?",
+   "kind": "paraphrase",
+   "gold": [
+    "n22"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Quando é a reunião semanal da equipa?",
+   "kind": "lexical",
+   "gold": [
+    "n23"
+   ],
+   "got": [
+    "n23"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que língua estou a aprender?",
+   "kind": "lexical",
+   "gold": [
+    "n24"
+   ],
+   "got": [
+    "n24"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Porque estou a estudar alemão?",
+   "kind": "lexical",
+   "gold": [
+    "n24"
+   ],
+   "got": [
+    "n24"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o meu tipo de sangue?",
+   "kind": "lexical",
+   "gold": [
+    "n25"
+   ],
+   "got": [
+    "n25"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Posso doar sangue a qualquer pessoa?",
+   "kind": "paraphrase",
+   "gold": [
+    "n25"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Qual é a capital da Austrália?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Como se chama o meu gato?",
+   "kind": "negative",
+   "gold": [],
+   "got": [
+    "n01"
+   ],
+   "hit": false,
+   "top1": false,
+   "wrong": [
+    "n01"
+   ]
+  },
+  {
+   "q": "Qual é a resistência do betão C30/37?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o meu número de contribuinte?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que filme vi ontem?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quantos filhos tem o meu irmão?",
+   "kind": "negative",
+   "gold": [],
+   "got": [
+    "n01"
+   ],
+   "hit": false,
+   "top1": false,
+   "wrong": [
+    "n01"
+   ]
+  },
+  {
+   "q": "Qual é a password do wifi?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Explica a lei de Ohm.",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  }
+ ]
+}

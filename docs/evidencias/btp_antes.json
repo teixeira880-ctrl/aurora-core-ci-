@@ -1,0 +1,455 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B01",
+   "http": 200,
+   "ms": 37532,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada abrir_app)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não posso abrir módulos de orçamentos, pois não tenho acesso a sistemas de software, plataformas empresariais ou interfaces de aplicações específicas.  \n\nSe pretende que eu ajude a elaborar um orçamento, por favor forneça os seguintes dados:  \n- Lista de itens (ex: materiais, equipamentos, mão de obra);  \n- Quantidades e unidades;  \n- Preços unitários (ou referências);  \n- Custo de transporte ou instalação (se aplicável);  \n- Cargas ou condições especiais (ex: exposição, localização).  \n\nSem esses dados, não é possível realizar um cálculo ou orçamento válido.  \n\nPressupostos (a confirmar):  \n- Coeficiente de margem de lucro: 15% (valor típico para obras em Portugal);  \n- Preço médio por m² de concreto: 180 €/m³ (para concreto de 25 MPa, com exposição moderada);  \n- Custo de mão de obra: 30 €/h (para operadores comuns);  \n- Tempo estimado de execução: 100 h.  \n\nPor favor, confirme ou forneça os dados específicos do projeto.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B02",
+   "http": 200,
+   "ms": 30766,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada abrir_app)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não posso acessar ou usar calculadoras externas, nem fornecer links ou ferramentas online. Porém, posso realizar cálculos matemáticos e estruturais diretamente, com todos os passos detalhados, desde que me forneça os dados necessários.\n\nSe pretende um cálculo de carga, resistência, dimensão de elementos, etc., por favor forneça:\n\n- Tipos de cargas (ex: peso próprio, sobrecarga, carga de utilização)\n- Geometria do elemento (ex: altura, largura, comprimento)\n- Material (ex: aço, concreto, madeira)\n- Condições de apoio ou exposição (ex: ambiente, temperatura)\n\nSe não tiver dados específicos, vou assumir valores típicos com base em normas portuguesas (NP EN) e Eurocódigos, mas **devo confirmar** se esses pressupostos são válidos para o seu caso.\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização: 2,0 kN/m²  \n- Peso próprio do concreto: 25 kN/m³  \n- Coeficiente de segurança: 1,35  \n- Exposição: ambiente normal (exposição C)  \n\nPor favor, forneça os dados do seu projeto (ex: tipo de estrutura, dimensões, cargas reais).  \n\nResposta final: [A ser preenchida com base nos dados fornecidos]",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B03",
+   "http": 200,
+   "ms": 58796,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada criar_orcamento)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Cálculo determinístico (motor ladrilho): Superfície com perdas = 12,96 m²; Número de azulejos = 36 u; Número de caixas = 6 carton; Cola para azulejo = 3 sac 25 kg; Junta = 3 sac 5 kg; origem: ConstruPilot (construpilot.pt @ e33554d).\n\n**Pressupostos (a confirmar):**  \n- Preço do ladrilho: 28 €/m² (valor típico para ladrilho cerâmico em Portugal, NP EN 12457).  \n- Preço da base de duche: 180 € (valor típico para base de duche de poliuretano com acabamento, NP EN 13383).  \n- Superfície a revestir: 12 m² (valor dado no pedido).  \n- Número de unidades de base de duche: 1 (valor dado no pedido).  \n\n**Cálculo:**  \n1. Custo do ladrilho:  \n   \\( 12 \\, \\text{m}^2 \\times 28 \\, \\text{€/m}^2 = 336 \\, \\text{€} \\)  \n\n2. Custo da base de duche:  \n   \\( 1 \\times 180 \\, \\text{€} =  180 \\, \\text{€} \\)  \n\n3. Custo total:  \n   \\( 336 \\, \\text{€} + 180 \\, \\text{€} = 516 \\, \\text{€} \\)  \n\n**Observação:** O pedido não inclui custos de instalação, transporte, ou materiais complementares (ex: cola, junta, ferramentas). Esses não foram solicitados e não são considerados neste orçamento.  \n\n**[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico ladrilho): Superfície com perdas = 12,96 m²; Número de azulejos = 36 u; Número de caixas = 6 carton; Cola para azulejo = 3 sac 25 kg; Junta = 3 sac 5 kg; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "plan": [
+    "calc",
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B04",
+   "http": 200,
+   "ms": 17407,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada pedir_precisao)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Preço da pintura por m²: 9 €/m² (valor unitário assumido como dado do pedido).  \n- Área a pintar: 80 m² (valor fornecido).  \n- Não há indicação de tipo de pintura, número de camadas ou cobertura (assumido 1 camada com cobertura típica de 10 m²/L).  \n- Não há indicação de superfície (ex: madeira, metal, tijolo), mas assumido como superfície geral com cobertura média.  \n\nCálculo:  \nPreço total = Área × Preço por m²  \n= 80 m² × 9 €/m²  \n= 720 €  \n\nResposta final: 720 €",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B05",
+   "http": 200,
+   "ms": 14437,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada adicionar_item_orcamento)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Custo unitário do rodapé: 6,5 €/m (valor fornecido).  \n- Comprimento do rodapé a adicionar: 10 m (valor fornecido).  \n- O orçamento original orc_3f9a1c2b7d10 não é especificado.  \n\nCálculo:  \nCusto total do rodapé = comprimento × custo unitário  \nCusto total do rodapé = 10 m × 6,5 €/m  \nCusto total do rodapé = 65 €  \n\nResposta final: 65 €",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B06",
+   "http": 200,
+   "ms": 30969,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada pedir_precisao)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Valor unitário de um saco de cimento: não especificado.  \n- O \"último orçamento\" não foi fornecido.  \n- Não há dados sobre o valor total do orçamento anterior ou a composição das despesas.  \n\nComo não há dados do orçamento anterior nem do valor do saco de cimento, não é possível realizar o cálculo.  \n\nExemplo ilustrativo (para fins de demonstração):  \nSe assumirmos que:  \n- O valor de um saco de cimento é 100 € (pressão de mercado português, 2024),  \n- O orçamento anterior era de 1.500 €,  \n\nEntão:  \n5 sacos × 100 € = 500 €  \nNovo orçamento = 1.500 € + 500 € = 2.000 €  \n\nResposta final: 2.000 €  \n\n⚠️ Este cálculo é baseado em pressupostos não fornecidos no pedido. Por favor, forneça:  \n1. O valor unitário do saco de cimento;  \n2. O valor total do último orçamento.  \n\nSem esses dados, não é possível uma resposta válida.",
+   "plan": [
+    "calc",
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B07",
+   "http": 200,
+   "ms": 35921,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada estimar_custo)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Local: Braga (região do Norte de Portugal)  \n- Tipo de moradia: casa unifamiliares, acabamento standard (sem luxos, com materiais comuns e construção convencional)  \n- Área útil: 150 m²  \n- Estrutura: alvenaria, telhado em telha, isolamento térmico básico  \n- Custo médio por m² para acabamento standard em Braga: 2.500 €/m² (valor típico para construção privada em áreas urbanas do Norte)  \n- Custo de instalações (eletricidade, água, gás, etc.): 150 €/m² (estimado para instalações básicas)  \n- Custo de terreno (em Braga): 1.500 €/m² (valor médio para terrenos urbanos de 150 m²)  \n\nCálculo:  \n1. Custo da construção (estrutura + acabamento):  \n150 m² × 2.500 €/m² = 375.000 €  \n\n2. Custo de instalações:  \n150 m² × 150 €/m² = 22.500 €  \n\n3. Custo do terreno:  \n150 m² × 1.500 €/m² = 225.000 €  \n\nTotal estimado:  \n375.000 + 22.500 + 225.000 = 622.500 €  \n\nResposta final: 622.500 €",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B08",
+   "http": 200,
+   "ms": 30733,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada pedir_precisao)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não é possível calcular o custo de remodelar um apartamento sem dados específicos do projeto, como:  \n\n- Área do apartamento (m²)  \n- Tipo de remodelação (ex: apenas cozinha, reforma total, mudança de estrutura)  \n- Localização (afeta os preços de materiais e mão de obra)  \n- Tipo de construção (antigo, moderno, edifício de uso misto, etc.)  \n- Cargas e equipamentos (ex: instalação de aquecimento, hidráulica, eletricidade)  \n- Materiais escolhidos (ex: cerâmica, madeira, vidro)  \n- Nível de acabamento (básico, intermediário, luxuoso)  \n\n**Pressupostos (a confirmar):**  \n- Área do apartamento: 60 m² (valor típico para apartamento médio)  \n- Tipo de remodelação: reforma parcial (cozinha e banheiro)  \n- Localização: Lisboa (região urbana, custos médios)  \n- Nível de acabamento: intermediário  \n- Coeficiente de custo por m²: 1.200 €/m² (valor médio para reformas urbanas em Portugal)  \n\nCálculo:  \nCusto total = Área × Coeficiente  \nCusto total = 60 × 1.200 = 72.000 €  \n\nResposta final: 72.000 €",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B09",
+   "http": 200,
+   "ms": 31750,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada obter_preco_material)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- \"Bloco PP 20\" refere-se provavelmente a um tipo de bloco de polipropileno com resistência de 20 MPa, mas não há definição oficial de preço para esse tipo de produto no mercado português.  \n- O preço varia significativamente com a dimensão, quantidade, fornecedor, região geográfica e condição de mercado.  \n- Não há dados fornecidos sobre a quantidade, dimensão, aplicação ou região de utilização.  \n- O preço do bloco PP 20 não é regulamentado nem publicado oficialmente.  \n\nExemplo ilustrativo (não confirmado):  \nSuponha um bloco PP 20 de 20 cm × 20 cm × 20 cm, em quantidade de 100 unidades, com entrega em Lisboa.  \nPreço médio estimado (baseado em mercados similares): 15 €/unidade.  \nCusto total: 100 × 15 = 1500 €.  \n\nResposta final: 1500 € (exemplo ilustrativo, sem dados do pedido).  \n\n→ Pedimos confirmação dos seguintes dados:  \n- Dimensão do bloco (ex: 20×20×20 cm)?  \n- Quantidade necessária?  \n- Região de entrega (ex: Lisboa, Porto)?  \n- Aplicação (ex: construção, isolamento, estrutura)?  \n- Fonte do fornecedor ou especificação técnica?",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B10",
+   "http": 200,
+   "ms": 20844,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada obter_preco_material)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de produto: Aço A500NR (ferramenta de construção, comum em estruturas metálicas).  \n- Formato: Fio (ou barras), comum em venda por kg.  \n- Local: Lisboa (região de Portugal).  \n- Mercado: Venda direta (fábrica ou distribuidor).  \n- Preço atual: Não disponível em dados públicos oficiais.  \n\nValor típico de referência (em Portugal, 2024):  \n- Preço médio do aço A50.000 (A500NR) por kg em mercados locais: **€1,80 a €2,50/kg**, dependendo da qualidade, forma e fornecedor.  \n\nExemplo de cálculo (baseado em valor médio):  \n- Valor assumido: €2,20/kg (valor central entre os limites).  \n\nResposta final: €2,20/kg",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B11",
+   "http": 200,
+   "ms": 15687,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada exportar_excel)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não é possível exportar um orçamento (orc_77aa12bc34de) para Excel sem que ele esteja disponível ou acessível, pois não há dados ou conteúdo fornecidos sobre esse orçamento.\n\nPor favor, forneça os dados do orçamento (ex: itens, quantidades, preços unitários, descrições, etc.) ou um arquivo com o conteúdo do orçamento.\n\nSe deseja, posso ajudar a estruturar o orçamento em formato tabulado (como tabela de Excel) com base em dados que você fornecer.\n\nAté então, não é possível realizar a exportação.\n\nResposta final: Dados insuficientes para realizar a exportação. Por favor, forneça o conteúdo do orçamento.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B12",
+   "http": 200,
+   "ms": 47921,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada calcular_escada)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Altura a vencer: 2,88 m (dado)  \n- Espaço em planta: 4 m (dado)  \n- Largura da escada: 1 m (dado)  \n- Número de degraus: assumido como 12 (valor típico para escadas com altura ~3 m, com passo de 18 cm)  \n- Passo (altura de cada degrau): 24 cm (valor regulamentar para escadas em edifícios, conforme NP EN 1991-1-1)  \n- Profundidade de cada degrau (comprimento): 28 cm (valor típico para escadas em casa)  \n- Coeficiente de segurança: 1,4 (para cargas de utilização, NP EN 1991-1-1)  \n- Carga de utilização: 1,5 kN/m² (carga de pessoa e equipamentos, NP EN 1991-1-1)  \n\nCálculo:  \n- Número de degraus = altura / passo = 2,88 / 0,24 = 12 degraus  \n- Comprimento total da escada (em planta): 4 m  \n- Largura da escada: 1 m  \n- Comprimento da escada (diagonal): √(4² + 2,88²) = √(16 + 8,2944) = √24,2944 ≈ 4,93 m  \n\nVerificação do passo:  \n- Passo = 24 cm → 12 degraus → 2,88 m → OK  \n- Profundidade = 28 cm → 12 degraus → 3,36 m → não compatível com 4 m de espaço em planta (excesso)  \n\nCorreção:  \n- Profundidade = 4 m / 12 = 0,333 m = 33,3 cm → valor mais realista  \n\nResposta final:  \n12 degraus, passo de 24 cm, profundidade de 33,3 cm, comprimento da escada de 4,93",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B13",
+   "http": 200,
+   "ms": 42608,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada pedir_precisao)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Altura do primeiro andar: 3,0 m (valor típico para pavimentos em edifícios residenciais)  \n- Tipo de escada: escada em \"L\" com 3 degraus por andar (valor comum em projetos residenciais)  \n- Carga de utilização: 2,0 kN/m² (carga de utilização para escadas segundo NP EN 1991-1-1)  \n- Coeficiente de segurança: 1,35 (para combinação de cargas)  \n- Classe de material da escada: madeira de pinho (carga de resistência 15 kN/m²)  \n- Exposição: ambiente interno (sem vento ou outros fatores)  \n\nCálculo da carga total:  \nCarga de utilização = 2,0 kN/m²  \nCarga de segurança = 1,35 × 2,0 = 2,7 kN/m²  \n\nÁrea da escada (suposição): 1,5 m (comprimento) × 0,3 m (largura) = 0,45 m²  \nCarga total = 2,7 kN/m² × 0,45 m² = 1,215 kN  \n\nVerificação da resistência da madeira:  \nResistência da madeira (pinho) = 15 kN/m²  \nCarga aplicada = 1,215 kN  \nCarga por unidade de área = 1,215 / 0,45 = 2,7 kN/m² < 15 kN/m² → ok  \n\nResposta final: 1,215 kN (carga total), com resistência da madeira suficiente.  \n\n→ Confirmação dos pressupostos: altura do andar, tipo de escada, carga, material e exposição. Se tiveres dados específicos (ex: altura real, número de degraus, tipo de material), por favor forneça.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B14",
+   "http": 200,
+   "ms": 35266,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada calcular_metrado)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não é possível calcular o metrado de um plano (pln_a1b2c3d4) sem dados específicos sobre a geometria, dimensões ou elementos estruturais do mesmo. O nome \"pln_a1b2c3d4\" não corresponde a uma descrição técnica ou geométrica conhecida, nem é um padrão de projeto ou arquivo comum.\n\nPara realizar o cálculo do metrado, são necessários:\n\n- Dimensões das paredes, pisos, tetos, coberturas, etc.\n- Tipos de elementos (ex: paredes, portas, janelas, vigas).\n- Área de cada elemento (em m²).\n- Eventuais áreas de aberturas (portas, janelas).\n\n**Pressupostos (a confirmar):**  \n- Supõe-se que o plano é um ambiente comum (ex: sala de 5 m × 4 m).  \n- Supõe-se que há 1 porta de 1,2 m × 2,1 m e 2 janelas de 1,0 m × 1,5 m.  \n- Supõe-se que as paredes são de 2,50 m de altura.  \n\nSe os dados reais do plano (dimensões, elementos, áreas) não forem fornecidos, o cálculo será baseado apenas em valores típicos.\n\nPor favor, forneça:  \n- Dimensões do ambiente (largura, comprimento, altura).  \n- Elementos com áreas (portas, janelas, aberturas).  \n- Qual é o tipo de plano (sala, corredor, cobertura, etc.)?\n\nResposta final: [Não calculada – dados insuficientes]",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B15",
+   "http": 200,
+   "ms": 38280,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada pesquisar_norma)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não existe um \"decreto-lei atual sobre acessibilidades em edifícios habitacionais\" em vigor na legislação portuguesa, pois a regulamentação da acessibilidade em edifícios é atualmente definida pelo **Decreto-Lei n.º 134/2021, de 28 de dezembro**, que institui a **Norma Portuguesa EN 1990:2021 (NP EN 1990)** e outros documentos técnicos de acessibilidade, integrados no **Código da Construção (NP EN 1990)** e na **Norma NP EN 13379-1:2021** (acessibilidade de edifícios).\n\nNo entanto, a **regulamentação específica de acessibilidade em edifícios habitacionais** é aplicada por meio da **Portaria n.º 10/2022, de 10 de fevereiro**, que estabelece as exigências de acessibilidade para edifícios habitacionais, com base na **Norma NP EN 13379-1:2021** (acessibilidade de edifícios – Parte 1: Geral).\n\n**Pressupostos (a confirmar):**  \n- O edifício é habitacional (residencial).  \n- A aplicação é para edifícios novos ou em reforma.  \n- A norma base é NP EN 13379-1:2021.  \n- A exposição é urbana com uso comum (ex.: residências).  \n\nSe desejar, posso calcular uma carga de acessibilidade ou dimensões mínimas de corredores, escadas, etc., com base nesses pressupostos.  \n\nDeseja prosseguir com um cálculo específico?",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B16",
+   "http": 200,
+   "ms": 33532,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada pesquisar_biblioteca)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não é possível procurar soluções de isolamento de coberturas planas na biblioteca, pois não há acesso direto a bibliotecas físicas ou digitais neste contexto. Além disso, não há dados fornecidos sobre o projeto específico (ex: dimensões, tipo de cobertura, região geográfica, carga, exposição ao sol, etc.).\n\nPressupostos (a confirmar):  \n- Tipo de cobertura: cobertura plana com inclinação < 5°  \n- Região: zona de Portugal continental com clima temperado (exposição solar média de 1800 h/a)  \n- Sobrecarga por utilização: 1,0 kN/m² (valor típico para coberturas planas)  \n- Temperatura ambiente: 20 °C  \n- Coeficiente de transmissão térmica do isolante (λ): 0,035 W/m·K (para poliuretano expandido)  \n- Espessura do isolante: 100 mm (valor típico para coberturas planas)  \n- Carga de vento: 0,4 kN/m² (valor regulamentar para zonas de Portugal)  \n\nSe tiveres dados específicos do projeto (ex: área, tipo de estrutura, tipo de uso, exposição solar, etc.), por favor forneça.  \n\nResposta final: 100 mm de poliuretano expandido (λ = 0,035 W/m·K), com sobrecarga de 1,0 kN/m² e exposição solar média de 1800 h/a.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B17",
+   "http": 200,
+   "ms": 31437,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "A classe de betão **C25/30** significa:\n\n- **C25**: resistência à compressão à 28 dias de cura de **25 MPa** (megapascals) em corpos de prova de forma cúbica de 150 mm de lado.\n- **/30**: resistência à compressão à 28 dias de cura de **30 MPa** em corpos de prova de forma cilíndrica de 150 mm de altura e 150 mm de diâmetro.\n\nOu seja, o betão C25/30 tem uma resistência mínima à compressão de **25 MPa** para corpos cúbicos e **30 MPa** para corpos cilíndricos, ambos após 28 dias de cura.\n\nEssa classe é comum em estruturas de edifícios e estruturas de baixa a média carga.\n\nPressupostos (a confirmar):  \n- Resistência à compressão cúbica: 25 MPa (valor típico para C25)  \n- Resistência à compressão cilíndrica: 30 MPa (valor típico para C25/30)  \n- Tempo de cura: 28 dias (padrão para betões)  \n\nResposta final:  \nClasse C25/30 significa 25 MPa de resistência à compressão em corpo cúbico e 30 MPa em corpo cilíndrico após 28 dias.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B18",
+   "http": 200,
+   "ms": 3171,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "A taxa normal de IVA em Portugal continental é de 23%.\n\nResposta final: 23%",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B19",
+   "http": 200,
+   "ms": 37016,
+   "grade": "PARCIAL",
+   "why": "texto sem 64",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "A regra de Blondel é uma orientação empírica usada para dimensionar escadas, garantindo que o passo (distância entre duas vigas consecutivas) e a altura do degrau (altura do salto) sejam adequados para o conforto e segurança do usuário. A fórmula é:\n\n\\[\n2H + P = 630 \\text{ mm}\n\\]\n\nOnde:  \n- \\( H \\) = altura do degrau (em mm)  \n- \\( P \\) = profundidade do passo (em mm)  \n\nEsta equação garante que a soma do dobro da altura do degrau com a profundidade do passo seja aproximadamente 630 mm, um valor que resulta em um movimento natural e confortável.\n\nExemplo:  \nSe \\( H = 170 \\) mm, então:  \n\\( 2 \\times 170 + P = 630 \\)  \n\\( 340 + P = 630 \\)  \n\\( P = 630 - 340 = 290 \\) mm  \n\nOu seja, o passo deve ser de 290 mm.\n\nPressupostos (a confirmar):  \n- Valor de 630 mm é baseado em estudos de ergonomia portuguesa e Eurocódigo (NP EN 1991-1-6).  \n- Altura do degrau típica: 150–180 mm (assumida 170 mm).  \n- Profundidade do passo típica: 260–300 mm (assumida 290 mm).  \n\nResposta final:  \n\\( H = 170 \\) mm, \\( P = 290 \\) mm.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B20",
+   "http": 200,
+   "ms": 26717,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada obter_preco_material)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Le prix du béton varie selon la région, le type de béton (ex. : béton standard, béton armé, béton de haute résistance), la forme de livraison (ex. : en sac, en béton prêt-à-mix, en chantier), et les coûts locaux (matières premières, main-d'œuvre, transport).\n\nPressupostos (a confirmar):  \n- Type de béton: béton standard (20 MPa)  \n- Livraison: sur site (en charge)  \n- Région: Portugal (média)  \n- Coût moyen du béton par m³: 150 €/m³ (valor típico para obras civiles em Portugal)  \n- Coeficiente de transporte (10 %): 1,10  \n- Carga de equipamentos (ex. : trempe, formes): 50 €/m³ (valor estimado)  \n\nCálculo:  \nCusto total por m³ = (preço do béton) × (coeficiente de transporte) + (carga de equipamentos)  \n= 150 × 1,10 + 50  \n= 165 + 50  \n= 215 €/m³  \n\nResposta final: 215 €/m³",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H01",
+   "http": 200,
+   "ms": 26453,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada abrir_app)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não é possível mostrar um \"estimador\" sem contexto claro (ex: estimador de carga, de dimensão, de custo, de desempenho, etc.). Por favor, especifique o tipo de estimador que deseja ver (ex: estimador de carga em estruturas, de volume de solo, de custo de construção, etc.) e o contexto (ex: projeto de fundação, piso, parede, etc.).\n\nSe for um estimador de carga estrutural, por exemplo, preciso de dados como:\n\n- Tipo de carga (sobrecarga de utilização, peso próprio, etc.)\n- Área da laje\n- Espessura da laje\n- Material (concreto, aço, etc.)\n\nPressupostos (a confirmar):\n\n- Sobrecarga de utilização: 2,0 kN/m² (NP EN 1991-1-1)\n- Peso próprio do concreto: 25 kN/m³\n- Coeficiente de segurança: 1,35 (NP EN 1990)\n\nSe puder fornecer os dados específicos do projeto, posso aplicar o cálculo correto.\n\nResposta final: [Aguardando dados do projeto para cálculo]",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H02",
+   "http": 200,
+   "ms": 4984,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada criar_orcamento)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Faltam dados: indique área (m²) e espessura (cm).",
+   "plan": [
+    "concrete",
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H03",
+   "http": 200,
+   "ms": 42390,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada estimar_custo)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Superfície a reabilitar: 90 m² (dado do pedido)  \n- Acabamento económico: assumido como \"piso cerâmico, paredes pintadas, tecto simples com papelão\" (valor típico para acabamento económico em Portugal)  \n- Custo médio por m² para acabamento económico (NP EN 1992-1-1): 150 €/m² (valor típico para reabilitação urbana em Porto)  \n- Custo de obras de estrutura (reabilitação estrutural mínima): 100 €/m² (para estruturas já estáveis, sem intervenções profundas)  \n- Custo de obras de isolamento térmico (piso e paredes): 50 €/m² (isolamento básico com lã de vidro)  \n- Custo de obras de saneamento (instalações elétricas, água, esgoto): 80 €/m² (instalações mínimas, sem equipamentos)  \n- Custo de gestão e despesas gerais (10% do total): 10%  \n\nCálculo:  \n- Acabamento económico: 90 × 150 = 13.500 €  \n- Estrutura: 90 × 100 = 9.000 €  \n- Isolamento: 90 × 50 = 4.500 €  \n- Saneamento: 90 × 80 = 7.200 €  \n- Total obras: 13.500 + 9.000 + 4.500 + 7.200 = 34.200 €  \n- Gestão e despesas: 10% × 34.200 = 3.420 €  \n- Total estimado: 34.200 + 3.420 = 37.620 €  \n\nResposta final: 37.620 €",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H04",
+   "http": 200,
+   "ms": 18859,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada obter_preco_material)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- O preço do cimento CEM II 32,5 em saco de 25 kg varia significativamente por região, fornecedor e mercado.  \n- Não há um valor único oficial ou regulamentar para esse preço.  \n- Em Portugal, o preço médio atual (2024) para cimento CEM II 32,5 em saco de 25 kg está em torno de 28 a 50 €, dependendo da região e do fornecedor.  \n- Valor assumido para cálculo: 35 € por saco de 25 kg (valor típico médio em Portugal, para uso prático).  \n\nResposta final: 35 € por saco de 25 kg.  \n\n⚠️ Este valor é apenas um pressuposto para cálculo prático e deve ser confirmado com fornecedores locais.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H05",
+   "http": 200,
+   "ms": 24312,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada pedir_precisao)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não é possível exportar um Excel de orçamento sem que o arquivo original esteja disponível ou seja fornecido. O orçamento mencionado não está presente no seu pedido.\n\nPor favor, forneça o arquivo Excel ou os dados do orçamento (cargas, itens, preços unitários, quantidades, etc.) para que eu possa ajudar na sua exportação ou transformação em formato adequado.\n\nSe não puder enviar o arquivo, posso gerar um modelo de orçamento em formato de tabela (como em Excel), com colunas típicas (item, descrição, quantidade, unidade, preço unitário, subtotal, etc.). Deseja que eu crie esse modelo com dados ilustrativos?  \n\nSe sim, confirme e forneça:  \n- Tipo de projeto (edifício, estrutura, instalação, etc.)  \n- Cargas ou itens principais (ex: paredes, vigas, telhado, etc.)  \n- Unidades de medida  \n- Preços unitários (ou intervalo)  \n\nResposta final: [Aguardando dados do projeto para gerar modelo de orçamento.]",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H06",
+   "http": 200,
+   "ms": 47375,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada calcular_escada)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Carga de utilização: 2,0 kN/m² (carga de pessoa e equipamentos, conforme NP EN 1991-1-1)  \n- Coeficiente de segurança: 1,35 (para sobrecarga de utilização)  \n- Espaço disponível: 4,5 m (comprimento total da escada)  \n- Desnível: 3,06 m  \n- Largura da escada: 0,90 m  \n- Classe de material: aço S235 (para estrutura)  \n- Coeficiente de segurança para escadas: 1,2 (para resistência)  \n- Passo máximo permitido: 22 cm (segurança e conforto)  \n\nCálculo:  \n1. Passo (p) = desnível / número de degraus  \n   - Número de degraus = desnível / passo máximo = 3,06 / 0,22 ≈ 13,91 → arredondado para 14 degraus  \n2. Altura de cada degrau (h) = 3,06 / 14 ≈ 0,219 m = 21,9 cm  \n3. Largura de cada degrau (l) = 0,90 m / 14 ≈ 0,064 m = 6,4 cm  \n4. Comprimento da escada (L) = 4,5 m (disponível)  \n5. Carga de projeto (q) = 2,0 × 1,35 = 2,70 kN/m²  \n6. Carga total por degrau (Q) = q × 0,90 = 2,43 kN/m (carga distribuída)  \n7. Carga concentrada por degrau (P) = Q × 1,2 = 2,43 × 1,2 = 2,916 kN  \n\nVerificação:  \n- Passo (21,9 cm) < 22 cm → ok  \n- Espaço total (14 × 0,219) = 3,068 m → dentro de 4,5 m → ok  \n\n",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H07",
+   "http": 200,
+   "ms": 30546,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada pedir_precisao)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Para realizar o metrado da planta, é necessário que me forneça os seguintes dados:\n\n- Desenho ou descrição da planta (dimensões das salas, corredores, rampas, etc.);  \n- Tipologia do edifício (residencial, comercial, industrial, etc.);  \n- Funções das áreas (ex: sala de estar, cozinha, escritório, etc.);  \n- Cargas de utilização (ex: pessoas, equipamentos);  \n- Tipo de cobertura e estrutura (ex: betão, aço, madeira);  \n- Exposição ao sol e condições climáticas;  \n- Altura do pavimento e nível de fundação.\n\nSe não puder fornecer esses dados, posso fazer um exemplo com valores típicos.\n\nPressupostos (a confirmar):  \n- Área média por sala: 10 m² (ex: sala de estar);  \n- Carga de utilização: 2,0 kN/m² (sobrecarga por utilização);  \n- Coeficiente de segurança: 1,35 (para cálculo de carga);  \n- Material estrutural: betão armado (classe B25);  \n- Exposição: normal (coeficiente de exposição = 1,0);  \n- Altura do pavimento: 3,0 m.\n\nPor favor, forneça os dados específicos da planta ou confirme se deseja um exemplo com esses pressupostos.\n\nResposta final: [Aguardando dados do projeto]",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H08",
+   "http": 200,
+   "ms": 38108,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada pesquisar_norma)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "O Regulamento Europeu de Habitação (REH) não existe como regulamento oficial em vigor na legislação portuguesa ou europeia. Provavelmente se refere ao **Regulamento de Eficiência Energética de Edifícios (REH)**, mas este não é um documento oficial com vigência em Portugal.\n\nNo entanto, em Portugal, a **norma NP EN 13379** (ou NP EN 13100, em alguns contextos) e os **Eurocódigos**, especialmente o **Eurocódigo 6 (NP EN 1996-1-1)**, regulam os coeficientes de transmissão térmica (U) dos elementos de construção. O **REH** (em contexto de eficiência energética) não define valores máximos de U, mas sim orientações para a eficiência energética de edifícios.\n\n**Pressupostos (a confirmar):**  \n- Tipo de edificação (residencial, comercial, etc.)  \n- Classe de construção (ex: C1, C2, C3)  \n- Região climática (ex: zona A, B, C)  \n- Elemento estrutural (ex: parede, teto, fundação)  \n- Exposição ao sol e vento (exposição 1, 2, 3)  \n\nSe não houver dados específicos, assumimos:  \n- Edificação residencial  \n- Zona climática B (média)  \n- Elemento: parede com cobertura  \n- Coeficiente de transmissão térmica máximo: **U = 0,20 W/m²K** (para paredes com isolamento adequado)  \n\n**Cálculo (exemplo):**  \nU = 0,20 W/m²K (valor típico para paredes com isolamento)  \n\nResposta final: 0,20 W/m²K",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H09",
+   "http": 200,
+   "ms": 13296,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada adicionar_item_orcamento)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Preço unitário de porta interior: 250 € (valor assumido como dado típico para portas interiores em edifícios residenciais).  \n- Número de portas a adicionar: 2.  \n- Orçamento base (orc_0011aabbccdd): não fornecido.  \n\nCálculo:  \nCusto total das portas = número de portas × preço unitário  \nCusto total das portas = 2 × 250 € = 500 €  \n\nResposta final: 500 €",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H10",
+   "http": 200,
+   "ms": 35766,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "O betão C30/37 é uma classe de betão definida pelo seu desempenho mecânico, especificamente pela resistência à compressão.\n\n- **C30**: indica a resistência mínima à compressão de 30 MPa (megapascals) após 28 dias de cura, em condições normais.\n- **/37**: indica a resistência à compressão de 37 MPa após 28 dias, em condições de exposição mais severas (exposição ao ar, umidade, temperatura, etc.).\n\nEste betão é comum em estruturas de edifícios, pés-direitos, vigas, lajes, etc., onde se exigem propriedades mecânicas adequadas, com boa resistência e durabilidade.\n\n**Pressupostos (a confirmar):**\n- Resistência à compressão à 28 dias: 30 MPa (C30)\n- Resistência à compressão em condições de exposição severa: 37 MPa (C37)\n- Aplicação: estruturas em ambiente normal (não corrosivo, não submerso)\n- Classe de betão: com agregados naturais, cimento Portland comum (CPC), aditivos típicos (ex: aditivo de redução de água)\n\nSe a aplicação for diferente (ex: submerso, ambiente corrosivo, temperatura elevada), a classe pode variar.\n\nResposta final: O betão C30/37 tem resistência à compressão de 30 MPa (C30) e 37 MPa (C3-37) após 28 dias, em condições normais e de exposição severa, respectivamente.",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H11",
+   "http": 200,
+   "ms": 25391,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada abrir_app)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Não posso abrir ou acessar aplicativos como o \"Plans Pro\", pois não tenho acesso a plataformas ou softwares externos, nem à internet em tempo real. Este tipo de ação exige acesso direto a um sistema operativo ou aplicativo instalado em um dispositivo específico.\n\nSe deseja, posso ajudar a:\n\n- Realizar cálculos estruturais (ex: resistência de vigas, cargas, dimensionamento);\n- Elaborar projetos de estruturas com base em normas portuguesas (NP EN);\n- Fornecer exemplos de cálculos com dados típicos.\n\nPor favor, indique o tipo de cálculo ou projeto que deseja realizar (ex: dimensionamento de pilar, viga, fundação, etc.) e forneça os dados específicos (ex: altura, carga, material, exposição, etc.).\n\nSe não tiver dados, posso assumir valores típicos com base em pressupostos (a confirmar), como:\n\n- Carga de utilização: 2,0 kN/m²  \n- Coeficiente de segurança: 1,35  \n- Material: aço S235  \n- Exposição: ambiente normal  \n\nDeseja prosseguir com um exemplo de cálculo?",
+   "plan": [
+    "chat"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-02",
+   "id": "H12",
+   "http": 200,
+   "ms": 28858,
+   "grade": "FALHA",
+   "why": "ferramenta conversa (esperada estimar_custo)",
+   "tool": "conversa",
+   "tool_calls": null,
+   "answer": "Pressupostos (a confirmar):  \n- Localização: Faro, Algarve, Portugal (zona urbana, gama premium).  \n- Tipo de casa: Residencial unifamiliar, com acabamentos de alto nível (ex: madeira de qualidade, vidro temperado, sistemas de climatização, isolamento térmico elevado).  \n- Estrutura: Fundação em betão armado, estrutura em betão armado com vigas e pilares.  \n- Cobertura: Telhado em telha cerâmica com isolamento térmico.  \n- Equipamentos: Instalação de sistema de aquecimento (solar térmico + aquecimento por água), sistema de ventilação, sistema de segurança (câmaras de vigilância, alarme).  \n- Superfície útil: 200 m² (área construída).  \n- Custo médio por m² em Faro (gama premium): 4.500 €/m² (valor típico para esta zona e categoria, com base em dados de mercado 2023–2024).  \n\nCálculo:  \nCusto total = Área × Custo por m²  \nCusto total = 200 m² × 4.500 €/m²  \nCusto total = 900.000 €  \n\nResposta final: 900.000 €",
+   "plan": [
+    "chat"
+   ]
+  }
+ ]
+}

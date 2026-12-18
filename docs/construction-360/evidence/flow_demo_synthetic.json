@@ -1,0 +1,335 @@
+{
+ "_doc": "Flow demonstration on a SYNTHETIC drawing (docs/construction-360/plans/fixtures/apartment_mm.dxf). Run 1 halts for human confirmation of the geometry; run 2 carries the confirmation given by the executor for this synthetic case (not a professional validation). All results exploratory.",
+ "run_1_without_confirmation": {
+  "flow": "projeto-geometria-medicoes-materiais-quantidades-orcamento-verificacao",
+  "steps": [
+   {
+    "step": "projeto",
+    "kind": "manual",
+    "reference": "apartamento fictício, folha A-01 (fixture sintética)",
+    "file_sha256": "90c2f119b09449207c1a40904174836dd6e7b2afe16c7febb4f62926fcc0030c",
+    "note": "drawing supplied by the user"
+   },
+   {
+    "step": "selecao",
+    "kind": "manual",
+    "selection": {
+     "layer": "A-SALA"
+    },
+    "note": "the user chooses which drawn outline is the room"
+   },
+   {
+    "step": "geometria",
+    "kind": "automatic",
+    "capability": "plans.dxf.room_outline",
+    "execution_id": "exe_597c2aa135f5448f8695",
+    "result_class": "exploratory",
+    "downstream_allowed": false,
+    "verified": true,
+    "reason": null
+   },
+   {
+    "step": "confirmacao_geometria",
+    "kind": "human",
+    "status": "required",
+    "digest": "sha256:069cdbce98aecca9019a615dd992ff8e74cebb8c83659960eac88f7aaec2ef37",
+    "note": "a person must check the outline against the drawing and confirm this digest before measurements are computed"
+   }
+  ],
+  "status": "awaiting_geometry_confirmation",
+  "geometry": {
+   "floor": {
+    "unit": "m",
+    "outline": [
+     [
+      "1.000000",
+      "2.000000"
+     ],
+     [
+      "6.000000",
+      "2.000000"
+     ],
+     [
+      "6.000000",
+      "6.000000"
+     ],
+     [
+      "1.000000",
+      "6.000000"
+     ]
+    ]
+   },
+   "digest": "sha256:069cdbce98aecca9019a615dd992ff8e74cebb8c83659960eac88f7aaec2ef37",
+   "evidence": {
+    "file_sha256": "90c2f119b09449207c1a40904174836dd6e7b2afe16c7febb4f62926fcc0030c",
+    "entity": "LWPOLYLINE",
+    "handle": "2F",
+    "layer": "A-SALA",
+    "insunits": 4,
+    "drawing_unit": "mm",
+    "scale_to_m": "1/1000",
+    "raw_vertices": [
+     [
+      "1000",
+      "2000"
+     ],
+     [
+      "6000",
+      "2000"
+     ],
+     [
+      "6000",
+      "6000"
+     ],
+     [
+      "1000",
+      "6000"
+     ]
+    ],
+    "interpretation": "manual_selection",
+    "outline_rounded_to_micrometre": false,
+    "source_kind": "plan",
+    "reference": "apartamento fictício, folha A-01 (fixture sintética)"
+   }
+  }
+ },
+ "run_2_with_confirmation": {
+  "flow": "projeto-geometria-medicoes-materiais-quantidades-orcamento-verificacao",
+  "steps": [
+   {
+    "step": "projeto",
+    "kind": "manual",
+    "reference": "apartamento fictício, folha A-01 (fixture sintética)",
+    "file_sha256": "90c2f119b09449207c1a40904174836dd6e7b2afe16c7febb4f62926fcc0030c",
+    "note": "drawing supplied by the user"
+   },
+   {
+    "step": "selecao",
+    "kind": "manual",
+    "selection": {
+     "layer": "A-SALA"
+    },
+    "note": "the user chooses which drawn outline is the room"
+   },
+   {
+    "step": "geometria",
+    "kind": "automatic",
+    "capability": "plans.dxf.room_outline",
+    "execution_id": "exe_f05a80a7126c433ab8a4",
+    "result_class": "exploratory",
+    "downstream_allowed": false,
+    "verified": true,
+    "reason": null
+   },
+   {
+    "step": "confirmacao_geometria",
+    "kind": "human",
+    "status": "given",
+    "by": "executor (synthetic case)",
+    "role": "demonstration only - not a professional validation",
+    "digest": "sha256:069cdbce98aecca9019a615dd992ff8e74cebb8c83659960eac88f7aaec2ef37",
+    "note": "recorded as given; not a professional validation"
+   },
+   {
+    "step": "dados_declarados",
+    "kind": "manual",
+    "items": [
+     "height",
+     "openings"
+    ],
+    "source": {
+     "kind": "user_measurement",
+     "reference": "medição no local (fixture)"
+    },
+    "note": "not read from the drawing"
+   },
+   {
+    "step": "medicoes",
+    "kind": "automatic",
+    "capability": "construction.room.measurements",
+    "execution_id": "exe_a8ade158d29b474e89ba",
+    "result_class": "exploratory",
+    "downstream_allowed": false,
+    "verified": true,
+    "reason": null
+   },
+   {
+    "step": "materiais",
+    "kind": "manual",
+    "products": [
+     {
+      "id": "tinta_paredes",
+      "product": "tinta paredes",
+      "source": {
+       "kind": "manufacturer_datasheet",
+       "reference": "FT fixture"
+      }
+     },
+     {
+      "id": "tinta_teto",
+      "product": "tinta teto",
+      "source": {
+       "kind": "manufacturer_datasheet",
+       "reference": "FT fixture"
+      }
+     },
+     {
+      "id": "rodape",
+      "product": "rodapé",
+      "source": {
+       "kind": "manufacturer_datasheet",
+       "reference": "FT fixture"
+      }
+     }
+    ],
+    "note": "products, rates, coats, packs and waste declared by the user with their sources"
+   },
+   {
+    "step": "precos",
+    "kind": "manual",
+    "note": "unit prices and VAT declared by the user; Aurora supplies no prices"
+   },
+   {
+    "step": "quantidades_orcamento",
+    "kind": "automatic",
+    "capability": "construction.coverings.consumption",
+    "execution_id": "exe_c4e632b12757407ca597",
+    "result_class": "exploratory",
+    "downstream_allowed": false,
+    "verified": true,
+    "reason": null
+   },
+   {
+    "step": "verificacao",
+    "kind": "automatic",
+    "engine_checks_passed": true,
+    "result_classes": [
+     "exploratory"
+    ],
+    "downstream_allowed": false,
+    "note": "each engine re-verified its own result; nothing is authorised for downstream use (all EXPERIMENTAL)"
+   }
+  ],
+  "status": "completed_exploratory",
+  "geometry": {
+   "floor": {
+    "unit": "m",
+    "outline": [
+     [
+      "1.000000",
+      "2.000000"
+     ],
+     [
+      "6.000000",
+      "2.000000"
+     ],
+     [
+      "6.000000",
+      "6.000000"
+     ],
+     [
+      "1.000000",
+      "6.000000"
+     ]
+    ]
+   },
+   "digest": "sha256:069cdbce98aecca9019a615dd992ff8e74cebb8c83659960eac88f7aaec2ef37",
+   "evidence": {
+    "file_sha256": "90c2f119b09449207c1a40904174836dd6e7b2afe16c7febb4f62926fcc0030c",
+    "entity": "LWPOLYLINE",
+    "handle": "2F",
+    "layer": "A-SALA",
+    "insunits": 4,
+    "drawing_unit": "mm",
+    "scale_to_m": "1/1000",
+    "raw_vertices": [
+     [
+      "1000",
+      "2000"
+     ],
+     [
+      "6000",
+      "2000"
+     ],
+     [
+      "6000",
+      "6000"
+     ],
+     [
+      "1000",
+      "6000"
+     ]
+    ],
+    "interpretation": "manual_selection",
+    "outline_rounded_to_micrometre": false,
+    "source_kind": "plan",
+    "reference": "apartamento fictício, folha A-01 (fixture sintética)"
+   }
+  },
+  "measurements": {
+   "floor_area_m2": "20.000000",
+   "ceiling_area_m2": "20.000000",
+   "perimeter_m": "18.000000",
+   "walls_gross_m2": "46.800000",
+   "openings_area_m2": "3.330000",
+   "walls_net_m2": "43.470000",
+   "volume_m3": "52.000000",
+   "skirting_m": "17.100000"
+  },
+  "quantities": [
+   {
+    "id": "tinta_paredes",
+    "target": "walls",
+    "target_quantity": "44.910000",
+    "with_waste": "9.431100",
+    "unit": "l",
+    "packs": 1,
+    "order_quantity": "15.000000",
+    "evidence": "estimated"
+   },
+   {
+    "id": "tinta_teto",
+    "target": "ceiling",
+    "target_quantity": "20.000000",
+    "with_waste": "4.200000",
+    "unit": "l",
+    "packs": 1,
+    "order_quantity": "5.000000",
+    "evidence": "estimated"
+   },
+   {
+    "id": "rodape",
+    "target": "skirting",
+    "target_quantity": "17.100000",
+    "with_waste": "18.810000",
+    "unit": "m",
+    "packs": 8,
+    "order_quantity": "19.200000",
+    "evidence": "estimated"
+   }
+  ],
+  "quote": {
+   "ht": "129.00",
+   "vat": "29.67",
+   "ttc": "158.67"
+  },
+  "summary": {
+   "automatic": [
+    "geometria",
+    "medicoes",
+    "quantidades_orcamento",
+    "verificacao"
+   ],
+   "manual": [
+    "projeto",
+    "selecao",
+    "dados_declarados",
+    "materiais",
+    "precos"
+   ],
+   "human": [
+    "confirmacao_geometria"
+   ]
+  }
+ }
+}

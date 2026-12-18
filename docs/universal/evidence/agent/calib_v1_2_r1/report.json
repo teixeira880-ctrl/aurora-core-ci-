@@ -1,0 +1,38 @@
+{
+ "protocol": "agent-v1.2",
+ "split": "calib",
+ "n_expected": 30,
+ "n_paired": 30,
+ "only_agent": 4,
+ "only_plain": 6,
+ "p_mcnemar": 0.753906,
+ "agent_better": false,
+ "plain": {
+  "correct": 25,
+  "accuracy": 0.8333,
+  "wilson95": [
+   0.6644,
+   0.9266
+  ],
+  "states": {
+   "answered": 30
+  },
+  "truncated": 0,
+  "parse_failures": 0,
+  "median_seconds": 34.6
+ },
+ "agent": {
+  "correct": 23,
+  "accuracy": 0.7667,
+  "wilson95": [
+   0.5907,
+   0.8821
+  ],
+  "states": {
+   "answered": 30
+  },
+  "truncated": 0,
+  "parse_failures": 0,
+  "median_seconds": 13.36
+ }
+}

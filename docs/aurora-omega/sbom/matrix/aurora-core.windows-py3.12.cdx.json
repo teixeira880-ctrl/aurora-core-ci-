@@ -1,0 +1,895 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-04T09:43:30Z",
+  "component": {
+   "type": "application",
+   "name": "aurora-core"
+  },
+  "properties": [
+   {
+    "name": "aurora:python",
+    "value": "3.13.18"
+   },
+   {
+    "name": "aurora:target",
+    "value": "windows/cp3.12"
+   },
+   {
+    "name": "aurora:source",
+    "value": "site /tmp/claude-0/s/148917314181/scratchpad/sbomx/windows-3.12-core"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "annotated-doc",
+   "version": "0.0.7",
+   "purl": "pkg:pypi/annotated-doc@0.0.7",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"annotated_doc-0.0.7.dist-info/licenses/LICENSE\", \"sha256\": \"fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "annotated-types",
+   "version": "0.8.0",
+   "purl": "pkg:pypi/annotated-types@0.8.0",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"annotated_types-0.8.0.dist-info/licenses/LICENSE\", \"sha256\": \"fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "anyio",
+   "version": "4.16.0",
+   "purl": "pkg:pypi/anyio@4.16.0",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"anyio-4.16.0.dist-info/licenses/LICENSE\", \"sha256\": \"5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "certifi",
+   "version": "2026.11.20",
+   "purl": "pkg:pypi/certifi@2026.11.20",
+   "licenses": [
+    {
+     "expression": "MPL-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"certifi-2026.11.20.dist-info/licenses/LICENSE\", \"sha256\": \"e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "click",
+   "version": "8.5.1",
+   "purl": "pkg:pypi/click@8.5.1",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"click-8.5.1.dist-info/licenses/LICENSE.txt\", \"sha256\": \"9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "fastapi",
+   "version": "0.165.0",
+   "purl": "pkg:pypi/fastapi@0.165.0",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"fastapi-0.165.0.dist-info/licenses/LICENSE\", \"sha256\": \"4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "h11",
+   "version": "0.16.0",
+   "purl": "pkg:pypi/h11@0.16.0",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"h11-0.16.0.dist-info/licenses/LICENSE.txt\", \"sha256\": \"37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "httpcore",
+   "version": "1.0.9",
+   "purl": "pkg:pypi/httpcore@1.0.9",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"httpcore-1.0.9.dist-info/licenses/LICENSE.md\", \"sha256\": \"fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "httpx",
+   "version": "0.29.0",
+   "purl": "pkg:pypi/httpx@0.29.0",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"httpx-0.29.0.dist-info/licenses/LICENSE.md\", \"sha256\": \"4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "idna",
+   "version": "3.21",
+   "purl": "pkg:pypi/idna@3.21",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"idna-3.21.dist-info/licenses/LICENSE.md\", \"sha256\": \"1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "numpy",
+   "version": "2.5.5",
+   "purl": "pkg:pypi/numpy@2.5.5",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"numpy-2.5.5.dist-info/licenses/LICENSE.txt\", \"sha256\": \"a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt\", \"sha256\": \"d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING\", \"sha256\": \"aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE\", \"sha256\": \"d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt\", \"sha256\": \"b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md\", \"sha256\": \"a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE\", \"sha256\": \"585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md\", \"sha256\": \"8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt\", \"sha256\": \"19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE\", \"sha256\": \"d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md\", \"sha256\": \"b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md\", \"sha256\": \"cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md\", \"sha256\": \"92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md\", \"sha256\": \"41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md\", \"sha256\": \"322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md\", \"sha256\": \"28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59\"}, {\"file\": \"numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md\", \"sha256\": \"454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763\"}, {\"file\": \"numpy/_core/include/numpy/random/LICENSE.txt\", \"sha256\": \"d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "opentelemetry-api",
+   "version": "1.45.3",
+   "purl": "pkg:pypi/opentelemetry-api@1.45.3",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"opentelemetry_api-1.45.3.dist-info/licenses/LICENSE\", \"sha256\": \"c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pillow",
+   "version": "13.0.0",
+   "purl": "pkg:pypi/pillow@13.0.0",
+   "licenses": [
+    {
+     "expression": "MIT-CMU"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"pillow-13.0.0.dist-info/licenses/LICENSE\", \"sha256\": \"988ffe8ab3480b0f4e9a0ab2702bffd73d9fb6b47198043fb3ba101a62fac236\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "psutil",
+   "version": "7.2.2",
+   "purl": "pkg:pypi/psutil@7.2.2",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"psutil-7.2.2.dist-info/LICENSE\", \"sha256\": \"c7adc4d5d1337a548b967421f1fbe258b93033a0417708fd6f4e38f8ecbceb80\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pydantic",
+   "version": "2.14.4",
+   "purl": "pkg:pypi/pydantic@2.14.4",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"pydantic-2.14.4.dist-info/licenses/LICENSE\", \"sha256\": \"a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pydantic_core",
+   "version": "2.50.5",
+   "purl": "pkg:pypi/pydantic_core@2.50.5",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"pydantic_core-2.50.5.dist-info/licenses/LICENSE\", \"sha256\": \"fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pypdf",
+   "version": "7.2.0",
+   "purl": "pkg:pypi/pypdf@7.2.0",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"pypdf-7.2.0.dist-info/licenses/LICENSE\", \"sha256\": \"a97ac230e5f33ef10a5367a850eb01f91f1a0b064e34742c7794d2294557f524\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "rank-bm25",
+   "version": "0.2.2",
+   "purl": "pkg:pypi/rank-bm25@0.2.2",
+   "licenses": [
+    {
+     "expression": "Apache2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"rank_bm25-0.2.2.dist-info/LICENSE\", \"sha256\": \"c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "starlette",
+   "version": "1.10.0",
+   "purl": "pkg:pypi/starlette@1.10.0",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"starlette-1.10.0.dist-info/licenses/LICENSE.md\", \"sha256\": \"dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "typing-inspection",
+   "version": "0.4.5",
+   "purl": "pkg:pypi/typing-inspection@0.4.5",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"typing_inspection-0.4.5.dist-info/licenses/LICENSE\", \"sha256\": \"804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "typing_extensions",
+   "version": "4.16.0",
+   "purl": "pkg:pypi/typing_extensions@4.16.0",
+   "licenses": [
+    {
+     "expression": "PSF-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"typing_extensions-4.16.0.dist-info/licenses/LICENSE\", \"sha256\": \"3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "uvicorn",
+   "version": "0.55.0",
+   "purl": "pkg:pypi/uvicorn@0.55.0",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:license_source",
+     "value": "License-Expression"
+    },
+    {
+     "name": "aurora:license_files",
+     "value": "[{\"file\": \"uvicorn-0.55.0.dist-info/licenses/LICENSE.md\", \"sha256\": \"efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371\"}]"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "ACadSharp",
+   "version": "3.8.35",
+   "purl": "pkg:nuget/ACadSharp@3.8.35",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "acadsharp"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "nuspec"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "GeometryGymIFC_Core",
+   "version": "26.9.23",
+   "purl": "pkg:nuget/GeometryGymIFC_Core@26.9.23",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "geometrygymifc"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "nuspec"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "System.Memory",
+   "version": "4.6.3",
+   "purl": "pkg:nuget/System.Memory@4.6.3",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "system-memory"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "nuspec"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "System.Text.Encoding.CodePages",
+   "version": "9.0.6",
+   "purl": "pkg:nuget/System.Text.Encoding.CodePages@9.0.6",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "system-text-encoding-codepages"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "nuspec"
+    }
+   ]
+  },
+  {
+   "type": "framework",
+   "name": ".NET 10 runtime/SDK",
+   "version": "10.x (exact build on the Acer not recorded)",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "dotnet-runtime"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "repository LICENSE.TXT"
+    }
+   ]
+  },
+  {
+   "type": "framework",
+   "name": "CPython",
+   "version": "3.12.x",
+   "purl": "pkg:generic/cpython@3.12",
+   "licenses": [
+    {
+     "expression": "PSF-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "cpython"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "repository LICENSE"
+    }
+   ]
+  },
+  {
+   "type": "application",
+   "name": "Ollama",
+   "version": "not recorded in the repository",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "ollama"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "repository LICENSE"
+    }
+   ]
+  },
+  {
+   "type": "application",
+   "name": "Tesseract OCR",
+   "version": "not recorded in the repository",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "tesseract"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "repository LICENSE"
+    }
+   ]
+  },
+  {
+   "type": "data",
+   "name": "Tesseract language data (eng, por)",
+   "version": "not recorded in the repository",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "tessdata"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "repository LICENSE"
+    }
+   ]
+  },
+  {
+   "type": "application",
+   "name": "cloudflared",
+   "version": "not recorded in the repository",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "cloudflared"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "repository LICENSE"
+    }
+   ]
+  },
+  {
+   "type": "framework",
+   "name": "python.wasm (WASI)",
+   "version": "3.12.0+20231211-040d5a6",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "wasm-language-runtimes"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "repository LICENSE"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "bge-m3 (aurora-embed-m3)",
+   "version": "ollama bge-m3:latest digest 7907646426070047",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "bge-m3"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "HF card metadata"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "granite3.3:2b (aurora-fast)",
+   "version": "ollama digest 07bd1f170855240f",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "granite-3.3-2b-instruct"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "HF card metadata"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "qwen3:4b-instruct-2507-q4_K_M (aurora-pro)",
+   "version": "ollama digest 0edcdef34593eac1",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "qwen3-4b-instruct-2507"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "HF card metadata + LICENSE"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "qwen3-vl:4b-instruct-q4_K_M (aurora-vision)",
+   "version": "ollama digest 84f7ed8042fa7cdb",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "qwen3-vl-4b-instruct"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "HF card metadata"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "granite3.3:8b (installed on the Acer, unused by aliases)",
+   "version": "ollama digest fd429f23b90980ed",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "granite-3.3-8b-instruct"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "HF card metadata"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "mistral:7b (installed on the Acer, unused by aliases)",
+   "version": "ollama digest 6577803aa9a03636",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "mistral-7b-instruct-v0.3"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "HF card metadata"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "qwen2.5-coder:7b (lab code generation)",
+   "version": "ollama digest dae161e27b0e90dd",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "qwen2.5-coder-7b-instruct"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "HF card metadata + LICENSE"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "qwen2.5:7b (installed on the Acer, unused by aliases)",
+   "version": "ollama digest 845dbda0ea48ed74",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "qwen2.5-7b-instruct"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "HF card metadata + LICENSE"
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "name": "qwen3:4b (installed on the Acer, unused by aliases)",
+   "version": "ollama digest 359d7dd4bcdab3d8",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ],
+   "properties": [
+    {
+     "name": "aurora:catalog_id",
+     "value": "qwen3-4b"
+    },
+    {
+     "name": "aurora:license_source",
+     "value": "HF card metadata + LICENSE"
+    }
+   ]
+  }
+ ]
+}

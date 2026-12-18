@@ -1,0 +1,9 @@
+{
+ "analysis": "post hoc",
+ "n": 44,
+ "success_a": 37,
+ "success_b": 25,
+ "only_a": 13,
+ "only_b": 1,
+ "mcnemar_exact_p": 0.00183
+}

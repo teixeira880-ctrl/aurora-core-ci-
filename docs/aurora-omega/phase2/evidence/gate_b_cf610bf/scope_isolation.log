@@ -1,0 +1,3 @@
+full_same              GET /v1/files -> 200
+basic_same             GET /v1/files -> 403
+basic_distinct_empty   GET /v1/files -> 200

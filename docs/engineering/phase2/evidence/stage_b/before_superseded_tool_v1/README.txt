@@ -1,0 +1,1 @@
+Superseded: first benchmark version (closed-loop probes with n=2..9, single-shot bursts, no 503 attribution, no cross-result check). Kept for transparency; do not cite. The valid BEFORE is ../before/.

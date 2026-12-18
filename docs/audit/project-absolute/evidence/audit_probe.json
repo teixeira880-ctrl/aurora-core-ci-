@@ -1,0 +1,238 @@
+{
+ "A_calculation_vectors": [
+  {
+   "inputs": [
+    240,
+    18,
+    7
+   ],
+   "status": 200,
+   "total_volume_m3": "46.224",
+   "independent_expected": "46.224",
+   "exact_match": true
+  },
+  {
+   "inputs": [
+    1,
+    1,
+    0
+   ],
+   "status": 200,
+   "total_volume_m3": "0.01",
+   "independent_expected": "0.01",
+   "exact_match": true
+  },
+  {
+   "inputs": [
+    0.1,
+    0.1,
+    0
+   ],
+   "status": 200,
+   "total_volume_m3": "0.0001",
+   "independent_expected": "0.0001",
+   "exact_match": true
+  },
+  {
+   "inputs": [
+    12.5,
+    20,
+    5
+   ],
+   "status": 200,
+   "total_volume_m3": "2.625",
+   "independent_expected": "2.625",
+   "exact_match": true
+  },
+  {
+   "inputs": [
+    1000000.0,
+    30,
+    10
+   ],
+   "status": 200,
+   "total_volume_m3": "330000.00",
+   "independent_expected": "330000.0",
+   "exact_match": true
+  },
+  {
+   "inputs": [
+    "100.10",
+    "15.5",
+    "2.5"
+   ],
+   "status": 200,
+   "total_volume_m3": "15.9033875",
+   "independent_expected": "15.9033875",
+   "exact_match": true
+  },
+  {
+   "inputs": [
+    0,
+    18,
+    0
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "0.0",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    -1,
+    18,
+    0
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "-0.18",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    10,
+    0,
+    0
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "0.0",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    10,
+    18,
+    -5
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "1.71",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    "NaN",
+    18,
+    0
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "invalid",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    "Infinity",
+    18,
+    0
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "invalid",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    "abc",
+    18,
+    0
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "invalid",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    true,
+    18,
+    0
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "n/a",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    1e+308,
+    1e+308,
+    0
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "invalid",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    10,
+    18,
+    1000000.0
+   ],
+   "status": 400,
+   "total_volume_m3": null,
+   "independent_expected": "18001.8",
+   "exact_match": null
+  },
+  {
+   "inputs": [
+    10,
+    5000,
+    0
+   ],
+   "status": 200,
+   "total_volume_m3": "500",
+   "independent_expected": "500.0",
+   "exact_match": true
+  }
+ ],
+ "C_concurrency_no_inference": {
+  "concurrency_1": {
+   "requests": 4,
+   "status": {
+    "200": 4
+   },
+   "p50_ms": 12.0,
+   "p95_ms": 12.2,
+   "throughput_rps": 284.0
+  },
+  "concurrency_8": {
+   "requests": 32,
+   "status": {
+    "200": 13,
+    "503": 19
+   },
+   "p50_ms": 41.3,
+   "p95_ms": 64.8,
+   "throughput_rps": 414.3
+  },
+  "concurrency_32": {
+   "requests": 128,
+   "status": {
+    "200": 110,
+    "503": 18
+   },
+   "p50_ms": 198.4,
+   "p95_ms": 340.2,
+   "throughput_rps": 312.3
+  },
+  "default_key_limits_12_parallel": {
+   "200": 7,
+   "429": 5
+  }
+ },
+ "D_file_isolation": {
+  "upload": 200,
+  "owner_read": 200,
+  "other_key_read": 404
+ },
+ "B_global_auth_lockout": {
+  "valid_before": 200,
+  "invalid_attempts": 31,
+  "last_invalid_status": 429,
+  "valid_key_after": 429,
+  "valid_key_after_body": "{\"error\":{\"message\":\"Too many failed attempts\",\"type\":\"rate_limit_error\",\"param\":null,\"code\":\"rate_limit_exceeded\"}}"
+ }
+}

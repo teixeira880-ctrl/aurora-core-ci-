@@ -1,0 +1,220 @@
+{
+ "_doc": "Competence map for capability_catalog.report(). A capability id is either a contract in this directory or a runtime row of registry.SPEC. 'planned' lists work with no implementation yet; nothing here is commercial. Construction 360: each competence has family (aua_defs.FAMILIES), node (contracts/taxonomy.json id or null) and risk_class (aua_defs.RISK_CLASSES).",
+ "competences": {
+  "volumes": {
+   "capabilities": [
+    "calculations.concrete_volume"
+   ],
+   "note": "core Decimal engine; concrete slab only",
+   "family": "Aurora Measure",
+   "node": "works.betonagem",
+   "risk_class": "measurement"
+  },
+  "areas": {
+   "capabilities": [
+    "construction.room.measurements",
+    "construction.tiling.layout",
+    "construction.tiling.area_estimate"
+   ],
+   "note": "room measurements (construction_math.room) and net polygon area inside the tiling engines",
+   "family": "Aurora Measure",
+   "node": "measurement_economics.areas",
+   "risk_class": "measurement"
+  },
+  "documents": {
+   "capabilities": [
+    "documents.pdf",
+    "ocr",
+    "extraction.structured"
+   ],
+   "family": "Aurora Knowledge",
+   "node": "digital.ocr",
+   "risk_class": "general_information"
+  },
+  "dimensions_cotas": {
+   "capabilities": [
+    "plans.dxf.analysis"
+   ],
+   "note": "DXF DIMENSION entities read from defpoints, text overrides compared with geometry, contradictions reported (EXPERIMENTAL, synthetic fixtures); PDF/DWG/IFC dimension reading not started",
+   "family": "Aurora Measure",
+   "node": "architecture.plantas",
+   "risk_class": "measurement"
+  },
+  "ifc": {
+   "capabilities": [
+    "plans.ifc_inventory"
+   ],
+   "note": "inventory only, measurement not authorised by the engine",
+   "family": "Aurora BIM",
+   "node": "digital.ifc",
+   "risk_class": "measurement"
+  },
+  "dwg": {
+   "capabilities": [
+    "plans.dwg_inventory"
+   ],
+   "note": "inventory only, measurement not authorised by the engine",
+   "family": "Aurora BIM",
+   "node": "digital.dwg",
+   "risk_class": "measurement"
+  },
+  "tiling": {
+   "capabilities": [
+    "construction.tiling.layout",
+    "construction.tiling.area_estimate"
+   ],
+   "family": "Aurora Measure",
+   "node": "works.revestimentos_ceramicos",
+   "risk_class": "measurement"
+  },
+  "knowledge_search": {
+   "capabilities": [
+    "evidence.search",
+    "embeddings"
+   ],
+   "family": "Aurora Knowledge",
+   "node": "knowledge.pesquisa_documental",
+   "risk_class": "general_information"
+  },
+  "budgets": {
+   "capabilities": [
+    "construction.quote.totals"
+   ],
+   "note": "exact quote totals (Decimal, one rounding per line, VAT per rate); PLANNED: price base (no prices are supplied by Aurora)",
+   "family": "Aurora Budget",
+   "node": "measurement_economics.precos_unitarios",
+   "risk_class": "measurement"
+  },
+  "agents": {
+   "capabilities": [
+    "orchestration.multi_engine"
+   ],
+   "family": "Aurora Intelligence",
+   "node": null,
+   "risk_class": "general_information"
+  },
+  "images": {
+   "capabilities": [
+    "vision",
+    "images.generation"
+   ],
+   "note": "analysis via vision; generation not implemented",
+   "family": "Aurora Vision",
+   "node": "digital.visao_computacional",
+   "risk_class": "general_information"
+  },
+  "content": {
+   "capabilities": [],
+   "note": "PLANNED",
+   "family": "Aurora Intelligence",
+   "node": null,
+   "risk_class": "general_information"
+  },
+  "coverings_consumption": {
+   "capabilities": [
+    "construction.coverings.consumption"
+   ],
+   "note": "generic consumption: declared rate x quantity x coats (x mm), explicit waste and packaging; reuses construction_math.room/quote",
+   "family": "Aurora Measure",
+   "node": "materials.rendimentos",
+   "risk_class": "measurement"
+  },
+  "masonry": {
+   "capabilities": [
+    "construction.masonry.units"
+   ],
+   "note": "bricks/blocks per m2 and joint mortar (solid units); all dimensions declared",
+   "family": "Aurora Measure",
+   "node": "works.alvenarias",
+   "risk_class": "measurement"
+  },
+  "framing": {
+   "capabilities": [
+    "construction.framing.linear"
+   ],
+   "note": "metal/timber members at declared spacing and stock cutting",
+   "family": "Aurora Measure",
+   "node": "works.gesso_cartonado",
+   "risk_class": "measurement"
+  },
+  "roofs": {
+   "capabilities": [
+    "construction.roof.planes"
+   ],
+   "note": "true roof area from projected area and declared slope",
+   "family": "Aurora Measure",
+   "node": "works.coberturas",
+   "risk_class": "measurement"
+  },
+  "plan_outline": {
+   "capabilities": [
+    "plans.dxf.room_outline"
+   ],
+   "note": "DXF closed room outline with declared $INSUNITS and manual selection (EXPERIMENTAL); reads geometry, not dimension text",
+   "family": "Aurora Measure",
+   "node": "architecture.plantas",
+   "risk_class": "measurement"
+  },
+  "earthworks": {
+   "capabilities": [
+    "construction.earthworks.volumes"
+   ],
+   "note": "excavation/fill volumes; factors only when declared (EXPERIMENTAL)",
+   "family": "Aurora Terrain",
+   "node": "terrain.movimentacao_de_terras",
+   "risk_class": "technical_calculation"
+  },
+  "formwork": {
+   "capabilities": [
+    "construction.formwork.contact_area"
+   ],
+   "note": "contact area of rectangular elements (EXPERIMENTAL); no formwork design",
+   "family": "Aurora Engineering",
+   "node": "works.cofragens",
+   "risk_class": "measurement"
+  },
+  "rebar_quantities": {
+   "capabilities": [
+    "construction.rebar.schedule"
+   ],
+   "note": "quantities of a specified schedule only (EXPERIMENTAL); no reinforcement design",
+   "family": "Aurora Engineering",
+   "node": "works.armaduras",
+   "risk_class": "measurement"
+  },
+  "services_networks": {
+   "capabilities": [
+    "construction.networks.linear"
+   ],
+   "note": "pipes, ducts, conduits, cables: lengths, bars, drums (EXPERIMENTAL); no sizing",
+   "family": "Aurora Engineering",
+   "node": "building_services.abastecimento_de_agua",
+   "risk_class": "technical_calculation"
+  },
+  "openings_joinery": {
+   "capabilities": [
+    "construction.openings.schedule"
+   ],
+   "note": "windows, glazing, doors, carpentry trims (EXPERIMENTAL)",
+   "family": "Aurora Architecture",
+   "node": "works.caixilharias",
+   "risk_class": "measurement"
+  },
+  "structural_design": {
+   "capabilities": [],
+   "note": "NOT IMPLEMENTED by decision: structural design requires a validated methodology and professional review",
+   "family": "Aurora Engineering",
+   "node": "structures.estabilidade",
+   "risk_class": "professional_design"
+  },
+  "plan_interpretation": {
+   "capabilities": [
+    "plans.dxf.analysis"
+   ],
+   "note": "layer roles, rooms, walls (parallel line pairs), openings (block inserts) as heuristic candidates for human confirmation (EXPERIMENTAL)",
+   "family": "Aurora BIM",
+   "node": "architecture.plantas",
+   "risk_class": "measurement"
+  }
+ }
+}

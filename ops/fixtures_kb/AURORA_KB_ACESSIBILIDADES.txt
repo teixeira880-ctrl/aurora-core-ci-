@@ -1,0 +1,13 @@
+FONTE: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-108253479
+OBTIDO: 2026-12-06T11:00:00Z
+NOTA: fixture de teste (excertos); não usar como fonte.
+Artigo 1.º
+Objecto
+1 - O presente decreto-lei define as condições de acessibilidade a satisfazer no projecto e na construção.
+Anexo
+Capítulo 2 - Edifícios e estabelecimentos em geral:
+Secção 2.4 - Escadas:
+2.4.1 - A largura dos lanços, patins e patamares das escadas não deve ser inferior a 1,2 m.
+Capítulo 4 - Percurso acessível:
+Secção 4.9 - Portas:
+4.9.1 - Os vãos de porta devem possuir uma largura útil não inferior a 0,77 m, medida entre a face da folha da porta quando aberta e o batente ou guarnição do lado oposto.

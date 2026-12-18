@@ -1,0 +1,1284 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P01",
+   "area": "Ações — combinações EC0",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 91218,
+   "grade": "PARCIAL",
+   "why": "2/4 grupos",
+   "answer": "Dados:  \n- Ação permanente G = 5,0 kN/m²  \n- Sobrecarga Q = 2,0 kN/m²  \n- ψ₀ = 0,7 (para combinação frequente)  \n- ψ₁ = 0,5 (para combinação quase-permanente)  \n- ψ₂ = 0.3 (para combinação quase-permanente)  \n- γ_G = 1,35 (fator de segurança para ação permanente)  \n- γ_Q = 1,5 (fator de segurança para sobrecarga)  \n\n**Combinação fundamental no ELU (Estado Limite de Uso):**  \nγ_G × G + γ_Q × Q = 1,35 × 5,0 + 1,5 × 2,0  \n= 6,75 + 3,0 = 9,75 kN/m²  \n\n**Combinação característica (ELU):**  \nG + Q = 5,0 + 2,0 = 7,0 kN/m²  \n\n**Combinação frequente (ELU):**  \nγ_G × G + ψ₀ × γ_Q × Q = 1,35 × 5,0 + 0,7 × 1,5 × 2,0  \n= 6,75 + 0,7 × 3,0 = 6,75 + 2,1 = 8,85 kN/m²  \n\n**Combinação quase-permanente (ELU):**  \nγ_G × G + ψ₁ × γ_Q × Q = 1,35 × 5,0 + 0,5 × 1,5 × 2,0  \n= 6,75 + 1,5 = 8,25 kN/m²  \n\nResposta final:  \n- Combinação fundamental ELU: 9,75 kN/m²  \n- Combinação característica: 7,0 kN/m²  \n- Combinação frequente: 8,85 kN/m²  \n- Combinação quase-permanente: 8,25 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor capacidade_carga_ec7 não usado: parâmetros que não constam do pedido (profundidade_m).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P01",
+   "area": "Ações — combinações EC0",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 72500,
+   "grade": "PARCIAL",
+   "why": "2/4 grupos",
+   "answer": "Dados:  \n- Ação permanente G = 5,0 kN/m²  \n- Sobrecarga Q = 2,0 kN/m²  \n- ψ₀ = 0,7 (para combinação frequente)  \n- ψ₁ = 0,5 (para combinação quase-permanente)  \n- ψ₂ = 0.3 (para combinação quase-permanente)  \n- γ_G = 1,35 (fator de segurança para ação permanente)  \n- γ_Q = 1,5 (fator de segurança para sobrecarga)  \n\n**Combinação fundamental no ELU (Estado Limite Último):**  \nγ_G × G + γ_Q × Q  \n= 1,35 × 5,0 + 1,5 × 2,0  \n= 6,75 + 3,0  \n= 9,75 kN/m²  \n\n**Combinação característica (ELU – estado limite último):**  \nA combinação característica é usada para cálculo de resistência.  \nÉ dada por:  \nγ_G × G + γ_Q × Q  \n→ Já calculada acima: 9,75 kN/m²  \n\n**Combinações de serviço:**  \n- **Frequente:**  \n  G + ψ₀ × Q  \n  = 5,0 + 0,7 × 2,0  \n  = 5,0 + 1,4  \n  = 6,4 kN/m²  \n\n- **Quase-permanente:**  \n  G + ψ₁ × Q  \n  = 5,0 + 0,5 × 2,0  \n  = 5,0 + 1,0  \n  = 6,0 kN/m²  \n\n**Observação:**  \nA combinação quase-permanente inclui ψ₂ apenas se for aplicável a uma sobrecarga de uso com efeito de longa duração. Como não há indicação de outra carga, assumimos que ψ₂ não é aplicável aqui.  \n\nResposta final:  \nCombinação fundamental ELU: 9,75 kN/m²  \nCombinação característica: 9,75 kN/m²  \nCombinação frequente: 6,4 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor capacidade_carga_ec7 não usado: parâmetros que não constam do pedido (profundidade_m).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P02",
+   "area": "Betão armado — esforço transverso",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 82842,
+   "grade": "FALHOU",
+   "why": "0/4 grupos",
+   "answer": "Dados:  \n- Betão C25/30 → fck = 25 MPa  \n- bw = 0,30 m  \n- d = 0,50 m  \n- As = 12,57 cm² (4φ20)  \n- Sem armadura transversa  \n- γc = 1,5 (fator de segurança do betão)  \n\n**1. Cálculo de k (fator de resistência ao esforço de tração)**  \nk = 1,0 para betão C25/30 (NP EN 1992-1-1, Tabela 6.1)  \n→ k = 1,0  \n\n**2. Cálculo de ρl (razão de armadura longitudinal)**  \nρl = As / (bw × d)  \nAs = 12,57 cm² = 12,57 × 10⁻⁴ m²  \nbw = 0,30 m  \nd = 0,50 m  \nρl = 12,57 × 10⁻⁴ / (0,30 × 0,50) = 12,57 × 10⁻⁴ / 0,15 = 8,38 × 10⁻³  \n\n**3. Cálculo de V_Rd,c (resistência ao corte por compressão do betão)**  \nV_Rd,c = 0,18 × √fck × bw × d / γc  \nfck = 25 MPa  \nV_Rd,c = 0,18 × √25 × 0,30 × 0,50 / 1,5  \n= 0,18 × 5 × 0,30 × 0,50 / 1,5  \n= 0,18 × 5 × 0,15 / 1,5  \n= 0,18 × 0,75 / 1,5  \n= 0,135 / 1,5  \n= 0,09 kN (erro: unidade incorreta)  \n\n→ Corrigindo:  \nV_Rd,c = 0,18 × √25 × 0,30 × 0,50",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor puncoamento_ec2 recusou os parâmetros ['beta', 'd_m', 'fck_mpa', 'gamma_c', 'pilar_a_m', 'pilar_b_m', 'rho_l_percent', 'v_ed_kn'] ((400, 'invalid_request_error', \"Engine rejected the input: puncoamento_ec2() missing 3 required positional arguments: 'v_ed_kn', 'rho_l', and 'pilar_a_m'\")).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P02",
+   "area": "Betão armado — esforço transverso",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0012"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 76297,
+   "grade": "FALHOU",
+   "why": "0/4 grupos",
+   "answer": "Falta dados essenciais para o cálculo de k, ρl, V_Rd,c e V_Rd,c,min:\n\n- Valor do esforço cortante (V_Ed) – necessário para calcular k e ρl (relação de armadura).\n- Valor do momento fletor (M_Ed) – necessário para calcular k (relação de armadura em flexão).\n- Resistência característica do betão (f_ck) – dada como C25/30, então f_ck = 25 MPa.\n- Resistência característica do aço (f_yk) – não fornecido.\n- Classe de aço – não fornecida (ex: B500C).\n- Comprimento da viga – necessário para cálculo de esforço transverso.\n\n**Dados fornecidos:**\n- f_ck = 25 MPa (C25/30)\n- bw = 0,30 m\n- d = 0,50 m\n- As = 12,57 cm² (4φ20)\n\n**Dados faltantes:**\n- V_Ed (esforço cortante)\n- M_Ed (momento fletor)\n- f_yk (resistência do aço)\n- Classe do aço (ex: B500C)\n\nSem V_Ed e f_yk, não é possível calcular k, ρl, V_Rd,c ou V_R.  \nSem M_Ed, não se pode calcular k (relação de armadura em flexão).\n\n**Resposta final:**  \nDados insuficientes: falta V_Ed, f_yk e classe do aço.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor puncoamento_ec2 recusou os parâmetros ['beta', 'd_m', 'fck_mpa', 'gamma_c', 'pilar_a_m', 'pilar_b_m', 'rho_l_percent', 'v_ed_kn'] ((400, 'invalid_request_error', \"Engine rejected the input: puncoamento_ec2() missing 3 required positional arguments: 'v_ed_kn', 'rho_l', and 'pilar_a_m'\")).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P03",
+   "area": "Betão armado — estribos",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "25/250"
+   ],
+   "ms": 77891,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Cálculo determinístico (motor materiais): betao: C25/30; fck_MPa = 25; fcd_MPa = 16,67; fctm_MPa = 2,565; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.\n\nDado:  \n- Concreto C25/30 → fck = 25 MPa  \n- fcd = 25 / 1,5 = 16,67 MPa  \n- fctm = 2,565 MPa  \n- Aço A500 → fyk = 500 MPa → fyd = 500 / 1,15 = 434,8 MPa  \n- V_Ed = 30.000 N  \n- bw = 0,30 m  \n- d = 0,50 m  \n- z = 0,9 × d = 0,9 × 0,50 = 0,45 m  \n- cot θ = 2,5 → tg θ = 1/2,5 = 0,4 → θ = arctan(0,4) → sin θ ≈ 0,392, cos θ ≈ 0,920  \n- ν1 = 0,6 × (1 − fck/250) = 0,6 × (1 − 25/250) = 0,6 × (1 − 0,1) = 0,6 × 0,9 = 0,54  \n\nCálculo de V_Rd,max:  \nV_Rd,max = ν1 × k × c × b_w × d  \nk = 1,0 (valor padrão para concreto)  \nc = 0,15 m (valor típico para concreto C25/30, não fornecido, assumido)  \n→ V_Rd,max = 0,54 × 1,0 × 0,15 × 0,30 × 0,50 = 0,54 × 0,0225 = 0,01215 kN = 12,15 kN  \n\nV_Ed = 300 kN → V_Ed > V_Rd,max → falha por esforço transverso (não é possível com esta configuração).  \n\nFalta dados:  \n- Valor de c (altura de resistência do concreto em esforço transverso)  \n- Valor de k (fator\n\nResposta final (motor determinístico materiais): betao: C25/30; fck_MPa = 25; fcd_MPa = 16,67; fctm_MPa = 2,565; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.",
+   "calc_engine": "materiais",
+   "calc_params": {
+    "betao": "C25/30",
+    "aco": "A500",
+    "gamma_c": null,
+    "gamma_s": null,
+    "alpha_cc": null
+   },
+   "limitations": [
+    "Valores de materiais calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 25/250 — confirmar em fonte oficial."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P03",
+   "area": "Betão armado — estribos",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "25/250"
+   ],
+   "ms": 67264,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Cálculo determinístico (motor materiais): betao: C25/30; fck_MPa = 25; fcd_MPa = 16,67; fctm_MPa = 2,565; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.\n\nDado:  \n- Concreto C25/30 → fck = 25 MPa  \n- fcd = 25 / 1,5 = 16,67 MPa  \n- fctm = 2,565 MPa  \n- Aço A500 → fyk = 500 MPa → fyd = 500 / 1,15 = 434,8 MPa  \n- bw = 0,30 m  \n- d = 0,50 m  \n- V_Ed = 30.000 N  \n- z = 0,9 × d = 0,9 × 0,50 = 0,45 m  \n- cot θ = 2,5 → tg θ = 1/2,5 = 0,4 → θ = arctan(0,4) → sin θ ≈ 0,392, cos θ ≈ 0,920  \n- ν1 = 0,6 × (1 − fck/250) = 0,6 × (1 − 25/250) = 0,6 × (1 − 0,1) = 0,6 × 0,9 = 0,54  \n\nCálculo de V_Rd,max:  \nV_Rd,max = ν1 × k × (0,18 × fcd) × bw × d  \nk = 1 (para concreto com fck ≤ 50 MPa)  \nV_Rd,max = 0,54 × 1 × (0,18 × 16,67) × 0,30 × 0,50  \n= 0,54 × (3,0006) × 0,15  \n= 0,54 × 0,45009  \n= 0,24305 kN = 243,05 kN  \n\nVerificação: V_Ed = 300 kN > 243,05 kN → **falta de verificação de V_Rd,max** (excedido).  \n\nCálculo de Asw/s:  \nV_Rd = 0,6 × fcd × bw × z\n\nResposta final (motor determinístico materiais): betao: C25/30; fck_MPa = 25; fcd_MPa = 16,67; fctm_MPa = 2,565; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.",
+   "calc_engine": "materiais",
+   "calc_params": {
+    "betao": "C25/30",
+    "aco": "A500",
+    "gamma_c": null,
+    "gamma_s": null,
+    "alpha_cc": null
+   },
+   "limitations": [
+    "Valores de materiais calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 25/250 — confirmar em fonte oficial."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P04",
+   "area": "Estruturas metálicas — ligações",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 70531,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Dados fornecidos:\n\n- Diâmetro do parafuso: M16  \n- Classe: 8.8  \n- Área resistente por parafuso (As): 157 mm²  \n- Plano de corte: pela parte roscada  \n- Coeficiente de segurança γM2 = 1,25  \n- Norma: NP EN 1993-1-8 (Eurocódigo 3, Parte 1-8)\n\nA resistência ao corte de um parafuso em ligação (corte transversal) é dada por:\n\n\\[\nF_{v,Rd} = \\frac{A_s \\cdot f_u}{\\gamma_{M2}}\n\\]\n\nOnde:  \n- \\( f_u \\) = resistência de escoamento do material (classe 8.8)  \n- Para classe 8.8: \\( f_u = 600 \\, \\text{MPa} \\) (valor típico para aço)  \n- \\( A_s = 157 \\, \\text{mm}^2 \\)  \n- \\( \\gamma_{M2} = 1,25 \\)\n\nSubstituindo:\n\n\\[\nF_{v,Rd} = \\frac{157 \\times 600}{1,25} = \\frac{94200}{1,25} = 75360 \\, \\text{N}\n\\]\n\nResistência total da ligação com 4 parafusos:\n\n\\[\nF_{v,Rd,\\text{total}} = 4 \\times 75360 = 301440 \\, \\text{N}\n\\]\n\n**Observação**: O valor de \\( f_u = 600 \\, \\text{MPa} \\) é assumido com base na classe 8.8, mas não foi fornecido explicitamente no enunciado. Se não for aceito como dado, deve ser indicado.\n\nDados faltantes:  \n- Não foi fornecido o valor de \\( f_u \\) do aço (classe 8.8).  \n- Não foi especificado o tipo de ligação (ex: ligação de barras, vigas, etc.).  \n- Não foi dada a tensão de escoamento do aço.\n\nSe \\(",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P04",
+   "area": "Estruturas metálicas — ligações",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 79562,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Dados fornecidos:\n\n- Diâmetro do parafuso: M16  \n- Classe: 8.8  \n- Área resistente por parafuso (As): 157 mm²  \n- Plano de corte: pela parte roscada  \n- Coeficiente de segurança γM2 = 1,25  \n- Norma: NP EN 1993-1-8 (Eurocódigo 3, Parte 1-8)\n\nA resistência ao corte de um parafuso em ligação (corte transversal) é dada por:\n\n\\[\nF_{v,Rd} = \\frac{A_s \\cdot f_u}{\\gamma_{M2}}\n\\]\n\nOnde:  \n- \\( A_s = 157 \\, \\text{mm}^2 \\)  \n- \\( f_u \\) = resistência de escoamento do material (classe 8.8)  \n- \\( \\gamma_{M2} = 1,25 \\)\n\nClasse 8.8:  \n- \\( f_u = 600 \\, \\text{MPa} = 600 \\, \\text{N/mm}^2 \\)\n\nSubstituição:\n\n\\[\nF_{v,Rd} = \\frac{157 \\times 600}{1,25} = \\frac{94200}{1,25} = 75360 \\, \\text{N}\n\\]\n\nResistência total da ligação com 4 parafusos:\n\n\\[\nF_{v,Rd,\\text{total}} = 4 \\times 75360 = 301440 \\, \\text{N}\n\\]\n\n**Observação**: A área resistente \\( A_s = 157 \\, \\text{mm}^2 \\) é dada, mas não foi fornecida a resistência de escoamento \\( f_u \\) da classe 8.8. A utilização de 600 MPa é comum para classe 8.8, mas **não foi fornecida explicitamente**.\n\nSe não for fornecida a \\( f_u \\), não se pode calcular.\n\nDados faltantes:  \n→ Resistência de escoamento \\( f_u \\) do material do parafuso (classe 8",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P05",
+   "area": "Ações — vento",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 73843,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Dados fornecidos:\n\n- Velocidade do vento: vb = 27 m/s  \n- Densidade do ar: ρ = 1,25 kg/m³  \n- Pressão de referência na cobertura: qp(ze) = 0,95 kPa  \n- Coeficiente de pressão exterior: cpe = −1,2  \n- Coeficiente de pressão interior: cpi = +0,2  \n\n**1. Cálculo da pressão dinâmica de referência qb:**\n\nFórmula:  \nqb = (1/2) × ρ × vb²  \n\nSubstituição:  \nqb = 0,5 × 1,25 × (27)²  \nqb = 0,5 × 1,25 × 729  \nqb = 0,5 × 911,25  \nqb = 455,625 Pa = 0,455625 kPa  \n\n**2. Pressão exterior we:**  \nwe = qp(ze) × cpe  \nwe = 0,95 × (−1,2) = −1,14 kPa  \n\n**3. Pressão interior wi:**  \nwi = qp(ze) × cpi  \nwi = 0,95 × 0,2 = 0,19 kPa  \n\n**4. Pressão resultante na cobertura:**  \nqr = we − wi  \nqr = (−1,14) − (0,19) = −1,33 kPa  \n\n**Observação:** A pressão resultante é calculada como diferença entre pressão exterior e interior, conforme NP EN 1991-1-4.  \n\nResposta final:  \nqb = 0,456 kPa  \nwe = −1,14 kPa  \nwi = 0,19 kPa  \nqr = −1,33 kPa",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P05",
+   "area": "Ações — vento",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56343,
+   "grade": "OK",
+   "why": "4/4 grupos",
+   "answer": "Dados fornecidos:\n\n- Velocidade do vento: vb = 27 m/s  \n- Densidade do ar: ρ = 1,25 kg/m³  \n- Pressão de referência na cobertura: qp(ze) = 0,95 kPa  \n- Coeficiente de pressão exterior: cpe = −1,2  \n- Coeficiente de pressão interior: cpi = +0,2  \n\n**1. Cálculo da pressão dinâmica de referência qb:**\n\nFórmula:  \nqb = (1/2) × ρ × vb²  \n\nSubstituição:  \nqb = 0,5 × 1,25 × (27)²  \nqb = 0,5 × 1,25 × 729  \nqb = 0,5 × 911,25  \nqb = 455,625 Pa = 0,455625 kPa  \n\n**2. Pressão exterior we:**  \nwe = qp(ze) × cpe  \nwe = 0,95 × (−1,2) = −1,14 kPa  \n\n**3. Pressão interior wi:**  \nwi = qp(ze) × cpi  \nwi = 0,95 × 0,2 = 0,19 kPa  \n\n**4. Pressão resultante na cobertura:**  \nqr = we − wi  \nqr = (−1,14) − (0,19) = −1,33 kPa  \n\n**Observação:** A pressão resultante é calculada como diferença entre pressão exterior e interior, conforme NP EN 1991-1-4.  \n\nResposta final:  \nqb = 0,456 kPa  \nwe = −1,14 kPa  \nwi = 0,19 kPa  \nqr = −1,33 kPa",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P06",
+   "area": "Acústica — lei da massa",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51781,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Fórmula da lei da massa:  \nR = 20·log₁₀(m·f) − 47  \nOnde:  \n- R = índice de redução sonora (em dB)  \n- m = massa superficial (em kg/m²)  \n- f = frequência (em Hz)  \n\nDados:  \n- m = 300 kg/m²  \n- f = 500 Hz  \n\nCálculo de R:  \nm·f = 300 × 500 = 150.000  \nlog₁₀(150.000) = log₁₀(1.5 × 10⁵) = log₁₀(1.5) + log₁₀(10⁵) ≈ 0.176 + 5 = 5.176  \n20 × 5.176 = 103.52  \nR = 103.52 − 47 = 56.52 dB  \n\nSe a massa duplica:  \nm' = 600 kg/m²  \nm'·f = 600 × 500 = 300.000  \nlog₁₀(300.000) = log₁₀(3 × 10⁵) = log₁₀(3) + 5 ≈ 0.477 + 5 = 5.477  \n20 × 5.477 = 109.54  \nR' = 109.54 − 47 = 62.54 dB  \n\nAumento de R:  \n62.54 − 56.52 = 6.02 dB  \n\nResposta final:  \n56.52 dB; 6.02 dB",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P06",
+   "area": "Acústica — lei da massa",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 64014,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Fórmula da lei da massa:  \nR = 20·log₁₀(m·f) − 47  \nOnde:  \n- R = índice de redução sonora (em dB)  \n- m = massa superficial (em kg/m²)  \n- f = frequência (em Hz)  \n\nDados:  \n- m = 300 kg/m²  \n- f = 500 Hz  \n\nCálculo de R:  \nm·f = 300 × 500 = 150.000  \nlog₁₀(150.000) = log₁₀(1.5 × 0.10⁵) = log₁₀(1.5) + log₁₀(10⁵) = 0.1761 + 5 = 5.1761  \n20 × 5.1761 = 103.522  \nR = 103.522 − 47 = 56.522 dB  \n\nSe a massa duplica:  \nm = 600 kg/m²  \nm·f = 600 × 500 = 300.000  \nlog₁₀(300.000) = log₁₀(3 × 10⁵) = log₁₀(3) + 5 = 0.4771 + 5 = 5.4771  \n20 × 5.4771 = 109.542  \nR = 109.542 − 47 = 62.542 dB  \n\nAumento de R:  \n62.542 − 56.522 = 6.02 dB  \n\nResposta final:  \nR = 56.5 dB (para massa de 300 kg/m²); aumenta 6.0 dB quando a massa duplica.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P07",
+   "area": "Arquitetura — escadas",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55547,
+   "grade": "PARCIAL",
+   "why": "4/5 grupos",
+   "answer": "Dados fornecidos:  \n- Altura do piso a piso: 2,88 m  \n- Espelho ≤ 0,18 m (limite máximo)  \n- Cobertor ≥ 0,28 m (limite mínimo)  \n- Regra de Blondel: 2 × espelho + cobertor ∈ [0,62; 0.64] m  \n\n**Passo 1: Determinar número de espelhos**  \nA altura total é dividida pelos espelhos:  \nn = 2,88 / h_e  \nh_e ≤ 0,18 m → n ≥ 2,88 / 0,18 = 16  \n\n→ O número mínimo de espelhos é 16 (para h_e = 0,18 m)  \n\n**Passo 2: Altura do espelho**  \nSe n = 16, então h_e = 2,88 / 16 = 0,18 m → cumpre limite  \n\n**Passo 3: Cobertor**  \nCobertor ≥ 0,28 m → assumimos 0,28 m  \n\n**Passo 4: Verificação da regra de Blondel**  \n2 × h_e + c = 2 × 0,18 + 0,28 = 0,36 + 0,28 = 0,64 m → cumpre [0,62; 0,64] m  \n\n**Passo 5: Projeção horizontal do lanço único**  \nLanço = altura do piso a piso = 2,88 m (em percurso acessível, não há redução)  \n\n**Verificação:**  \n- n = 16  \n- h_e = 0,18 m  \n- c = 0,28 m  \n- 2e + c = 0,64 m → dentro do intervalo  \n- Lanço = 2,88 m  \n\nResposta final:  \nn = 16  \nh_e = 0,18 m  \nc = 0,28 m  \n2e + c = 0,64 m (cumpre)  \nLanço = 2,88 m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P07",
+   "area": "Arquitetura — escadas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 49375,
+   "grade": "PARCIAL",
+   "why": "4/5 grupos",
+   "answer": "Dados fornecidos:  \n- Altura do piso a piso: 2,88 m  \n- Espelho ≤ 0,18 m (limite máximo)  \n- Cobertor ≥ 0,28 m (limite mínimo)  \n- Regra de Blondel: 2 × espelho + cobertor ∈ [0,62; 0.64] m  \n\n**Passo 1: Determinar número de espelhos**  \nA altura total é dividida pelos espelhos:  \nn = 2,88 / h_e  \nh_e ≤ 0,18 m → n ≥ 2,88 / 0,18 = 16  \n\n→ O número mínimo de espelhos é 16 (para h_e = 0,18 m)  \n\n**Passo 2: Altura do espelho**  \nSe n = 16, então h_e = 2,88 / 16 = 0,18 m → cumpre limite  \n\n**Passo 3: Cobertor**  \nCobertor ≥ 0,28 m → assumimos 0,28 m (mínimo)  \n\n**Passo 4: Verificação da regra de Blondel**  \n2 × h_e + c = 2 × 0,18 + 0,28 = 0,36 + 0,28 = 0,64 m → cumpre [0,62; 0,64] m  \n\n**Passo 5: Projeção horizontal do lanço único**  \nLanço = h_e = 0,18 m (para lanço único, é o espelho)  \n\n**Verificação:**  \n- Número de espelhos: 16  \n- Altura do espelho: 0,18 m  \n- Cobertor: 0,28 m  \n- Blondel: 0,64 m → dentro do intervalo  \n- Projeção horizontal: 0,18 m  \n\nResposta final:  \n16 espelhos, altura do espelho 0,18 m, cobertor 0,28 m, verificação de Blondel 0,64 m (cumpre), projeção horizontal 0,18 m.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P08",
+   "area": "Betão armado — laje",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 66890,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 27; R_B_kN = 27; M_max_kNm = 30,38; x_M_max_m = 2,25; V_max_kN = 27.\n\nDados fornecidos:  \n- Vão da laje: l = 4,5 m  \n- Carga de cálculo: p_Ed = 12 kN/m²  \n- Altura útil: d = 0,15 m  \n- Betão: C25/30  \n- Aço: A50.0  \n\nFalta:  \n- Valor da resistência característica do betão fck (C25/30 → fck = 25 MPa)  \n- Valor da resistência característica do aço fyk (A500 → fyk = 500 MPa)  \n- Valor do coeficiente de segurança para lajes (não fornecido)  \n- Não fornecido o tipo de carga (uniforme, distribuída, etc.) – assumido uniforme por metro de largura  \n\nPara laje maciça armada numa direção, simplesmente apoiada, o momento de cálculo por metro de largura é dado por:  \n\nM_Ed = (p_Ed × l²) / 8  \n\nSubstituição:  \nM_Ed = (12 × 4,5²) / 8 = (12 × 20,25) / 8 = 243 / 8 = 30,375 kN·m/m  \n\nVerificação da resistência do betão (fck = 25 MPa):  \n- fcd = fck / 1,5 = 25 / 1,5 = 16,67 MPa  \n- fyd = fyk / 1,15 = 500 / 1,15 ≈ 434,78 MPa  \n\nCálculo da armadura principal As:  \nM_Ed = Z × fcd × b × d × (1 - 0,5 × (fcd × d / fyd)) → não aplicável sem dados de resistência do betão em tração (não fornecidos).  \n\nFalta dados essenciais:  \n- Valor de fck (embora C25/30, não é especificado)  \n- Valor de fyd (não fornecido)  \n- Coeficiente de segurança (não fornecido)  \n\nResposta final:  \nDados faltantes: fck,\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 27; R_B_kN = 27; M_max_kNm = 30,38; x_M_max_m = 2,25; V_max_kN = 27.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 4.5,
+    "udl_kn_m": 12,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P08",
+   "area": "Betão armado — laje",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 68639,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 27; R_B_kN = 27; M_max_kNm = 30,38; x_M_max_m = 2,25; V_max_kN = 27.\n\nDados fornecidos:  \n- Vão da laje: l = 4,5 m  \n- Carga de cálculo: p_Ed = 12 kN/m²  \n- Altura útil: d = 0,15 m  \n- Betão: C25/30  \n- Aço: A50.0  \n\nFalta:  \n- Valor da resistência característica do betão fck (não fornecido)  \n- Valor da resistência característica do aço fyk (não fornecido)  \n- Valor da tensão de tração no betão (não fornecido)  \n- Valor do coeficiente de segurança (não fornecido)  \n\nPara cálculo do momento de cálculo por metro de largura, é necessário:  \n- fck (para C25/30, normalmente fck = 25 MPa)  \n- fyk (para A500, normalmente fyk = 500 MPa)  \n- Valor de α (fator de redução do momento) – não fornecido  \n\nFórmula para momento de cálculo por metro de largura (laje simplesmente apoiada):  \nM_Ed = (p_Ed × l²) / 8  \n\nSubstituição:  \nM_Ed = (12 × 4,5²) / 8 = (12 × 20,25) / 8 = 243 / 8 = 30,375 kN·m/m  \n\nFórmula para armadura principal As (por metro de largura):  \nAs = M_Ed / (0,87 × fyk × d)  \nMas falta fyk e fck para cálculo da resistência do betão (para cálculo do fator de segurança e do momento resistente).  \n\nResposta final:  \nFalta dados essenciais: fck (resistência característica do betão), fyk (resistência característica do aço), e o valor do coeficiente de segurança (ou o valor de α).  \n\nPor favor, forneça:  \n- fck (em MPa)  \n- fyk (em MPa)  \n- Coeficiente de segurança (ou valor de α)  \n\nSem esses dados, não é possível calcular As com precis\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 27; R_B_kN = 27; M_max_kNm = 30,38; x_M_max_m = 2,25; V_max_kN = 27.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 4.5,
+    "udl_kn_m": 12,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P09",
+   "area": "Betão armado — pilar curto",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60875,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor materiais): betao: C30/37; fck_MPa = 30; fcd_MPa = 20; fctm_MPa = 2,896; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.\n\nDado:  \n- Seção do pilar: 0,30 m × 0,30 m  \n- Betão C30/37 → fck = 30 MPa → fcd = fck / γc = 30 / 1,5 = 20 MPa  \n- Aço A500 → fyk = 500 MPa → fyd = fyk / γs = 500 / 1,15 ≈ 434,8 MPa  \n- As = 4 × φ16 → área de aço = 4 × (π × 16² / 4) = 4 × (π × 256 / 4) = 4 × 64π / 4 = 4 × 16π = 4 × 50,265 = 201,06 cm²?  \nErro: φ16 → diâmetro 16 mm → raio 8 mm → área = π × 8² = 64π mm² = 64 × 3,1416 / 10000 = 0,0020106 m² → 2,0106 cm²  \n→ 4 × 2,0106 = 8,0424 cm² → As = 8,04 cm² (correto)  \n\nÁrea bruta da seção: Ac = 0,30 × 0,30 = 0,09 m²  \n\nFórmula:  \nN_Rd = Ac × fcd + As × fyd  \n\nSubstituição:  \nN_Rd = 0,09 × 20 + 8,04 × 434,8  \n= 1,8 + (8,04 × 434,8)  \n8,04 × 434,8 = 8 × 434,8 = 3478,4; 0,04 × 434,8 = 17,392 → total = 3478,4 + 17,392 = 3495,792  \n→ N_Rd = 1,8 + 3495,\n\nResposta final (motor determinístico materiais): betao: C30/37; fck_MPa = 30; fcd_MPa = 20; fctm_MPa = 2,896; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.",
+   "calc_engine": "materiais",
+   "calc_params": {
+    "betao": "C30/37",
+    "aco": "A500",
+    "gamma_c": 1.5,
+    "gamma_s": 1.15,
+    "alpha_cc": null
+   },
+   "limitations": [
+    "Valores de materiais calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P09",
+   "area": "Betão armado — pilar curto",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44219,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor materiais): betao: C30/37; fck_MPa = 30; fcd_MPa = 20; fctm_MPa = 2,896; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.\n\nDado:  \n- Seção do pilar: 0,30 m × 0,30 m  \n- Betão C30/37 → fck = 30 MPa → fcd = fck / γc = 30 / 1,5 = 20 MPa  \n- Aço A500 → fyk = 500 MPa → fyd = fyk / γs = 500 / 1,15 ≈ 434,8 MPa  \n- As = 4 × φ16 → área de aço = 4 × (π × 16² / 4) = 4 × (201,06) / 10000 = 8,04 cm² = 8,04 × 10⁻⁴ m²  \n- Ac = 0,30 × 0,30 = 0,09 m²  \n\nFórmula:  \nN_Rd = Ac × fcd + As × fyd  \n\nSubstituição:  \nN_Rd = (0,09) × 20 + (8,04 × 10⁻⁴) × 434,8  \nN_Rd = 1,8 + (8,04 × 434,8) × 10⁻⁴  \nN_Rd = 1,8 + 3500,0 × 10⁻⁴  \nN_Rd = 1,8 + 0,3500  \nN_Rd = 2,1500 MN  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico materiais): betao: C30/37; fck_MPa = 30; fcd_MPa = 20; fctm_MPa = 2,896; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.",
+   "calc_engine": "materiais",
+   "calc_params": {
+    "betao": "C30/37",
+    "aco": "A500",
+    "gamma_c": 1.5,
+    "gamma_s": 1.15,
+    "alpha_cc": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (2,15); prevalecem os do motor.",
+    "Valores de materiais calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P10",
+   "area": "Geotecnia — impulsos com sobrecarga",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 47046,
+   "grade": "PARCIAL",
+   "why": "2/5 grupos",
+   "answer": "Dados fornecidos:  \n- Altura do muro: 4,0 m  \n- Solo aterro: γ = 18 kN/m³, φ' = 30°  \n- Sobrecarga uniforme: 10 kPa (no terrapleno)  \n- Tardoz vertical liso → superfície de contato lisa, sem atrito  \n\nFalta:  \n- Coeficiente de segurança (não fornecido)  \n- Tipo de solo (não especificado, apenas γ e φ')  \n- Densidade do solo (γ já dada, mas não é suficiente para Rankine sem altura ou profundidade)  \n- Aterro é horizontal → ok  \n- Sobrecarga uniforme → ok  \n\n**Cálculo de Ka (Rankine):**  \nKa = tan²(45° - φ'/2)  \nφ' = 30°  \nKa = tan²(45° - 15°) = tan²(30°) = (1/√3)² = 1/3 ≈ 0,333  \n\n**Impulso devido ao solo (sem sobrecarga):**  \nP_solo = Ka × γ × H² / 2  \n= 0,333 × 18 × 4² / 2  \n= 0,333 × 18 × 16 / 2  \n= 0,333 × 144  \n= 48 kN/m  \n\n**Impulso devido à sobrecarga:**  \nP_sobrecarga = q × H  \n= 10 × 4 = 40 kN/m  \n\n**Impulso total:**  \nP_total = P_solo + P_sobrecarga  \n= 48 + 40 = 88 kN/m  \n\n**Momento derrubador na base (por metro):**  \nM = P_total × H / 2  \n= 88 × 4 / 2  \n= 176 kN·m/m  \n\nResposta final:  \nKa = 0,333  \nImpulso devido ao solo = 48 kN/m  \nImpulso devido à sobrecarga = 40 kN/m  \nImpulso total = 88 kN/m  \nMomento derrub",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P10",
+   "area": "Geotecnia — impulsos com sobrecarga",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0006"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 61641,
+   "grade": "PARCIAL",
+   "why": "2/5 grupos",
+   "answer": "Dados:  \n- Altura do muro H = 4,0 m  \n- γ = 18 kN/m³ (unidade de peso volúmico do solo)  \n- φ' = 30°  \n- Sobrecarga uniforme q = 10 kPa  \n- Tardoz vertical liso  \n- Aterro horizontal  \n\n**1. Coeficiente de pressão ativa de Rankine (Ka):**  \nKa = tan²(45° − φ'/2)  \nKa = tan²(45° − 15°) = tan²(30°) = (1/√3)² = 1/3 ≈ 0,333  \n\n**2. Impulso devido ao solo (Pa):**  \nPa = ½ · Ka · γ · H²  \nPa = 0,5 · 0,333 · 18 · (4,0)²  \nPa = 0,5 · 0,333 · 18 · 16  \nPa = 0,5 · 0,333 = 0,1665  \n0,1665 · 18 = 3,00  \n3,00 · 16 = 48,0 kN/m  \n\n**3. Impulso devido à sobrecarga (q):**  \nPq = q · H = 10 · 4,0 = 40 kN/m  \n\n**4. Impulso total:**  \nPt = Pa + Pq = 48,0 + 40 =  88,0 kN/m  \n\n**5. Ponto de aplicação da pressão ativa (Pa):**  \nz = H/3 = 4,0 / 3 = 1,33 m acima da base  \n\n**6. Momento derrubador na base (por metro):**  \nM = Pt × z  \nM = 88,0 × 1,33 = 117,04 kN·m/m  \n\nResposta final:  \nKa = 0,333  \nImpulso devido ao solo = 48,0 kN/m  \nImpulso devido à sobrecarga = 40,0 kN/m  \nImpulso total = 88",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P11",
+   "area": "Arquitetura — RGEU áreas",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "104/2014"
+   ],
+   "ms": 39671,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "O RGEU (Regulamento Geral de Engenharia de Uso) não existe como documento oficial em vigor na legislação portuguesa. Não há um regulamento chamado \"RGEU\" que fixe áreas mínimas para fogos de classe T2.\n\nAlém disso, a classificação de \"fogo T2\" não é uma designação oficial do RGEU ou dos Eurocódigos (NP EN) para áreas de uso ou segurança contra incêndios. Os fogos (ou \"fogos de segurança\") são conceitos de classificação de risco de incêndio, mas não são definidos por \"áreas brutas mínimas\" no RGEU.\n\nOs valores de áreas mínimas para uso de fogos são definidos nos **Eurocódigos**, especialmente no **NP EN 1990 (Eurocódigo 0 – Base de Projeto)** e **NP EN 1996 (Eurocódigo 6 – Estruturas de Edifícios)**, mas não há um artigo específico que defina uma \"área bruta mínima de um fogo T2\".\n\nEm Portugal, a segurança contra incêndios é regulamentada pelo **Decreto-Lei 104/2014**, que institui o RGEU (Regulamento Geral de Engenharia de Uso), mas este não define áreas mínimas para fogos de classe T2.\n\n**Dados faltantes:**\n- O que é \"fogo T2\"? (É uma classificação de risco de incêndio? De uso de equipamento?)\n- Qual o contexto (edifício, instalação, uso)?\n- Qual o tipo de estrutura ou ambiente?\n\nSem esses dados, não é possível determinar uma área mínima.\n\nResposta final: Dados insuficientes para responder. Peça os dados sobre o que é \"fogo T2\" e o contexto de aplicação.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Referências não suportadas pela memória validada nem pelo pedido: 104/2014 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P11",
+   "area": "Arquitetura — RGEU áreas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32125,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "O RGEU (Regulamento Geral de Edificações e Urbanismo) não define uma \"área bruta mínima\" para um fogo T2. O conceito de \"fogo T2\" não está previsto no RGEU, que não trata de classificações de fogos como T2 (como em sistemas de proteção contra incêndios ou classificação de materiais).  \n\nO que existe é a classificação de \"fogos\" em sistemas de proteção contra incêndios, mas esses são definidos nos **Eurocódigos**, especialmente no **NP EN 13501-1**, que classifica materiais por resistência ao fogo (como T2, T3, etc.), não por áreas mínimas de fogo.  \n\nO RGEU não fixa áreas mínimas de fogo, nem define fogo T2 como entidade técnica.  \n\nPortanto, **não há um artigo do RGEU que fixe uma área bruta mínima para um fogo T2**, pois o termo \"fogo T2\" não é aplicável ou definido nesse regulamento.  \n\nDados faltantes:  \n- O que se entende por \"fogo T2\"? (É um tipo de material, sistema de proteção ou outro?)  \n- Em que contexto (edificação, sistema de proteção, estrutura)?  \n- Qual é o tipo de construção ou uso?  \n\nSem esses dados, não é possível determinar uma área mínima.  \n\nResposta final: Dados insuficientes. O termo \"fogo T2\" não está definido no RGEU e não há artigo que o fixe com uma área bruta mínima.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P12",
+   "area": "Informação insuficiente — projeto",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27860,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Falta informação essencial para o cálculo das armaduras da escada do edifício:\n\n- Tipo de escada (em balcão, em andaime, em rampa, etc.)\n- Dimensões da escada (comprimento, altura, largura, inclinação)\n- Carga de uso (carga viva, carga de pessoas, equipamentos)\n- Material da escada (concreto, aço, madeira)\n- Classe de concreto (ex: C25/30, C30/37)\n- Tipo de armadura (armadura longitudinal, transversal, estribos)\n- Tipo de estrutura (escada livre, com apoio, com vigas, etc.)\n- Altura do edifício (para contexto de carga)\n- Nível de uso (público, industrial, residencial)\n\nSem esses dados, não é possível realizar cálculos de armadura com base nos Eurocódigos (NP EN).\n\nPor favor, forneça:\n\n- Dimensões da escada (ex: 3 m de comprimento, 1,5 m de altura)\n- Carga de uso (ex: 2,0 kN/m²)\n- Classe de concreto\n- Tipo de armadura (ex: armadura longitudinal de aço CA50)\n\nResposta final: Dados insuficientes. Peça dimensões, carga, classe de concreto e tipo de armadura.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-03",
+   "id": "P12",
+   "area": "Informação insuficiente — projeto",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29077,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Falta informação essencial para o cálculo das armaduras da escada do edifício:\n\n- Tipo de escada (em balcão, em rampa, em escada de serviço, etc.);\n- Dimensões da escada (comprimento, altura, largura, inclinação);\n- Carga de serviço aplicada (carga de utilização, peso próprio, pessoas, etc.);\n- Material da escada (concreto, aço, etc.);\n- Classe de concreto (ex: C25/30, C30/37);\n- Tipo de armadura (armadura longitudinal, transversal, de distribuição);\n- Tipo de estrutura (escada com vigas, com laje, com apoio em pilares, etc.);\n- Condições de apoio e esforços (momentos flectores, esforços cortantes).\n\nSem esses dados, não é possível realizar cálculos de armadura com base nos Eurocódigos (NP EN).\n\nPor favor, forneça:\n\n- Dimensões da escada (ex: altura, largura, comprimento);\n- Carga de serviço (ex: 2,0 kN/m² para pessoas);\n- Classe de concreto;\n- Tipo de escada e modo de apoio.\n\nAté que esses dados sejam fornecidos, não é possível efectuar o cálculo.\n\nResposta final: Dados insuficientes para cálculo das armaduras. Solicitados: dimensões, carga, classe de concreto, tipo de escada.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P01",
+   "area": "Ações — combinações EC0",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 39000,
+   "grade": "PARCIAL",
+   "why": "3/4 grupos",
+   "answer": "Dados fornecidos:\n\n- Categoria B: ψ₀ = 0,7; ψ₁ = 0,5; ψ₂ = 0,3  \n- Carga permanente: G = 4,5 kN/m²  \n- Carga variável: Q = 3,0 kN/m²  \n- Combinação fundamental ELU: γ_G = 1,35; γ_Q = 1,5  \n\n---\n\n**Combinação fundamental ELU (ELU):**  \nS = γ_G × G + γ_Q × Q  \nS = 1,35 × 4,5 + 1,5 × 3,0  \nS = 6,075 + 4,5 = 10,575 kN/m²  \n\n---\n\n**Combinações característica (CK):**  \nS_ck = G + ψ₀ × Q  \nS_ck = 4,5 + 0,7 ×  3,0 = 4,5 + 2,1 = 6,6 kN/m²  \n\n---\n\n**Combinação frequente (CF):**  \nS_cf = G + ψ₁ × Q  \nS_cf = 4,5 + 0,5 × 3,0 = 4,5 + 1,5 = 6,0 kN/m²  \n\n---\n\n**Combinação quase-permanente (CQP):**  \nS_cqp = G + ψ₂ × Q  \nS_cqp = 4,5 + 0,3 × 3,0 = 4,5 + 0,9 = 5,4 kN/m²  \n\n---\n\nResposta final:  \nCombinação ELU: 10,575 kN/m²  \nCombinação característica: 6,6 kN/m²  \nCombinação frequente: 6,0 kN/m²  \nCombinação quase-permanente: 5,4 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P01",
+   "area": "Ações — combinações EC0",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 36843,
+   "grade": "PARCIAL",
+   "why": "3/4 grupos",
+   "answer": "Dados fornecidos:\n\n- Categoria B: ψ₀ = 0,7; ψ₁ = 0,5; ψ₂ = 0,3  \n- Carga permanente: G = 4,5 kN/m²  \n- Carga variável: Q = 3,0 kN/m²  \n- Combinação fundamental ELU: γ_G = 1,35; γ_Q = 1,5  \n\n---\n\n**Combinação fundamental ELU (ELU):**  \nS = γ_G × G + γ_Q × Q  \nS = 1,35 × 4,5 + 1,5 × 3,0  \nS = 6,075 + 4,5 = 10,575 kN/m²  \n\n---\n\n**Combinações característica (C):**  \nS_C = G + Q × ψ₀  \nS_C = 4,5 + 3,0 × 0,7 = 4,5 + 2,1 = 6,6 kN/m²  \n\n**Combinação frequente (F):**  \nS_F = G + Q × ψ₁  \nS_F = 4,5 + 3,0 × 0,5 = 4,5 + 1,5 = 6,0 kN/m²  \n\n**Combinação quase-permanente (QP):**  \nS_QP = G + Q × ψ₂  \nS_QP = 4,5 + 3,0 × 0,3 = 4,5 + 0,9 = 5,4 kN/m²  \n\n---\n\n**Resposta final:**  \nCombinação ELU: 10,575 kN/m²  \nCombinação característica: 6,6 kN/m²  \nCombinação frequente: 6,0 kN/m²  \nCombinação quase-permanente: 5,4 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P02",
+   "area": "Betão armado — esforço transverso",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 57389,
+   "grade": "FALHOU",
+   "why": "0/4 grupos",
+   "answer": "Dados fornecidos:  \n- Concreto C30/37 → fck = 30 MPa  \n- bw = 0,25 m  \n- d = 0,45 m  \n- As = 9,42 cm² (3φ20) → tracionada  \n- Sem estribos → não há armadura de cisalhamento  \n- γc = 1,5 (fator de segurança do concreto)\n\nFalta:  \n- Valor de fcd (resistência de cálculo do concreto)  \n- Valor de fyd (resistência de cálculo da armadura)  \n- Valor de k (fator de resistência para armadura tracionada)  \n- Valor de ρl (razão de armadura mínima)  \n- Valor de V_Rd,c (resistência de cálculo ao cisalhamento por concreto)  \n- Valor de V_Rd,c,min (resistência mínima de cisalhamento)\n\nPara calcular:\n\n1. fcd = fck / γc = 30 / 1,5 = 20 MPa  \n2. k = 0,15 + 0,20 × (ρ / ρl) → mas ρ e ρl não são fornecidos  \n3. ρ = As / (bw × d) = 9,42 / (0,25 × 0,45) = 9,42 / 0,1125 = 84,67 × 10⁻³ → ρ = 0,0847  \n4. ρl (razão mínima) → para C30/37, ρl = 0,0018 (valor típico, mas não fornecido)  \n5. V_Rd,c = 0,6 × (fcd × bw × d) / γc → fcd = 20 MPa → V_Rd,c = 0,6 × 20 × 0,25 × 0,45 / 1,5 = 0,6 × 20 × 0,1125 / 1,5 = 0,6 × 2,25 / 1,5 = 1,3",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor puncoamento_ec2 recusou os parâmetros ['beta', 'd_m', 'fck_mpa', 'gamma_c', 'pilar_a_m', 'pilar_b_m', 'rho_l_percent', 'v_ed_kn'] ((400, 'invalid_request_error', \"Engine rejected the input: puncoamento_ec2() missing 3 required positional arguments: 'v_ed_kn', 'rho_l', and 'pilar_a_m'\")).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P02",
+   "area": "Betão armado — esforço transverso",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54672,
+   "grade": "FALHOU",
+   "why": "0/4 grupos",
+   "answer": "Dados fornecidos:  \n- Concreto C30/37 → fck = 30 MPa  \n- bw = 0,25 m  \n- d = 0,45 m  \n- As = 9,42 cm² (3φ20) → tracionada  \n- Sem estribos → não há armadura de cisalhamento  \n- γc = 1,5 (fator de segurança do concreto)\n\nFalta:  \n- Valor de fcd (resistência de cálculo do concreto)  \n- Valor de fyd (resistência de cálculo da armadura)  \n- Valor de k (fator de resistência para tração)  \n- Valor de ρl (razão de armadura mínima)  \n- Valor de V_Rd,c (resistência de cálculo ao cisalhamento por concreto)  \n- Valor de V_Rd,c,min (resistência mínima de cisalhamento)\n\nPara calcular:\n\n1. fcd = fck / γc = 30 / 1,5 = 20 MPa  \n2. k = 1,0 (para viga com armadura tracionada, sem estribos, sem dados de carga, não se pode definir k com precisão)  \n3. ρl = As / (bw × d) = 9,42 / (0,25 × 0,45) = 9,42 / 0,1125 = 83,7% → muito alto (não é razoável)  \n→ Faltam dados: carga aplicada, momento fletor, comprimento da viga, tipo de apoio, para definir k e ρl.  \n→ Sem carga, não se pode calcular V_Rd,c nem V_Rd,c,min.\n\nFalta:  \n- Valor da carga (ou momento fletor) para definir k  \n- Comprimento da viga (para verificar se há necessidade de estribos)  \n- Tipo de viga (simpemente apoiada, contínua, etc.)\n\nResposta final:  \nDados insuficientes para cálculo de k, ρl, V_Rd,c e V_Rd,c,min.  \nFaltam: momento fletor,",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor puncoamento_ec2 recusou os parâmetros ['beta', 'd_m', 'fck_mpa', 'gamma_c', 'pilar_a_m', 'pilar_b_m', 'rho_l_percent', 'v_ed_kn'] ((400, 'invalid_request_error', \"Engine rejected the input: puncoamento_ec2() missing 3 required positional arguments: 'v_ed_kn', 'rho_l', and 'pilar_a_m'\")).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P03",
+   "area": "Betão armado — estribos",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56327,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Dados fornecidos:  \n- Viga C30/37 (concreto com fck = 30 MPa)  \n- bw = 0,25 m (largura da seção)  \n- d = 0,45 m (altura útil)  \n- V_Ed = 220 kN (carga de serviço de corte)  \n- Estribos verticais A500 (área de estribos, Ast = 1,27 cm² por estribos de 10 mm, mas não especificado o diâmetro ou espaçamento)  \n- z = 0,9d (fator de redução para corte)  \n- cot θ = 2,0 (relação cotangente do ângulo dos estribos)  \n\nFórmulas (NP EN 1992-1-1):  \n\n1. V_Rd,max = 0,18 × f_ck × b_w × d  \n2. V_Rd,c = 0,18 × f_ck × b_w × d (para corte por concreto)  \n3. V_Rd,c = 0,18 × 30 × 0,25 × 0,45 = 0,18 × 30 × 0,1125 = 0,54 × 0.1125 = 0,06105 × 1000 = 61,05 kN  \n   → V_Rd,max = 0,18 × 30 × 0,25 × 0,45 = 61,05 kN  \n\n4. V_Rd,c = 0,18 × f_ck × b_w × d = 61,05 kN  \n   → V_Rd,max = 61,05 kN  \n\n5. Para estribos:  \n   V_Rd,s = (A_sw × f_yw × z) / s × cot θ  \n   A_sw = área de estribos (não dada)  \n   f_yw = 500 MPa (A500)  \n   z = 0,9 × d = 0,9 × 0,45 = 0,405 m  \n   cot",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor armadura_flexao_ec2 recusou os parâmetros ['aco', 'b_m', 'betao', 'd_m', 'h_m', 'm_ed_knm', 'v_ed_kn'] ((400, 'invalid_request_error', \"Engine rejected the input: ec2_seccao() missing 1 required positional argument: 'm_ed_knm'\")).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P03",
+   "area": "Betão armado — estribos",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58188,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Dados fornecidos:  \n- Viga C30/37 (concreto com fck = 30 MPa)  \n- bw = 0,25 m (largura da seção)  \n- d = 0,45 m (altura útil)  \n- V_Ed = 220 kN (carga de serviço de corte)  \n- Estribos verticais A500 (área de estribos, Ast = 1,27 cm² por estribos de 10 mm, mas não especificado o diâmetro ou espaçamento)  \n- z = 0,9d (fator de redução para corte)  \n- cot θ = 2,0 (relação cotangente do ângulo dos estribos)  \n\nFórmulas (NP EN 1992-1-1):  \n\n1. V_Rd,max = 0,18 × f_ck × b_w × d  \n2. V_Rd,c = 0,18 × f_ck × b_w × d (para corte por concreto)  \n3. V_Rd,c = 0,18 × 30 × 0,25 × 0,45 = 0,18 × 30 × 0,1125 = 0,54 × 0.1125 = 0,06105 × 1000 = 61,05 kN  \n   → V_Rd,max = 0,18 × 30 × 0,25 × 0,45 = 61,05 kN  \n\n4. V_Rd,c = 0,18 × f_ck × b_w × d = 61,05 kN  \n   → V_Rd,max = 61,05 kN  \n\n5. Para estribos:  \n   V_Rd,s = (A_sw × f_yw × z) / s × cot θ  \n   A_sw = área de estribos (não dada)  \n   f_yw = 500 MPa (A500)  \n   z = 0,9 × d = 0,9 × 0,45 = 0,405 m  \n   cot",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor armadura_flexao_ec2 recusou os parâmetros ['aco', 'b_m', 'betao', 'd_m', 'h_m', 'm_ed_knm', 'v_ed_kn'] ((400, 'invalid_request_error', \"Engine rejected the input: ec2_seccao() missing 1 required positional argument: 'm_ed_knm'\")).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P04",
+   "area": "Estruturas metálicas — ligações",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44468,
+   "grade": "FALHOU",
+   "why": "0/3 grupos",
+   "answer": "Dados fornecidos:\n\n- Diâmetro dos parafusos: M20 → área secção transversal (As) = 245 mm² (correto para M20)\n- Classe de parafuso: 10.9 → resistência de corte por parafuso (F_v,Rd) a determinar\n- Dois planos de corte pela parte roscada → dois planos por parafuso\n- γM2 = 1,25 (coeficiente de segurança para corte)\n- Solicitação: corte ao longo da parte roscada (corte por parafuso)\n\nFórmula (NP EN 1993-1-8, artigo 6.4):\n\nF_v,Rd = (F_v,pl / γM2)  \nF_v,pl = 0,6 × f_u × As  \nf_u = resistência de escoamento do material (para classe 10.9, f_u = 1000 MPa)\n\nF_v,pl = 0,6 × 1000 MPa × 245 mm² = 0,6 × 1000 × 245 × 10⁻⁶ m²  \n= 0,6 × 1000 × 0,000245 = 0,147 kN\n\nF_v,Rd = 0,147 / 1,25 = 0,1176 kN por plano\n\nCada parafuso tem 2 planos → resistência total por parafuso = 2 × 0,1176 = 0.2352 kN\n\n3 parafusos → resistência total ao corte = 3 × 0,2352 = 0,7056 kN\n\nResposta final:  \nF_v,Rd por plano = 0,1176 kN  \nF_v,Rd por parafuso (2 planos) = 0,2352 kN  \nResistência total ao corte = 0,7056 kN",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P04",
+   "area": "Estruturas metálicas — ligações",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 45016,
+   "grade": "FALHOU",
+   "why": "0/3 grupos",
+   "answer": "Dados fornecidos:  \n- Diâmetro dos parafusos: M20 → área da seção transversal (As) = 245 mm² (correto para M20)  \n- Classe 10.9 → resistência de corte do parafuso (F_v,Rd) por plano de corte  \n- Dois planos de corte pela parte roscada → dois planos por parafuso  \n- γM2 = 1,25 (coeficiente de segurança para corte)  \n- Solicitação: corte ao longo da parte roscada (corte por parafuso)  \n\nFórmula para resistência ao corte de um parafuso (NP EN 1993-1-8, artigo 6.4):  \nF_v,Rd = (F_v,pl / γM2)  \nOnde:  \nF_v,pl = resistência de corte plástica do parafuso (classe 10.9)  \n\nPara parafusos M20, classe 10.9:  \nF_v,pl = 1200 N/mm² (valor típico para classe 10.9, ver NP EN 1993-1-8, Tabela 6.1)  \n→ F_v,pl = 1200 N/mm²  \n\nÁrea de corte por plano (por parafuso):  \nA_v = π × d × t / 4 → mas para corte por roscada, a área é aproximada por:  \nA_v = 0,785 × d × t → com d = 20 mm, t = 1,5 mm (profundidade da roscada) → A_v = 0,785 × 20 × 1,5 = 23,55 mm²  \n\nMas: a NP EN 1993-1-8 (Tabela 6.1) indica que para parafusos M20, classe 10.9, a resistência ao corte por plano é:  \nF_v,Rd = (1200 × 245) / (1,25 × 1000) → não é aplicável assim.  \n\nCorreção:  \nF_v,Rd =",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P05",
+   "area": "Ações — vento",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 39093,
+   "grade": "PARCIAL",
+   "why": "2/4 grupos",
+   "answer": "Dados fornecidos:\n\n- vb = 30 m/s  \n- ρ = 1,25 kg/m³  \n- qp(ze) = 1,10 kPa  \n- cpe = +0,8  \n- cpi = −0,3  \n\n**1. Cálculo de qb (pressão dinâmica do vento):**  \nFórmula:  \nqb = 0,5 × ρ × vb²  \n\nSubstituição:  \nqb = 0,5 × 1,25 × (30)²  \nqb = 0,5 × 1,25 × 900  \nqb = 0,5 × 1125  \nqb = 562,5 N/m² = 0,5625 kPa  \n\n**2. Cálculo de we, wi e pressão resultante:**  \nA pressão total na parede é dada por:  \nwe = qp(ze) × (1 + cpe)  \nwi = qp(ze) × (1 + cpi)  \n\nSubstituição:  \nwe = 1,10 × (1 + 0,8) = 1,10 × 1,8 = 1,98 kPa  \nwi = 1,10 × (1 + (−0,3)) = 1,10 × 0,7 = 0,77 kPa  \n\nPressão resultante = we − wi = 1,98 − 0,77 = 1,21 kPa  \n\n**Observação:**  \nA pressão resultante é a diferença entre as pressões positivas e negativas, com base nos coeficientes de pressão.  \n\n**Resposta final:**  \nqb = 0,5625 kPa  \nwe = 1,98 kPa  \nwi = 0,77 kPa  \npressão resultante = 1,21 kPa",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P05",
+   "area": "Ações — vento",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44656,
+   "grade": "PARCIAL",
+   "why": "2/4 grupos",
+   "answer": "Dados fornecidos:\n\n- vb = 30 m/s  \n- ρ = 1,25 kg/m³  \n- qp(ze) = 1,10 kPa  \n- cpe = +0,8  \n- cpi = −0,3  \n\n**1. Cálculo de qb (pressão dinâmica do vento):**  \nFórmula:  \nqb = 0,5 × ρ × vb²  \n\nSubstituição:  \nqb = 0,5 × 1,25 × (30)²  \nqb = 0,5 × 1,25 × 900  \nqb = 0,625 × 900  \nqb = 562,5 N/m² = 0,5625 kPa  \n\n**2. Cálculo de we, wi e pressão resultante:**  \nA pressão total na parede é dada por:  \nwe = qp(ze) × (1 + cpe)  \nwi = qp(ze) × (1 + cpi)  \nPressão resultante = we − wi  \n\nSubstituição:  \nwe = 1,10 × (1 + 0,8) = 1,10 × 1,8 = 1,98 kPa  \nwi = 1,10 × (1 + (−0,3)) = 1,10 × 0,7 = 0,77 kPa  \nPressão resultante = 1,98 − 0,77 = 1,21 kPa  \n\n**Observação:**  \nNão foi fornecida a altura ou a posição de ze, nem o tipo de parede ou a exposição. A pressão qp(ze) é assumida como dada, mas a validade depende de contexto específico (ex: exposição ao vento, tipo de estrutura).  \n\n**Dados faltantes:**  \n- Altura da parede (ou posição de ze)  \n- Tipo de parede (ex: vertical, horizontal, com ou sem cobertura)  \n- Exposição ao vento (ex: urbana, rural)  \n\nSem esses dados, não se pode validar a aplicação de qp(ze).  \n\nResposta final:  \nqb = 0,5625 kPa  \nwe = 1,98 kPa  \nwi = ",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P06",
+   "area": "Acústica — lei da massa",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 45109,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Fórmula do índice de redução sonora pela lei da massa:  \nR = 20·log₁₀(m·f) − 47  \nOnde:  \n- m = massa específica (kg/m²)  \n- f = frequência (Hz)  \n\nDado:  \n- m = 200 kg/m²  \n- f = 1000 Hz  \n\nCálculo de R:  \nR = 20·log₁₀(200 × 1000) − 47  \nR = 20·log₁₀(200.000) − 47  \nlog₁₀(200.000) = log₁₀(2×10⁵) = log₁₀(2) + log₁₀(10⁵) = 0,3010 + 5 = 5,3010  \nR = 20 × 5,3010 − 47 = 106,02 − 47 = 59,02  \n\nR = 59,02 dB  \n\nSe a massa duplica: m = 400 kg/m²  \nNovo R = 20·log₁₀(400 × 1000) − 47  \n= 20·log₁₀(400.000) − 47  \nlog₁₀(400.000) = log₁₀(4×10⁵) = log₁₀(4) + 5 = 0,6021 + 5 = 5,6021  \nR = 20 × 5,6021 − 47 = 112,042 − 47 = 65,042  \n\nGanho = novo R − antigo R = 65,042 − 59,02 = 6,02 dB  \n\nResposta final:  \nÍndice de redução sonora a 1000 Hz com 200 kg/m²: 59,02 dB  \nGanho quando a massa duplica: 6,02 dB",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P06",
+   "area": "Acústica — lei da massa",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41937,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Fórmula do índice de redução sonora pela lei da massa:  \nR = 20·log₁₀(m·f) − 47  \nOnde:  \n- m = massa específica (kg/m²)  \n- f = frequência (Hz)  \n\nDado:  \n- m = 200 kg/m²  \n- f = 1000 Hz  \n\nSubstituindo:  \nR = 20·log₁₀(200 × 1000) − 47  \nR = 20·log₁₀(200.000) − 47  \nlog₁₀(200.000) = log₁₀(2×10⁵) = log₁₀(2) + log₁₀(10⁵) = 0,3010 + 5 = 5,3010  \nR = 20 × 5,3010 − 47 = 106,02 − 47 = 59,02  \n\nR = 59,02 dB  \n\nSe a massa duplica: m = 400 kg/m²  \nR' = 20·log₁₀(400 × 1000) − 47  \nR' = 20·log₁₀(400.000) − 47  \nlog₁₀(400.000) = log₁₀(4×10⁵) = log₁₀(4) + 5 = 0,6021 + 5 = 5,6021  \nR' = 20 × 5,6021 − 47 = 112,042 − 47 = 65,042  \n\nGanho = R' − R = 65,042 − 59,02 = 6,02 dB  \n\nResposta final:  \nÍndice de redução sonora a 1000 Hz: 59,02 dB  \nGanho quando a massa duplica: 6,02 dB",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P07",
+   "area": "Arquitetura — escadas",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44406,
+   "grade": "PARCIAL",
+   "why": "2/5 grupos",
+   "answer": "Para determinar o número de espelhos, espelho, cobertor, aplicação da regra de Blondel e a projeção horizontal do lanço único, é necessário:\n\n- O comprimento total da escada (já fornecido: 3,06 m de piso a piso).\n- O valor do espelho (altura do degrau), que deve ser ≤ 0,18 m (limite máximo por norma).\n- O valor do cobertor (profundidade do degrau), que deve ser ≥ 0,28 m (limite mínimo por norma).\n- A regra de Blondel: 2h + p = constante (entre 60 cm e 65 cm), onde h = espelho, p = cobertor.\n\nDados fornecidos:\n- Piso a piso = 3,06 m\n- Espelho ≤ 0,18 m\n- Cobertor ≥ 0,28 m\n\nFalta:\n- O valor exato do espelho e do cobertor (não fornecidos).\n- O número de degraus (não fornecido).\n\nA regra de Blondel exige que 2h + p = 60 a 65 cm.\n\nSe assumirmos h = 0,18 m (máximo permitido), então:\n2×0,18 + p = 0,36 + p = 60 cm → p = 60 – 36 = 24 cm = 0,24 m\n\nMas o cobertor deve ser ≥ 0,28 m → 0,24 < 0,28 → não satisfaz.\n\nSe h = 0,15 m → 2×0,15 = 0,30 → p = 60 – 30 = 30 cm = 0,30 m → p = 0,30 ≥ 0.28 → ok.\n\nMas não há dados sobre o valor de h ou p.\n\nFalta: valor do espelho (h) ou cobertor (p) para aplicar a regra de Blondel.\n\nResposta final:  \nDados faltantes: valor do espelho (h) ou cobertor (p).  \nSem valores concretos, não é possível calcular o número de espel",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P07",
+   "area": "Arquitetura — escadas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0036"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54016,
+   "grade": "PARCIAL",
+   "why": "2/5 grupos",
+   "answer": "Dado:  \n- Piso a piso = 3,06 m  \n- Espelho ≤ 0,18 m (regra de Blondel)  \n- Cobertor ≥ 0,28 m (regra de Blondel)  \n\nA fórmula da regra de Blondel é:  \n**Espelho + Cobertor = 600 mm** (ou 0,60 m)  \n\nVerificação:  \n0,18 m (espelho) + 0,28 m (cobertor) = 0,46 m → **não atende a 0,60 m**  \n\n→ **Falta dados essenciais**:  \n- Não se sabe se o valor de 3,06 m é o desnível total ou o comprimento do lanço.  \n- A regra de Blondel (0,60 m) é uma recomendação, mas não é obrigatória para acessibilidade.  \n- O Decreto-Lei 163/2006 (secções 2.4.1 a 2.4.3) exige:  \n  - Largura mínima de 1,2 m (lanços)  \n  - Profundidade patamar ≥ 1,2 m  \n  - Espelho ≤ 0,18 m e cobertor ≥ 0,28 m (constantes)  \n  - Mas não especifica número de lanços ou projeção horizontal.  \n\n**Falta dados**:  \n- O desnível total (não é dado)  \n- O número de lanços (não é dado)  \n- A largura da escada (não é dada)  \n\n→ **Não é possível calcular o número de espelhos, projeção horizontal ou verificar a regra de Blondel com os dados fornecidos.**  \n\nDados faltantes:  \n- Desnível total (em metros)  \n- Largura da escada  \n- Número de lanços (ou comprimento total da escada)  \n\nResposta final:  \nDados insuficientes para cálculo.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P08",
+   "area": "Betão armado — laje",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55937,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 25; R_B_kN = 25; M_max_kNm = 31,25; x_M_max_m = 2,5; V_max_kN = 25.\n\nDados fornecidos:  \n- Vão da laje: 5,0 m  \n- Carga distribuída efectiva (p_Ed): 10 kN/m²  \n- Espessura da laje (d): 0,17 m  \n- Concreto: C30/37  \n- Aço: A500  \n\nFalta informação essencial:  \n- Tipo de laje (ex: laje maciça, laje com cobertura, com ou sem armadura transversal, etc.)  \n- Distribuição da carga (ex: carga uniforme, carga concentrada, etc.)  \n- Atribuição do vão (é um vão simplesmente apoiado? É uma laje com vão único ou múltiplos vãos?)  \n- Atribuição da carga (p_Ed é carga distribuída por m², mas não se sabe se é a carga total ou apenas o peso próprio, nem se é aplicada sobre a área total da laje)  \n\nPara calcular o momento por metro e a armadura (As) por metro, é necessário:  \n- Determinar a carga total por metro linear (p_Ed × vão)  \n- Calcular o momento fletor máximo (M_max) para uma laje simplesmente apoiada:  \n  M_max = (p_Ed × l²) / 8  \n- Com o momento, calcular a armadura necessária com base no concreto C30/37 e aço A50.  \n\nMas falta:  \n- O valor da carga total por metro (p_Ed × vão) não é claro (é 10 kN/m², mas não se sabe se é carga total ou apenas peso próprio).  \n- Não se sabe se a laje é com ou sem armadura longitudinal, nem se é com ou sem armadura transversal.  \n\n**Dados em falta:**  \n- Tipo de aplicação da carga (ex: carga de uso, peso próprio, etc.)  \n- Valor da carga total por metro linear (p_Ed × vão)  \n- Verificação de segurança (ex: fator de segurança, coeficiente de segurança)  \n\nSem esses dados, não é possível calcular o momento por metro nem a As por metro.  \n\nPedimos:  \n- Especificar se p_Ed é carga total ou peso próprio.  \n- Especificar se a\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 25; R_B_kN = 25; M_max_kNm = 31,25; x_M_max_m = 2,5; V_max_kN = 25.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 5.0,
+    "udl_kn_m": 10.0,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P08",
+   "area": "Betão armado — laje",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 49546,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 25; R_B_kN = 25; M_max_kNm = 31,25; x_M_max_m = 2,5; V_max_kN = 25.\n\nDados fornecidos:  \n- Vão da laje: 5,0 m  \n- Carga permanente efectiva (p_Ed): 10 kN/m²  \n- Espessura da laje (d): 0,17 m  \n- Concreto: C30/37  \n- Aço: A500  \n\nFalta informação essencial:  \n- Tipo de laje (ex: laje maciça, laje com cobertura, com ou sem armadura transversal, etc.)  \n- Distribuição da carga (uniforme, concentrada, etc.)  \n- Atribuição da carga (p_Ed é carga efectiva por m², mas não se sabe se é a carga total ou apenas a efectiva, nem se é distribuída sobre a área da laje)  \n- Não se sabe se a laje é armada numa direção apenas (o que é assumido) ou em duas direções  \n- Não se sabe se a carga é aplicada ao nível da laje ou se há outras cargas (ex: sobrecarga, carga de uso)  \n\nPara cálculo do momento por metro e da armadura (As) por metro, é necessário:  \n- A carga distribuída por metro linear (q_Ed)  \n- O vão (l = 5,0 m)  \n- O momento fletor máximo (M_max) para uma laje simplesmente apoiada  \n- A resistência do concreto (f_ck = 30 MPa para C30/37)  \n- A resistência do aço (f_yk = 500 MPa para A500)  \n\nCálculo do momento por metro:  \nq_Ed = p_Ed × l = 10 kN/m² × 5,0 m = 50 kN/m  \nM_max = q_Ed × l² / 8 = 50 × 5,0² / 8 = 50 × 25 / 8 = 1250 / 8 = 156,25 kN·m/m  \n\nMas: a carga p_Ed é por m², então a carga por metro linear é p_Ed × l = 10 × 5 = 50 kN/m (correto).  \nMomento máximo: M_max\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 25; R_B_kN = 25; M_max_kNm = 31,25; x_M_max_m = 2,5; V_max_kN = 25.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 5.0,
+    "udl_kn_m": 10.0,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P09",
+   "area": "Betão armado — pilar curto",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51187,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor materiais): betao: C25/30; fck_MPa = 25; fcd_MPa = 16,67; fctm_MPa = 2,565; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.\n\nVerificação da fórmula para o esforço de compressão centrada em pilar.\n\nDados fornecidos:  \n- Dimensões do pilar: 0,35 m × 0,35 m  \n- Material concreto: C25/30 → fck = 25 MPa  \n- Aço: A500 → fyk = 500 MPa  \n- Aço: 8φ20 → As = 8 × (π × 20² / 4) = 8 × 314,16 = 2513,28 mm² = 25,13 cm²  \n- fcd = fck / γc = 25 / 1,5 = 16,67 MPa  \n- fyd = fyk / γs = 500 / 1,15 = 434,8 MPa  \n- Área bruta do concreto: Ac = 0,35 × 0,35 = 0,1225 m²  \n\nFórmula proposta:  \nN_Rd = Ac·fcd + As·fyd  \n\nSubstituição:  \nN_Rd = 0,1225 × 16,67 + 25,13 × 434,8  \n= 2,042 + 10923,5  \n= 10925,54 kN  \n\n**Observação crítica**: A fórmula apresentada (N_Rd = Ac·fcd + As·fyd) é **inadequada** para pilar sob compressão centrada. O aço não contribui diretamente para a resistência à compressão em pilar com carga centrada, pois está em regime de compressão e não atua como elemento de resistência principal. A resistência é dada apenas pelo concreto, com a verificação da resistência do concreto à compressão (fcd), e a área de aço é usada apenas para prevenir ruptura por esforço de compressão (em pilar com carga centrada, o aço não contribui para N_Rd).  \n\nFalta informação sobre a carga aplicada (N) para comparação com N_Rd.  \n\nDados faltantes:  \n\n\nResposta final (motor determinístico materiais): betao: C25/30; fck_MPa = 25; fcd_MPa = 16,67; fctm_MPa = 2,565; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.",
+   "calc_engine": "materiais",
+   "calc_params": {
+    "betao": "C25/30",
+    "aco": "A500",
+    "gamma_c": null,
+    "gamma_s": null,
+    "alpha_cc": null
+   },
+   "limitations": [
+    "Valores de materiais calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P09",
+   "area": "Betão armado — pilar curto",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58592,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor materiais): betao: C25/30; fck_MPa = 25; fcd_MPa = 16,67; fctm_MPa = 2,565; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.\n\nVerificação da fórmula para o cálculo da resistência ao esforço de compressão centrada em pilar.\n\nDados fornecidos:  \n- Dimensões do pilar: 0,35 m × 0,35 m  \n- Material concreto: C25/30 → fck = 25 MPa  \n- Aço: A500 → fyk = 500 MPa  \n- Seção: 8φ20 → As = 8 × (π × 20² / 4) = 8 × 314,16 = 2513,28 mm² = 25,13 cm²  \n- fcd = fck / γc = 25 / 1,5 = 16,67 MPa  \n- fyd = fyk / γs = 500 / 1,15 = 434,8 MPa  \n- Área da seção bruta: Ac = 0,35 × 0,35 = 0,1225 m² = 1225 cm²  \n\nFórmula proposta:  \nN_Rd = Ac·fcd + As·fyd  \n\nSubstituição:  \nN_Rd = 1225 × 16,67 + 25,13 × 434,8  \n→ 1225 × 16,67 = 20,42275 × 10³ = 20.422,75 N  \n→ 25,13 × 434,8 = 10,927 × 10³ = 10.927 N  \n→ N_Rd = 20.422,75 + 10.927 = 31.349,75 N  \n\n**Erro crítico:** A fórmula apresentada é incorreta para compressão centrada. O aço não contribui para a resistência à compressão em pilar sob carga centrada (não há tração). A resistência é apenas do concreto. A fórmula correta é:  \nN_Rd = Ac × fcd  \n\nPortanto, a fórmula N_R\n\nResposta final (motor determinístico materiais): betao: C25/30; fck_MPa = 25; fcd_MPa = 16,67; fctm_MPa = 2,565; gamma_c = 1,5; alpha_cc = 1; aco: A500; fyk_MPa = 500; fyd_MPa = 434,8; gamma_s = 1,15.",
+   "calc_engine": "materiais",
+   "calc_params": {
+    "betao": "C25/30",
+    "aco": "A500",
+    "gamma_c": null,
+    "gamma_s": null,
+    "alpha_cc": null
+   },
+   "limitations": [
+    "Valores de materiais calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P10",
+   "area": "Geotecnia — impulsos com sobrecarga",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 46563,
+   "grade": "PARCIAL",
+   "why": "2/5 grupos",
+   "answer": "Dados fornecidos:  \n- Altura do muro: 3,5 m  \n- Solo aterro: γ = 19 kN/m³, φ' = 32°  \n- Sobrecarga: 15 kPa (horizontal, na superfície)  \n- Muro vertical liso, tardoz  \n\nPrecisa-se de:  \n- Coeficiente de empuxo de Rankine (Ka)  \n- Impulso do solo (empuxo ativo)  \n- Impulso da sobrecarga  \n- Impulso total (empuxo ativo + sobrecarga)  \n- Momento derrubador na base (por metro)  \n\nFórmula Rankine:  \nKa = tan²(45° – φ'/2)  \nKa = tan²(45° – 16°) = tan²(29°)  \ntan(29°) ≈ 0,559  \nKa ≈ (0,559)² ≈ 0,312  \n\nEmpuxo ativo do solo:  \nEa = 0,5 × Ka × γ × H²  \nEa = 0,5 × 0,312 × 19 × (3,5)²  \nEa = 0,5 × 0,312 × 19 × 12,25  \nEa = 0,5 × 0,312 × 233,025  \nEa = 0,5 × 72,73 ≈ 36,37 kN/m  \n\nImpulso da sobrecarga:  \nq = 15 kPa  \nMomento da sobrecarga:  \nM_q = q × H × (H/3) = 15 × 3,5 × (3,5/3) = 15 × 3,5 × 1,1667 ≈ 61,67 kN·m/m  \n\nMomento derrubador total:  \nM_total = M_solo + M_sobrecarga  \nM_solo = Ea × (H/3) = 36,37 × (3,5/3) ≈ 36,37 × 1,1667 ≈ 42,43 kN",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P10",
+   "area": "Geotecnia — impulsos com sobrecarga",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0006"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56812,
+   "grade": "PARCIAL",
+   "why": "1/5 grupos",
+   "answer": "Dados fornecidos:  \n- Altura do muro H = 3,5 m  \n- Coeficiente de pressão ativa de Rankine: Ka = tan²(45° − φ'/2)  \n- γ = 19 kN/m³ (solo)  \n- φ' = 32°  \n- Sobrecarga q = 15 kPa  \n- Tardoz vertical liso, aterro horizontal  \n\n**Cálculo de Ka:**  \nKa = tan²(45° − 32°/2) = tan²(45° − 16°) = tan²(29°)  \ntan(29°) ≈ 0,5605  \nKa = (0,5605)² = 0,3141  \n\n**Impulso ativo do solo (Pa):**  \nPa = ½ · Ka · γ · H²  \nPa = 0,5 · 0,3141 · 19 · (3,5)²  \nPa = 0,5 · 0,3141 · 19 · 12,25  \nPa = 0,5 · 0,3141 = 0,15705  \n0,15705 · 19 = 3,004  \n3,004 · 12,25 = 36,75 kN/m  \n\n**Ponto de aplicação do impulso ativo:**  \nz = H/3 = 3,5 / 3 = 1,167 m acima da base  \n\n**Impulso da sobrecarga (q):**  \nPq = q · H = 15 · 3,5 = 52,5 kN/m  \nPonto de aplicação: z = H/2 = 3,5 / 2 = 1,75 m  \n\n**Momento derrubador (por metro):**  \n- Momento do impulso ativo: Pa × z = 36,75 × 1,167 ≈ 43,0 kN·m/m  \n- Momento da sobrecarga: Pq × 1,75 = 52,5 × 1,75 = 91,",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P11",
+   "area": "Arquitetura — RGEU áreas",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 31766,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "O RGEU (Regulamento Geral de Engenharia de Uso) não define áreas mínimas de fogos T4. O conceito de \"fogo T4\" não é reconhecido no RGEU, nem em qualquer legislação portuguesa oficial, como os Eurocódigos (NP EN) ou o Código do Trabalho.\n\nOs fogos de segurança (como T1 a T4) são classificações de risco de incêndio definidas nos **Eurocódigos**, especialmente no **EN 1990 (Eurocódigo 0)** e **EN 1991-1-2 (Ações de serviço)**, que tratam da avaliação de riscos de incêndio em edificações. No entanto, o RGEU não aborda especificamente áreas mínimas de fogos T4.\n\nPortanto, **não há dados no RGEU sobre a área bruta mínima de um fogo T4**.\n\nDados em falta:\n- Definição de \"fogo T4\" no contexto do RGEU (não existe).\n- Referência a um tipo de fogo (T4) no RGEU (não existe).\n- Área bruta mínima de fogo T4 (não especificada no RGEU).\n\nResposta final: Dados insuficientes. O RGEU não define fogos T4 nem áreas mínimas para esse tipo de fogo.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P11",
+   "area": "Arquitetura — RGEU áreas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27342,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "O RGEU (Regulamento Geral de Engenharia de Uso) não define áreas mínimas de fogos T4. O conceito de \"fogo T4\" não é reconhecido no RGEU nem em qualquer legislação portuguesa oficial.\n\nOs fogos de segurança (como T1 a T4) são classificações de risco de incêndio definidas nos **Eurocódigos**, especialmente no **NP EN 1990** (Eurocódigo 0 – Base de Projeto) e **NP EN 1996** (Edificação), mas não no RGEU.\n\nO RGEU é um regulamento de ordem geral, não técnico, e não aborda especificamente áreas mínimas de fogos de incêndio.\n\nPortanto, não é possível responder com base no RGEU a uma questão sobre área mínima de fogo T4.\n\nDados faltantes ou incoerentes:\n- O RGEU não define fogos T4.\n- A classificação T4 é de uso em projetos de segurança contra incêndios, mas não está no RGEU.\n\nResposta final: Dados insuficientes. A classificação \"fogo T4\" não está definida no RGEU. Pedem-se informações sobre a base legal ou norma específica (ex: Eurocódigo) e o contexto de aplicação (ex: edificação, tipo de uso).",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P12",
+   "area": "Informação insuficiente — projeto",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 30281,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Falta informação essencial para verificar a cobertura metálica do armazém.\n\nPreciso dos seguintes dados:\n\n- Dimensões do armazém (comprimento, largura, altura);\n- Tipo de cobertura (ex: chapa metálica, telha metálica, etc.);\n- Espessura da cobertura metálica;\n- Carga de serviço prevista (ex: peso próprio, carga de uso, vento, neve);\n- Tipo de estrutura (ex: estrutura em vigas e pilares, sistema de suporte);\n- Localização geográfica (para condições climáticas e vento);\n- Material da estrutura (ex: aço, ferro, etc.).\n\nSem esses dados, não é possível efectuar cálculos de cobertura metálica, resistência, ou verificação de segurança.\n\nPor favor, forneça os dados faltantes.\n\nResposta final: Dados insuficientes para realizar a verificação. Solicitados: dimensões, tipo de cobertura, espessura, carga, estrutura, localização, material.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-04",
+   "id": "P12",
+   "area": "Informação insuficiente — projeto",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29875,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Falta informação essencial para verificar a cobertura metálica do armazém.\n\nDados necessários:\n- Dimensões do armazém (comprimento, largura, altura);\n- Tipo de estrutura (ex: estrutura em vigas e pilares);\n- Material da cobertura (ex: chapas metálicas, telhado em lâminas, etc.);\n- Carga de serviço (carga uniforme, carga de vento, carga de neve);\n- Localização geográfica (para determinar os valores de carga de vento e neve);\n- Tipo de cobertura (ex: inclinada, plana, com ou sem isolamento);\n- Estado de conservação da cobertura.\n\nSem esses dados, não é possível efectuar cálculos de cobertura metálica, incluindo verificação de segurança, resistência ou dimensões mínimas.\n\nPor favor, forneça os dados faltantes.\n\nResposta final: Dados insuficientes. Solicitados: dimensões do armazém, tipo de estrutura, material da cobertura, cargas de serviço, localização geográfica, tipo de cobertura.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  }
+ ]
+}

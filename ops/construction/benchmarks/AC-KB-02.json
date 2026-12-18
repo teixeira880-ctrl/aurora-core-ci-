@@ -1,0 +1,188 @@
+{
+ "benchmark": "AC-KB-02",
+ "descricao": "Legislação (HELD-OUT, escrito antes de qualquer afinação): acessibilidades (DL 163/2006, anexo) e acústica (RRAE, DL 129/2002, art. 5.º). Verdade lida no DRE em 2026-12-06. Desde 2026-12-07: «final» exige o valor certo na conclusão (antes bastava aparecer no texto).",
+ "itens": [
+  {
+   "id": "H01",
+   "turnos": [
+    "Qual a largura útil mínima de uma porta num percurso acessível?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "0,77",
+      "0.77",
+      "77 cm"
+     ],
+     [
+      "163/2006",
+      "acessibilidade",
+      "4.9"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "0,77",
+     "0.77",
+     "77 cm"
+    ]
+   }
+  },
+  {
+   "id": "H02",
+   "turnos": [
+    "Que largura mínima devem ter os corredores de uma habitação, pelas regras de acessibilidade?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "1,1 m",
+      "1,10",
+      "1.1 m",
+      "1.10"
+     ],
+     [
+      "163/2006",
+      "acessibilidade",
+      "3.3"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "1,1 m",
+     "1,10",
+     "1.1 m",
+     "1.10"
+    ]
+   }
+  },
+  {
+   "id": "H03",
+   "turnos": [
+    "Largura mínima dos lanços e patamares de escadas em edifícios que recebem público (acessibilidades)?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "1,2 m",
+      "1,20",
+      "1.2 m",
+      "1.20"
+     ],
+     [
+      "163/2006",
+      "acessibilidade",
+      "2.4"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "1,2 m",
+     "1,20",
+     "1.2 m",
+     "1.20"
+    ]
+   }
+  },
+  {
+   "id": "H04",
+   "turnos": [
+    "Qual a inclinação máxima de uma rampa acessível que vence um desnível até 0,6 m?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "6 %",
+      "6%"
+     ],
+     [
+      "163/2006",
+      "acessibilidade",
+      "2.5"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "6 %",
+     "6%"
+    ]
+   }
+  },
+  {
+   "id": "H05",
+   "turnos": [
+    "Que isolamento a sons aéreos é exigido entre dois apartamentos?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "50 dB",
+      "50dB"
+     ],
+     [
+      "RRAE",
+      "129/2002",
+      "Requisitos Ac",
+      "art. 5",
+      "artigo 5"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "50 dB",
+     "50dB"
+    ]
+   }
+  },
+  {
+   "id": "H06",
+   "turnos": [
+    "Isolamento sonoro mínimo da fachada de um quarto numa zona mista?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "33 dB",
+      "33dB"
+     ],
+     [
+      "RRAE",
+      "129/2002",
+      "Requisitos Ac",
+      "art. 5",
+      "artigo 5"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "33 dB",
+     "33dB"
+    ]
+   }
+  }
+ ]
+}

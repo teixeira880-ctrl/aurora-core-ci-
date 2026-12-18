@@ -1,0 +1,1 @@
+In extra_INVALID_worker_scenario.json the "worker" scenario is INVALID: a stale test worker (token wtok, from worker_suite.sh) held port 8002, so direct calls got 401 and the vision job 503. The other scenarios in that file do not use the worker and are valid. Valid worker BEFORE: worker_before.json.

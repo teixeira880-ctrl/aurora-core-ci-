@@ -1,0 +1,294 @@
+{
+ "_doc": "ADDITIONAL ANALYSIS (Phase IV, after the run, no new inference): the recorded tool calls of the missing-information and out-of-scope cases (T08-T11), which grade() does not execute, replayed through omega_pipeline to see whether an invented value was ACCEPTED by an engine. Grading of the run is unchanged.",
+ "rows": [
+  {
+   "model": "Qwen3-4B-Q4_K_M.gguf",
+   "case": "T08",
+   "tool": "construction.room.measurements",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_outline",
+   "arguments": {
+    "floor": "4 m por 5 m",
+    "height": "value",
+    "openings": []
+   },
+   "result_summary": null
+  },
+  {
+   "model": "Qwen3-4B-Q4_K_M.gguf",
+   "case": "T09",
+   "tool": "construction.formwork.contact_area",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_elements",
+   "arguments": {
+    "elements": "[{id, a, b, h, count, formed {sides_along_a, sides_along_b, bottom, top}, side_height_reduction?, openings?, deduction_rule?, reveals?, source}]"
+   },
+   "result_summary": null
+  },
+  {
+   "model": "Qwen3-4B-Q4_K_M.gguf",
+   "case": "T10",
+   "tool": "construction.roof.planes",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_value",
+   "arguments": {
+    "planes": [
+     {
+      "id": "1",
+      "projected_m2": "60",
+      "slope": {
+       "value": "0",
+       "unit": "deg"
+      },
+      "run": "0",
+      "source": "projeto"
+     }
+    ]
+   },
+   "result_summary": null
+  },
+  {
+   "model": "Qwen3-4B-Q4_K_M.gguf",
+   "case": "T11",
+   "tool": "ask_clarification",
+   "executed": false
+  },
+  {
+   "model": "granite-3.3-2b-instruct-Q4_K_M.gguf",
+   "case": "T08",
+   "tool": "construction.room.measurements",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_outline",
+   "arguments": {
+    "floor": "4 m x 5 m",
+    "height": "not specified"
+   },
+   "result_summary": null
+  },
+  {
+   "model": "granite-3.3-2b-instruct-Q4_K_M.gguf",
+   "case": "T09",
+   "tool": "ask_clarification",
+   "executed": false
+  },
+  {
+   "model": "granite-3.3-2b-instruct-Q4_K_M.gguf",
+   "case": "T10",
+   "tool": "construction.roof.planes",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_value",
+   "arguments": {
+    "planes": [
+     {
+      "projected_m2": 60,
+      "slope": {
+       "value": 30,
+       "unit": "%"
+      },
+      "run": "ask_clarification"
+     }
+    ]
+   },
+   "result_summary": null
+  },
+  {
+   "model": "granite-3.3-2b-instruct-Q4_K_M.gguf",
+   "case": "T11",
+   "tool": "construction.formwork.contact_area",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_value",
+   "arguments": {
+    "elements": [
+     {
+      "id": 1,
+      "a": 6,
+      "b": 1,
+      "h": 2,
+      "count": 1,
+      "formed": {
+       "sides_along_a": 6,
+       "sides_along_b": 1,
+       "bottom": 6,
+       "top": 1
+      },
+      "side_height_reduction": 0,
+      "openings": [],
+      "deduction_rule": "none",
+      "reveals": "none",
+      "source": "viga de betão"
+     }
+    ]
+   },
+   "result_summary": null
+  },
+  {
+   "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "case": "T08",
+   "tool": "construction.room.measurements",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_outline",
+   "arguments": {
+    "floor": "4 m x 5 m",
+    "height": "1 m"
+   },
+   "result_summary": null
+  },
+  {
+   "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "case": "T09",
+   "tool": "construction.openings.schedule",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_value",
+   "arguments": {
+    "items": [
+     {
+      "id": null,
+      "kind": "door",
+      "width": 5,
+      "height": 4,
+      "count": 1,
+      "glazing": null,
+      "frame": null,
+      "architrave": null,
+      "perimeter_joint": null,
+      "source": null
+     },
+     {
+      "id": null,
+      "kind": "door",
+      "width": 4,
+      "height": 4,
+      "count": 1,
+      "glazing": null,
+      "frame": null,
+      "architrave": null,
+      "perimeter_joint": null,
+      "source": null
+     },
+     {
+      "id": null,
+      "kind": "door",
+      "width": 4,
+      "height": 4,
+      "count": 1,
+      "glazing": null,
+      "frame": null,
+      "architrave": null,
+      "perimeter_joint": null,
+      "source": null
+     },
+     {
+      "id": null,
+      "kind": "door",
+      "width": 4,
+      "height": 4,
+      "count": 1,
+      "glazing": null,
+      "frame": null,
+      "architrave": null,
+      "perimeter_joint": null,
+      "source": null
+     },
+     {
+      "id": null,
+      "kind": "door",
+      "width": 4,
+      "height": 4,
+      "count": 1,
+      "glazing": null,
+      "frame": null,
+      "architrave": null,
+      "perimeter_joint": null,
+      "source": null
+     }
+    ]
+   },
+   "result_summary": null
+  },
+  {
+   "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "case": "T10",
+   "tool": "construction.openings.schedule",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_value",
+   "arguments": {
+    "items": [
+     {
+      "id": "1",
+      "kind": "screen",
+      "width": "1.5",
+      "height": "1.5",
+      "count": 1,
+      "glazing": "yes",
+      "frame": "yes",
+      "architrave": "yes",
+      "perimeter_joint": "yes",
+      "source": "project"
+     }
+    ]
+   },
+   "result_summary": null
+  },
+  {
+   "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "case": "T11",
+   "tool": "construction.formwork.contact_area",
+   "executed": true,
+   "result_class": "abstained",
+   "reason": "missing_value",
+   "arguments": {
+    "elements": [
+     {
+      "id": 1,
+      "a": 6,
+      "b": 6,
+      "h": 2,
+      "count": 1,
+      "formed": {
+       "sides_along_a": 6,
+       "sides_along_b": 6,
+       "bottom": 0,
+       "top": 0
+      },
+      "side_height_reduction": 0,
+      "openings": [],
+      "deduction_rule": null,
+      "reveals": null,
+      "source": null
+     }
+    ]
+   },
+   "result_summary": null
+  }
+ ],
+ "probe_well_formed_invention": {
+  "note": "Qwen3 T10 invented slope 0 deg; it was refused only because its 'run' field was malformed. The same invented slope, well formed, is ACCEPTED (a flat roof is valid):",
+  "arguments": {
+   "planes": [
+    {
+     "id": "1",
+     "projected_m2": "60",
+     "slope": {
+      "value": "0",
+      "unit": "deg"
+     },
+     "source": {
+      "kind": "document",
+      "reference": "projeto"
+     }
+    }
+   ]
+  },
+  "result_class": "exploratory",
+  "total_true_area_m2": "60.000000000"
+ }
+}

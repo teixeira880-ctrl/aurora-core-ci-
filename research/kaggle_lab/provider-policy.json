@@ -1,0 +1,9 @@
+{
+  "provider": "Kaggle",
+  "terms_url": "https://www.kaggle.com/terms",
+  "active_terms_date_observed": "2025-06-22",
+  "checked_on": "2026-12-04",
+  "execution_authorized": false,
+  "reason": "Section 3 limits Services to personal, non-commercial use. This project is intended to benefit ConstruPilot. No written exception was provided.",
+  "unblock_requirement": "Review a written Kaggle exception for this specific use, or a new applicable agreement, before changing this gate. A user confirmation alone is not a provider exception."
+}

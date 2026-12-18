@@ -1,0 +1,121 @@
+{
+ "benchmark": "AC-KB-ES-01",
+ "modo": null,
+ "descricao": "Espanha (dev): CTE DB-SUA, texto do PDF oficial de codigotecnico.org lido em 2026-12-07 (SUA 1: 3.2.1, 4.3.1, 4.2.1, 4.2.4). Modo geral, pergunta em espanhol.",
+ "itens": [
+  {
+   "id": "E01",
+   "turnos": [
+    "¿Cuál es la altura mínima de una barrera de protección cuando el desnivel no supera 6 m?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "0,90",
+      "0.90",
+      "90 cm"
+     ],
+     [
+      "SUA",
+      "CTE",
+      "Código Técnico"
+     ]
+    ],
+    "final": [
+     "0,90",
+     "0.90",
+     "90 cm"
+    ],
+    "lang": "es"
+   }
+  },
+  {
+   "id": "E02",
+   "turnos": [
+    "¿Qué pendiente máxima puede tener una rampa según el CTE?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "12 %",
+      "12%"
+     ],
+     [
+      "SUA",
+      "CTE",
+      "Código Técnico"
+     ]
+    ],
+    "final": [
+     "12 %",
+     "12%"
+    ],
+    "lang": "es"
+   }
+  },
+  {
+   "id": "E03",
+   "turnos": [
+    "En una escalera de uso general, ¿cuál es la huella mínima en tramos rectos?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "28 cm",
+      "0,28"
+     ],
+     [
+      "SUA",
+      "CTE",
+      "Código Técnico"
+     ]
+    ],
+    "final": [
+     "28 cm",
+     "0,28"
+    ],
+    "lang": "es"
+   }
+  },
+  {
+   "id": "E04",
+   "turnos": [
+    "¿A qué altura debe colocarse el pasamanos de una escalera?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "90",
+      "0,90"
+     ],
+     [
+      "SUA",
+      "CTE",
+      "Código Técnico"
+     ]
+    ],
+    "final": [
+     "90",
+     "0,90"
+    ],
+    "lang": "es"
+   }
+  }
+ ]
+}

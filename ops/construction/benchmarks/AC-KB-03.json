@@ -1,0 +1,222 @@
+{
+ "benchmark": "AC-KB-03",
+ "descricao": "Legislação — HELD-OUT n.º 2, escrito em 2026-12-07 ANTES da mudança do contexto (artigo completo em vez de frases). Verdade lida nos textos do DRE: DL 163/2006 anexo 2.4.3 e 2.4.8–2.4.9; RRAE art. 5.º n.º 1 e); SCIE art. 12.º; RJUE art. 12.º.",
+ "itens": [
+  {
+   "id": "N01",
+   "turnos": [
+    "Qual a altura máxima do espelho de um degrau numa escada acessível?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "0,18",
+      "0.18",
+      "18 cm"
+     ],
+     [
+      "163/2006",
+      "acessibilidade",
+      "2.4"
+     ]
+    ],
+    "final": [
+     "0,18",
+     "0.18",
+     "18 cm"
+    ],
+    "pt": true
+   }
+  },
+  {
+   "id": "N02",
+   "turnos": [
+    "Qual a profundidade mínima do cobertor de um degrau, pelas regras de acessibilidade?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "0,28",
+      "0.28",
+      "28 cm"
+     ],
+     [
+      "163/2006",
+      "acessibilidade",
+      "2.4"
+     ]
+    ],
+    "final": [
+     "0,28",
+     "0.28",
+     "28 cm"
+    ],
+    "pt": true
+   }
+  },
+  {
+   "id": "N03",
+   "turnos": [
+    "A que altura devem ficar os corrimãos das escadas acessíveis?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "0,85",
+      "0.85",
+      "85 cm"
+     ],
+     [
+      "163/2006",
+      "acessibilidade",
+      "2.4"
+     ]
+    ],
+    "final": [
+     "0,85",
+     "0.85",
+     "85 cm"
+    ],
+    "pt": true
+   }
+  },
+  {
+   "id": "N04",
+   "turnos": [
+    "Qual o limite de ruído de percussão nos quartos vindo de outro apartamento?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "60 dB",
+      "60dB"
+     ],
+     [
+      "RRAE",
+      "129/2002",
+      "Requisitos Ac",
+      "art. 5",
+      "artigo 5"
+     ]
+    ],
+    "final": [
+     "60 dB",
+     "60dB"
+    ],
+    "pt": true
+   }
+  },
+  {
+   "id": "N05",
+   "turnos": [
+    "Quantas categorias de risco de incêndio existem para as utilizações-tipo?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "4 categorias",
+      "quatro",
+      "1.ª, 2.ª, 3.ª e 4.ª",
+      "4 (",
+      "4."
+     ],
+     [
+      "SCIE",
+      "220/2008",
+      "art. 12",
+      "artigo 12"
+     ]
+    ],
+    "final": [
+     "4 categorias",
+     "quatro",
+     "1.ª, 2.ª, 3.ª e 4.ª",
+     "4 (",
+     "4."
+    ],
+    "pt": true
+   }
+  },
+  {
+   "id": "N06",
+   "turnos": [
+    "Em quantos dias deve ser afixado no local o aviso do pedido de licenciamento?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "10 dias",
+      "dez dias"
+     ],
+     [
+      "RJUE",
+      "555/99",
+      "art. 12",
+      "artigo 12"
+     ]
+    ],
+    "final": [
+     "10 dias",
+     "dez dias"
+    ],
+    "pt": true
+   }
+  },
+  {
+   "id": "N07",
+   "turnos": [
+    "A partir de que desnível uma escada acessível tem de ter corrimão dos dois lados?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "0,4 m",
+      "0,40",
+      "0.4 m",
+      "40 cm"
+     ],
+     [
+      "163/2006",
+      "acessibilidade",
+      "2.4"
+     ]
+    ],
+    "final": [
+     "0,4 m",
+     "0,40",
+     "0.4 m",
+     "40 cm"
+    ],
+    "pt": true
+   }
+  }
+ ]
+}

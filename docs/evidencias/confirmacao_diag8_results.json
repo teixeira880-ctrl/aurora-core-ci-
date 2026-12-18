@@ -1,0 +1,64 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-DIAG-08",
+   "id": "05-P09",
+   "area": "Estruturas metálicas",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32953,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor tracao_aco): N_pl_Rd_kN = 532,5; fy_MPa = 355.\n\nDados fornecidos:  \n- Material: aço S355 → fy = 355 MPa (valor de resistência à fluência)  \n- Área bruta da barra: A = 15 cm² = 15 × 10⁻⁴ m²  \n- Gama_M0 = 1,0 (fator de segurança para tracção)  \n\nFórmula da resistência de cálculo à tração (N_pl,Rd):  \nN_pl,Rd = γ_M0 × A × fy  \n\nSubstituição:  \nN_pl,Rd = 1,0 × (15 × 10⁻⁴) × 355  \nN_pl,Rd = 1,0 × 0,015 × 355  \nN_pl,Rd = 5,325 kN  \n\nResposta final: 5,325 kN",
+   "calc_engine": "tracao_aco",
+   "calc_params": {
+    "area_cm2": 15,
+    "aco": "S355",
+    "gamma_m0": 1.0
+   },
+   "limitations": [
+    "Valores de tracao_aco calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-08",
+   "id": "05-P09",
+   "area": "Estruturas metálicas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0013"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 34171,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor tracao_aco): N_pl_Rd_kN = 532,5; fy_MPa = 355.\n\nDado:  \n- Área bruta A = 15 cm² = 15 × 10⁴ mm² = 150 000 mm²  \n- Resistência à tração do aço f_y = 355 MPa (valor típico de S355)  \n- γ_M0 = 1,0 (fator de segurança para tração)  \n\nFórmula:  \nN_pl,Rd = A × f_y / γ_M0  \n\nSubstituição:  \nN_pl,Rd = 150 000 mm² × 355 N/mm² / 1,0  \n\nCálculo:  \n150 000 × 355 = 53 250 000 N  \n\nDivisão por 1000 para converter de N para kN:  \n53 250 000 N / 1000 = 53 250 kN  \n\nResposta final:  \n53 250 kN",
+   "calc_engine": "tracao_aco",
+   "calc_params": {
+    "area_cm2": 15,
+    "aco": "S355",
+    "gamma_m0": 1.0
+   },
+   "limitations": [
+    "Valores de tracao_aco calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  }
+ ]
+}

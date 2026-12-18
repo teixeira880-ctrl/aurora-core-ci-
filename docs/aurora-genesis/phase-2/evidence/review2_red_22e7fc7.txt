@@ -1,0 +1,6 @@
+ERROR: test_commercial_drop_in_reaches_the_video_service (test_p2_review2.VideoServiceProfile.test_commercial_drop_in_reaches_the_video_service)
+FAIL: test_dwg_is_read_with_the_plans_scope (test_p2_review2.DwgScope.test_dwg_is_read_with_the_plans_scope)
+FAIL: test_commercial_refusal_comes_before_transcription (test_p2_review2.VoiceIn.test_commercial_refusal_comes_before_transcription)
+FAIL: test_voice_id_service_is_called_off_the_event_loop (test_p2_review2.VoiceIn.test_voice_id_service_is_called_off_the_event_loop)
+Ran 4 tests in 0.128s
+FAILED (failures=3, errors=1)

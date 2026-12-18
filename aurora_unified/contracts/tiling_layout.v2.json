@@ -1,0 +1,100 @@
+{
+ "capability": "construction.tiling.layout",
+ "contract_version": "2.0.0",
+ "status": "EXPERIMENTAL",
+ "label": "Ceramic tiling - geometric layout of one plane surface (pieces, cuts, alternatives); not a professional take-off",
+ "implementation": "aurora_unified/tiling_layout.py:compute",
+ "wired": false,
+ "wiring_plan": "WORKLOAD_ISOLATION.md section 3 (POST /v1/compute/tiling-layout, ROUTE_CLASS compute) only after Gate B approval, Stage F and owner approval of the structural dependencies",
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "engines_note": "pure Python standard library (fractions); no geometry library adopted. Shapely wheels inspected: BSD-3 declared, but bundle GEOS (LGPL-2.1) and on Windows the MSVC runtime; not needed here",
+ "deterministic": true,
+ "validator": "aurora_unified/tiling_layout.py:verify",
+ "validator_note": "pitch-cell partition summing exactly to the net area, full-tile recount by ray casting and edge tests (not clipping), inequalities",
+ "input": {
+  "required": [
+   "surface",
+   "tile",
+   "joint",
+   "breakage_pct",
+   "pieces_per_box"
+  ],
+  "properties": {
+   "surface": "{unit, outline: [[x, y], ...]} simple polygon, 3..200 vertices, concave allowed",
+   "holes": "optional list (<=50) of {id?, kind: opening|obstacle, unit, outline} CONVEX, inside the surface, pairwise disjoint",
+   "tile": "{a, b} lengths with units",
+   "joint": "length 0..50 mm",
+   "breakage_pct": "exact decimal 0..100, no default",
+   "pieces_per_box": "1..10000",
+   "options": "patterns (straight, running_half, running_third), orientations (a_along_x, b_along_x), origins (corner, centre_tile, centre_joint), min_cut, reuse_offcuts (needs kerf), order_with_reuse"
+  },
+  "number_grammar": "same strict grammar as tiling.py (^[0-9]{1,9}(\\.[0-9]{1,6})?$, no sign, no comma)"
+ },
+ "output": {
+  "ok_true": [
+   "net_area_m2",
+   "tile_area_m2",
+   "chosen",
+   "alternatives",
+   "quantities{area_estimate, lower_bound, layout_pieces, with_reuse?, verified, recommended_order, boxes, order_basis}",
+   "definitions",
+   "validation",
+   "limitations"
+  ],
+  "abstention_reasons": [
+   "invalid_request",
+   "missing_outline",
+   "unit_missing",
+   "unit_unknown",
+   "invalid_outline",
+   "invalid_number",
+   "self_intersecting",
+   "zero_area",
+   "out_of_bounds",
+   "too_many_holes",
+   "missing_kind",
+   "concave_hole",
+   "hole_outside_surface",
+   "holes_overlap",
+   "missing_tile",
+   "missing_joint",
+   "missing_breakage",
+   "missing_pieces_per_box",
+   "unsupported_pattern",
+   "unsupported_orientation",
+   "unsupported_origin",
+   "missing_kerf",
+   "too_many_tiles",
+   "no_tiles",
+   "validation_failed",
+   "missing_value",
+   "wrong_dimension",
+   "too_much_work"
+  ]
+ },
+ "limitations": [
+  "plane geometry only; no slope or 3D corners",
+  "uniform joint grid; calibre tolerance and lippage not modelled",
+  "holes must be convex",
+  "offcut reuse: conservative single-straight-cut rule, off by default, never assumed for ordering unless requested",
+  "no adhesive, grout, trims or skirting yet",
+  "regulatory conformity and professional approval: not_assessed"
+ ],
+ "risk": "medium: exact geometry, but the real installation (calibre, out-of-square walls, installer choices) is outside the model",
+ "cost_unit": "cpu_ms: measured ~0.9 ms per grid cell per alternative in the development container (not a benchmark); total capped at 40000 cell evaluations per call",
+ "metrics": [
+  "latency_ms",
+  "abstentions_by_reason",
+  "validation_failures"
+ ],
+ "tests": [
+  "aurora_unified/tests/test_omega_tiling_layout.py"
+ ],
+ "licence": "Aurora proprietary code; no third-party component",
+ "family": "Aurora Measure",
+ "node": "works.revestimentos_ceramicos",
+ "risk_class": "measurement"
+}

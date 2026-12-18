@@ -1,0 +1,31 @@
+15:45:50  == FASE GRAVAR | Ollama: 1 modelos; qwen3:4b-instruct-2507-q4_K_M: EM FALTA
+15:45:51  == FASE VERIFICAR | Ollama: 1 modelos; qwen3:4b-instruct-2507-q4_K_M: EM FALTA
+16:14:34  == FASE GRAVAR | Ollama: 4 modelos; qwen3:4b-instruct-2507-q4_K_M: presente
+16:14:36  servicos ativos (processos novos; chave de teste criada)
+16:14:37    put ac-ku-0001 -> 200 {"stored":"ac-ku-0001"}
+16:14:37    put ac-ku-0002 -> 200 {"stored":"ac-ku-0002"}
+16:14:37    put ac-ku-0003 -> 200 {"stored":"ac-ku-0003"}
+16:14:37    put ac-ku-0004 -> 200 {"stored":"ac-ku-0004"}
+16:14:37    put ac-ku-0005 -> 200 {"stored":"ac-ku-0005"}
+16:14:37    put ac-ku-0006 -> 200 {"stored":"ac-ku-0006"}
+16:14:37    memoria: {"notes":["ac-ku-0001","ac-ku-0002","ac-ku-0003","ac-ku-0004","ac-ku-0005","ac-ku-0006"]}
+16:14:37  servicos desligados
+16:14:38  == FASE VERIFICAR | Ollama: 4 modelos; qwen3:4b-instruct-2507-q4_K_M: presente
+16:14:40  servicos ativos (processos novos; chave de teste reutilizada)
+16:14:40    memoria apos reinicio: {"notes":["ac-ku-0001","ac-ku-0002","ac-ku-0003","ac-ku-0004","ac-ku-0005","ac-ku-0006"]}
+16:15:01    [PASSOU] memoria=True 21171ms usados=['ac-ku-0004'] grounded=True contem '555/99'=True
+16:15:01       resposta: O diploma base do licenciamento de obras, isto é, do regime jurídico da urbanização e edificação em Portugal, é o **Decreto-Lei n.º 555/99, de 16 de dezembro**, na redação atual, resultado da reforma Simplex pelo **Decreto-Lei n.º 10/2024, de 8 de janeiro**.
+16:15:37    [FALHOU] memoria=False 34047ms usados=[] grounded=False contem '555/99'=False
+16:15:37       resposta: Em Portugal, o **diploma base** do licenciamento de obras, isto é, do **regime jurídico da urbanização e edificação**, é o **Decreto-Lei n.º 104/2008, de 27 de Agosto**.  Este Decreto-Lei estabelece o **regime jurídico da urbanização e da edificação**, definindo os princípios, os procedimentos e os 
+16:15:56    [PASSOU] memoria=True 17281ms usados=['ac-ku-0001'] grounded=True contem '0,77'=True
+16:15:56       resposta: Num percurso acessível, os vãos de porta devem ter largura útil não inferior a 0,77 m; em portas de batente/pivotantes mede-se com a porta aberta a 90°.  Fonte: Decreto-Lei n.º 163/2006, de 8 de agosto, Anexo, secção 4.9.1.
+16:16:31    [FALHOU] memoria=False 32172ms usados=[] grounded=True contem '0,77'=False
+16:16:31       resposta: Em um percurso acessível, conforme estabelecido pelas normas de acessibilidade (como a **NBR 9635** – Norma Brasileira para acessibilidade em edificações, ou a **NBR 14250** – para acessibilidade em edificações públicas), os **vãos de porta** devem ter uma **largura útil mínima** para garantir o ace
+16:17:28    [PASSOU] memoria=True 55452ms usados=['ac-ku-0002'] grounded=True contem '220/2008'=True
+16:17:28       resposta: O regime jurídico e o regulamento técnico de segurança contra incêndio em edifícios (SCIE) em Portugal são definidos pelos seguintes diplomas na redação atual:  - **Regime Jurídico da Segurança contra Incêndio em Edifícios (RJ-SCIE)**: Decreto-Lei n.º 220/2008, de 12 de novembro, na redação atual.  
+16:18:12    [FALHOU] memoria=False 42140ms usados=[] grounded=False contem '220/2008'=False
+16:18:12       resposta: O **regime jurídico** e o **regulamento técnico de segurança contra incêndio em edifícios** no Brasil são definidos por uma série de normas e leis que visam prevenir, prevenir e combater incêndios, garantindo a segurança das pessoas e a integridade de edificações. Abaixo, apresento uma explicação cl
+16:18:14    [PASSOU] Calcula o volume de betão de uma sapata isolada de 1,80 m x 1,80 m x 0,50 m. -> 1.62 m3 (15ms)
+16:18:14    [PASSOU] Volume de betão para 4 sapatas de 1,20 x 1,20 x 0,40 m -> 2.304 m3 (15ms)
+16:18:14  RESUMO: {"persistencia_com_memoria": "3/3", "sem_memoria": "0/3", "calculo": "2/2"}
+16:18:14  servicos desligados

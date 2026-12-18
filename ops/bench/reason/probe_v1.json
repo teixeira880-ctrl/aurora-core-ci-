@@ -1,0 +1,17 @@
+{
+ "seed": 20261212,
+ "from": "ops/bench/general/sample_calib.json (calibration items of the general benchmark, never in reason held-out)",
+ "suites": {
+  "gsm8k": [
+   "gsm8k-0163",
+   "gsm8k-0257",
+   "gsm8k-0420",
+   "gsm8k-0424",
+   "gsm8k-0444",
+   "gsm8k-0654",
+   "gsm8k-1063",
+   "gsm8k-1130"
+  ],
+  "mbpp": []
+ }
+}

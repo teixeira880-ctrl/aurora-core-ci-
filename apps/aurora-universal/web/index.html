@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src *">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f7fb">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07090f">
+<title>Aurora</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>/* Theme before first paint (no flash): auto = follow the system; otherwise force light/dark. */
+(function(){ try { var t = localStorage.getItem("aurora_theme") || "auto"; if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {} })();</script>
+<link rel="stylesheet" href="ds/aurora-ds.css">
+<style>
+body{display:flex;overflow:hidden}
+/* Sidebar */
+#side{width:288px;flex:none;background:var(--au-surface);border-right:1px solid var(--au-line);display:flex;flex-direction:column;padding:var(--au-s4) var(--au-s3);gap:var(--au-s3)}
+.brand{display:flex;align-items:center;gap:10px;padding:2px var(--au-s2) var(--au-s1);margin:0;font:650 19px/1 var(--au-font-display);letter-spacing:var(--au-tracking-display)}
+.brand img{width:30px;height:30px}
+#new{justify-content:flex-start}
+.search{position:relative}
+.search .au-icon{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:var(--au-mute);pointer-events:none}
+#search{padding-left:36px;background:var(--au-surface-2);border-color:transparent}
+#search:focus{background:var(--au-surface);border-color:var(--au-accent)}
+#convs{flex:1;overflow:auto;display:flex;flex-direction:column;gap:2px;list-style:none;margin:0 calc(var(--au-s1)*-1);padding:0 var(--au-s1)}
+.conv{display:flex;align-items:center;gap:4px;border-radius:var(--au-r-sm);color:var(--au-ink-2);transition:background-color var(--au-d-fast) var(--au-ease)}
+.conv button.open{flex:1;min-width:0;text-align:left;background:none;border:0;color:inherit;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:8px 10px;font-size:var(--au-text-sm)}
+.conv .del{opacity:0;background:none;border:0;color:var(--au-mute);padding:6px;border-radius:6px;display:inline-flex;transition:opacity var(--au-d-fast) var(--au-ease)}
+.conv .del:hover{color:var(--au-bad)}
+.conv:hover .del,.conv.on .del,.conv .del:focus-visible{opacity:1}
+.conv:hover{background:var(--au-surface-2)}
+.conv.on{background:var(--au-surface-3);color:var(--au-ink)}
+.side-foot{display:flex;flex-direction:column;gap:var(--au-s2);border-top:1px solid var(--au-line);padding-top:var(--au-s3)}
+.side-foot .au-btn{justify-content:flex-start}
+.theme-row{display:flex}.theme-row .au-seg{flex:1}.theme-row .au-seg button{flex:1}
+/* Main */
+#main{flex:1;display:flex;flex-direction:column;min-width:0;height:100%}
+#top{display:flex;align-items:center;gap:var(--au-s2);padding:10px var(--au-s4);border-bottom:1px solid var(--au-line);
+  background:color-mix(in srgb,var(--au-bg) 82%,transparent);backdrop-filter:saturate(1.4) blur(12px);flex-wrap:wrap;min-height:58px}
+#menu{display:none}
+#topmark{display:none;width:24px;height:24px}
+#title{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:36vw;margin-right:var(--au-s2)}
+#mode{width:auto;max-width:60vw;padding:6px 30px 6px 10px;min-height:34px;border-radius:var(--au-r-sm);background:var(--au-surface-2);border-color:transparent;cursor:pointer}
+#status{font-size:var(--au-text-xs);color:var(--au-mute);margin-left:auto;display:inline-flex;align-items:center;gap:6px}
+#status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--au-mute)}
+#status.ok::before{background:var(--au-ok)}#status.ko::before{background:var(--au-bad)}
+#log{flex:1;overflow:auto;padding:var(--au-s5) var(--au-s4) var(--au-s3);scroll-behavior:smooth}
+.msg{max-width:780px;margin:0 auto var(--au-s5);display:flex;flex-direction:column;animation:au-rise var(--au-d-slow) var(--au-ease-out) both}
+.msg.me{align-items:flex-end}
+.b{word-wrap:break-word;max-width:100%}
+.me .b{background:var(--au-surface-2);border-radius:var(--au-r-lg) var(--au-r-lg) 6px var(--au-r-lg);padding:10px 16px;white-space:pre-wrap;max-width:85%}
+.ai .b{padding:2px 2px 0;font-size:15.5px}
+.b p{margin:0 0 10px}.b p:last-child{margin:0}
+.b ul,.b ol{margin:0 0 10px;padding-left:22px}
+pre{background:var(--au-code-bg);border:1px solid var(--au-line);border-radius:var(--au-r-md);padding:14px;overflow:auto;position:relative}
+pre .copy{position:absolute;top:8px;right:8px;font-family:var(--au-font)}
+code{font-family:var(--au-mono);font-size:13px}
+.tools{display:flex;gap:2px;align-items:center;margin-top:8px;font-size:var(--au-text-xs);color:var(--au-mute);flex-wrap:wrap}
+.tools button{display:inline-flex;align-items:center;gap:5px;background:none;border:0;color:var(--au-mute);border-radius:7px;padding:4px 8px;transition:background-color var(--au-d-fast) var(--au-ease),color var(--au-d-fast) var(--au-ease)}
+.tools button:hover:not(:disabled){background:var(--au-surface-2);color:var(--au-ink)}
+.tools .chips{display:inline-flex;gap:6px;margin-left:6px;flex-wrap:wrap}
+.think{display:inline-flex;align-items:center;gap:10px;color:var(--au-mute)}
+.think::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--au-gradient);animation:au-pulse 1.4s var(--au-ease) infinite}
+.edit textarea{width:min(640px,80vw);min-height:80px}
+.empty{max-width:620px;margin:12vh auto 0;text-align:center;color:var(--au-ink-2);animation:au-fade var(--au-d-slow) var(--au-ease) both}
+.empty img{width:96px;height:96px;display:block;margin:0 auto var(--au-s4);filter:drop-shadow(0 10px 30px rgba(69,96,255,.35))}
+.empty h2{color:var(--au-ink);font:650 var(--au-text-2xl)/1.2 var(--au-font-display);letter-spacing:var(--au-tracking-display);margin:0 0 var(--au-s2)}
+.empty p{margin:0;color:var(--au-mute)}
+#bar{padding:var(--au-s2) var(--au-s4) calc(var(--au-s4) + env(safe-area-inset-bottom))}
+#form{max-width:780px;margin:0 auto;display:flex;gap:var(--au-s2);align-items:flex-end;background:var(--au-surface);border:1px solid var(--au-line);
+  border-radius:var(--au-r-xl);padding:8px 8px 8px 18px;box-shadow:var(--au-shadow);transition:border-color var(--au-d-fast) var(--au-ease),box-shadow var(--au-d-med) var(--au-ease)}
+#form:focus-within{border-color:var(--au-line-strong);box-shadow:var(--au-shadow),var(--au-glow)}
+#q{flex:1;resize:none;min-height:40px;max-height:200px;background:transparent;border:0;padding:9px 0;outline:none;color:var(--au-ink)}
+#q::placeholder{color:var(--au-mute)}
+#send,#stop{width:40px;height:40px;min-height:40px;padding:0;border-radius:50%}
+#stop{display:none}
+#note{max-width:780px;margin:8px auto 0;font-size:var(--au-text-xs);color:var(--au-mute);display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.au-dialog h3{margin:0 0 4px;font:650 var(--au-text-lg)/1.3 var(--au-font-display)}
+.au-dialog .row{display:flex;gap:8px;justify-content:flex-end;margin-top:var(--au-s5)}
+#scrim{display:none}
+@media (max-width:760px){
+  #side{position:fixed;z-index:6;inset:0 18% 0 0;transform:translateX(-102%);transition:transform var(--au-d-slow) var(--au-ease-out);box-shadow:var(--au-shadow)}
+  #side.open{transform:none}
+  #side.open ~ #scrim{display:block;position:fixed;inset:0;z-index:5;background:rgba(5,8,15,.45);animation:au-fade var(--au-d-med) var(--au-ease)}
+  #menu,#topmark{display:inline-flex}
+  #title{max-width:52vw}
+  #status{order:2;font-size:0;gap:0}#status::before{width:9px;height:9px}
+  #mode{order:3;flex:1;max-width:none}#export{order:4;width:34px;padding:0}#export .lbl{display:none}
+  #log{padding:var(--au-s4) var(--au-s3) var(--au-s2)}
+  #bar{padding-left:var(--au-s3);padding-right:var(--au-s3)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></symbol>
+  <symbol id="i-auto" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8.5 20h7M12 16.5V20"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4Z"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.1-5"/><path d="M19 4v4h-4"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+</svg>
+<aside id="side" aria-label="Conversas">
+  <h1 class="brand"><img src="assets/aurora-mark.webp" alt="" width="30" height="30"><span>Aurora</span></h1>
+  <button class="au-btn" id="new"><svg class="au-icon"><use href="#i-plus"/></svg>Nova conversa</button>
+  <div class="search"><svg class="au-icon"><use href="#i-search"/></svg><label class="au-sr" for="search">Pesquisar conversas</label>
+    <input id="search" class="au-field" type="search" placeholder="Pesquisar conversas…" autocomplete="off"></div>
+  <ul id="convs"></ul>
+  <div class="side-foot">
+    <button class="au-btn au-btn--quiet" id="instr"><svg class="au-icon"><use href="#i-sliders"/></svg>Instruções desta conversa</button>
+    <button class="au-btn au-btn--quiet" id="cfg"><svg class="au-icon"><use href="#i-link"/></svg>Ligação</button>
+    <div class="theme-row"><span id="themelbl" class="au-sr">Tema</span>
+      <div class="au-seg" role="group" aria-labelledby="themelbl" id="theme">
+        <button type="button" data-theme="auto" title="Seguir o sistema"><svg class="au-icon" style="width:14px;height:14px"><use href="#i-auto"/></svg>Auto</button>
+        <button type="button" data-theme="light" title="Tema claro"><svg class="au-icon" style="width:14px;height:14px"><use href="#i-sun"/></svg>Claro</button>
+        <button type="button" data-theme="dark" title="Tema escuro"><svg class="au-icon" style="width:14px;height:14px"><use href="#i-moon"/></svg>Escuro</button>
+      </div></div>
+  </div>
+</aside>
+<div id="scrim"></div>
+<main id="main">
+  <div id="top">
+    <button class="au-btn au-btn--quiet au-btn--icon au-btn--sm" id="menu" aria-label="Abrir conversas"><svg class="au-icon"><use href="#i-menu"/></svg></button>
+    <img id="topmark" src="assets/aurora-mark.webp" alt="" width="24" height="24">
+    <span id="title">Nova conversa</span>
+    <label class="au-sr" for="mode">Modo</label>
+    <select id="mode" class="au-field" title="Modo da Aurora">
+      <option value="auto">Auto</option><option value="fast">Rápido</option><option value="reason">Raciocínio</option>
+      <option value="code">Código</option><option value="research">Investigação</option><option value="creative">Criativo</option>
+      <option value="engineering">Engenharia (motores exatos)</option>
+    </select>
+    <button class="au-btn au-btn--ghost au-btn--sm" id="export" title="Exportar a conversa em JSON" aria-label="Exportar a conversa em JSON"><svg class="au-icon" style="width:15px;height:15px"><use href="#i-export"/></svg><span class="lbl">Exportar</span></button>
+    <span id="status" role="status">por configurar</span>
+  </div>
+  <div id="log" aria-live="polite"></div>
+  <div id="bar">
+    <form id="form"><label class="au-sr" for="q">Mensagem</label><textarea id="q" rows="1" placeholder="Escreva à Aurora…" title="Enter envia; Shift+Enter muda de linha"></textarea>
+      <button class="au-btn" id="send" aria-label="Enviar"><svg class="au-icon"><use href="#i-send"/></svg></button><button class="au-btn au-btn--danger" id="stop" type="button" aria-label="Parar"><svg class="au-icon"><use href="#i-stop"/></svg></button></form>
+    <div id="note"><span><span id="delivery"></span>A Aurora pode errar: verifique resultados importantes.</span><span id="timer"></span></div>
+  </div>
+</main>
+<dialog id="dlg" class="au-dialog">
+  <h3>Ligação à Aurora</h3>
+  <label class="au-label" for="base">Endereço da API (termina em /v1)</label><input id="base" class="au-field" placeholder="https://aurora.exemplo.pt/v1" autocomplete="off">
+  <label class="au-label" for="key">Chave da API deste aparelho</label><input id="key" class="au-field" type="password" autocomplete="off">
+  <div id="test" style="font-size:var(--au-text-sm);margin-top:10px;min-height:18px;color:var(--au-ink-2)"></div>
+  <div class="row"><button class="au-btn au-btn--ghost" id="tst" type="button">Testar</button><button class="au-btn au-btn--ghost" id="cancel" type="button">Fechar</button><button class="au-btn" id="save" type="button">Guardar</button></div>
+</dialog>
+<dialog id="dlgi" class="au-dialog">
+  <h3>Instruções desta conversa</h3>
+  <label class="au-label" for="instrt">A Aurora segue estas instruções em todas as respostas desta conversa.</label>
+  <textarea id="instrt" class="au-field" rows="6" maxlength="4000"></textarea>
+  <div class="row"><button class="au-btn au-btn--ghost" id="icancel" type="button">Fechar</button><button class="au-btn" id="isave" type="button">Guardar</button></div>
+</dialog>
+<script>
+"use strict";
+/* Transport: Electron/Capacitor expose window.auroraNative (native HTTP, no CORS); a browser falls back to fetch. */
+const T = window.auroraNative || {
+  async request(method, url, headers, body, timeoutMs){
+    const c = new AbortController(); const t = setTimeout(()=>c.abort(), timeoutMs||180000);
+    try { const r = await fetch(url,{method,headers,body:body?JSON.stringify(body):undefined,signal:c.signal}); return {status:r.status, text:await r.text()}; }
+    finally { clearTimeout(t); }
+  },
+  /* Token stream: onEvent(name, data) per SSE event. Resolves when the stream ends; signal aborts it (the server then
+     stops the generation and keeps the partial reply as "cancelled"). */
+  async requestStream(method, url, headers, body, onEvent, signal){
+    const r = await fetch(url, {method, headers, body: JSON.stringify(body), signal});
+    if (!(r.headers.get("content-type")||"").includes("text/event-stream")) return {status: r.status, text: await r.text()};
+    const rd = r.body.getReader(), dec = new TextDecoder(); let buf = "";
+    for(;;){
+      const {value, done} = await rd.read(); if (done) break;
+      buf += dec.decode(value, {stream: true}); let i;
+      while ((i = buf.indexOf("\n\n")) >= 0){
+        const blk = buf.slice(0, i); buf = buf.slice(i + 2); let ev = "message", data = "";
+        blk.split("\n").forEach(l => { if (l.startsWith("event: ")) ev = l.slice(7); else if (l.startsWith("data: ")) data += l.slice(6); });
+        if (data) { try { onEvent(ev, JSON.parse(data)); } catch {} }
+      }
+    }
+    return {status: r.status, text: ""};
+  },
+  async getConfig(){ try { return JSON.parse(localStorage.getItem("aurora_u_cfg")||"{}"); } catch { return {}; } },
+  async setConfig(c){ try { localStorage.setItem("aurora_u_cfg", JSON.stringify(c)); } catch {} }
+};
+const $ = s => document.querySelector(s);
+/* Say how replies arrive with this transport: a bridge without requestStream gets whole replies. */
+$("#delivery").textContent = T.requestStream ? "As respostas aparecem à medida que são geradas. " : "Nesta ligação as respostas chegam completas. ";
+let cfg = {}, list = [], conv = null, busy = null, editing = null;
+
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function md(s){   /* minimal, escape-first renderer: fenced code, inline code, bold, paragraphs */
+  const parts = String(s).split(/```/); let out = "";
+  parts.forEach((p, i) => {
+    if (i % 2){ const nl = p.indexOf("\n"); const code = nl >= 0 ? p.slice(nl+1) : p;
+      out += `<pre><button class="au-btn au-btn--ghost au-btn--sm copy" type="button">Copiar</button><code>${esc(code.replace(/\n$/,""))}</code></pre>`; }
+    else out += esc(p).split(/\n{2,}/).filter(x=>x.trim()).map(x=>"<p>"+x.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\n/g,"<br>")+"</p>").join("");
+  });
+  return out;
+}
+async function api(method, path, body, timeoutMs){
+  if (!cfg.base || !cfg.key){ openCfg(); throw new Error("sem configuração"); }
+  const r = await T.request(method, cfg.base + path, {"Authorization":"Bearer "+cfg.key, "Content-Type":"application/json"}, body, timeoutMs||30000);
+  let j = {}; try { j = JSON.parse(r.text); } catch {}
+  if (r.status >= 400){ const e = new Error((j.error||{}).message || ("HTTP " + r.status)); e.status = r.status; throw e; }
+  setStatus(true); return j;
+}
+function setStatus(ok, t){ const s=$("#status"); s.className = ok?"ok":"ko"; s.textContent = t || (ok?"ligada":"sem ligação"); }
+
+/* ---------- conversations list */
+async function loadList(){
+  try { list = (await api("GET", "/conversations?limit=100" + ($("#search").value ? "&q=" + encodeURIComponent($("#search").value) : ""))).data; }
+  catch(e){ list = []; if (e.message !== "sem configuração") setStatus(false, e.message); }
+  $("#convs").innerHTML = list.map(c => `<li class="conv${conv&&c.id===conv.id?" on":""}"><button class="open" type="button" data-id="${c.id}">${esc(c.title||"Nova conversa")}</button><button class="del" type="button" data-id="${c.id}" aria-label="Eliminar conversa"><svg class="au-icon" style="width:14px;height:14px"><use href="#i-trash"/></svg></button></li>`).join("");
+  document.querySelectorAll(".conv .open").forEach(b => b.onclick = () => { openConv(b.dataset.id); $("#side").classList.remove("open"); });
+  document.querySelectorAll(".conv .del").forEach(b => b.onclick = async () => {
+    if (!confirm("Eliminar esta conversa e todas as mensagens? Não é possível desfazer.")) return;
+    await api("DELETE", "/conversations/" + b.dataset.id); if (conv && conv.id === b.dataset.id) conv = null; render(); loadList(); });
+}
+async function openConv(id){ conv = await api("GET", "/conversations/" + id); render(); await loadList(); }
+
+/* ---------- message tree */
+function byId(){ const m = {}; (conv?conv.messages:[]).forEach(x => m[x.id] = x); return m; }
+function siblings(msg){ return conv.messages.filter(x => x.parent_id === msg.parent_id && x.role === msg.role); }
+function deepestLeaf(id){   /* follow the most recent child down to a leaf */
+  let cur = id;
+  for(;;){ const kids = conv.messages.filter(x => x.parent_id === cur); if (!kids.length) return cur; cur = kids[kids.length-1].id; }
+}
+async function switchTo(id){ conv = await api("POST", "/conversations/" + conv.id, {leaf_id: deepestLeaf(id)}); render(); }
+
+function render(){
+  $("#title").textContent = conv ? (conv.title || "Nova conversa") : "Nova conversa";
+  $("#mode").value = conv ? conv.mode : $("#mode").value;
+  const log = $("#log");
+  if (!conv || !conv.path.length){
+    log.innerHTML = `<div class="empty"><img src="assets/aurora-mark-256.webp" alt="" width="96" height="96"><h2>Olá. Em que posso ajudar?</h2><p>Escolha um modo acima ou deixe a Aurora em Auto. O modo Engenharia usa os motores de cálculo exato.</p></div>`;
+    if (busy) log.innerHTML += `<div class="msg ai"><div class="b"><span class="think">A Aurora está a gerar a resposta…</span></div></div>`;
+    return;
+  }
+  const M = byId();
+  log.innerHTML = conv.path.map(id => {
+    const m = M[id]; const sib = siblings(m); const k = sib.findIndex(x => x.id === m.id);
+    const nav = sib.length > 1 ? `<button type="button" data-nav="${sib[k-1]?sib[k-1].id:""}" ${k?"":"disabled"} aria-label="Versão anterior">‹</button><span>${k+1}/${sib.length}</span><button type="button" data-nav="${sib[k+1]?sib[k+1].id:""}" ${k<sib.length-1?"":"disabled"} aria-label="Versão seguinte">›</button>` : "";
+    if (m.role === "user"){
+      if (editing === m.id) return `<div class="msg me edit"><textarea id="edt" class="au-field" aria-label="Editar mensagem">${esc(m.content)}</textarea><div class="tools"><button type="button" id="edsave">Enviar edição</button><button type="button" id="edcancel">Cancelar</button></div></div>`;
+      return `<div class="msg me"><div class="b">${esc(m.content)}</div><div class="tools">${nav}<button type="button" data-edit="${m.id}" ${busy?"disabled":""}><svg class="au-icon" style="width:14px;height:14px"><use href="#i-edit"/></svg>Editar</button></div></div>`;
+    }
+    const meta = m.meta || {}; const chips = [];
+    if (meta.model) chips.push(`<span class="au-chip">${esc(meta.model)}</span>`);
+    if (meta.mode === "engineering") chips.push(`<span class="au-chip">motores: ${esc((meta.engines||[]).join(", ")||"—")}</span>`);
+    if (meta.finish_reason === "length") chips.push(`<span class="au-chip au-chip--warn">resposta cortada pelo limite</span>`);
+    if (m.status === "cancelled") chips.push(`<span class="au-chip au-chip--warn">interrompida — fora do contexto</span>`);
+    if (m.status === "failed") chips.push(`<span class="au-chip au-chip--warn">falhou a meio — fora do contexto</span>`);
+    return `<div class="msg ai"><div class="b">${md(m.content||"(sem resposta)")}</div><div class="tools">${nav}<button type="button" data-regen="${m.id}" ${busy?"disabled":""}><svg class="au-icon" style="width:14px;height:14px"><use href="#i-redo"/></svg>Regenerar</button><button type="button" data-copy="${m.id}"><svg class="au-icon" style="width:14px;height:14px"><use href="#i-copy"/></svg>Copiar</button>${chips.length?`<span class="chips">${chips.join("")}</span>`:""}</div></div>`;
+  }).join("") + (busy ? `<div class="msg ai"><div class="b" id="live">${busy.text ? md(busy.text) : `<span class="think">A Aurora está a gerar a resposta…</span>`}</div></div>` : "");
+  log.querySelectorAll("[data-nav]").forEach(b => b.onclick = () => b.dataset.nav && switchTo(b.dataset.nav));
+  log.querySelectorAll("[data-edit]").forEach(b => b.onclick = () => { editing = b.dataset.edit; render(); $("#edt").focus(); });
+  log.querySelectorAll("[data-regen]").forEach(b => b.onclick = () => generate("/regenerate", {message_id: b.dataset.regen}));
+  log.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => navigator.clipboard && navigator.clipboard.writeText(M[b.dataset.copy].content));
+  log.querySelectorAll("pre .copy").forEach(b => b.onclick = () => navigator.clipboard && navigator.clipboard.writeText(b.nextElementSibling.textContent));
+  const es = $("#edsave"); if (es){ es.onclick = () => { const m = M[editing]; const t = $("#edt").value.trim(); editing = null; if (t) generate("/messages", {content:t, parent_id:m.parent_id}); else render(); }; $("#edcancel").onclick = () => { editing = null; render(); }; }
+  log.scrollTop = log.scrollHeight;
+}
+
+/* ---------- generation: token stream when the transport can read one (browser fetch, or a bridge with requestStream);
+   otherwise a background task polled until done. Both can be cancelled. */
+function paintLive(){ if (!busy || busy.raf) return; busy.raf = requestAnimationFrame(() => { if (!busy) return; busy.raf = 0;
+  const el = $("#live"); if (el){ const log = $("#log"); const end = log.scrollHeight - log.scrollTop - log.clientHeight < 40;
+    el.innerHTML = md(busy.text); if (end) log.scrollTop = log.scrollHeight; } }); }
+async function streamReply(path, body){
+  const ctl = new AbortController(); busy.abort = () => ctl.abort(); busy.text = ""; let err = null, status = 0;
+  try {
+    const r = await T.requestStream("POST", cfg.base + "/conversations/" + conv.id + path, {"Authorization":"Bearer "+cfg.key, "Content-Type":"application/json"},
+      Object.assign({stream: true}, body), (ev, d) => {
+        if (ev === "message.delta"){ busy.text += d.text || ""; paintLive(); }
+        else if (ev === "error") err = (d.error||{}).code || "erro";
+      }, ctl.signal);
+    status = r.status;
+    if (status >= 400){ let j = {}; try { j = JSON.parse(r.text); } catch {} const e = new Error((j.error||{}).message || ("HTTP " + status)); e.status = status; throw e; }
+    setStatus(true);
+    if (err) busy.note = [false, "a geração falhou a meio (" + err + ")"];
+  } catch(e){
+    if (e.name === "AbortError") busy.note = [true, "geração interrompida"]; else throw e;
+  }
+}
+async function taskReply(path, body){
+  const t = await api("POST", "/conversations/" + conv.id + path, Object.assign({async: true}, body));
+  busy.task = t.id;
+  for(;;){
+    await new Promise(r => setTimeout(r, 800));
+    const s = await api("GET", "/tasks/" + t.id);
+    if (s.status === "completed") break;
+    if (s.status === "cancelled"){ busy.note = [true, "geração cancelada"]; break; }
+    if (s.status === "failed"){ busy.note = [false, (s.error||{}).message || "falhou"]; break; }
+  }
+}
+async function generate(path, body){
+  if (busy) return;
+  if (!cfg.base || !cfg.key){ openCfg(); return; }
+  if (!conv){ conv = await api("POST", "/conversations", {mode: $("#mode").value}); conv.messages = []; conv.path = []; }
+  body = Object.assign({mode: $("#mode").value}, body);
+  busy = {t0: Date.now()}; $("#send").style.display = "none"; $("#stop").style.display = "inline-flex";
+  const tick = setInterval(() => $("#timer").textContent = Math.round((Date.now()-busy.t0)/1000) + " s", 500);
+  try {
+    if (path === "/messages"){ /* show the question immediately, under the parent the server will use */
+      const M = byId(); let p = conv.path.slice();
+      if (body.parent_id !== undefined) p = p.slice(0, p.indexOf(body.parent_id) + 1);
+      else while (p.length && !(M[p[p.length-1]].role === "assistant" && (M[p[p.length-1]].status || "complete") === "complete")) p.pop();
+      conv.messages.push({id:"tmp", role:"user", content:body.content, parent_id:body.parent_id}); conv.path = p.concat("tmp"); }
+    render();
+    if (T.requestStream) await streamReply(path, body); else await taskReply(path, body);
+  } catch(e){ busy.note = [false, e.status === 429 ? "limite de pedidos atingido" : e.message]; }
+  const note = busy.note; clearInterval(tick); $("#timer").textContent = ""; busy = null;
+  if (conv && conv.id) await openConv(conv.id).catch(() => {});
+  if (note) setStatus(note[0], note[1]);
+  $("#send").style.display = "inline-flex"; $("#stop").style.display = "none";
+}
+async function stop(){ if (!busy) return; if (busy.abort) busy.abort(); else if (busy.task) await api("DELETE", "/tasks/" + busy.task); }
+function send(){ const t = $("#q").value.trim(); if (!t || busy) return; $("#q").value = "";
+  const parent = conv && conv.path.length ? conv.path[conv.path.length-1] : null;
+  const pm = parent && byId()[parent]; generate("/messages", pm && pm.role === "user" ? {content:t, parent_id: pm.parent_id} : {content:t}); }
+
+/* ---------- settings */
+function openCfg(){ $("#base").value = cfg.base||""; $("#key").value = cfg.key||""; $("#test").textContent=""; $("#dlg").showModal(); }
+const clean = v => v.replace(/\s+/g,"").replace(/\/+$/,"");
+async function test(base, key){
+  $("#test").textContent = "A testar…";
+  try { const r = await T.request("GET", base + "/models", {"Authorization":"Bearer "+key}, null, 15000);
+        if (r.status === 200){ $("#test").textContent = "Ligada."; setStatus(true); return true; } $("#test").textContent = "Falhou (HTTP " + r.status + ")."; }
+  catch(e){ $("#test").textContent = "Sem ligação: " + e.message; }
+  setStatus(false); return false;
+}
+$("#cfg").onclick = openCfg; $("#cancel").onclick = () => $("#dlg").close();
+$("#tst").onclick = () => test(clean($("#base").value), $("#key").value.trim());
+$("#save").onclick = async () => { cfg = {base:clean($("#base").value), key:$("#key").value.trim()}; await T.setConfig(cfg); $("#dlg").close(); if (await test(cfg.base, cfg.key)) loadList(); };
+$("#instr").onclick = () => { if (!conv) { setStatus(true, "envie a primeira mensagem para criar a conversa"); return; } $("#instrt").value = conv.instructions || ""; $("#dlgi").showModal(); };
+$("#icancel").onclick = () => $("#dlgi").close();
+$("#isave").onclick = async () => { conv = await api("POST", "/conversations/" + conv.id, {instructions: $("#instrt").value}); $("#dlgi").close(); render(); };
+$("#mode").onchange = async () => { if (conv) conv = await api("POST", "/conversations/" + conv.id, {mode: $("#mode").value}); };
+$("#export").onclick = async () => { if (!conv) return; const j = await api("GET", "/conversations/" + conv.id + "/export");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(j, null, 1)], {type:"application/json"})); a.download = (conv.title||"conversa").slice(0,40) + ".json"; a.click(); };
+let st = null; $("#search").oninput = () => { clearTimeout(st); st = setTimeout(loadList, 250); };
+$("#new").onclick = () => { conv = null; editing = null; render(); loadList(); $("#q").focus(); };
+$("#menu").onclick = () => $("#side").classList.toggle("open");
+$("#scrim").onclick = () => $("#side").classList.remove("open");
+/* Theme: auto follows the system (prefers-color-scheme); light/dark are stored on this device. */
+function applyTheme(t){ if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); else document.documentElement.removeAttribute("data-theme");
+  document.querySelectorAll("#theme button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.theme === t))); try { localStorage.setItem("aurora_theme", t); } catch {} }
+let theme0 = "auto"; try { theme0 = localStorage.getItem("aurora_theme") || "auto"; } catch {}
+applyTheme(theme0); document.querySelectorAll("#theme button").forEach(b => b.onclick = () => applyTheme(b.dataset.theme));
+$("#stop").onclick = stop;
+$("#form").onsubmit = e => { e.preventDefault(); send(); };
+$("#q").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); send(); } });
+$("#q").addEventListener("input", e => { e.target.style.height = "auto"; e.target.style.height = Math.min(200, e.target.scrollHeight) + "px"; });
+(async () => { cfg = await T.getConfig() || {}; render(); if (cfg.base && cfg.key){ if (await test(cfg.base, cfg.key)) loadList(); } else openCfg(); })();
+</script>
+</body>
+</html>

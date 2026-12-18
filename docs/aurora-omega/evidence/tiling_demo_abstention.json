@@ -1,0 +1,8 @@
+{
+ "ok": false,
+ "reason": "missing_waste",
+ "message": "waste percentage? it covers cuts and breakage and is never assumed",
+ "contract": "construction.tiling.area_estimate",
+ "contract_version": "1.0.0",
+ "field": "waste_pct"
+}

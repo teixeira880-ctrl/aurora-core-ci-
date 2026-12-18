@@ -1,0 +1,26 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F10",
+   "ficheiro": "slide_construpilot.webp",
+   "http": 200,
+   "plan": [
+    "image"
+   ],
+   "file": {
+    "kind": "image_other",
+    "summary": {
+     "formato_original": "WEBP",
+     "largura": 1920,
+     "altura": 1080
+    }
+   },
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "ms": 50109,
+   "answer": "7",
+   "limitations": []
+  }
+ ]
+}

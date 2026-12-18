@@ -1,0 +1,50 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_plans_analysis.py"
+ ],
+ "contract_version": "0.2.0",
+ "capability": "plans.dxf.analysis",
+ "label": "DXF plan analysis: facts (units, layers, dimensions with text/geometry contradictions) and heuristic candidates (rooms, walls, openings with an automatic opening-to-room proposal, dimension links) for human confirmation",
+ "implementation": "aurora_unified/plans_dxf_analysis.py:compute",
+ "validator": "aurora_unified/plans_dxf_analysis.py:verify",
+ "input": {
+  "required": [
+   "dxf_text"
+  ],
+  "properties": {
+   "dxf_text": "ASCII DXF",
+   "layer_roles": "{layer: wall|room|door|window|dimension|label} confirmed by a person (optional: without it, facts only)",
+   "wall_thickness": "{min, max} declared range",
+   "snap_tolerance": "declared, for dimension links"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "facts",
+   "unit_checks",
+   "suggested_layer_roles",
+   "candidates",
+   "requires_confirmation",
+   "measurement_authorized",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "heuristic candidates; human confirmation required",
+  "synthetic fixtures only",
+  "heights never read from plans",
+  "opening-to-room proposal: only for a single host wall, known block geometry and orthogonal rotation; a proposal is never a decision (the flow records acceptance or override)"
+ ],
+ "family": "Aurora BIM",
+ "node": "architecture.plantas",
+ "risk_class": "measurement"
+}

@@ -1,0 +1,15 @@
+	FAIL scanned PDF -> OCR -> evidence O documento não contém texto legível (nem nativo nem por OCR). 
+	FAIL image: vision(sim) + OCR(real) cross-check None 
+	FAIL scanned PDF -> OCR -> evidence O documento não contém texto legível (nem nativo nem por OCR). 
+	FAIL scanned PDF -> OCR -> evidence O documento não contém texto legível (nem nativo nem por OCR). 
+	FAIL image: vision(sim) + OCR(real) cross-check None 
+	FAIL scanned PDF -> OCR -> evidence O documento não contém texto legível (nem nativo nem por OCR). 
+	FAIL image: vision(sim) + OCR(real) cross-check None 
+	FAIL image: vision(sim) + OCR(real) cross-check None 
+	FAIL scanned PDF -> OCR -> evidence O documento não contém texto legível (nem nativo nem por OCR). 
+	FAIL scanned PDF -> OCR -> evidence O documento não contém texto legível (nem nativo nem por OCR). 
+	FAIL image: vision(sim) + OCR(real) cross-check None 
+	FAIL scanned PDF -> OCR -> evidence O documento não contém texto legível (nem nativo nem por OCR). 
+	FAIL image: vision(sim) + OCR(real) cross-check None 
+	FAIL scanned PDF -> OCR -> evidence O documento não contém texto legível (nem nativo nem por OCR). 
+	FAIL image: vision(sim) + OCR(real) cross-check None 

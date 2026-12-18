@@ -1,0 +1,601 @@
+{
+ "sha256": "131c02b8ce94dc4776f2b4b43505fadb46b61d13fab5672b6ba80078cf98f601",
+ "ext": "rvt",
+ "status": "success",
+ "submitted": 1796559056.9758236,
+ "vistas": [
+  {
+   "nome": "{3D}",
+   "papel": "3d",
+   "objetos": 625,
+   "arvore": true,
+   "categorias": [
+    {
+     "categoria": "Walls",
+     "categoria_pt": "Paredes",
+     "elementos": 239,
+     "com_medida": 234,
+     "comprimento_m": 585.947,
+     "area_m2": 1031.979,
+     "volume_m3": 198.955,
+     "tipos": [
+      [
+       "Curtain Wall / SH_Curtain wall",
+       193
+      ],
+      [
+       "Basic Wall / Interior - Partition",
+       14
+      ],
+      [
+       "Basic Wall / Retaining - 300mm Concrete",
+       9
+      ],
+      [
+       "Basic Wall / Wall - Timber Clad",
+       8
+      ],
+      [
+       "Basic Wall / CL_W1",
+       6
+      ],
+      [
+       "Basic Wall / SIP 202mm Wall - conc clad",
+       4
+      ],
+      [
+       "Basic Wall / Interior - 165 Partition (1-hr)",
+       3
+      ],
+      [
+       "Basic Wall / Foundation - 300mm Concrete",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Furniture",
+     "categoria_pt": "Mobiliário",
+     "elementos": 30,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Dining Chair (3) / Dining Chair (3)",
+       8
+      ],
+      [
+       "Bar Chair / Bar Chair",
+       6
+      ],
+      [
+       "Sofa - Ottoman / W600XD600",
+       5
+      ],
+      [
+       "Seating - Artemis - Lounge chair / Seating - Artemis - Lounge chair",
+       2
+      ],
+      [
+       "Sofa - Ottoman / W600XD600 2",
+       2
+      ],
+      [
+       "Side Table 2 (2) / Side Table 2 (2)",
+       2
+      ],
+      [
+       "Table-Dining 01 (M) / 1800 x 900 mm",
+       2
+      ],
+      [
+       "Seat - Single with Island / Model with Island",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Generic Models",
+     "categoria_pt": "Modelos genéricos",
+     "elementos": 25,
+     "com_medida": 25,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 1.173,
+     "tipos": [
+      [
+       "White Porcelain Plate / Fine China - Plate",
+       8
+      ],
+      [
+       "Water Glass / Water Glass",
+       8
+      ],
+      [
+       "Walvit_Hung Bowl_604118 W / Walvit",
+       4
+      ],
+      [
+       "Miele Washing Machine W 5820 WPS / Miele Washing Machine W 5820 WPS",
+       1
+      ],
+      [
+       "Miele Induction Cooktop KM 6350 LPT / Miele Induction Cooktop 6350 LPT",
+       1
+      ],
+      [
+       "Miele Built-under Dishwasher G 4101 U CS / Miele Built-under Dishwasher G 4101 U CS",
+       1
+      ],
+      [
+       "fire place hang / fire place hang",
+       1
+      ],
+      [
+       "aalto vase - tall / White",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Windows",
+     "categoria_pt": "Janelas",
+     "elementos": 17,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Single Window / Standard",
+       15
+      ],
+      [
+       "M_Skylight / 1180 x 1170mm",
+       2
+      ]
+     ]
+    },
+    {
+     "categoria": "Plumbing Fixtures",
+     "categoria_pt": "Aparelhos sanitários",
+     "elementos": 12,
+     "com_medida": 4,
+     "comprimento_m": 8.041,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Lavatory-TOTO-Luminist_Rectangle_Vessel_LLT151 / Standard",
+       4
+      ],
+      [
+       "DC_Tankworks_PLM_5000L / 5000L 3500x900x1860",
+       2
+      ],
+      [
+       "M_Shower Stall-2D / M_Shower Stall-2D",
+       2
+      ],
+      [
+       "Sink-Offset-Kohler-Vault-3823_4 / Steel-Stainless-NA",
+       1
+      ],
+      [
+       "Faucet-8inch_Reach-Kohler-Purist-7507 / Chrome-Polished_Chrome-CP",
+       1
+      ],
+      [
+       "Bathtub-TOTO-Nexus-FBF794S / 01 Cotton",
+       1
+      ],
+      [
+       "M_Shower Stall-2D / small",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Structural Foundations",
+     "categoria_pt": "Fundações",
+     "elementos": 12,
+     "com_medida": 1,
+     "comprimento_m": 6.85,
+     "area_m2": 123.393,
+     "volume_m3": 18.509,
+     "tipos": [
+      [
+       "M_Pile Cap-600 Pile / 600 x 600 x 900mm",
+       11
+      ],
+      [
+       "Foundation Slab / 150mm Foundation Slab",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Electrical Equipment",
+     "categoria_pt": null,
+     "elementos": 12,
+     "com_medida": 12,
+     "comprimento_m": 20.117,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Photovoltaic-Panel-SolarWorld-SunModule-(235-240) / SunModule SW 245 Silver Mono - 10 Deg. Angle",
+       12
+      ]
+     ]
+    },
+    {
+     "categoria": "Doors",
+     "categoria_pt": "Portas",
+     "elementos": 11,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Single-Flush / 800 x 2100",
+       7
+      ],
+      [
+       "Pocket_Slider_Door_5851 / 2.027 x 0.945",
+       3
+      ],
+      [
+       "M_Double-Flush / 1730 x 2134mm",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Railings",
+     "categoria_pt": "Guardas",
+     "elementos": 10,
+     "com_medida": 10,
+     "comprimento_m": 66.606,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Railing / SH_1100mm",
+       10
+      ]
+     ]
+    },
+    {
+     "categoria": "Top Rails",
+     "categoria_pt": null,
+     "elementos": 10,
+     "com_medida": 10,
+     "comprimento_m": 68.262,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Top Rail Type / Rectangular - 50x50mm",
+       10
+      ]
+     ]
+    },
+    {
+     "categoria": "Lighting Fixtures",
+     "categoria_pt": "Iluminação",
+     "elementos": 10,
+     "com_medida": 2,
+     "comprimento_m": 8.449,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Trck_BswySystms_Cooper_RSA_Profile Series_AR111 Closed Back Integral Xfmr / Trck_BswySystms_Cooper_RSA_Profile Series_AR111 Closed Back Integral Xfmr",
+       8
+      ],
+      [
+       "SH_Lighting-Pendant-Litecontrol-Mod66-8_Foot_09 / P-D-66N28T8",
+       2
+      ]
+     ]
+    },
+    {
+     "categoria": "Floors",
+     "categoria_pt": "Pavimentos/lajes",
+     "elementos": 8,
+     "com_medida": 8,
+     "comprimento_m": 0.0,
+     "area_m2": 442.332,
+     "volume_m3": 107.767,
+     "tipos": [
+      [
+       "Floor / Generic 150mm",
+       2
+      ],
+      [
+       "Floor / Generic 300",
+       2
+      ],
+      [
+       "Floor / Insitu Concrete 225mm",
+       2
+      ],
+      [
+       "Floor / Concrete-Domestic 425mm",
+       1
+      ],
+      [
+       "Floor / Timber Suspended Floor",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Specialty Equipment",
+     "categoria_pt": null,
+     "elementos": 7,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Miele Tumble Dryer T 7944 C / Miele Tumble Dryer T 7944 C",
+       1
+      ],
+      [
+       "Miele Built-in Rangehood DA 2210 / Rangehood DA-2210",
+       1
+      ],
+      [
+       "Miele MasterCool KF 1911 Vi / Miele Fridge/Freezer KF 1911 Vi",
+       1
+      ],
+      [
+       "Miele Oven H 5681 BP / Miele Oven H 5681 BP",
+       1
+      ],
+      [
+       "Miele Built-in Microwave M 8260-2 / Miele Microwave M 8260-2",
+       1
+      ],
+      [
+       "Vase (3)-with Flower / Vase (3)-with Flower",
+       1
+      ],
+      [
+       "Wine Bottles / Wine Bottles",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Planting",
+     "categoria_pt": null,
+     "elementos": 5,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "RPC Tree - Deciduous / Honey Locust - 25'",
+       3
+      ],
+      [
+       "RPC Tree - Deciduous / Red Ash - 25'",
+       1
+      ],
+      [
+       "RPC Tree - Deciduous / Lombardy Poplar - 40'",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Entourage",
+     "categoria_pt": null,
+     "elementos": 5,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "RPC Female / YinYin",
+       3
+      ],
+      [
+       "M_RPC Beetle / M_RPC Beetle",
+       1
+      ],
+      [
+       "RPC Male / Alex",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Topography",
+     "categoria_pt": "Topografia",
+     "elementos": 3,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Surface",
+       3
+      ]
+     ]
+    },
+    {
+     "categoria": "Structural Columns",
+     "categoria_pt": "Pilares estruturais",
+     "elementos": 3,
+     "com_medida": 3,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 4.122,
+     "tipos": [
+      [
+       "M_L-Anglel-Column / L127X127X9.5",
+       2
+      ],
+      [
+       "M_Concrete-Round-Column with Drop Caps / M_1000",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Site",
+     "categoria_pt": "Exterior",
+     "elementos": 3,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "M_Wind Power Generator / 9 Meters High",
+       3
+      ]
+     ]
+    },
+    {
+     "categoria": "Furniture Systems",
+     "categoria_pt": null,
+     "elementos": 3,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "wardrobe1 / wardrobe",
+       1
+      ],
+      [
+       "wardrobe2 / wardrobe",
+       1
+      ],
+      [
+       "hood enclosure / hood enclosure",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Stairs",
+     "categoria_pt": "Escadas",
+     "elementos": 3,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Precast Stair / Precast Stair",
+       2
+      ],
+      [
+       "Assembled Stair / 190mm max riser 250mm going",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "<Room Separation>",
+     "categoria_pt": null,
+     "elementos": 3,
+     "com_medida": 3,
+     "comprimento_m": 10.988,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "Model Lines",
+       3
+      ]
+     ]
+    },
+    {
+     "categoria": "Roofs",
+     "categoria_pt": "Coberturas",
+     "elementos": 2,
+     "com_medida": 2,
+     "comprimento_m": 0.0,
+     "area_m2": 243.93,
+     "volume_m3": 58.9,
+     "tipos": [
+      [
+       "Basic Roof / SG Metal Panels roof",
+       1
+      ],
+      [
+       "Basic Roof / Warm Roof - Timber",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Pads",
+     "categoria_pt": null,
+     "elementos": 2,
+     "com_medida": 2,
+     "comprimento_m": 0.0,
+     "area_m2": 436.759,
+     "volume_m3": 131.028,
+     "tipos": [
+      [
+       "Pad / Pad 2",
+       2
+      ]
+     ]
+    },
+    {
+     "categoria": "Casework",
+     "categoria_pt": "Carpintaria",
+     "elementos": 2,
+     "com_medida": 0,
+     "comprimento_m": 0.0,
+     "area_m2": 0.0,
+     "volume_m3": 0.0,
+     "tipos": [
+      [
+       "4500_Kitchen Island_DW / 4500_Kitchen Island_DW",
+       1
+      ],
+      [
+       "4500_Kitchen Island / 4500_Kitchen Island",
+       1
+      ]
+     ]
+    },
+    {
+     "categoria": "Ceilings",
+     "categoria_pt": "Tetos",
+     "elementos": 2,
+     "com_medida": 2,
+     "comprimento_m": 0.0,
+     "area_m2": 154.299,
+     "volume_m3": 7.715,
+     "tipos": [
+      [
+       "Compound Ceiling / 3000 x 3000mm Grid",
+       2
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "concluido": 1796559503.6957633,
+ "resumo_versao": 2
+}

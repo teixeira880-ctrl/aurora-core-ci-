@@ -1,0 +1,192 @@
+{
+  "passed": 8,
+  "total": 15,
+  "project": "dac35c924d673d086b462f858469cba388e7475263c250f040822c623e6b3b2c",
+  "seconds": 3.046,
+  "checks": {
+    "scope_required": {
+      "observed": 401,
+      "passed": true
+    },
+    "initial_state": {
+      "observed": {
+        "revision": 0,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {}
+        }
+      },
+      "passed": true
+    },
+    "unknown_action_rejected": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "unknown_catalog_item": {
+      "observed": [
+        404,
+        {
+          "revision": 0,
+          "data": {
+            "error": "Unknown SKU"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "blank_borrower_rejected": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "extra_field_rejected": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "first_checkout": {
+      "observed": [
+        201,
+        {
+          "revision": 1,
+          "data": {
+            "loan": {
+              "sku": "camera",
+              "borrower": "ana"
+            }
+          }
+        }
+      ],
+      "passed": true
+    },
+    "duplicate_loan_id": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "capacity_enforced": {
+      "observed": [
+        409,
+        {
+          "revision": 1,
+          "data": {
+            "error": "No unit available"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "stale_revision_rejected": {
+      "observed": [
+        409,
+        {
+          "revision": 1,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "unknown_loan_return": {
+      "observed": [
+        404,
+        {
+          "revision": 1,
+          "data": {
+            "error": "Unknown loan ID"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "state_survives_server_restart": {
+      "observed": {
+        "revision": 1,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {
+            "a": {
+              "borrower": "ana",
+              "sku": "camera"
+            }
+          }
+        }
+      },
+      "passed": true
+    },
+    "return_releases_capacity": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "competing_checkouts_commit_once": {
+      "observed": [
+        [
+          409,
+          {
+            "revision": 1,
+            "data": {
+              "error": "stale revision"
+            }
+          }
+        ],
+        [
+          409,
+          {
+            "revision": 1,
+            "data": {
+              "error": "stale revision"
+            }
+          }
+        ]
+      ],
+      "passed": false
+    },
+    "final_state": {
+      "observed": {
+        "revision": 1,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {
+            "a": {
+              "borrower": "ana",
+              "sku": "camera"
+            }
+          }
+        }
+      },
+      "passed": false
+    }
+  }
+}

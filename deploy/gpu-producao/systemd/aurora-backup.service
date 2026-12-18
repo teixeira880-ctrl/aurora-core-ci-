@@ -1,0 +1,7 @@
+[Unit]
+Description=Aurora: cópia de segurança diária da produção (sem segredos)
+[Service]
+Type=oneshot
+Nice=15
+IOSchedulingClass=idle
+ExecStart=/usr/local/bin/aurora-backup-producao

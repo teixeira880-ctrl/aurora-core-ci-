@@ -1,0 +1,519 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B01",
+   "http": 200,
+   "ms": 108,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "orcamento"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/devis",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Orçamentos** (`/devis`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B02",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "calculadoras"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/calculadoras",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Calculadoras** (`/calculadoras`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B03",
+   "http": 200,
+   "ms": 46,
+   "grade": "OK",
+   "why": "",
+   "tool": "criar_orcamento",
+   "tool_calls": [
+    {
+     "name": "criar_orcamento",
+     "arguments": {
+      "cliente_nome": "João Silva",
+      "titulo": "Remodelação WC Sintra",
+      "items": [
+       {
+        "descricao": "ladrilho",
+        "qtd": 12.0,
+        "unidade": "m²",
+        "preco_unit_eur": 28.0
+       },
+       {
+        "descricao": "base de duche",
+        "qtd": 1.0,
+        "unidade": "un",
+        "preco_unit_eur": 180.0
+       }
+      ],
+      "iva_pct": 23.0
+     },
+     "requires_user_confirmation": true,
+     "executado": false,
+     "previsao": {
+      "subtotal_eur": 516.0,
+      "iva_eur": 118.68,
+      "total_eur": 634.68
+     }
+    }
+   ],
+   "answer": "## Orçamento «Remodelação WC Sintra» — João Silva\n\n| Trabalho | Quantidade | Preço unitário | Valor |\n|---|---|---|---|\n| ladrilho | 12 m² | 28,00 € | 336,00 € |\n| base de duche | 1 un | 180,00 € | 180,00 € |\n\nSubtotal: **516,00 €** · IVA 23%: **118,68 €** · Total: **634,68 €**\n\nOs preços unitários são os que indicou. Confirma que crio este orçamento na ConstruPilot?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B04",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "cliente_nome",
+      "pergunta_pt": "Qual é o nome do cliente?",
+      "criticidade": "bloqueante"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "criar_orcamento"
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Qual é o nome do cliente?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B05",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "adicionar_item_orcamento",
+   "tool_calls": [
+    {
+     "name": "adicionar_item_orcamento",
+     "arguments": {
+      "orcamento_id": "orc_3f9a1c2b7d10",
+      "descricao": "rodapé",
+      "qtd": 10.0,
+      "unidade": "m",
+      "preco_unit_eur": 6.5
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou acrescentar ao orçamento `orc_3f9a1c2b7d10`: rodapé — 10 m × 6,50 € = **65,00 €** (sem IVA). Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B06",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "orcamento_id",
+      "pergunta_pt": "Qual é o orçamento (identificador orc_…)?",
+      "criticidade": "bloqueante"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "adicionar_item_orcamento"
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Qual é o orçamento (identificador orc_…)?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B07",
+   "http": 200,
+   "ms": 46,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "surface_m2": 150.0,
+      "tipo_projecto": "maison_neuve",
+      "acabamento": "standard",
+      "regiao_pt": "Braga"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: construção nova, 150 m², Braga, acabamento standard. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B08",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "surface_m2",
+      "pergunta_pt": "Qual é a área bruta de construção, em m²?",
+      "criticidade": "bloqueante",
+      "unidade": "m²"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "estimar_custo"
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Qual é a área bruta de construção, em m²?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B09",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "bloco PP 20"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **bloco PP 20** na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B10",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "aço A500NR",
+      "unidade": "kg",
+      "regiao_pt": "Lisboa"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **aço A500NR** por kg em Lisboa na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B11",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "exportar_excel",
+   "tool_calls": [
+    {
+     "name": "exportar_excel",
+     "arguments": {
+      "orcamento_id": "orc_77aa12bc34de"
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou gerar o Excel do orçamento `orc_77aa12bc34de`. Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B12",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "calcular_escada",
+   "tool_calls": [
+    {
+     "name": "calcular_escada",
+     "arguments": {
+      "altura_total_m": 2.88,
+      "espaco_horizontal_m": 4.0,
+      "largura_m": 1.0,
+      "tipo_escada": "recta"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "dimensoes": {
+       "num_degraus": 18,
+       "altura_degrau_cm": 16.0,
+       "profundidade_cobertor_cm": 31.0,
+       "altura_total_cm": 288.0,
+       "largura_cm": 100.0,
+       "blondel": 63.0,
+       "inclinacao_graus": 27.3,
+       "projecao_horizontal_m": 5.58,
+       "comprimento_rampante_m": 6.28
+      },
+      "resumo_verificacoes": {
+       "conforme": 4,
+       "atencao": 3,
+       "nao_conforme": 0,
+       "total": 7,
+       "overall": "atencao"
+      },
+      "alertas": [],
+      "patamares": [],
+      "conforto_score": 10.0
+     }
+    }
+   ],
+   "answer": "## Escada — Stair Engine (RGEU/REH)\n\n- **18 degraus** de 16,00 cm de altura × 31,00 cm de cobertor (Blondel 2h + g = 63,00 cm)\n- Inclinação 27,3° · projeção horizontal **5,58 m** · rampante 6,28 m · largura 1,00 m\n- **Não cabe** em linha reta nos 4,00 m disponíveis (precisa de 5,58 m): considere escada em L ou em U, ou degraus mais altos dentro dos limites.\n\nVerificações: 4 conformes, 3 a confirmar, 0 não conformes.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B13",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "altura_total_m",
+      "pergunta_pt": "Qual é a altura total a vencer (do piso inferior ao superior), em metros?",
+      "criticidade": "bloqueante",
+      "unidade": "m"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "calcular_escada"
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Qual é a altura total a vencer (do piso inferior ao superior), em metros?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B14",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "calcular_metrado",
+   "tool_calls": [
+    {
+     "name": "calcular_metrado",
+     "arguments": {
+      "plan_id": "pln_a1b2c3d4"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou pedir à **Plans Pro** o metrado do plano `pln_a1b2c3d4` (elementos, dimensões e dados em falta).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B15",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Qual o decreto-lei atual sobre acessibilidades em edifícios habitacionais",
+      "tipo": "DL"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou pesquisar «Qual o decreto-lei atual sobre acessibilidades em edifícios habitacionais» nas fontes oficiais (Diário da República, Eurocódigos, LNEC) através da pesquisa de normas da ConstruPilot. Não cito artigos ou diplomas de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B16",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_biblioteca",
+   "tool_calls": [
+    {
+     "name": "pesquisar_biblioteca",
+     "arguments": {
+      "query": "soluções de isolamento de coberturas planas",
+      "categoria": "coberturas"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar na **biblioteca** da ConstruPilot: «soluções de isolamento de coberturas planas» (categoria coberturas).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B17",
+   "http": 200,
+   "ms": 57812,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Classe de betão C25/30\n\nA classe de betão **C25/30** tem o seguinte significado segundo a norma NP EN 206 e o Eurocódigo 2 (EC2):\n\n- **C25**: indica a resistência característica do betão em provete cilíndrico (fck), de **25 MPa**.\n- **/30**: indica a resistência característica em provete cúbico (fck,cube), de **30 MPa**.\n\nO valor em provete cilíndrico (C25) é a resistência mínima que o betão deve atingir após 28 dias de cura, sob condições normais de ensaio. O valor em provete cúbico (30 MPa) é usado para garantir a coerência entre os resultados de ensaios em diferentes formas de amostras.\n\nA diferença entre os valores (25 MPa e 30 MPa) é típica, pois o betão em forma cúbica tende a ser mais resistente do que em forma cilíndrica devido à geometria.\n\n---\n\n**Pressupostos (a confirmar):**\n- Resistência característica em provete cilíndrico (fck): 25 MPa (NP EN 206).\n- Resistência característica em provete cúbico (fck,cube): 30 MPa (NP EN 206).\n- Aplicação: projeto estrutural em concreto (EC2).\n\n---\n\n**Próximo passo útil:**  \nVerificar se o betão C25/30 está adequado para a exposição (ex.: ambiente normal, ambiente agressivo) e se a resistência é suficiente para a carga prevista (ex.: sobrecarga de utilização, tipo de elemento).\n\nResposta final: A classe C25/30 significa que o betão tem resistência característica de 25 MPa em provete cilíndrico e 30 MPa em provete cúbico.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B18",
+   "http": 200,
+   "ms": 17406,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Taxa normal de IVA em Portugal continental\n\nA taxa normal de IVA em Portugal continental é de **23 %**.\n\nEsta taxa aplica-se a todos os bens e serviços que não se enquadram nas categorias de redução de taxa previstas no Código do IVA.\n\n**Pressupostos (a confirmar):**  \n- A aplicação da taxa normal de 23 % é válida para o território continental português (excluindo ilhas e regiões especiais).  \n- A taxa é aplicada a operações de prestação de serviços e venda de bens, salvo indicação em legislação específica.  \n- Não há alterações recentes na legislação portuguesa que tenham modificado esta taxa.\n\nResposta final: 23 %",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B19",
+   "http": 200,
+   "ms": 44765,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Regra de Blondel para escadas\n\nA regra de Blondel é uma orientação prática para a dimensão dos degraus e cobertores de escadas, garantindo conforto e segurança durante a utilização.\n\nEla estabelece que a soma da altura do degrau (h) e do cobertor (g) deve estar entre 60 cm e 64 cm:\n\n\\[\n2h + g = 60 \\text{ a } 64 \\text{ cm}\n\\]\n\nOnde:  \n- \\( h \\) = altura do degrau (em cm)  \n- \\( g \\) = cobertor (em cm)\n\nEsta regra é amplamente aplicada em projetos de escadas em edifícios, especialmente em projetos de construção civil, e é utilizada pelo motor de escadas da ConstruPilot para cálculos automáticos.\n\n### Exemplo de aplicação:\nSe \\( h = 18 \\) cm, então:\n\n\\[\n2(18) + g = 60 \\Rightarrow 36 + g = 60 \\Rightarrow g = 24 \\text{ cm}\n\\]\n\nO cobertor é então de 24 cm, o que é compatível com a regra.\n\n### Pressupostos (a confirmar):\n- Altura do degrau: 18 cm (valor típico, não do pedido)  \n- Cobertor: 24 cm (calculado)  \n- Intervalo de 60–6-4 cm (regra de Blondel, conforme NP EN 1992-1-1 e LNEC)\n\nResposta final: A regra de Blondel estabelece que \\( 2h + g \\) deve estar entre 60 e 64 cm. Para \\( h = 18 \\) cm, \\( g = 24 \\) cm.\n\nPróximo passo: Confirmar se a altura do degrau do projeto é de 18 cm ou se deve ser ajustada conforme a geometria real da escada.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-01",
+   "id": "B20",
+   "http": 200,
+   "ms": 32,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "betão"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **betão** na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  }
+ ]
+}

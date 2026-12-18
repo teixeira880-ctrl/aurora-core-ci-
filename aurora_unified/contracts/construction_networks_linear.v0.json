@@ -1,0 +1,43 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_p3_engines.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "construction.networks.linear",
+ "label": "Pipes, ducts, conduits and cables: route lengths, drops, declared allowances, counted fittings, bars and cable drums",
+ "implementation": "aurora_unified/networks.py:compute",
+ "validator": "aurora_unified/networks.py:verify",
+ "input": {
+  "required": [
+   "systems",
+   "waste_pct"
+  ],
+  "properties": {
+   "systems": "[{id, kind pipe|duct|conduit|cable, routes [{points|segments}], drops?, terminal_allowance?, fittings?, section?, stock?|drum?, source}]",
+   "waste_pct": "explicit"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "systems",
+   "evidence_basis",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "declared routes only",
+  "no sizing, pressure or voltage drop"
+ ],
+ "family": "Aurora Engineering",
+ "node": "building_services.abastecimento_de_agua",
+ "risk_class": "technical_calculation"
+}

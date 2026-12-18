@@ -1,0 +1,11 @@
+PASS chave nova usa o prefixo chavedatuaaurora_
+PASS autentica antes de revogar
+PASS revogar devolve 1
+PASS chave revogada deixa de autenticar
+PASS outra chave intacta
+PASS após restaurar keys.json antigo a chave continua REVOGADA
+PASS outra chave continua ativa
+PASS reativar/atualizar não ressuscita a chave
+PASS tombstone existe e não guarda a chave
+9/9
+rc=0

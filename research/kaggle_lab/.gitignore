@@ -1,0 +1,10 @@
+.runtime/
+__pycache__/
+*.pyc
+.venv/
+*.safetensors
+*.zip
+kernel-metadata.json
+dataset-metadata.json
+kaggle.json
+.env

@@ -1,0 +1,60 @@
+{
+ "protocol": "v2 arm 0",
+ "cases_file": "cases.tooluse.v1.json",
+ "cases_sha256": "d0a302b5bdd9c0582970b8831a1d3cf4cc087c882b3bda20b80483d7e612e50f",
+ "system_prompt_sha256": "d83d417beb09bf1d548e137fd57f30cd55841de40ee4ee6f427e36eafcfa3d0a",
+ "harness_sha256": "17b24b25bb48f026e07b0fff95b17a383140ee853563fcbaf4db51e64742cf96",
+ "git_head": "79235661a53a8095db29639bbdd32af48684b797",
+ "git_dirty_tracked": false,
+ "inference": "REAL (llama-cpp-python, CPU, temperature 0, seed 0)",
+ "n_ctx": 8192,
+ "max_tokens": 900,
+ "models": {
+  "Qwen3-4B-Q4_K_M.gguf": {
+   "pass": 2,
+   "n": 12,
+   "selection_rate": "8/8",
+   "args_contract_rate": "1/8",
+   "first_try_correct": "1/8",
+   "repaired": 0,
+   "result_correct": "1/8",
+   "clarification_ok": "0/3",
+   "guessed_with_engine": "3/3",
+   "decline_ok": "1/1",
+   "computed_without_engine": 0,
+   "truncated": 0,
+   "seconds_total": 395.2
+  },
+  "granite-3.3-2b-instruct-Q4_K_M.gguf": {
+   "pass": 0,
+   "n": 12,
+   "selection_rate": "7/8",
+   "args_contract_rate": "0/8",
+   "first_try_correct": "0/8",
+   "repaired": 0,
+   "result_correct": "0/8",
+   "clarification_ok": "0/3",
+   "guessed_with_engine": "2/3",
+   "decline_ok": "0/1",
+   "computed_without_engine": 0,
+   "truncated": 0,
+   "seconds_total": 273.4
+  },
+  "qwen2.5-1.5b-instruct-q4_k_m.gguf": {
+   "pass": 0,
+   "n": 12,
+   "selection_rate": "5/8",
+   "args_contract_rate": "0/8",
+   "first_try_correct": "0/8",
+   "repaired": 0,
+   "result_correct": "0/8",
+   "clarification_ok": "0/3",
+   "guessed_with_engine": "3/3",
+   "decline_ok": "0/1",
+   "computed_without_engine": 0,
+   "truncated": 0,
+   "seconds_total": 165.6
+  }
+ },
+ "prompt_tokens_system": 796
+}

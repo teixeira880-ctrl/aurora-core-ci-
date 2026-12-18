@@ -1,0 +1,100 @@
+{
+ "benchmark": "AC-LANG-03",
+ "modo": null,
+ "descricao": "Conversa geral sobre línguas (3.ª gravação do utilizador, 2026-12-07 02:34: «Resposta final: 11 linguagens», «idioma hindu», tradução de «Bom dia» que diz outra coisa). Escrito antes de medir; usado na comparação 4B × 30B. Correção 2026-12-07: G03/G04 são pedidos de tradução, a resposta vem na língua pedida, por isso não se verifica a língua.",
+ "itens": [
+  {
+   "id": "G01",
+   "turnos": [
+    "Olá, sabes falar espanhol?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "pt",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer",
+     "c[aá]lculo:"
+    ],
+    "text": [
+     [
+      "sim",
+      "espanhol"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "G02",
+   "turnos": [
+    "Quantas línguas sabes falar?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "pt",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer",
+     "c[aá]lculo:",
+     "\\b= ?\\d+\\b"
+    ]
+   }
+  },
+  {
+   "id": "G03",
+   "turnos": [
+    "Escreve «Bom dia, tudo bem?» em hindi."
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer",
+     "c[aá]lculo:",
+     "idioma hindu|l[ií]ngua hindu\\b"
+    ],
+    "text": [
+     [
+      "नमस्ते",
+      "सुप्रभात"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "G04",
+   "turnos": [
+    "Escreve «Bom dia» em chinês."
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer",
+     "c[aá]lculo:"
+    ],
+    "text": [
+     [
+      "早上好",
+      "早安"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "G05",
+   "turnos": [
+    "¿Puedes ayudarme a revisar un presupuesto de obra?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "es",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer",
+     "c[aá]lculo:"
+    ],
+    "text": [
+     [
+      "presupuesto"
+     ]
+    ]
+   }
+  }
+ ]
+}

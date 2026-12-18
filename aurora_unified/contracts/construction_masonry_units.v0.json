@@ -1,0 +1,51 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_p2_engines.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "construction.masonry.units",
+ "label": "Masonry units per m2 (geometric or declared) and joint mortar of solid units, exact",
+ "implementation": "aurora_unified/masonry.py:compute",
+ "validator": "aurora_unified/masonry.py:verify",
+ "input": {
+  "required": [
+   "wall",
+   "units",
+   "waste_pct"
+  ],
+  "properties": {
+   "wall": "declared area surface {id, kind area, gross_m2, openings?, deduction_rule?, source} (see consumption 0.2.0)",
+   "units": "geometric {length, height, thickness, joint {bed, head}, solid, source} | declared {per_m2 {value, source}}",
+   "waste_pct": "explicit",
+   "mortar": "optional {method geometric_solid, waste_pct}",
+   "pack": "optional {size}",
+   "measurement_profiles": "optional, as consumption"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "wall",
+   "per_m2",
+   "units",
+   "mortar?",
+   "packs?",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "running-bond average; cut units, bonds, lintels not modelled",
+  "geometric mortar for solid units only"
+ ],
+ "family": "Aurora Measure",
+ "node": "works.alvenarias",
+ "risk_class": "measurement"
+}

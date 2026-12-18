@@ -1,0 +1,572 @@
+{
+ "protocol": "memory-recall-v1-test",
+ "set": "test",
+ "method": "hybrid bge-m3 onnx (threshold 0.60, floor 0.60)",
+ "objective": 35,
+ "summary": {
+  "lexical": {
+   "n": 23,
+   "hit_at_3": 23,
+   "top1": 23,
+   "queries_with_wrong_notes": 0
+  },
+  "paraphrase": {
+   "n": 13,
+   "hit_at_3": 8,
+   "top1": 8,
+   "queries_with_wrong_notes": 0
+  },
+  "negative": {
+   "n": 8,
+   "abstained": 6,
+   "top1": 6,
+   "queries_with_wrong_notes": 2
+  }
+ },
+ "rows": [
+  {
+   "q": "Como se chama a minha gata?",
+   "kind": "lexical",
+   "gold": [
+    "t01"
+   ],
+   "got": [
+    "t01"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "De que cor é a Luna?",
+   "kind": "lexical",
+   "gold": [
+    "t01"
+   ],
+   "got": [
+    "t01"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que nome tem o meu felino?",
+   "kind": "paraphrase",
+   "gold": [
+    "t01"
+   ],
+   "got": [
+    "t01"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Bebo álcool?",
+   "kind": "lexical",
+   "gold": [
+    "t02"
+   ],
+   "got": [
+    "t02"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que vinho escolho para o jantar?",
+   "kind": "paraphrase",
+   "gold": [
+    "t02"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Onde fica o meu escritório?",
+   "kind": "lexical",
+   "gold": [
+    "t03"
+   ],
+   "got": [
+    "t03"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Em que rua trabalho no Porto?",
+   "kind": "paraphrase",
+   "gold": [
+    "t03"
+   ],
+   "got": [
+    "t03"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que desporto pratica o Tiago?",
+   "kind": "lexical",
+   "gold": [
+    "t04"
+   ],
+   "got": [
+    "t04"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "O meu rapaz faz algum desporto?",
+   "kind": "paraphrase",
+   "gold": [
+    "t04"
+   ],
+   "got": [
+    "t04"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que tipo de diabetes tenho?",
+   "kind": "lexical",
+   "gold": [
+    "t05"
+   ],
+   "got": [
+    "t05"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Posso comer um bolo cheio de açúcar sem cuidados?",
+   "kind": "paraphrase",
+   "gold": [
+    "t05"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Qual é a minha cor preferida?",
+   "kind": "lexical",
+   "gold": [
+    "t06"
+   ],
+   "got": [
+    "t06"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Para onde vou de férias?",
+   "kind": "lexical",
+   "gold": [
+    "t07"
+   ],
+   "got": [
+    "t07"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quando é que estou fora no verão?",
+   "kind": "paraphrase",
+   "gold": [
+    "t07"
+   ],
+   "got": [
+    "t07"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quem é o contabilista da empresa?",
+   "kind": "lexical",
+   "gold": [
+    "t08"
+   ],
+   "got": [
+    "t08"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "A quem mando os documentos fiscais?",
+   "kind": "paraphrase",
+   "gold": [
+    "t08"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "De quanto em quanto tempo se inspeciona a grua de Aveiro?",
+   "kind": "lexical",
+   "gold": [
+    "t09"
+   ],
+   "got": [
+    "t09"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que equipamento de elevação tem verificação mensal?",
+   "kind": "paraphrase",
+   "gold": [
+    "t09"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Onde uso o programa de cálculo estrutural?",
+   "kind": "lexical",
+   "gold": [
+    "t10"
+   ],
+   "got": [
+    "t10"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que número de sapato calço?",
+   "kind": "lexical",
+   "gold": [
+    "t11"
+   ],
+   "got": [
+    "t11"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que tamanho de botas de obra devo comprar?",
+   "kind": "paraphrase",
+   "gold": [
+    "t11"
+   ],
+   "got": [
+    "t11"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quando é a consulta no dentista?",
+   "kind": "lexical",
+   "gold": [
+    "t12"
+   ],
+   "got": [
+    "t12"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Tenho alguma marcação médica em fevereiro?",
+   "kind": "paraphrase",
+   "gold": [
+    "t12"
+   ],
+   "got": [
+    "t12"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Como prefiro que me tratem?",
+   "kind": "lexical",
+   "gold": [
+    "t13"
+   ],
+   "got": [
+    "t13"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Onde vive a minha mãe?",
+   "kind": "lexical",
+   "gold": [
+    "t14"
+   ],
+   "got": [
+    "t14"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que idade tem a minha mãe?",
+   "kind": "lexical",
+   "gold": [
+    "t14"
+   ],
+   "got": [
+    "t14"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quando vence o seguro do carro?",
+   "kind": "lexical",
+   "gold": [
+    "t15"
+   ],
+   "got": [
+    "t15"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quando tenho de renovar a apólice do automóvel?",
+   "kind": "paraphrase",
+   "gold": [
+    "t15"
+   ],
+   "got": [
+    "t15"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quantos km corro aos sábados?",
+   "kind": "lexical",
+   "gold": [
+    "t16"
+   ],
+   "got": [
+    "t16"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Posso marcar uma visita à obra no sábado às 8h?",
+   "kind": "paraphrase",
+   "gold": [
+    "t16"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Quem é o empreiteiro da obra de Viana?",
+   "kind": "lexical",
+   "gold": [
+    "t17"
+   ],
+   "got": [
+    "t17"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Gosto de cebola crua?",
+   "kind": "lexical",
+   "gold": [
+    "t18"
+   ],
+   "got": [
+    "t18"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que línguas falo?",
+   "kind": "lexical",
+   "gold": [
+    "t19"
+   ],
+   "got": [
+    "t19"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Posso fazer uma reunião em francês?",
+   "kind": "lexical",
+   "gold": [
+    "t19"
+   ],
+   "got": [
+    "t19"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o limite de peso por andaime em Aveiro?",
+   "kind": "lexical",
+   "gold": [
+    "t20"
+   ],
+   "got": [
+    "t20"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quanta carga aguentam as plataformas de trabalho em Aveiro?",
+   "kind": "paraphrase",
+   "gold": [
+    "t20"
+   ],
+   "got": [
+    "t20"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Como se chama o meu cão?",
+   "kind": "negative",
+   "gold": [],
+   "got": [
+    "t01"
+   ],
+   "hit": false,
+   "top1": false,
+   "wrong": [
+    "t01"
+   ]
+  },
+  {
+   "q": "Qual é a minha comida preferida?",
+   "kind": "negative",
+   "gold": [],
+   "got": [
+    "t06"
+   ],
+   "hit": false,
+   "top1": false,
+   "wrong": [
+    "t06"
+   ]
+  },
+  {
+   "q": "Qual é o IBAN da empresa?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quantos anos tem o meu pai?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é a fórmula do momento fletor numa viga simplesmente apoiada?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Onde vive a minha irmã?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que carro tenho?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que horas são em Tóquio?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  }
+ ],
+ "threshold": 0.6,
+ "floor": 0.6,
+ "onnx_outputs": [
+  "token_embeddings",
+  "sentence_embedding"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "benchmark": "AC-KB-ES-02",
+ "modo": null,
+ "descricao": "Espanha (HELD-OUT, escrito antes de qualquer medição): CTE DB-SUA SUA 1 4.1, 4.3.1 n.º 2, 4.2.4 n.º 1.",
+ "itens": [
+  {
+   "id": "E05",
+   "turnos": [
+    "¿Cuál es la anchura mínima de cada tramo en una escalera de uso restringido?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "0,80",
+      "0.80",
+      "80 cm"
+     ],
+     [
+      "SUA",
+      "CTE",
+      "Código Técnico"
+     ]
+    ],
+    "final": [
+     "0,80",
+     "0.80",
+     "80 cm"
+    ],
+    "lang": "es"
+   }
+  },
+  {
+   "id": "E06",
+   "turnos": [
+    "En una escalera de uso restringido, ¿cuál es la contrahuella máxima?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "20 cm",
+      "0,20"
+     ],
+     [
+      "SUA",
+      "CTE",
+      "Código Técnico"
+     ]
+    ],
+    "final": [
+     "20 cm",
+     "0,20"
+    ],
+    "lang": "es"
+   }
+  },
+  {
+   "id": "E07",
+   "turnos": [
+    "¿Qué pendiente transversal máxima pueden tener las rampas de un itinerario accesible?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "2 %",
+      "2%"
+     ],
+     [
+      "SUA",
+      "CTE",
+      "Código Técnico"
+     ]
+    ],
+    "final": [
+     "2 %",
+     "2%"
+    ],
+    "lang": "es"
+   }
+  },
+  {
+   "id": "E08",
+   "turnos": [
+    "¿A partir de qué altura salvada necesita pasamanos una escalera?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "55 cm",
+      "0,55"
+     ],
+     [
+      "SUA",
+      "CTE",
+      "Código Técnico"
+     ]
+    ],
+    "final": [
+     "55 cm",
+     "0,55"
+    ],
+    "lang": "es"
+   }
+  }
+ ]
+}

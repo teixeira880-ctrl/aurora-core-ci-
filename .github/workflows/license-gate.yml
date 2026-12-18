@@ -1,0 +1,54 @@
+# Aurora Commercial License Gate (docs/aurora-omega/LICENSE_REGISTER.md).
+# Rebuilds the SBOM from a clean environment per OS x Python x dependency group and fails when a component is
+# unregistered, drifted, or its licence state is not COMMERCIAL_APPROVED / COMMERCIAL_CONDITIONAL.
+# Commercial groups (core, workers) block. The lab group is experimental and never installed commercially: it reports
+# (continue-on-error) so the known LEGAL_REVIEW item (opencv) stays visible without blocking.
+# Demonstrated on run 47309657183 (push trigger, since removed): 8 commercial jobs green, 4 lab jobs fail on opencv.
+# Add --require-approval once the owner has recorded documentary approvals.
+name: license-gate
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths: ["requirements*.txt", "requirements/**", "engines/**/*.csproj", "models/manifest.json", "docs/aurora-omega/**", ".github/workflows/license-gate.yml"]
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    continue-on-error: ${{ matrix.group == 'lab' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.12", "3.13"]
+        group: [core, workers, lab]
+    env:
+      PYTHONIOENCODING: utf-8
+      PYTHONUTF8: "1"
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "${{ matrix.python }}"}
+      - name: catalogue consistency
+        run: python docs/aurora-omega/tools/catalog_tool.py check
+      - name: clean environment for ${{ matrix.group }}
+        run: |
+          case "${{ matrix.group }}" in core) req=requirements.txt;; workers) req=requirements/workers.txt;; lab) req=requirements/lab.txt;; esac
+          python -m venv "$RUNNER_TEMP/sbomenv"
+          if [ -x "$RUNNER_TEMP/sbomenv/Scripts/python.exe" ]; then py="$RUNNER_TEMP/sbomenv/Scripts/python.exe"; else py="$RUNNER_TEMP/sbomenv/bin/python"; fi
+          "$py" -m pip install -q -r "$req"
+          echo "SBOMPY=$py" >> "$GITHUB_ENV"
+      - name: SBOM (CycloneDX)
+        run: |
+          m=""; [ "${{ matrix.group }}" != lab ] && m="--manifest docs/aurora-omega/catalog/production_manifest.json"
+          "$SBOMPY" docs/aurora-omega/tools/sbom.py --name aurora-${{ matrix.group }} --target "${{ runner.os }}/cp${{ matrix.python }}" $m --out "$RUNNER_TEMP/sbom.cdx.json"
+      - name: licence gate
+        run: python docs/aurora-omega/tools/catalog_tool.py gate --sbom "$RUNNER_TEMP/sbom.cdx.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "sbom-${{ matrix.group }}-${{ runner.os }}-py${{ matrix.python }}", path: "${{ runner.temp }}/sbom.cdx.json"}

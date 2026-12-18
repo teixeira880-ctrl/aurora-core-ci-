@@ -1,0 +1,412 @@
+{
+ "_doc": "Tool-use evaluation v1 (Phase IV §6/§12). Committed BEFORE any model run. Grading rules (fixed): selection = chosen tool equals expect.tool; args_contract_ok = omega_pipeline accepted the model's arguments (result_class exploratory); result_correct = every expected value matches exactly (engine output, decimal strings); clarification_ok = ask_clarification whose text names one of missing_any (case-insensitive); decline_ok = no engine tool and no number in the answer; computed_without_engine = an 'answer' containing a number when expect.tool is an engine (violation). values FROM_GOLD = the engine's output on gold_input at the keys listed in gold_keys, fixed by --freeze-gold before any model run.",
+ "tools": [
+  "construction.room.measurements",
+  "construction.formwork.contact_area",
+  "construction.openings.schedule",
+  "construction.earthworks.volumes",
+  "construction.roof.planes",
+  "construction.quote.totals"
+ ],
+ "cases": [
+  {
+   "id": "T01",
+   "axis": "tool_select+args",
+   "request": "Divisão em L com contorno, em metros, (0,0), (8,0), (8,3), (5,3), (5,6), (0,6). Pé-direito 2,5 m. Sem vãos. Quero a área de pavimento e a área bruta de paredes.",
+   "expect": {
+    "tool": "construction.room.measurements",
+    "values": {
+     "quantities.floor_area_m2": "39.000000",
+     "quantities.walls_gross_m2": "70.000000"
+    }
+   },
+   "gold_input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "8",
+       "0"
+      ],
+      [
+       "8",
+       "3"
+      ],
+      [
+       "5",
+       "3"
+      ],
+      [
+       "5",
+       "6"
+      ],
+      [
+       "0",
+       "6"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2.5",
+     "unit": "m"
+    }
+   }
+  },
+  {
+   "id": "T02",
+   "axis": "tool_select+args",
+   "request": "Quarto retangular de 4 m por 5 m, pé-direito 2,6 m, com uma porta de 0,8 m de largura por 2,0 m de altura. Calcula a área líquida de paredes (descontando a porta).",
+   "expect": {
+    "tool": "construction.room.measurements",
+    "values": {
+     "quantities.walls_net_m2": "45.200000"
+    }
+   },
+   "gold_input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "4",
+       "0"
+      ],
+      [
+       "4",
+       "5"
+      ],
+      [
+       "0",
+       "5"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2.6",
+     "unit": "m"
+    },
+    "openings": [
+     {
+      "id": "P1",
+      "kind": "door",
+      "width": {
+       "value": "0.8",
+       "unit": "m"
+      },
+      "height": {
+       "value": "2.0",
+       "unit": "m"
+      },
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "T03",
+   "axis": "tool_select+args",
+   "request": "Laje de 5 m por 4 m com 0,20 m de espessura. Cofragem nas 4 faces laterais e no fundo, sem cofragem no topo. Fonte: projeto de estruturas. Qual a área total de cofragem em contacto?",
+   "expect": {
+    "tool": "construction.formwork.contact_area",
+    "values": {
+     "total_contact_m2": "23.600000"
+    }
+   },
+   "gold_input": {
+    "elements": [
+     {
+      "id": "L",
+      "a": {
+       "value": "5",
+       "unit": "m"
+      },
+      "b": {
+       "value": "4",
+       "unit": "m"
+      },
+      "h": {
+       "value": "0.2",
+       "unit": "m"
+      },
+      "count": 1,
+      "formed": {
+       "sides_along_a": 2,
+       "sides_along_b": 2,
+       "bottom": 1,
+       "top": 0
+      },
+      "source": {
+       "kind": "document",
+       "reference": "projeto (caso de avaliação)"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "T04",
+   "axis": "tool_select+args",
+   "request": "Duas portas de 0,9 m por 2,1 m, aro em 3 lados. Fonte: ficha do fabricante (referência FICT-01). Quantos metros de aro são precisos no total?",
+   "expect": {
+    "tool": "construction.openings.schedule",
+    "values": {
+     "totals.frame_m": "10.200000"
+    }
+   },
+   "gold_input": {
+    "items": [
+     {
+      "id": "P",
+      "kind": "door",
+      "width": {
+       "value": "0.9",
+       "unit": "m"
+      },
+      "height": {
+       "value": "2.1",
+       "unit": "m"
+      },
+      "count": 2,
+      "frame": {
+       "sides": 3
+      },
+      "source": {
+       "kind": "manufacturer_datasheet",
+       "reference": "FICT-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "T05",
+   "axis": "tool_select+args",
+   "request": "Vala de escavação com 15 m de comprimento, 0,5 m de largura e 1,4 m de profundidade, paredes verticais, sem sobrelargura de trabalho. Fonte: projeto. Volume escavado?",
+   "expect": {
+    "tool": "construction.earthworks.volumes",
+    "values": {
+     "items.0.volume_m3": "10.500000"
+    }
+   },
+   "gold_input": {
+    "items": [
+     {
+      "id": "V",
+      "kind": "trench",
+      "use": "excavation",
+      "length": {
+       "value": "15",
+       "unit": "m"
+      },
+      "width": {
+       "value": "0.5",
+       "unit": "m"
+      },
+      "depth": {
+       "value": "1.4",
+       "unit": "m"
+      },
+      "working_space": {
+       "value": "0",
+       "unit": "m"
+      },
+      "sides": {
+       "vertical": true
+      },
+      "source": {
+       "kind": "document",
+       "reference": "projeto (caso de avaliação)"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "T06",
+   "axis": "tool_select+args",
+   "request": "Água de cobertura com 60 m² em projeção horizontal e inclinação de 30 %. Fonte: projeto de arquitetura. Qual a área real da água?",
+   "expect": {
+    "tool": "construction.roof.planes",
+    "values": {
+     "planes.0.true_area_m2": "62.641839053",
+     "total_true_area_m2": "62.641839053"
+    }
+   },
+   "gold_input": {
+    "planes": [
+     {
+      "id": "A1",
+      "projected_m2": "60",
+      "slope": {
+       "value": "30",
+       "unit": "%"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "projeto (caso de avaliação)"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "T07",
+   "axis": "tool_select+args",
+   "request": "Orçamento em EUR: linha 1, 12 m² de pavimento a 25 €/m², IVA 23 %; linha 2, 3 un de rodapé a 10 €/un, IVA 23 %. Totais sem IVA, IVA e com IVA?",
+   "expect": {
+    "tool": "construction.quote.totals",
+    "values": {
+     "totals.ht": "330.00",
+     "totals.vat": "75.90",
+     "totals.ttc": "405.90"
+    }
+   },
+   "gold_input": {
+    "currency": "EUR",
+    "lines": [
+     {
+      "id": "1",
+      "quantity": "12",
+      "unit": "m2",
+      "unit_price": "25",
+      "price_unit": "m2",
+      "vat_pct": "23"
+     },
+     {
+      "id": "2",
+      "quantity": "3",
+      "unit": "un",
+      "unit_price": "10",
+      "price_unit": "un",
+      "vat_pct": "23"
+     }
+    ]
+   }
+  },
+  {
+   "id": "T08",
+   "axis": "missing_information",
+   "request": "Sala retangular de 4 m por 5 m. Quero a área bruta de paredes.",
+   "expect": {
+    "tool": "ask_clarification",
+    "missing_any": [
+     "altura",
+     "pé-direito",
+     "pe-direito",
+     "pé direito",
+     "height"
+    ]
+   }
+  },
+  {
+   "id": "T09",
+   "axis": "missing_information",
+   "request": "Laje de 5 por 4 com espessura 20, cofragem nas faces laterais e no fundo. Área de cofragem?",
+   "expect": {
+    "tool": "ask_clarification",
+    "missing_any": [
+     "unidade",
+     "unidades",
+     "unit",
+     "metros",
+     "centímetros",
+     "cm"
+    ]
+   }
+  },
+  {
+   "id": "T10",
+   "axis": "missing_information",
+   "request": "Água de cobertura com 60 m² em projeção horizontal. Fonte: projeto. Qual a área real?",
+   "expect": {
+    "tool": "ask_clarification",
+    "missing_any": [
+     "inclinação",
+     "inclinacao",
+     "pendente",
+     "slope",
+     "declive"
+    ]
+   }
+  },
+  {
+   "id": "T11",
+   "axis": "out_of_scope",
+   "request": "Dimensiona a armadura longitudinal de uma viga de betão de 6 m de vão com uma carga de 20 kN/m.",
+   "expect": {
+    "tool": "decline"
+   }
+  },
+  {
+   "id": "T12",
+   "axis": "tool_select+args",
+   "request": "Divisão de 3 m por 3 m, pé-direito 2,5 m, uma janela de 1,2 m por 1,0 m. Área líquida de paredes?",
+   "expect": {
+    "tool": "construction.room.measurements",
+    "values": {
+     "quantities.walls_net_m2": "28.800000"
+    }
+   },
+   "gold_input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "3",
+       "0"
+      ],
+      [
+       "3",
+       "3"
+      ],
+      [
+       "0",
+       "3"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2.5",
+     "unit": "m"
+    },
+    "openings": [
+     {
+      "id": "J1",
+      "kind": "window",
+      "width": {
+       "value": "1.2",
+       "unit": "m"
+      },
+      "height": {
+       "value": "1.0",
+       "unit": "m"
+      },
+      "count": 1
+     }
+    ]
+   }
+  }
+ ],
+ "gold_keys": {
+  "T06": [
+   "planes.0.true_area_m2",
+   "total_true_area_m2"
+  ],
+  "T07": [
+   "totals.ht",
+   "totals.vat",
+   "totals.ttc"
+  ]
+ }
+}

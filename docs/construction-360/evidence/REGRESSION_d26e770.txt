@@ -1,0 +1,40 @@
+Phase III review-fix head d26e770. Container Linux, 4 vCPU; not the Acer.
+
+== Gate B regression, Python 3.13, 2 consecutive local runs at d26e770
+-- run 1
+commit d26e770 dirty_tracked_files=0 python Python 3.13.18
+test_p2          rc=0  Ran 118 tests in 8.669s OK 
+parity           rc=0  PASS burst: only 200/429/503 (per-key concurrency cap, queue, overload) [200, 200, 200, 200, 200, 200] 31 / 31 passed 
+phase2           rc=0  PASS table: exact sum via rc_table sum(volume) = 266/5 (exato, 2 linhas consideradas) 49 / 49 
+worker           rc=0  PASS science exact integral x^2 0..2 = 8/3 {'status': 'exact_interpolant', 'value': '8/3', 'engine': 'rc577_science'} 15 / 15 
+worker_cancel    rc=0  5 / 5 
+admin_keys       rc=0  RESULT 94/94 OK 
+admin_persist    rc=0  RESULT 10/10 
+guardian         rc=0  14 / 14 
+channels         rc=0  
+-- run 2
+commit d26e770 dirty_tracked_files=0 python Python 3.13.18
+test_p2          rc=0  Ran 118 tests in 8.749s OK 
+parity           rc=0  PASS burst: only 200/429/503 (per-key concurrency cap, queue, overload) [200, 200, 200, 200, 200, 200] 31 / 31 passed 
+phase2           rc=0  PASS table: exact sum via rc_table sum(volume) = 266/5 (exato, 2 linhas consideradas) 49 / 49 
+worker           rc=0  PASS science exact integral x^2 0..2 = 8/3 {'status': 'exact_interpolant', 'value': '8/3', 'engine': 'rc577_science'} 15 / 15 
+worker_cancel    rc=0  5 / 5 
+admin_keys       rc=0  RESULT 94/94 OK 
+admin_persist    rc=0  RESULT 10/10 
+guardian         rc=0  14 / 14 
+channels         rc=0  
+
+== test_omega_* (Python 3.13.18)
+Ran 205 tests in 45.219s
+
+OK (skipped=1)
+== test_omega_* (Python 3.12.3)
+Ran 205 tests in 48.380s
+
+OK (skipped=2)
+
+== CI (GitHub Actions, gate-b-ci)
+- d26e770: unit 3.12 / 3.13 success; regression FAILURE twice (attempt 1 and a re-run of the failed job): phase2 48/49. The failing check name was only in the uploaded artifact, whose download host is not reachable from this container.
+- 139d700 (= d26e770 + workflow change that prints FAIL lines to the job log): unit 3.12 / 3.13 / regression all success.
+- Local: phase2 49/49 in 2 consecutive runs at d26e770. Diff dfefc4d..d26e770 touches no module imported by phase2_test.
+- Reading: INTERMITTENT failure of one phase2 check on the CI runner, cause NOT identified (phase2_test has time-based checks: sleeps of 1.5 s / 2.5 s around task cancel and guardian status). Not resolved; the next occurrence will show the check name in the job log.

@@ -1,0 +1,3 @@
+'espessura 0,18 m' ['0', '0.18', '18'] g18= True g0.18= True
+'espessura 0.18 m' ['0.18'] g18= False g0.18= True
+'espessura 18 cm' ['18'] g18= True g0.18= False

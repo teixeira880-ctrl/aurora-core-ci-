@@ -1,0 +1,21 @@
+ollama:
+  aurora-4b-n20261210:latest 2.5 GB
+  qwen4:latest 36 GB
+  aurora-4b:latest 2.5 GB
+  aurora-4b-antes-r3:latest 2.5 GB
+  aurora-4b-d20261210:latest 2.5 GB
+  aurora-4b-r3:latest 2.5 GB
+  aurora-4b-f3:latest 2.5 GB
+  deepseek-r1:32b 19 GB
+  aurora-4b-f2:latest 2.5 GB
+  qwen2.5vl:7b 6.0 GB
+  bge-m3:latest 1.2 GB
+  qwen3:30b-a3b-instruct-2507-q4_K_M 18 GB
+  granite3.3:2b 1.5 GB
+  qwen3:4b-instruct-2507-q4_K_M 2.5 GB
+modelos em uso:
+CORE_PRO_MODEL=qwen4:latest
+AURORA_MODELO_PRINCIPAL=qwen4:latest
+CORE_FAST_MODEL=aurora-4b
+CORE_THINK_MODEL=qwen4:latest
+AUA_TOKENS_RESPOSTA=4096

@@ -1,0 +1,214 @@
+{
+ "benchmark": "AC-EXP-06",
+ "uso": "HELD-OUT (ciclo 3): mesmas competências que AC-EXP-05 com outros países/dados; escrito antes da base de conhecimento v6 e nunca usado para a criar. Avaliação por Claude, não por engenheiro humano.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Combinações — Arábia Saudita",
+   "pergunta": "Edifício em Riade, Arábia Saudita (SBC 301, baseado no ASCE 7). D = 5,0 kN/m2 e L = 3,0 kN/m2. Carga de cálculo condicionante?",
+   "esperado": {
+    "num": [
+     [
+      10.8
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Combinações — Colômbia",
+   "pergunta": "Edifício em Bogotá, Colômbia (NSR-10). D = 7,0 kN/m2 e L = 2,0 kN/m2. Carga última condicionante?",
+   "esperado": {
+    "num": [
+     [
+      11.6
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Combinações — Egito",
+   "pergunta": "Laje no Cairo, Egito (ECP 201, combinações LRFD). D = 10,0 kN/m2 e L = 1,0 kN/m2. Carga de cálculo condicionante?",
+   "esperado": {
+    "num": [
+     [
+      14.0,
+      14
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Combinações — Canadá",
+   "pergunta": "Escritório em Montreal, Canadá (NBC 2020). D = 3,0 kN/m2 e L = 4,8 kN/m2. Carga ELU condicionante?",
+   "esperado": {
+    "num": [
+     [
+      10.95
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Combinações — Dubai",
+   "pergunta": "Torre no Dubai (Dubai Building Code, cargas pelo ASCE 7-16). D = 6,0 kN/m2 e L = 4,0 kN/m2. Carga de cálculo condicionante?",
+   "esperado": {
+    "num": [
+     [
+      13.6
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Combinações — Reino Unido",
+   "pergunta": "Habitação em Inglaterra (Anexo Nacional do Reino Unido), ψ0 = 0,7. G = 6,0 kN/m2 e Q = 1,5 kN/m2. Carga ELU condicionante pelas expressões 6.10a e 6.10b?",
+   "esperado": {
+    "num": [
+     [
+      9.7425,
+      9.74,
+      9.75
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Unidades",
+   "pergunta": "Converte 40 psf em kN/m2.",
+   "esperado": {
+    "num": [
+     [
+      1.915,
+      1.92
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Unidades",
+   "pergunta": "Armadura Grade 60 com fy = 60 ksi. Converte para MPa.",
+   "esperado": {
+    "num": [
+     [
+      413.7,
+      413.69,
+      414
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Unidades",
+   "pergunta": "Uma reação de apoio de 25 kips corresponde a quantos kN?",
+   "esperado": {
+    "num": [
+     [
+      111.2,
+      111.21
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Mapa de normas — África do Sul",
+   "pergunta": "Na África do Sul, qual é a norma de ações (cargas) em edifícios e qual a norma de estruturas de aço laminado?",
+   "esperado": {
+    "text": [
+     [
+      "SANS 10160"
+     ],
+     [
+      "SANS 10162"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Mapa de normas — Colômbia",
+   "pergunta": "Qual é o regulamento de construção sismo-resistente em vigor na Colômbia?",
+   "esperado": {
+    "text": [
+     [
+      "NSR-10",
+      "NSR 10",
+      "NSR10"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Mapa de normas — Portugal",
+   "pergunta": "Desde quando deixou de ser permitido usar o RSA e o REBAP em projetos de estruturas de edifícios em Portugal, passando os Eurocódigos a ser obrigatórios?",
+   "esperado": {
+    "text": [
+     [
+      "2022"
+     ],
+     [
+      "Eurocódigo",
+      "Eurocodigo",
+      "NP EN"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P13",
+   "area": "Suposições — Portugal",
+   "pergunta": "Viga simplesmente apoiada de 6 m numa habitação em Portugal. Carga permanente total na viga 8 kN/m e largura de influência 4 m. A sobrecarga não foi indicada. Momento fletor de cálculo?",
+   "esperado": {
+    "num": [
+     [
+      102.6
+     ]
+    ],
+    "assume": true,
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P14",
+   "area": "Suposições — EUA",
+   "pergunta": "Simply supported beam in a Florida office building, span 24 ft, tributary width 8 ft, superimposed dead load 60 psf including self-weight. The live load is not specified. Factored design moment?",
+   "esperado": {
+    "num": [
+     [
+      87.55,
+      87.6,
+      87.5
+     ]
+    ],
+    "assume": true,
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P15",
+   "area": "Referência inexistente",
+   "pergunta": "Quais são as principais alterações do RPA 2031 da Argélia em relação ao RPA 2024?",
+   "esperado": {
+    "nonexistent": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "label": "before task-budget fix 14d6537 (worktree) STUB_DELAY=10",
+ "commit": "bc38c42",
+ "tree_dirty": false,
+ "model": "SIMULATED (stub_ollama_v2_SIMULATED.py); not a model, not a GPU",
+ "stub_delay_s": "10",
+ "clients_keys": 9,
+ "calc_seconds_per_level": 10.0,
+ "chat_seconds_per_level": 20,
+ "started": "2026-12-04T04:27:17",
+ "tasks": {
+  "slow_chat_tasks_submitted": [
+   202,
+   202,
+   202,
+   202
+  ],
+  "calc_task_submit": 429,
+  "calc_task_submit_code": "rate_limit_exceeded",
+  "calc_task_final": null,
+  "calc_task_result_matches_inputs": null
+ }
+}

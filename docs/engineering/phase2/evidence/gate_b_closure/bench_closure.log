@@ -1,0 +1,3 @@
+worker {"table_direct": {"status": 200, "s": 0.102}, "pdf_read_direct": {"status": 200, "s": 0.302}, "memory_via_gateway": {"status": 200, "s": 0.012, "code": null, "layer": null}, "admin_keys_core": {"status": 200, "s": 0.007}, "vision_job": {"status": 200, "s": 0.3, "code": null}}
+reverse {"calc_load": {"n": 7240, "ok": 695, "error_rate": 0.904, "status|code|layer": {"200||": 695, "503|server_overloaded|gateway-lane:calc": 6545}, "latency_s_ok": {"n": 695, "p50": 0.8857, "p95": 1.4744, "p99": 1.6078, "max": 1.8152}, "throughput_ok_per_s": 68.22, "wall_s": 10.19, "cross_or_wrong_results": 0}, "chat": {"n": 5, "ok": 5, "error_rate": 0.0, "status|code|layer": {"200||": 5}, "latency_s_
+written /tmp/claude-0/s/148917314181/scratchpad/bench_clone.json

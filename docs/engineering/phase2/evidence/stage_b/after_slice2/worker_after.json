@@ -1,0 +1,36 @@
+{
+ "label": "after slice2 ab1ab87 STUB_DELAY=10 STUB_VISION_DELAY=15",
+ "commit": "ab1ab87",
+ "tree_dirty": false,
+ "model": "SIMULATED (stub_ollama_v2_SIMULATED.py); not a model, not a GPU",
+ "stub_delay_s": "10",
+ "clients_keys": 9,
+ "calc_seconds_per_level": 10.0,
+ "chat_seconds_per_level": 20,
+ "started": "2026-12-04T04:28:35",
+ "worker": {
+  "table_direct": {
+   "status": 200,
+   "s": 0.074
+  },
+  "pdf_read_direct": {
+   "status": 200,
+   "s": 0.184
+  },
+  "memory_via_gateway": {
+   "status": 200,
+   "s": 0.004,
+   "code": null,
+   "layer": null
+  },
+  "admin_keys_core": {
+   "status": 200,
+   "s": 0.004
+  },
+  "vision_job": {
+   "status": 200,
+   "s": 15.22,
+   "code": null
+  }
+ }
+}

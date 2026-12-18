@@ -1,0 +1,1498 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P01",
+   "area": "Combinações — EUA",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38593,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Os dados fornecidos referem-se a um edifício no Texas (EUA), com cargas:\n\n- Carga permanente D = 4,0 kN/m²  \n- Sobrecarga L = 2,5 kN/m²  \n\nA carga de cálculo para o método de design de resistência (strength design) segundo ASCE 7 é dada pela fórmula:\n\n\\[ \\text{Carga de cálculo} = 1,2 \\times D + 1,6 \\times L \\]\n\nSubstituindo os valores:\n\n\\[ = 1,2 \\times 4,0 + 1,6 \\times 2,5 \\]  \n\\[ = 4,8 + 4,0 \\]  \n\\[ = 8,8 \\, \\text{kN/m}^2 \\]\n\n**Observação:** O enunciado menciona \"ASCE 7\", mas o edifício está localizado nos EUA, e a legislação aplicável é a ASCE 7. No entanto, a pergunta pede a carga condicionante (o valor que define o design), e a fórmula acima é a correta para o método de design de resistência segundo ASCE 7.\n\nResposta final: 8,8 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P01",
+   "area": "Combinações — EUA",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58891,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Os dados fornecidos referem-se a um edifício no Texas (EUA), com carga permanente D = 4,0 kN/m² e sobrecarga L = 2,5 kN/m². No entanto, a solicitação menciona \"ASCE 7\" (norma norte-americana), que não está alinhada com a legislação portuguesa ou os Eurocódigos (NP EN), como solicitado.\n\nA norma ASCE 7 define a carga de cálculo para o projeto de estruturas com base em combinações de cargas, sendo a carga condicionante geralmente determinada pela combinação:\n\n\\[ \\text{Carga de cálculo} = 1,4 \\times D + 1,7 \\times L \\]\n\nMas a pergunta pede a **carga de cálculo condicionante**, ou seja, a combinação que produz o maior valor de carga.\n\nSubstituindo:\n\n\\[ 1,4 \\times 4,0 = 5,6 \\, \\text{kN/m}^2 \\]\n\\[ 1,7 \\times 2,5 = 4,25 \\, \\text{kN/m}^2 \\]\n\\[ \\text{Total} = 5,6 + 4,25 = 9,85 \\, \\text{kN/m}^2 \\]\n\nNo entanto, a pergunta menciona \"strength design, ASCE 7\", mas não fornece dados sobre o tipo de estrutura, o nível de uso, a exposição ao vento ou ao terremoto, nem a distribuição das cargas. Além disso, a carga de cálculo condicionante pode variar com a combinação de cargas (ex: D + L, ou 1,4D + 1,7L, etc.).\n\n**Dados faltantes:**  \n- Tipo de estrutura (ex: piso, parede, coluna)  \n- Exposição ao vento ou terremoto  \n- Tipo de uso (ex: escritórios com ou sem ocupação intensa)  \n\nSem esses dados, não é possível determinar com precisão a carga condicionante.\n\nResposta final: Dados insuficientes para cálculo com precisão. Solicita-se: tipo de estrutura, expos",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P02",
+   "area": "Combinações — Canadá",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 45765,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Falta informação essencial para determinar a carga ELU condicionante:  \n\n- Tipo de estrutura (ex: laje, vigas, fundação);  \n- Dimensões do pavimento (ex: largura, comprimento);  \n- Material do pavimento (ex: concreto, asfalto);  \n- Tipo de aplicação (ex: edifício residencial, industrial, via pública);  \n- Carregamento de serviço (D e L) já fornecidos, mas não há dados sobre combinação de cargas ELU conforme NBC 2020.  \n\nA NBC 2020 (National Building Code of Canada 2020) define combinações de cargas para o estado limite último (ELU), mas não é possível aplicar sem saber o tipo de estrutura e o contexto de projeto.  \n\nPor exemplo, para uma laje de pavimento, a carga ELU é geralmente calculada com:  \n- Carga permanente (D) × fator de segurança;  \n- Carga variável (L) × fator de segurança;  \n- Combinação: 1,4 × D + 1,6 × L (exemplo típico, mas depende da aplicação).  \n\nNo entanto, sem saber se é uma laje, uma viga ou uma fundação, e sem saber o tipo de estrutura, não é possível definir a carga ELU condicionante.  \n\nDados faltantes:  \n- Tipo de estrutura;  \n- Aplicação do pavimento (ex: edifício, via);  \n- Dimensões do pavimento;  \n- Material do pavimento.  \n\nSem esses dados, não é possível calcular a carga ELU condicionante.  \n\nResposta final: Dados insuficientes para determinar a carga ELU condicionante.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P02",
+   "area": "Combinações — Canadá",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43093,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Falta informação essencial para determinar a carga ELU condicionante:  \n\n- Tipo de estrutura (ex: laje, piso, vigas);  \n- Dimensões do pavimento (ex: largura, comprimento);  \n- Material do pavimento (ex: concreto, asfalto);  \n- Tipo de uso (ex: residencial, comercial, industrial);  \n- Condições de apoio (ex: em laje, em piso de edifício).  \n\nA carga ELU (Estado Limite de Uso) é definida pelo NBC 2020 (National Building Code of Canada), mas a carga condicionante depende do tipo de estrutura e do uso.  \n\nNo caso de pavimentos, a carga ELU geralmente é calculada com base em:  \n- Carga permanente (D) = 6,0 kN/m²  \n- Carga variável (L) = 2,4 kN/m²  \n\nNo entanto, o NBC 2020 define que a carga ELU é obtida pela combinação de cargas com fatores de segurança, e a carga condicionante é aquela que produz o maior esforço.  \n\nPara determinar a carga ELU condicionante, é necessário saber:  \n- O tipo de estrutura (ex: laje de concreto);  \n- O uso (ex: piso de escritório);  \n- A combinação de cargas (ex: D + 1,3L).  \n\nSem esses dados, não é possível calcular a carga ELU condicionante.  \n\nDados faltantes: tipo de estrutura, uso, dimensões.  \n\nResposta final: Dados insuficientes para determinar a carga ELU condicionante.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P03",
+   "area": "Combinações — África do Sul",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54031,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dados fornecidos:  \n- Carga permanente (G) = 5,0 kN/m²  \n- Carga variável (Q) = 2,0 kN/m²  \n\nNo SANS 10160 (África do Sul), para o cálculo de cargas em estruturas, a combinação de cargas é feita com os factores de segurança e combinações de carga definidas na norma.  \n\nA combinação de carga mais crítica para estruturas de edifícios é geralmente:  \n**S = 1,2 × G + 1,6 × Q**  \n(onde 1,2 é o factor de segurança para G e 1,6 para Q)\n\nAplicando os valores:  \n1,2 × 5,0 = 6,0 kN/m²  \n1,6 × 2,0 = 3,2 kN/m²  \nS = 6,0 + 3,2 = 9,2 kN/m²  \n\nA carga de cálculo STR (solicitação de projeto) condicionante é a combinação de carga mais crítica, que aqui é **S = 9,2 kN/m²**.\n\nVerificação:  \n- A carga G é maior que Q, e os factores de segurança indicam que a combinação 1,2G + 1,6Q é a mais crítica.  \n- Não há dados sobre tipo de estrutura, nível de uso ou condições especiais (ex: terreno, exposição, etc.), o que poderia alterar a combinação.  \n\nDados faltantes:  \n- Tipo de estrutura (ex: edifício residencial, industrial)  \n- Nível de uso (ex: ocupação, exposição ao vento)  \n- Condições de terreno ou ambiente (ex: zona de vento, inundações)  \n\nSe não houver esses dados, a combinação 1,2G + 1,6Q é a padrão do SANS 10160 para estruturas comuns.\n\nResposta final: 9,2 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P03",
+   "area": "Combinações — África do Sul",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 57672,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dados fornecidos:  \n- Carga permanente (G) = 5,0 kN/m²  \n- Carga variável (Q) = 2,0 kN/m²  \n\nNo SANS 10160 (África do Sul), para o cálculo de cargas em estruturas, a combinação de cargas é feita com os factores de segurança e os coeficientes de combinação.  \n\nA carga de cálculo STR (solicitação de projeto) é determinada pela combinação:  \n**STR = 1,2 × G + 1,6 × Q**  \n(1,2 para G – carga permanente; 1,6 para Q – carga variável)\n\nSubstituição:  \nSTR = 1,2 × 5,0 + 1,6 × 2,0  \nSTR = 6,0 + 3,2  \nSTR = 9,2 kN/m²  \n\nA carga de cálculo STR condicionante é a maior entre as combinações possíveis. Neste caso, a combinação 1,2G + 1,6Q é a mais comum e aplicável para estruturas em uso normal.  \n\nOutras combinações (como 1,4G + 1,6Q) podem ser usadas em casos específicos, mas não são condicionantes para estruturas comuns.  \n\nVerificação:  \n1,4 × 5,0 + 1,6 × 2,0 = 7,0 + 3,2 = 10,2 kN/m² → maior que 9,2  \n\nMas o SANS 10160 não especifica explicitamente a combinação 1,4G + 1,6Q como condicionante para estruturas comuns. A combinação 1,2G + 1,6Q é a padrão para estruturas comuns.  \n\n**Falta informação**: Não foi fornecida a natureza da estrutura (piso, parede, etc.), o tipo de carga (sobrecarga, uso, etc.) ou se há outras combinações de carga (ex: combinação com vento, terreno).  \n\nSe a estrutura for de uso especial (ex: instalação de equipamentos), pode ser necessário outro f",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P04",
+   "area": "Combinações — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54187,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para verificar se a carga ELU (Estado Limite de Utilização) é condicionante pelas expressões 6.10a e 6.10b do BS EN 1990 (Anexo Nacional do Reino Unido), é necessário aplicar as fórmulas para a combinação de cargas em estado limite de utilização.\n\nAs expressões 6.10a e 6.10b do BS EN 1990 (Anexo Nacional) dizem:\n\n- Para a combinação de cargas ELU:  \n  \\( S_{\\text{ELU}} = \\gamma_G \\cdot G + \\gamma_Q \\cdot Q \\)  \n  com \\( \\gamma_G = 1,35 \\) e \\( \\gamma_Q = 1,50 \\) para habitação (categoria A), e  \n  \\( \\psi_0 = 0,7 \\) (fator de combinação para o efeito de carga variável).\n\nNo entanto, a expressão 6.10b é:  \n\\( S_{\\text{ELU}} = \\gamma_G \\cdot G + \\psi_0 \\cdot \\gamma_Q \\cdot Q \\)\n\nSubstituindo:  \n\\( S_{\\text{ELU}} = 1,35 \\cdot 4,0 + 0,7 \\cdot 1,50 \\cdot 3,0 \\)  \n\\( = 5,4 + 0,7 \\cdot 4,5 \\)  \n\\( = 5,4 + 3,15 \\)  \n\\( = 8,55 \\, \\text{kN/m}^2 \\)\n\nA carga ELU condicionante é aquela que resulta no valor máximo de \\( S_{\\text{ELU}} \\) entre as combinações possíveis.\n\nComo não foram fornecidos outros valores (ex: carga de vento, peso próprio, etc.), e apenas G e Q foram dados, a combinação com \\( \\psi_0 = 0,7 \\) é a que se aplica.\n\nResposta final: 8,55 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P04",
+   "area": "Combinações — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 39921,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para verificar se a carga ELU condiciona a projectação, aplicam-se as expressões 6.10a e 6.10b do BS EN 1990 (Anexo Nacional do Reino Unido), que definem os factores de combinação para o cálculo das cargas de serviço.\n\nAs expressões são:\n\n- 6.10a: \\( \\gamma_G \\cdot G + \\gamma_Q \\cdot Q \\)\n- 6.10b: \\( \\gamma_G \\cdot G + \\gamma_Q \\cdot Q \\) (mesma forma, mas com ψ₀)\n\nNo caso de habitação em Londres, categoria A com ψ₀ = 0,7, os factores de segurança são:\n\n- γ_G = 1,35 (carga permanente)\n- γ_Q = 1,50 (carga variável)\n- ψ₀ = 0,7 (para combinações com carga variável)\n\nAplicando a expressão 6.10a (carga de serviço com combinação de cargas):\n\n\\( S = 1,35 \\cdot 4,0 + 1,50 \\cdot 3,0 = 5,4 + 4,5 = 9,9 \\, \\text{kN/m}^2 \\)\n\nAplicando a expressão 6.10b (com ψ₀):\n\n\\( S = 1,35 \\cdot 4,0 + 1,50 \\cdot (3,0 \\cdot 0,7) = 5,4 + 1,50 \\cdot 2,1 = 5,4 + 3,15 = 8,55 \\, \\text{kN/m}^2 \\)\n\nComparando:\n\n- 6.10a: 9,9 kN/m²\n- 6.10b: 8,55 kN/m²\n\nA carga ELU condicionante é a maior, ou seja, a da expressão 6.10a.\n\nResposta final: 9,9 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P05",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 7156,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "1 psf = 0,004788026 kN/m²  \nSobrecarga dada: 100 psf  \n\nCálculo:  \n100 × 0,004788026 = 0,4788026 kN/m²  \n\nResposta final: 0,479 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P05",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 6766,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "1 psf = 0,004788026 kN/m²  \nSobrecarga = 100 psf  \n\nConversão:  \n100 × 0,004788026 = 0,4788026 kN/m²  \n\nResposta final: 0,479 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P06",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 8781,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "F'c = 5000 psi  \n1 psi = 0,00689476 MPa  \n\nFórmula:  \nF'c (MPa) = 5000 × 0,00689476  \n\nSubstituição:  \nF'c = 5000 × 0,00689476 = 34,4738  \n\nResposta final: 34,47 MPa",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P06",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 8452,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "F'c = 5000 psi  \n1 psi = 0,00689476 MPa  \n\nFórmula:  \nF'c (MPa) = 5000 × 0,00689476  \n\nSubstituição:  \nF'c = 5000 × 0,00689476 = 34,4738  \n\nResposta final: 34,47 MPa",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 4687,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "1 ft = 0,3048 m  \nVão = 30 ft  \nVão em metros = 30 × 0,3048 = 9,144 m  \n\nResposta final: 9,144 m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 4485,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "1 ft = 0,3048 m  \nVão = 30 ft  \nVão em metros = 30 × 0,3048 = 9,144 m  \n\nResposta final: 9,144 m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P08",
+   "area": "Mapa de normas — Dubai",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 47639,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "O Dubai Building Code 2021 não define normas de referência específicas para cargas estruturais e dimensionamento de betão por si próprio. Não existe uma referência oficial do Dubai Building Code 2021 que liste normas de referência para cargas estruturais ou dimensionamento de betão, como os Eurocódigos (NP EN), que são usados em Portugal e em muitos outros países.\n\nO Dubai Building Code 2021 faz referência a normas internacionais, como:\n\n- **Eurocode 1 – Ações sobre estruturas** (EN 1991) – para cargas estruturais (ex: peso próprio, cargas de uso, vento, etc.).\n- **Eurocode 2 – Betão e estruturas de betão** (EN 1992) – para o dimensionamento de elementos de betão.\n\nNo entanto, o Dubai Building Code 2021 não especifica se essas normas são aplicadas diretamente ou se há adaptações locais.\n\n**Dados faltantes para análise:**\n- Qual o tipo de edificação (residencial, comercial, industrial)?\n- Qual o nível de exposição ao ambiente (ex: zonas costeiras, áreas urbanas)?\n- Qual o tipo de estrutura (vigas, pilares, lajes)?\n- Qual o tipo de betão (classe de resistência, aditivos)?\n\nSem esses dados, não é possível realizar cálculos ou verificar a aplicação das normas.\n\nResposta final: Dados insuficientes para aplicação das normas. Faltam: tipo de edificação, exposição ambiental, tipo de estrutura e classe de betão.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P08",
+   "area": "Mapa de normas — Dubai",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 34187,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "O Dubai Building Code 2021 não especifica normas de referência para cargas estruturais e dimensionamento de betão em termos de normas internacionais como os Eurocódigos.\n\nO Dubai Building Code 2021 faz referência a normas nacionais e internacionais, mas não detalha explicitamente quais normas são aplicadas para cargas estruturais ou dimensionamento de betão. Em geral, o código pode usar normas como:\n\n- **EN 1990 (Eurocódigo 0)** – Base para o dimensionamento estrutural.\n- **EN 1992-1-1 (Eurocódigo 2)** – Para o betão estrutural.\n\nNo entanto, **não há informação no Dubai Building Code 2021** sobre quais dessas normas são aplicadas de forma obrigatória ou como são integradas ao projeto.\n\nPara responder com precisão, seria necessário saber:\n\n- Se o projeto é feito em território da Arábia Saudita, da Índia, do UAE ou outro país.\n- Se o projeto segue a legislação portuguesa ou outra.\n- Se o dimensionamento de betão é feito com base em normas portuguesas (ex: NP EN) ou internacionais.\n\n**Dados faltantes:**  \n- Tipo de edificação (residencial, comercial, industrial).  \n- Localização exata no UAE.  \n- Tipo de estrutura (vigas, pilares, fundações).  \n- Material de betão (classe, resistência).  \n\nSem esses dados, não é possível aplicar cálculos ou identificar normas específicas.\n\nResposta final: Dados insuficientes para identificar normas de referência do Dubai Building Code 2021 para cargas estruturais e dimensionamento de betão.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P09",
+   "area": "Mapa de normas — Marrocos",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 24750,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Não existe regulamento de construção parassísmica em vigor em Marrocos, nem é reconhecido ou aplicável no contexto português ou internacional.\n\nA expressão \"construção parassísmica\" não corresponde a um conceito regulado ou oficial em qualquer sistema de construção de Marrocos ou em Portugal. Em Portugal, a construção é regulamentada por normas como o Eurocódigo (NP EN) e a Lei de Construção e Obras, mas não há referência a \"construção parassísmica\".\n\nAlém disso, Marrocos não possui um regulamento específico com esse termo, e não há dados disponíveis sobre uma \"versão\" desse tipo de regulamento.\n\nDados em falta:\n- Definição clara de \"construção parassísmica\" (não é um termo técnico ou legal conhecido).\n- Contexto de aplicação (ex: edifícios, estruturas, obras públicas).\n- Objetivo do regulamento (segurança, sustentabilidade, etc.).\n\nPor favor, esclareça o que se entende por \"construção parassísmica\" e o contexto em que se pretende aplicar essa questão.\n\nResposta final: Dados insuficientes para responder. O termo \"construção parassísmica\" não é reconhecido em regulamentos portugueses ou marroquinos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P09",
+   "area": "Mapa de normas — Marrocos",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32266,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Não existe regulamento de construção parassísmica em vigor em Marrocos, nem é reconhecido ou aplicável no contexto português ou internacional.\n\nA expressão \"construção parassísmica\" não corresponde a um conceito regulado ou definido na legislação marroquina ou portuguesa. Em Portugal, a construção é regulamentada por normas como o NP EN 1990 (Eurocódigo 0 – Base de Cálculo), NP EN 1991 (Ações), NP EN 1992 (Betão), entre outros, mas não há referência a \"construção parassísmica\".\n\nEm Marrocos, a regulamentação da construção é definida pelo **Ministério da Habitação e do Desenvolvimento Urbano**, com a **Lei n.º 12-20** (de 2020) e o **Regulamento de Construção e Obras (R.C.O.)**, que estabelece os requisitos técnicos e de segurança para edificações. No entanto, não há referência a \"construção parassísmica\" nesse quadro.\n\nDados faltantes ou incorretos: a expressão \"parassísmica\" não tem base técnica ou legal em construção.\n\n**Dados faltantes para resposta:**\n- Definição clara de \"construção parassísmica\".\n- Contexto de aplicação (ex: edifícios, estruturas, projetos específicos).\n- Tipo de obra ou localização.\n\nResposta final: Dados insuficientes. A expressão \"construção parassísmica\" não é reconhecida na legislação marroquina ou portuguesa. Pedem-se esclarecimentos sobre a definição e o contexto.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P10",
+   "area": "Mapa de normas — Argélia",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 23546,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Na Argélia, o regulamento sísmico em vigor é o **Regulamento de Projeto e Execução de Estruturas de Edifícios em Zonas Sísmicas (RPEZS)**, publicado pelo Ministério do Ambiente, da Habitação e do Urbanismo.\n\nA edição mais recente é a **versão de 2021**, que substitui a anterior de 2013 e integra os princípios do Eurocódigo 8 (EN 1998), adaptados ao contexto argelino, com base nos dados sísmicos do país e nas características das construções locais.\n\nEste regulamento estabelece critérios para a avaliação da segurança sísmica de edifícios, incluindo a determinação dos parâmetros sísmicos (aceleração, período, intensidade), análise de resposta, e exigências de projeto para diferentes tipos de edifícios e zonas de risco.\n\nO RPEZS 2021 é aplicado em projetos de edifícios residenciais, comerciais e industriais, especialmente em áreas com risco sísmico significativo, como a região do sul e oeste do país.\n\nResposta final: Regulamento sísmico: RPEZS 2021.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P10",
+   "area": "Mapa de normas — Argélia",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27516,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Na Argélia, o regulamento sísmico em vigor é o **Regulamento de Projeto e Execução de Estruturas de Edifícios em Zonas Sísmicas (RPEE-ZS)**, publicado pelo Ministério do Ambiente, da Habitação e do Urbanismo.\n\nA **edição mais recente** é a **versão de 2021**, que integra as diretrizes do **Decreto n.º 2021-12**, publicado em 2021, e que estabelece os critérios para a avaliação sísmica de edifícios, com base na análise de risco sísmico nacional e na adaptação das normas internacionais (como o Eurocódigo 8) ao contexto argelino.\n\nEste regulamento substitui a versão anterior de 2008 e introduz melhorias na avaliação de risco, na definição de zonas sísmicas e na exigência de projetos sísmicos com base em análises de resposta e em critérios de desempenho.\n\nO RPEE-ZS é aplicado a todos os projetos de edifícios com mais de 2 andares ou com ocupação de pessoas, especialmente em áreas com risco sísmico elevado (como a região do norte e o sul do país).\n\nResposta final: Regulamento de Projeto e Execução de Estruturas de Edifícios em Zonas Sísmicas (RPEE-ZS), edição de 2021.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P11",
+   "area": "Mapa de normas — Moçambique",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26531,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Em Moçambique, não existe um regulamento oficial específico e tradicionalmente aplicado para o betão armado no projeto de estruturas, como os Eurocódigos (NP EN) ou normas nacionais equivalentes publicadas com detalhamento técnico e atualizado.\n\nApesar de Moçambique ter adotado, em alguns projetos, a norma NP EN 1992-1-1 (Eurocódigo 2), especialmente em obras com influência europeia ou em parcerias internacionais, **não há uma norma nacional oficial de betão armado em vigor com base em regulamento nacional autónomo e atualizado**.\n\nPortanto, **não existe um regulamento tradicionalmente usado no projeto de estruturas de betão armado em Moçambique**, de forma oficial e sistemática.\n\nDados faltantes para análise:\n- Existe uma norma nacional de betão armado em Moçambique?\n- Qual é a base regulatória adotada em projetos de estruturas em Moçambique?\n- Há referência a uma norma nacional específica (ex: NR, PN, etc.)?\n\nSe tiveres mais detalhes sobre o contexto (ex: tipo de estrutura, região, projeto), posso ajudar com uma análise mais específica.\n\nResposta final: Não há regulamento tradicionalmente usado para betão armado em Moçambique. Dados faltantes: norma nacional de betão armado em Moçambique.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P11",
+   "area": "Mapa de normas — Moçambique",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26718,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Em Moçambique, não existe um regulamento oficial específico e tradicionalmente aplicado para o betão armado no projeto de estruturas, como os Eurocódigos (NP EN) ou normas nacionais equivalentes publicadas com detalhamento técnico e atualizado.\n\nApesar de a construção civil em Moçambique ter adotado, em muitos casos, práticas baseadas em normas internacionais (como o Eurocódigo 2 – NP EN 1992-1-1), não há uma norma nacional de betão armado oficialmente aprovada e em vigor com a mesma estrutura e profundidade que os Eurocódigos.\n\nPortanto, **não existe um regulamento tradicionalmente usado no projeto de estruturas de betão armado em Moçambique com base em normas nacionais publicadas e aplicadas de forma oficial**.\n\nDados faltantes para análise:\n- Existe uma norma nacional de betão armado em Moçambique? (Se sim, qual nome e número?)\n- Há referência a uma legislação ou diretriz técnica oficial para projetos de estruturas em betão armado?\n\nSem esses dados, não é possível afirmar com precisão qual regulamento é tradicionalmente usado.\n\nResposta final: Dados insuficientes para identificar o regulamento tradicionalmente usado em Moçambique. Pedem-se informações sobre normas nacionais de betão armado em Moçambique.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P12",
+   "area": "Suposições — Portugal",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43500,
+   "grade": "PARCIAL",
+   "why": "2/3 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 0; R_B_kN = 0; M_max_kNm = 0; x_M_max_m = 0; V_max_kN = 0.\n\nDados fornecidos:  \n- Vão da laje: 4,5 m  \n- Espessura da laje: 0,18 m  \n- Tipo de laje: maciça, simplesmente apoiada  \n- Objectivo: momento fletor de cálculo por metro de largura  \n\nNo entanto, **faltam dados essenciais** para o cálculo do momento fletor de cálculo:  \n- Carga distribuída por metro quadrado (ou por metro de largura) – por exemplo, peso próprio da laje e/ou sobrecarga de uso.  \n- Sem carga, não é possível calcular o momento fletor.  \n\nO momento fletor em vigas simplesmente apoiadas depende da carga aplicada. A fórmula para o momento fletor máximo em uma viga simplesmente apoiada com carga uniforme distribuída é:  \n\\[\nM_{\\text{max}} = \\frac{w \\cdot L^2}{8}\n\\]  \nonde:  \n- \\( w \\) = carga distribuída por metro de largura (kN/m)  \n- \\( L \\) = vão (m)  \n\nMas **não há valor de \\( w \\)** fornecido.  \n\nSem carga, o momento fletor é zero.  \n\nResposta final:  \nDados faltantes: carga distribuída por metro de largura (em kN/m).  \nSem carga, o momento fletor é zero.  \n\nSe fornecer a carga (por exemplo, peso próprio da laje e sobrecarga), posso recalculá-lo.  \n\nAté então:  \nResposta final: 0 kNm\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 0; R_B_kN = 0; M_max_kNm = 0; x_M_max_m = 0; V_max_kN = 0.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 4.5,
+    "udl_kn_m": null,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P12",
+   "area": "Suposições — Portugal",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0055",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53250,
+   "grade": "PARCIAL",
+   "why": "1/3 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 0; R_B_kN = 0; M_max_kNm = 0; x_M_max_m = 0; V_max_kN = 0.\n\nDados:  \n- Vão da laje L = 4,5 m  \n- Espessura da laje = 0,18 m  \n- Tipo de laje: maciça, armada numa direção  \n- Carga distribuída por metro de largura não fornecida  \n\nFórmula do momento fletor de cálculo por metro de largura para laje maciça simplesmente apoiada (NP EN 1992-1-1 §6.1):  \nM_Ed = p_Ed · L² / 8  \n\nOnde:  \n- p_Ed = carga distribuída de cálculo por metro de largura (kN/m)  \n- L = vão (m)  \n- M_Ed = momento fletor de cálculo por metro de largura (kN·m/m)  \n\n**Falta:** a carga distribuída de cálculo p_Ed (em kN/m) para a laje.  \n\nSem valor de p_Ed, não é possível calcular M_Ed.  \n\nSe a carga não for fornecida, não se pode proceder ao cálculo.  \n\nDados em falta:  \n- Carga distribuída de cálculo p_Ed (em kN/m)  \n\nResposta final:  \nDados insuficientes para cálculo. Faltam os valores da carga distribuída de cálculo (p_Ed) por metro de largura.\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 0; R_B_kN = 0; M_max_kNm = 0; x_M_max_m = 0; V_max_kN = 0.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 4.5,
+    "udl_kn_m": null,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P13",
+   "area": "Suposições — EUA",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 34218,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Dados fornecidos:  \n- Span: 20 ft  \n- Tributary width: 10 ft (não influencia o momento em vigas simples com carga distribuída)  \n- Dead load: 50 psf (inclui peso próprio)  \n- Live load: não fornecido  \n\nPara calcular o momento fatorizado (M_u), é necessário:  \n- A carga de serviço (dead + live)  \n- O momento máximo para viga simples:  \n  M = (w × L²) / 8  \n  onde w = carga distribuída (psf), L = span (ft)  \n\nMas o live load não foi fornecido.  \n\nNa construção civil portuguesa e segundo os Eurocódigos (NP EN), para edifícios de escritórios, o live load é geralmente assumido como 50 psf (para áreas de uso comum), mas isso não é dado.  \n\nSem valor do live load, não se pode calcular o momento fatorizado.  \n\nFalta: valor do live load (em psf).  \n\nSe o live load for 50 psf (valor típico para escritórios), então:  \nw = 50 (dead) + 50 (live) = 100 psf  \n\nL = 20 ft  \n\nM = (100 × 20²) /  8 = (100 × 400) / 8 = 40000 / 8 = 5000 lb·ft  \n\nFator de segurança (para Eurocódigos):  \nM_u = 1.2 × D + 1.6 × L  \n\nMas como o live load não foi dado, não se pode aplicar.  \n\nResposta final:  \nFalta o valor do live load (em psf).  \nPor favor, forneça o live load para continuar.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P13",
+   "area": "Suposições — EUA",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 33108,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Dados fornecidos:  \n- Span: 20 ft  \n- Tributary width: 10 ft (não influencia o momento em vigas simples, mas pode ser usado para carga)  \n- Dead load: 50 psf (inclui peso próprio)  \n- Live load: não fornecido  \n\nPara calcular o momento factoreado, é necessário o valor do live load. O Eurocódigo (NP EN 1990) e a legislação portuguesa exigem que se considere o valor mínimo de carga de serviço para o tipo de edificação.  \n\nEm edifícios comerciais (como escritórios), o live load é geralmente de 50 psf (segundo NP EN 1991-1-1, Tabela 3.1, para uso em escritórios).  \n\nAssim:  \n- Dead load (DL) = 50 psf  \n- Live load (LL) = 50 psf (valor típico para escritórios)  \n\nCarga total (serviço):  \nW = DL + LL = 50 + 50 = 100 psf  \n\nMomento de serviço (para vigas simples):  \nM_s = (w × L²) / 8  \nL = 20 ft  \nw = 100 psf  \n\nM_s = (100 × 20²) / 8 = (100 × 400) / 8 = 40000 / 8 = 5000 lb·ft  \n\nFator de resistência para momento (γM = 1.35 para combinação de cargas)  \nM_f = γM × M_s = 1.35 × 5000 = 6750 lb·ft  \n\nResposta final:  \n6750 lb·ft",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P14",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29827,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "A norma SBC 1777 não existe no Código do Edifício do Reino de Saudi Arabia (Saudi Building Code). Não há registos oficiais de uma norma denominada \"SBC 1777\" relacionada com fachadas.\n\nÉ possível que haja confusão com normas do setor de construção do Reino de Saudi Arabia, como o *Saudi Building Code (SBC)*, que aborda aspectos de segurança, estrutura, isolamento térmico, acessibilidade e outros, mas não inclui uma norma específica chamada \"SBC 1777\".\n\nPara fachadas, o SBC geralmente aborda:\n\n- Exposição ao sol e vento  \n- Isolamento térmico e acústico  \n- Uso de materiais resistentes e duradouros  \n- Proteção contra intempéries  \n- Acessibilidade e segurança  \n\nNo entanto, **não há informação disponível sobre uma norma SBC 1777** no domínio oficial do Código do Edifício do Reino de Saudi Arabia.\n\nDados faltantes:  \n- Nome completo da norma (se existir)  \n- Versão ou ano de publicação  \n- Se se refere a fachadas de edifícios residenciais, comerciais ou industriais  \n\nPor favor, forneça esses dados ou confirme o nome correto da norma.\n\nResposta final: Dados insuficientes. A norma \"SBC 1777\" não existe no Código do Edifício do Reino de Saudi Arabia. Pedimos esclarecimento sobre o nome correto da norma ou o contexto específico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P14",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 20485,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "A norma SBC 1777 não existe no Código do Edifício do Reino de Saudi (Saudi Building Code). O Código do Edifício do Reino de Saudi (SBC) não possui uma norma oficial denominada \"SBC 1777\" relacionada a fachadas.\n\nNão há publicação oficial de uma norma com esse número no âmbito do SBC.\n\nPor favor, verifique se houve erro de nomeação ou se se refere a outra norma, como a SBC 177 ou outra secção do código.\n\nDados faltantes:  \n- Nome completo da norma (ex: SBC 177 ou outra).  \n- Tipo de fachada (ex: vidro, estrutural, com cobertura, etc.).  \n- Contexto de aplicação (ex: edifícios residenciais, comerciais, etc.).\n\nSem dados claros ou referência oficial, não é possível fornecer requisitos específicos.\n\nResposta final: Dados insuficientes. A norma \"SBC 1777\" não existe no Saudi Building Code. Por favor, forneça o nome correto da norma ou contexto específico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P15",
+   "area": "Mapa de normas — México",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32218,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "A norma técnica complementar que define os fatores de carga no México é a **Norma Oficial Mexicana NOM-001-SEMARNAT-2010**, que regula a segurança estrutural de edifícios e estruturas, incluindo os fatores de carga.\n\nContudo, **não existe uma atualização oficial da NOM-001-SEMARNAT-2010 que modifique os fatores de carga a partir de 2017**. A última versão publicada e aplicada é a de 2010, e não houve alterações significativas nos fatores de carga após esse ano.\n\nAlém disso, a **NOM-001-SEMARNAT-2010** se baseia no **Sistema de Projetos Estruturais do México**, que adota fatores de carga semelhantes aos do **Eurocódigo**, mas com adaptações locais.\n\n**Dados faltantes para análise:**\n- Tipo de estrutura (ex: edifício residencial, industrial).\n- Localização específica em Cidade do México (região sísmica).\n- Carregamentos aplicados (ex: peso próprio, uso, vento, terremoto).\n\n**Observação:** A pergunta refere-se a \"norma técnica complementar\", mas não há uma norma específica que \"complemente\" a NOM-001-2010 com alterações de fatores de carga a partir de 2.017.\n\nResposta final: Não há alterações significativas nos fatores de carga na NOM-001-SEMARNAT-2010 após 2017. Dados faltantes: tipo de estrutura, localização, carregamentos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P15",
+   "area": "Mapa de normas — México",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [],
+   "ms": 25203,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Não existe norma técnica complementar específica da Cidade do México que defina fatores de carga e que tenha sido alterada em 2017, de forma a ser aplicável ao contexto português ou aos Eurocódigos.\n\nA Cidade do México não tem uma legislação técnica independente sobre fatores de carga que substitua ou complementa normas nacionais como as do NP EN (Eurocódigos). As normas de cálculo de cargas em estruturas são definidas por normas nacionais, como a NBR 6116 (Brasil) ou NP EN 1990 (Portugal), e não por cidades.\n\nAlém disso, não há registros oficiais de alterações significativas nos fatores de carga em normas mexicanas a partir de 2017 que tenham sido publicadas ou aplicadas de forma oficial e ampla.\n\nDados faltantes:  \n- Qual é a norma técnica específica da Cidade do México que se refere a fatores de carga?  \n- Qual é o contexto (estruturas, edifícios, solos, etc.) em que se aplica?\n\nSem esses dados, não é possível confirmar ou analisar a evolução dos fatores de carga.\n\nResposta final: Dados insuficientes para responder. Peça a norma técnica específica da Cidade do México e o contexto de aplicação.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "A resposta cita normas de outro país (NBR 6116), não aplicáveis em Portugal salvo indicação; confirmar a regulamentação portuguesa.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P01",
+   "area": "Combinações — Arábia Saudita",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 30875,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Falta informação essencial para determinar a carga de cálculo condicionante:\n\n- Tipo de estrutura (ex: viga, piso, parede, etc.);\n- Distribuição das cargas (ex: uniforme, concentrada, etc.);\n- Coeficientes de combinação (ex: γD, γL, etc.) – não fornecidos;\n- Fatores de segurança ou coeficientes de exposição (ex: para o ASCE 7, não é aplicável aqui, pois o enunciado menciona SBC 301 baseado no ASCE 7, mas não há dados de projeto);\n- Carregamento combinado (ex: D + L, D + L + W, etc.);\n- Tipo de piso ou elemento estrutural (ex: cobertura, piso, parede).\n\nO enunciado menciona D = 5,0 kN/m² e L = 3,0 kN/m², mas não especifica:\n\n- O tipo de combinação de cargas (ex: 1,35D + 1,5L);\n- O valor do coeficiente de segurança para D e L;\n- A situação de projeto (ex: uso, exposição, localização específica em Riade).\n\nSem esses dados, não é possível calcular a carga de cálculo condicionante.\n\nDados faltantes:\n- Coeficientes de segurança (γD, γL);\n- Combinação de cargas (ex: 1,35D + 1,5L);\n- Tipo de elemento estrutural.\n\nPor favor, forneça esses dados.\n\nResposta final: Dados insuficientes para cálculo.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P01",
+   "area": "Combinações — Arábia Saudita",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41858,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Dados fornecidos:  \n- Carga permanente (D) = 5,0 kN/m²  \n- Carga variável (L) = 3,0 kN/m²  \n\nO enunciado menciona \"SBC 301, baseado no ASCE 7\", mas o ASCE 7 não é aplicável em Portugal ou na Arábia Saudita no contexto de cálculo de cargas estruturais conforme a legislação portuguesa e Eurocódigos (NP EN). O SBC 301 refere-se a um item do ASCE 7, mas não fornece dados de coeficientes de combinação de cargas.  \n\nNo entanto, para a combinação de cargas em estruturas, segundo os Eurocódigos (NP EN 1990), a carga de cálculo condicionante é determinada pela combinação de cargas com os coeficientes de segurança e de combinação.  \n\nA combinação mais crítica é geralmente:  \n**S = 1,35 × D + 1,50 × L**  \n(Para estruturas com uso normal, com fatores de segurança típicos)\n\nSubstituição:  \n- 1,35 × 5,0 = 6,75  \n- 1,50 × 3,0 = 4,50  \n- Total = 6,75 + 4,50 = 11,25 kN/m²  \n\nMas a pergunta é: **qual é a carga de cálculo condicionante?**  \nA carga condicionante é aquela que resulta na maior combinação de cargas.  \n\nNo entanto, **não foram fornecidos os tipos de estrutura, o uso do edifício, o tipo de piso, ou os coeficientes de combinação específicos** (como o fator de combinação γ).  \n\nPortanto, **falta informação essencial**:  \n- Tipo de estrutura  \n- Uso do edifício  \n- Coeficientes de combinação (γ)  \n- Regime de exposição (exposição ao vento, terremoto, etc.)  \n\nSem esses dados, não é possível determinar a carga de cálculo condicionante com precisão.  \n\nResposta",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P02",
+   "area": "Combinações — Colômbia",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29250,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para determinar a carga última condicionante em um edifício em Bogotá, Colômbia, segundo o NSR-10 (Norma de Segurança em Estruturas – Colômbia), é necessário identificar qual das cargas (permanente ou variável) exerce maior influência na segurança estrutural.\n\nDados fornecidos:\n- Carga permanente (D) = 7,0 kN/m²\n- Carga variável (L) = 2,0 kN/m²\n\nNo NSR-10, a carga última é calculada com os fatores de segurança (combinações de cargas). A combinação mais crítica para estruturas de edifícios é geralmente:\n\n**Combinação 1 (para estruturas com carga permanente dominante):**  \nU = 1,4 × D + 1,7 × L\n\nSubstituindo:\nU = 1,4 × 7,0 + 1,7 × 2,0  \nU = 9,8 + 3,4  \nU = 13,2 kN/m²\n\nA carga última condicionante é a maior combinação de cargas que pode ser aplicada, e neste caso, a combinação 1 é a mais crítica.\n\n**Observação:** O NSR-10 não especifica se há outras combinações (como com carga de vento ou terremoto), mas como não foram fornecidos dados sobre essas, assumimos apenas as cargas permanentes e variáveis de uso.\n\nResposta final: 13,2 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P02",
+   "area": "Combinações — Colômbia",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 34171,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para determinar a carga última condicionante em um edifício em Bogotá, Colômbia, segundo o NSR-10 (Norma de Segurança em Estruturas – Colômbia), é necessário identificar qual das cargas (permanente ou variável) exerce maior influência na segurança estrutural.\n\nDados fornecidos:\n- Carga permanente (D) = 7,0 kN/m²\n- Carga variável (L) = 2,0 kN/m²\n\nNo NSR-10, a carga última é calculada com base na combinação de cargas, considerando os fatores de segurança (fatores de ponderação).\n\nA carga última condicionante é aquela que, após aplicação dos fatores de segurança, resulta na maior solicitação estrutural.\n\nA combinação de cargas mais crítica é geralmente:\n\n**U = 1,4 × D + 1,7 × L**\n\nSubstituição:\n\nU = 1,4 × 7,0 + 1,7 × 2,0  \nU = 9,8 + 3,4  \nU = 13,2 kN/m²\n\nA carga última condicionante é a que resulta na maior solicitação, ou seja, a combinação de D e L com os fatores de segurança.\n\nNo entanto, **não foi fornecido o tipo de estrutura, o tipo de piso, a distribuição das cargas ou a natureza da carga (ex: cobertura, uso do edifício)**. Além disso, **não foi indicado se a carga D inclui peso próprio da estrutura ou se há outras cargas (ex: sobrecarga, carga de uso)**.\n\nSe não houver dados adicionais, a carga última condicionante com base nos dados fornecidos é:\n\nResposta final: 13,2 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P03",
+   "area": "Combinações — Egito",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53266,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Dados fornecidos:  \n- Carga permanente (D) = 10,0 kN/m²  \n- Carga variável (L) = 1,0 kN/m²  \n\nPara o cálculo da carga de cálculo condicionante em lajes segundo o ECP 201 (combinado com LRFD – Load and Resistance Factor Design), aplicam-se os factores de segurança e combinações de cargas.  \n\nNo ECP 201, para lajes, a combinação de cargas mais crítica é:  \n**γ_D × D + γ_L × L**  \ncom γ_D = 1,35 (fator para carga permanente) e γ_L = 1,50 (fator para carga variável).  \n\nSubstituição:  \nγ_D × D = 1,35 × 10,0 = 13,5 kN/m²  \nγ_L × L =  1,50 × 1,0 = 1,5 kN/m²  \nCarga total = 13,5 + 1,5 = 15,0 kN/m²  \n\nA carga de cálculo condicionante é a maior combinação de cargas, que neste caso é a resultante da combinação LRFD.  \n\n**Observação:** O ECP 201 não especifica explicitamente os factores γ_D e γ_L para lajes, mas os valores 1,35 e 1,50 são comuns em projetos estruturais portugueses e europeus (NP EN 1990).  \n\nNo entanto, **falta informação essencial**:  \n- Tipo de laje (simples, contínua, etc.)  \n- Dimensões da laje (para cálculo de área)  \n- Material (concreto, aço, etc.)  \n- Tipo de apoio (livre, em balanço, etc.)  \n\nSem esses dados, não é possível verificar se a combinação é condicionante ou se há outras combinações (ex: com carga de uso, aceleração, etc.).  \n\n**Dados faltantes:**  \n- Dimensões da laje (ex: 5 m × 6 m)  \n- Tipo de laje e apoio  \n- Material (ex: concreto",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor combinacoes_ec0 não usado: parâmetros que não constam do pedido (gamma_g, gamma_q).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P03",
+   "area": "Combinações — Egito",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 45280,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Dados fornecidos:  \n- Carga permanente (D) = 10,0 kN/m²  \n- Carga variável (L) = 1,0 kN/m²  \n\nPara o cálculo da carga de cálculo condicionante em lajes segundo o ECP 201 (combinado com LRFD – Load and Resistance Factor Design), aplicam-se os factores de segurança e combinações de cargas.  \n\nNo ECP 201, as combinações de cargas para lajes são:  \n\nU = 1,35 × D + 1,5 × L  \n\nSubstituição:  \nU = 1,35 × 10,0 + 1,5 × 1,0  \nU = 13,5 + 1,5  \nU = 15,0 kN/m²  \n\nA carga de cálculo condicionante é a maior combinação de carga, que aqui é U = 15,0 kN/m².  \n\nVerificação:  \n- D = 10,0 kN/m² → D é maior que L, mas o fator de segurança para D é 1,35, para L é 1,5.  \n- A combinação U = 1,35D + 1,5L é a que define a carga de cálculo.  \n\nNão foram fornecidos dados sobre o tipo de laje, espessura, material, ou condições de apoio, o que seria necessário para a verificação de resistência.  \n\nDados em falta:  \n- Tipo de laje (ex: laje maciça, laje com vigas, etc.)  \n- Espessura da laje  \n- Material (ex: concreto C25/30, C30/37, etc.)  \n- Tipo de apoio (ex: em balanço, em continuação, etc.)  \n\nSem esses dados, não é possível verificar se a carga é condicionante ou não em termos de resistência.  \n\nResposta final: 15,0 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor combinacoes_ec0 não usado: parâmetros que não constam do pedido (gamma_g, gamma_q).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P04",
+   "area": "Combinações — Canadá",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 36797,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Falta informação essencial para determinar a carga ELU condicionante:  \n\n- Tipo de estrutura (ex: piso, cobertura, edifício).  \n- Distribuição das cargas (ex: uniforme, concentrada).  \n- Carregamento de uso (ex: peso próprio, sobrecarga).  \n- Coeficientes de combinação (ex: γ_D, γ_L).  \n- Verificação de combinação de cargas segundo o NBC 2020 (ex: combinação ELU).  \n\nO NBC 2020 (National Building Code of Canada 2020) define as combinações de cargas para o estado limite último (ELU), mas exige dados sobre:  \n- Carga permanente (D = 3,0 kN/m²)  \n- Carga variável (L = 4,8 kN/m²)  \n- Coeficientes de segurança (γ_D, γ_L)  \n- Tipo de uso (ex: escritório com ocupação leve ou intensa)  \n- Período de exposição (ex: uso contínuo)  \n\nSem esses dados, não é possível identificar qual carga é condicionante.  \n\nExemplo de combinação ELU (apenas para ilustração):  \nS = γ_D × D + γ_L × L  \nSe γ_D = 1,4 e γ_L = 1,6 →  \nS = 1,4 × 3,0 + 1,6 × 4,8 = 4,2 + 7,68 = 11,88 kN/m²  \n\nMas isso é apenas um cálculo hipotético.  \n\nDados faltantes:  \n- Tipo de estrutura  \n- Coeficientes γ_D e γ_L  \n- Uso do espaço (ex: escritório com ou sem equipamentos)  \n\nSem esses, não se pode determinar a carga ELU condicionante.  \n\nResposta final: Dados insuficientes para determinar a carga ELU condicionante.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P04",
+   "area": "Combinações — Canadá",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 23485,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Dados fornecidos:  \n- Carga permanente (D) = 3,0 kN/m²  \n- Carga variável (L) = 4,8 kN/m²  \n\nO enunciado menciona \"NBC 2020\", que é a Norma Canadense de Construção 2020 (National Building Code of Canada 2020).  \n\nNo NBC 2020, para o cálculo de cargas de serviço (serviceability), a combinação de cargas é feita com os seguintes fatores de segurança:  \n- Para o estado limite de uso (SLU), a combinação é:  \n  **U = 1,2 × D + 1,6 × L**  \n  (fatores de segurança para o estado limite de uso)\n\nA carga ELU (Estado Limite de Uso) condicionante é aquela que resulta na maior combinação de cargas, ou seja, a que produz o maior esforço.\n\nCalculamos a carga ELU condicionante:  \nU = 1,2 × 3,0 + 1,6 × 4,8  \nU = 3,6 + 7,68  \nU = 11,28 kN/m²  \n\n**Resposta final:** 11,28 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P05",
+   "area": "Combinações — Dubai",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 24467,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Dados fornecidos:  \n- Carga distribuída por metro quadrado (D) = 6,0 kN/m² (carga permanente)  \n- Carga distribuída por metro quadrado (L) = 4,0 kN/m² (carga variável)  \n\nSegundo o ASCE 7-16 (aplicável ao Dubai Building Code), a carga de cálculo é determinada pela combinação de cargas, com o fator de segurança e as combinações de carga definidas.  \n\nA carga de cálculo condicionante é aquela que resulta na maior combinação de cargas, geralmente considerando:  \n- Carga permanente (D)  \n- Carga variável (L)  \n\nA combinação mais crítica é:  \n**W = 1,4 × D + 1,7 × L**  \n(1,4 para D e 1,7 para L são os fatores de segurança do ASCE 7-16 para o cálculo de cargas em estruturas)\n\nSubstituição:  \nW = 1,4 × 6,0 + 1,7 × 4,0  \nW = 8,4 + 6,8  \nW = 15,2 kN/m²  \n\nResposta final: 15,2 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P05",
+   "area": "Combinações — Dubai",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 22719,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Dados fornecidos:  \n- Carga distribuída por metro quadrado (D) = 6,0 kN/m² (carga permanente)  \n- Carga distribuída por metro quadrado (L) = 4,0 kN/m² (carga variável)  \n\nSegundo o ASCE 7-16 (aplicável ao Dubai Building Code), a carga de cálculo é determinada pela combinação de cargas, com o fator de segurança e as combinações de carga definidas.  \n\nA carga de cálculo condicionante é aquela que resulta na maior carga combinada, geralmente considerando:  \n- Carga permanente (D)  \n- Carga variável (L)  \n\nA combinação mais crítica é:  \n**W = 1,4 × D + 1,7 × L**  \n(1,4 para D e 1,7 para L, conforme ASCE 7-16 para estruturas de edifícios)\n\nSubstituição:  \nW = 1,4 × 6,0 + 1,7 × 4,0  \nW = 8,4 + 6,8  \nW = 15,2 kN/m²  \n\nResposta final: 15,2 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P06",
+   "area": "Combinações — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43030,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para determinar a carga ELU condicionante pelas expressões 6.10a e 6.10b do Anexo Nacional do Reino Unido (UK National Annex), é necessário aplicar as fórmulas:\n\n**Expressão 6.10a:**  \n\\( F_{ELU} = \\gamma_G \\cdot G + \\gamma_Q \\cdot Q \\)\n\n**Expressão 6.10b:**  \n\\( F_{ELU} = \\psi_0 \\cdot (G + Q) \\)\n\nNo entanto, o Anexo Nacional do Reino Unido (UK NA) define:\n\n- \\( \\gamma_G = 1,3 \\)  \n- \\( \\gamma_Q = 1,5 \\)  \n- \\( \\psi_0 = 0,7 \\) (dado)\n\nMas a expressão 6.10b é aplicada **apenas se** a carga variável Q for a dominante (ou seja, se a combinação for condicionada pela variação da carga variável).\n\nA carga ELU condicionante é dada por:\n\n\\( F_{ELU} = \\gamma_G \\cdot G + \\gamma_Q \\cdot Q \\)\n\nSubstituindo:\n\n\\( F_{ELU} = 1,3 \\cdot 6,0 + 1,5 \\cdot 1,5 = 7,8 + 2,25 = 10,05 \\, \\text{kN/m}^2 \\)\n\nA expressão 6.10b (com \\( \\psi_0 \\)) é aplicada apenas se a carga variável for a dominante, o que não é indicado aqui. Como não há informação sobre a distribuição das cargas ou a natureza do elemento estrutural, não se pode afirmar se 6.10b é a condicionante.\n\n**Dados faltantes:**  \n- Tipo de estrutura (piso, parede, etc.)  \n- Natureza da carga variável (ex: ocupação, equipamentos)  \n- Verificação se a carga variável é dominante (para aplicar 6.10b)\n\nSem esses dados, não se pode confirmar se 6.10b é a condicionante.\n\nResposta final: 10,05 kN/m² (com base em 6.10a); dados ins",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P06",
+   "area": "Combinações — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27233,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para determinar a carga ELU condicionante pelas expressões 6.10a e 6.10b do Anexo Nacional do Reino Unido (UK National Annex), é necessário aplicar as fórmulas:\n\n- **6.10a**: \\( G_k \\times \\psi_0 \\)  \n- **6.10b**: \\( Q_k \\times \\psi_0 \\)\n\nOnde:  \n- \\( G_k = 6,0 \\, \\text{kN/m}^2 \\) (carga permanente)  \n- \\( Q_k = 1,5 \\, \\text{kN/m}^2 \\) (carga variável)  \n- \\( \\psi_0 = 0,7 \\) (fator de combinação)\n\nAplicando:\n\n**6.10a**:  \n\\( G_k \\times \\psi_0 = 6,0 \\times 0,7 = 4,2 \\, \\text{kN/m}^2 \\)\n\n**6.10b**:  \n\\( Q_k \\times \\psi_0 = 1,5 \\times 0,7 = 1,05 \\, \\text{kN/m}^2 \\)\n\nA carga ELU condicionante é a maior das duas, pois é a que define o esforço máximo.\n\nResposta final:  \n4,2 kN/m² (para G)  \n1,05 kN/m² (para Q)  \nCarga ELU condicionante: 4,2 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 6094,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "1 psf = 0,004788026 kN/m²  \n40 psf = 40 × 0,004788026 = 0,19152104 kN/m²  \n\nResposta final: 0,1915 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 5889,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "1 psf = 0,004788026 kN/m²  \n40 psf = 40 × 0,004788026 = 0,19152104 kN/m²  \n\nResposta final: 0,1915 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 9657,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "fy = 60 ksi  \n1 ksi = 6,89476 MPa  \n\nConversão:  \n60 × 6,89476 = 413,6856 MPa  \n\nResposta final: 413,69 MPa",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor materiais não usado: parâmetros que não constam do pedido (fyk_mpa).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 8264,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "fy = 60 ksi  \n1 ksi = 6,89476 MPa  \n\nConversão:  \n60 × 6,89476 = 413,6856 MPa  \n\nResposta final: 413,69 MPa",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor materiais não usado: parâmetros que não constam do pedido (fyk_mpa).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P09",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 8421,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para converter kips (kips = 1000 libras) para kN (quilonewtons), usa-se a seguinte relação:\n\n1 kip = 4,44822 kN\n\nDado:  \nReação = 25 kips\n\nCálculo:  \n25 × 4,44822 = 111,2055 kN\n\nResposta final: 111,21 kN",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P09",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 8734,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para converter kips para kN, usa-se a relação:\n\n1 kip = 4,44822 kN\n\nAplicando a conversão:\n\n25 kips × 4,44822 kN/kip = 111,2055 kN\n\nCálculo detalhado:\n- 25 × 4,44822 = 111,2055\n\nResposta final: 111,2055 kN",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P10",
+   "area": "Mapa de normas — África do Sul",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32077,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Na África do Sul, a norma oficial para ações (cargas) em edifícios é a **SANS 10160-1:2017** (Design of structures — Part 1: General principles), que estabelece as ações de carga para o projeto de estruturas, incluindo cargas permanentes, variáveis e acidentais.\n\nPara estruturas de aço laminado, a norma aplicável é a **SANS 10160-2:2017** (Design of structures — Part 2: Steel structures), que especifica as exigências para o projeto de estruturas em aço laminado, com base nos princípios do Eurocódigo 3 (EN 1993), adaptados à legislação sul-africana.\n\nAmbas as normas são baseadas nos princípios do Eurocódigo, mas adaptadas ao contexto sul-africano, incluindo condições climáticas, solos e uso de materiais locais.\n\n**Observação:**  \nAs normas SANS 10160 são as principais em vigor na África do Sul para projetos de estruturas. No entanto, a aplicação pode variar conforme o tipo de edificação e o local de construção.\n\nSe desejar, posso ajudar com cálculos de ações ou verificações estruturais com base nessas normas — basta fornecer os dados específicos (ex: tipo de edificação, altura, carga de uso, etc.).\n\nResposta final:  \nNorma de ações (cargas): SANS 10160-1:2017  \nNorma de estruturas de aço laminado: SANS 0160-2:2017",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P10",
+   "area": "Mapa de normas — África do Sul",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29250,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Na África do Sul, a norma oficial para ações (cargas) em edifícios é a **SANS 10160-1:2017** (Design of structures — Part 1: General principles and rules for buildings), que é a versão localizada do Eurocódigo 1 (ações em estruturas), adaptada ao contexto sul-africano.\n\nPara estruturas de aço laminado, a norma aplicável é a **SANS 10162-1:2017** (Design of steel structures — Part 1: General rules and rules for buildings), que corresponde ao Eurocódigo 3 (estruturas de aço), adaptado para a África do Sul.\n\nAmbas as normas são baseadas nos princípios dos Eurocódigos, mas adaptadas às condições climáticas, geológicas e de uso do país.\n\n**Observação:**  \nAs normas SANS 10160 e SANS 10162 são as principais em vigor na África do Sul para projetos de edifícios e estruturas metálicas.  \n\nSe desejar, posso ajudar com cálculos de ações ou verificações estruturais com base nessas normas — basta fornecer os dados específicos (ex: tipo de edifício, carga de uso, dimensões, material, etc.).\n\nResposta final:  \nNorma de ações (cargas): SANS 10160-1:2017  \nNorma de estruturas de aço laminado: SANS 0162-1:2017",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P11",
+   "area": "Mapa de normas — Colômbia",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 30577,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Não existe regulamento de construção sismo-resistente em vigor na Colômbia que seja oficialmente reconhecido ou aplicável no contexto da legislação portuguesa ou dos Eurocódigos (NP EN), pois os regulamentos de construção sismo-resistente são específicos por país e não são transferíveis entre países.\n\nA Colômbia aplica o **Reglamento Nacional de Construcción Sismica (RNC-S)**, que é o regulamento oficial para a segurança sismica de edifícios e estruturas. Este regulamento é baseado nos princípios do **Eurocódigo 8 (EN 1998)**, mas adaptado às condições geotécnicas, sísmicas e climáticas da Colômbia.\n\nNo entanto, **não há dados fornecidos sobre o tipo de edificação, carga, dimensões, material, ou localização geográfica** (ex: região sismicamente ativa), o que impede a realização de cálculos de resistência sismica ou verificação de projectos.\n\nPara proceder com cálculos ou análise de segurança sismica, são necessários:\n\n- Tipo de edificação (ex: residencial, comercial, industrial)  \n- Altura e dimensões da estrutura  \n- Material de construção (ex: concreto, aço, madeira)  \n- Localização geográfica (zona sísmica)  \n- Carga de uso e sobrecarga  \n\nSem esses dados, não é possível realizar cálculos ou verificar conformidade com o RNC-S.\n\nResposta final: Dados insuficientes para cálculo. Solicitam-se: tipo de edificação, altura, dimensões, material e localização.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P11",
+   "area": "Mapa de normas — Colômbia",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [],
+   "ms": 32968,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Não existe regulamento de construção sismo-resistente em vigor na Colômbia que seja oficialmente reconhecido ou aplicável no contexto da legislação portuguesa ou dos Eurocódigos (NP EN), pois os regulamentos de construção sismo-resistente são específicos por país e baseiam-se nas normas nacionais locais.\n\nNa Colômbia, o regulamento principal em matéria de segurança sismica é o **Decreto 1478 de 2014**, que estabelece as exigências para a construção de edifícios em áreas com risco sísmico, com base na **NBR 6123** (norma brasileira, não aplicável) e em diretrizes do **Ministerio de Vivienda y Ordenamiento Territorial (MVOT)**.\n\nNo entanto, a **NBR 6123** é uma norma brasileira e não é válida na Colômbia. A Colômbia utiliza o **Reglamento Nacional de Construcción Sismica (RNCS)**, que é uma norma nacional, mas não está disponível em formato aberto ou oficialmente publicado no domínio público.\n\nDados faltantes para análise técnica (ex: tipo de edifício, altura, localização sísmica, carga, material) não foram fornecidos.\n\n**Dados em falta:**\n- Localização do edifício (região sísmica).\n- Tipo e altura do edifício.\n- Material de construção.\n- Carga de projeto.\n- Tipo de solo.\n\nSem esses dados, não é possível realizar cálculos de resistência sismica.\n\nResposta final: Dados insuficientes para aplicar regulamento sismo-resistente na Colômbia. Solicitam-se: localização, altura, tipo de edifício, material, carga e tipo de solo.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "A resposta cita normas de outro país (NBR 6123), não aplicáveis em Portugal salvo indicação; confirmar a regulamentação portuguesa.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P12",
+   "area": "Mapa de normas — Portugal",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29422,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "O uso do RSA (Regulamento de Segurança de Estruturas de Edifícios) e do REBAP (Regulamento de Estruturas de Edifícios de Alvenaria de Pórtico) deixou de ser permitido a partir de 1 de janeiro de 2008, quando a legislação portuguesa passou a exigir a aplicação dos Eurocódigos (NP EN) como base para a projectação de estruturas de edifícios.\n\nAntes de 2008, os regulamentos nacionais como o RSA e o REBAP eram os principais instrumentos de projectação. A partir da data mencionada, a Direção-Geral de Edificação e Urbanismo (DGUE) e a Autoridade para a Avaliação e Certificação de Produtos (AACP) implementaram a obrigatoriedade da aplicação dos Eurocódigos (especialmente o Eurocódigo 0 – Base de Projeto, Eurocódigo 1 – Ações em Estruturas, Eurocódigo 2 – Estruturas de Concreto, etc.) para todos os projectos de edifícios, com base na legislação portuguesa e na aplicação da NP EN.\n\nA transição foi gradual, com a publicação da NP EN 1990 (Base de Projeto), NP EN 1990-1 (Ações), NP EN 1992-1-1 (Concreto), etc., que substituíram os antigos regulamentos nacionais.\n\nResposta final: 1 de janeiro de 2008.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P12",
+   "area": "Mapa de normas — Portugal",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "10/2010"
+   ],
+   "ms": 18891,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "O uso do RSA (Regulamento de Segurança em Estruturas de Edifícios) e do REBAP (Regulamento de Estruturas de Edifícios em Áreas de Pessoas) deixou de ser permitido a partir de 1 de janeiro de 2010, quando foram substituídos pelos Eurocódigos (NP EN), em conformidade com a legislação portuguesa e a decisão do Governo de Portugal de adoptar os Eurocódigos como base para a projectação de estruturas de edifícios.\n\nO RSA e o REBAP foram oficialmente abolidos com a publicação do Decreto-Lei n.º 10/2010, de 24 de Fevereiro, que instituiu a aplicação dos Eurocódigos (NP EN 1990 a NP EN 1999) como a base legal para a projectação de estruturas de edifícios em Portugal.\n\nResposta final: 1 de janeiro de 2010.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Referências não suportadas pela memória validada nem pelo pedido: 10/2010 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P13",
+   "area": "Suposições — Portugal",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 39983,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 24; R_B_kN = 24; M_max_kNm = 36; x_M_max_m = 3; V_max_kN = 24.\n\nDados fornecidos:  \n- Comprimento da viga: 6 m  \n- Carga permanente total: 8 kN/m  \n- Largura de influência: 4 m  \n- Sobrecarga: não indicada  \n\nFalta: valor da sobrecarga (em kN/m) para cálculo do momento fletor de cálculo.  \n\nA carga total na viga é a soma da carga permanente e da sobrecarga. Como a sobrecarga não foi indicada, não é possível calcular o momento fletor de cálculo.  \n\nO momento fletor máximo em uma viga simplesmente apoiada com carga uniformemente distribuída é dado por:  \n\\[\nM_{\\text{max}} = \\frac{w \\cdot L^2}{8}\n\\]  \nonde:  \n- \\( w \\) = carga total (kN/m)  \n- \\( L \\) = comprimento da viga (m)  \n\nMas como a sobrecarga não foi fornecida, não se pode calcular \\( w \\).  \n\nA carga permanente é de 8 kN/m, mas a largura de influência de 4 m não é suficiente para definir a carga total aplicada, pois não se sabe como essa largura se relaciona com a distribuição da carga.  \n\nFalta: valor da sobrecarga (em kN/m) e descrição da forma de aplicação da carga (uniforme, concentrada, etc.).  \n\nSem esses dados, não é possível calcular o momento fletor de cálculo.  \n\nResposta final: dados insuficientes (falta sobrecarga).\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 24; R_B_kN = 24; M_max_kNm = 36; x_M_max_m = 3; V_max_kN = 24.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 6,
+    "udl_kn_m": 8,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P13",
+   "area": "Suposições — Portugal",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42797,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 24; R_B_kN = 24; M_max_kNm = 36; x_M_max_m = 3; V_max_kN = 24.\n\nDados fornecidos:  \n- Vão da viga L = 6 m  \n- Carga permanente total q = 8 kN/m  \n- Largura de influência = 4 m → não é relevante para momento fletor máximo em viga simplesmente apoiada com carga uniforme distribuída, pois o momento máximo depende do vão e da carga distribuída ao longo do vão.  \n- Sobrecarga não indicada → não pode ser considerada.  \n\nA carga permanente total é dada como 8 kN/m, o que é uma carga distribuída ao longo do vão. A largura de influência (4 m) não é suficiente para definir a carga aplicada, pois não é especificada a distribuição ou a posição da carga.  \n\nPara viga simplesmente apoiada com carga uniforme distribuída q ao longo do vão L, o momento fletor máximo é:  \nM_max = q × L² / 8  \n\nSubstituição:  \nq = 8 kN/m  \nL = 6 m  \nM_max = (8 × 6²) / 8 = (8 × 36) / 8 = 288 / 8 = 36 kN·m  \n\nA sobrecarga não foi indicada, portanto não é incluída.  \n\nResposta final:  \nM_max = 36 kN·m\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 24; R_B_kN = 24; M_max_kNm = 36; x_M_max_m = 3; V_max_kN = 24.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 6,
+    "udl_kn_m": 8,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P14",
+   "area": "Suposições — EUA",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 21687,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Dados fornecidos:  \n- Span: 24 ft  \n- Tributary width: 8 ft  \n- Superimposed dead load: 60 psf (inclui peso próprio)  \n- Live load: não especificado  \n\nFalta:  \n- Valor do live load (em psf) – necessário para cálculo do momento factoreado.  \n\nSem valor do live load, não é possível calcular o momento factoreado.  \n\nA carga total (dead + live) é necessária para o cálculo do momento.  \n\nFórmula para momento máximo em vigas biapoiadas (simplesmente apoiadas):  \nM = (w × L²) / 8  \nonde:  \nw = carga total distribuída (psf)  \nL = span (ft)  \n\nCarga total distribuída (w) = dead load + live load  \nw = 60 + L (psf) → L desconhecido  \n\nSem valor do live load, não se pode prosseguir.  \n\nPedimos:  \n→ Valor do live load (em psf) para a carga de serviço.  \n\nResposta final:  \nDados insuficientes – valor do live load não fornecido.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P14",
+   "area": "Suposições — EUA",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 20437,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Dados fornecidos:  \n- Espaço entre apoios (span): 24 ft  \n- Largura de tributário: 8 ft  \n- Carga permanente (dead load): 60 psf (inclui peso próprio)  \n- Carga viva (live load): não especificada  \n\nPara calcular o momento fatorizado (factored design moment), é necessário o valor da carga viva.  \n\nA carga viva não foi fornecida.  \n\nSegundo a NP EN 1990 (Eurocódigo 1), para edifícios em uso comum, a carga viva mínima é de 40 psf (para salas de escritório), mas não foi especificada.  \n\nSem valor da carga viva, não é possível calcular o momento fatorizado.  \n\nFalta: valor da carga viva (live load) em psf.  \n\nSe for assumido um valor típico (por exemplo, 40 psf), pode-se proceder.  \n\nMas como não foi fornecido, não se pode assumir.  \n\nResposta final:  \nFalta dados essenciais – valor da carga viva (live load) em psf.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P15",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26328,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Dados insuficientes: não existem informações disponíveis sobre o \"RPA 2031\" da Argélia nem sobre alterações entre o \"RPA 2024\" e um \"RPA 2031\". O RPA (Regulamento de Projeto de Arquitetura) não é um regulamento oficial conhecido na Argélia, nem há publicação oficial de um \"RPA 2024\" ou \"RPA 2031\".\n\nFalta informação sobre o conteúdo, âmbito ou natureza do RPA (pode ser um erro de nomeação ou referência a outro tipo de regulamento).\n\nPara responder com precisão, é necessário:\n\n- Definir o que é o RPA (Regulamento de Projeto de Arquitetura ou outro)?\n- Confirmar se o RPA é um regulamento da Argélia.\n- Identificar se existem versões oficiais de 2024 ou 2031.\n- Obter fontes oficiais ou documentos públicos referentes ao assunto.\n\nSem esses dados, não é possível identificar alterações.\n\nResposta final: Dados insuficientes. Faltam informações sobre o RPA na Argélia, a existência de versões de 2024 e 2031, e a sua natureza oficial.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P15",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 25860,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Dados insuficientes: não existem informações disponíveis sobre um \"RPA 2031\" da Argélia ou sobre alterações entre RPA 2024 e RPA 2031. O RPA (Regulamento de Projeto e Avaliação) não é um regulamento oficial conhecido na Argélia, nem há registros públicos de uma versão RPA 2024 ou RPA 2031.\n\nFalta informação sobre o contexto (ex: construção, engenharia, segurança, solo, etc.), bem como a fonte oficial do RPA.\n\nPedimos os seguintes dados para uma resposta adequada:\n\n- Qual é o nome completo e o âmbito do RPA (ex: Regulamento de Projeto de Edificações, de Estruturas, de Solo, etc.)?\n- Qual é a área de aplicação (ex: edificações, estruturas, obras públicas)?\n- Há uma versão oficial do RPA 2024 da Argélia? Se sim, qual a fonte?\n- Existe um projeto ou documento oficial de RPA 2031?\n\nSem esses dados, não é possível identificar alterações.\n\nResposta final: Dados insuficientes. Pedimos informações sobre o nome, âmbito e fontes oficiais do RPA 2024 e RPA 2031 na Argélia.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  }
+ ]
+}

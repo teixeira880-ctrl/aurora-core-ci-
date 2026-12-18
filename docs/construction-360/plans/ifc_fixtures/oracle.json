@@ -1,0 +1,445 @@
+{
+ "generator": "make_fixtures.py",
+ "ifcopenshell": "0.9.0.post1",
+ "method": "ifcopenshell.geom (world coords, metres) + ifcopenshell.util.shape",
+ "files": {
+  "ifc4_metres_rect": {
+   "1a6r85RynrgsROQ386fXK0": {
+    "name": "Sala",
+    "footprint_area_m2": 20.0,
+    "footprint_perimeter_m": 18.0,
+    "volume_m3": 54.0,
+    "z_extent_m": 2.7
+   },
+   "3POSVzXgz5KrDMz2wzHRJL": {
+    "name": "Quarto",
+    "footprint_area_m2": 11.2,
+    "footprint_perimeter_m": 13.4,
+    "volume_m3": 29.12,
+    "z_extent_m": 2.6
+   }
+  },
+  "ifc4_mm_polyline": {
+   "0OwiiJvgbCACkpd6l1X3lu": {
+    "name": "Cozinha L",
+    "footprint_area_m2": 14.0,
+    "footprint_perimeter_m": 18.0,
+    "volume_m3": 35.0,
+    "z_extent_m": 2.5
+   },
+   "0yebAJsYBpGkLicxKv826c": {
+    "name": "Corredor idx",
+    "footprint_area_m2": 7.2,
+    "footprint_perimeter_m": 14.4,
+    "volume_m3": 17.28,
+    "z_extent_m": 2.4
+   }
+  },
+  "ifc2x3_cm_rect": {
+   "3qVd_cWhFrpiZBID_fNSd8": {
+    "name": "WC",
+    "footprint_area_m2": 3.3,
+    "footprint_perimeter_m": 7.4,
+    "volume_m3": 8.25,
+    "z_extent_m": 2.5
+   }
+  },
+  "ifc4_abstain": {
+   "3EIUkfJJjufskmQR5WxlER": {
+    "name": "Arco",
+    "footprint_area_m2": 9.205908768,
+    "footprint_perimeter_m": 14.636175296,
+    "volume_m3": 23.01477192,
+    "z_extent_m": 2.5
+   },
+   "3RTdtGfreW71QqELNU2JmF": {
+    "name": "Vazio",
+    "footprint_area_m2": 35.0,
+    "footprint_perimeter_m": 28.0,
+    "volume_m3": 87.5,
+    "z_extent_m": 2.5
+   },
+   "0aisV$P2yFEMsXZr4zICe$": {
+    "name": "Inclinado",
+    "footprint_area_m2": 13.5,
+    "footprint_perimeter_m": 17.0,
+    "volume_m3": 18.0,
+    "z_extent_m": 2.0
+   },
+   "36ZrCA42dKMVTbPANJNnln": {
+    "name": "Mapeado",
+    "footprint_area_m2": 9.0,
+    "footprint_perimeter_m": 12.0,
+    "volume_m3": 22.5,
+    "z_extent_m": 2.5
+   },
+   "2YuycUxvw5enZqY3b_QzIB": {
+    "name": "Eixo rodado",
+    "footprint_area_m2": 7.5,
+    "footprint_perimeter_m": 11.0,
+    "volume_m3": 22.5,
+    "z_extent_m": 3.0
+   }
+  },
+  "ifc4_feet": {
+   "3MCCTBYmpd8fhBbZ4ZZLHe": {
+    "name": "Imperial",
+    "footprint_area_m2": 16.7225472,
+    "footprint_perimeter_m": 16.4592,
+    "volume_m3": 45.873291479,
+    "z_extent_m": 2.7432
+   }
+  },
+  "ifc4_tilts": {
+   "3y3tjNRbR5FlRLj21ygjiX": {
+    "name": "Tombado e endireitado",
+    "footprint_area_m2": 12.0,
+    "footprint_perimeter_m": 14.0,
+    "volume_m3": 30.0,
+    "z_extent_m": 2.5
+   },
+   "1w0HsthXymWdke4LI81Z91": {
+    "name": "Tombado",
+    "footprint_area_m2": 10.0,
+    "footprint_perimeter_m": 13.0,
+    "volume_m3": 30.0,
+    "z_extent_m": 3.0
+   },
+   "07wpNs7vMBoC$0TyQ8Y917": {
+    "name": "Invertido duas vezes",
+    "footprint_area_m2": 10.0,
+    "footprint_perimeter_m": 14.0,
+    "volume_m3": 24.0,
+    "z_extent_m": 2.4
+   }
+  },
+  "ifc4x3_metres": {
+   "3PKnvlcxj9FAUuPUvdz$aH": {
+    "name": "Sala 4x3",
+    "footprint_area_m2": 20.0,
+    "footprint_perimeter_m": 18.0,
+    "volume_m3": 56.0,
+    "z_extent_m": 2.8
+   },
+   "3grXCCUGoYME9SCjOBz_ZB": {
+    "name": "Trapézio",
+    "footprint_area_m2": 13.5,
+    "footprint_perimeter_m": 15.767828936,
+    "volume_m3": 36.45,
+    "z_extent_m": 2.7
+   }
+  },
+  "ifc4_paths": {
+   "1VqRtos$s_djliI3y8jrQa": {
+    "name": "Diagonal horário",
+    "footprint_area_m2": 17.5,
+    "footprint_perimeter_m": 17.408488911,
+    "volume_m3": 45.5,
+    "z_extent_m": 2.6
+   },
+   "2PT$mDfd6nqu4YFjex_1OQ": {
+    "name": "Unidades próprias",
+    "footprint_area_m2": 6.0,
+    "footprint_perimeter_m": 10.0,
+    "volume_m3": 15.0,
+    "z_extent_m": 2.5
+   },
+   "2pW$vdBmdbcjA84oVkmfE$": {
+    "name": "Conflito",
+    "footprint_area_m2": 16.0,
+    "footprint_perimeter_m": 16.0,
+    "volume_m3": 40.0,
+    "z_extent_m": 2.5
+   },
+   "2Xw0MWujkfBzBLunPHaJCg": {
+    "name": "Texto ENDSEC; e ' aspas",
+    "footprint_area_m2": 4.0,
+    "footprint_perimeter_m": 8.0,
+    "volume_m3": 10.0,
+    "z_extent_m": 2.5
+   }
+  },
+  "ifc4_random40_mm": {
+   "0mvIfiYYMw3zeWkKPW869Y": {
+    "name": "R00",
+    "footprint_area_m2": 24.99,
+    "footprint_perimeter_m": 20.0,
+    "volume_m3": 87.465,
+    "z_extent_m": 3.5
+   },
+   "2mFW7ul7Sete5zLVpW5FuE": {
+    "name": "R01",
+    "footprint_area_m2": 54.54,
+    "footprint_perimeter_m": 31.8,
+    "volume_m3": 125.442,
+    "z_extent_m": 2.3
+   },
+   "3u6jurjGkafT6SXgBh7Urd": {
+    "name": "R02",
+    "footprint_area_m2": 30.64,
+    "footprint_perimeter_m": 25.6,
+    "volume_m3": 104.176,
+    "z_extent_m": 3.4
+   },
+   "019sS0LNit9FRTER7TRzC5": {
+    "name": "R03",
+    "footprint_area_m2": 50.78,
+    "footprint_perimeter_m": 35.6,
+    "volume_m3": 162.496,
+    "z_extent_m": 3.2
+   },
+   "1iOpyzLT8wJKBaYR98d8i1": {
+    "name": "R04",
+    "footprint_area_m2": 20.61,
+    "footprint_perimeter_m": 23.0,
+    "volume_m3": 63.891,
+    "z_extent_m": 3.1
+   },
+   "1p5ZUGODc_YguRP66vxipY": {
+    "name": "R05",
+    "footprint_area_m2": 7.2,
+    "footprint_perimeter_m": 11.2,
+    "volume_m3": 21.6,
+    "z_extent_m": 3.0
+   },
+   "2h4_YCEAyj1zvTBqbAmLyJ": {
+    "name": "R06",
+    "footprint_area_m2": 35.95,
+    "footprint_perimeter_m": 34.0,
+    "volume_m3": 89.875,
+    "z_extent_m": 2.5
+   },
+   "20H8k3ItRRunlhZelxCkaB": {
+    "name": "R07",
+    "footprint_area_m2": 56.31,
+    "footprint_perimeter_m": 48.4,
+    "volume_m3": 140.775,
+    "z_extent_m": 2.5
+   },
+   "3HumGKS_WlWaP7H34EYLqG": {
+    "name": "R08",
+    "footprint_area_m2": 34.0,
+    "footprint_perimeter_m": 28.6,
+    "volume_m3": 78.2,
+    "z_extent_m": 2.3
+   },
+   "3__PhxxO7u59Q6WNwn4IKA": {
+    "name": "R09",
+    "footprint_area_m2": 39.25,
+    "footprint_perimeter_m": 31.6,
+    "volume_m3": 98.125,
+    "z_extent_m": 2.5
+   },
+   "1VqffSOBhRvJrbsNcSnN4c": {
+    "name": "R10",
+    "footprint_area_m2": 1.15,
+    "footprint_perimeter_m": 5.6,
+    "volume_m3": 2.99,
+    "z_extent_m": 2.6
+   },
+   "3dV8hK7Whhx9vHrcihCg7b": {
+    "name": "R11",
+    "footprint_area_m2": 61.9,
+    "footprint_perimeter_m": 51.4,
+    "volume_m3": 154.75,
+    "z_extent_m": 2.5
+   },
+   "3b_fpqHl72dMPi7NMkT73b": {
+    "name": "R12",
+    "footprint_area_m2": 36.29,
+    "footprint_perimeter_m": 27.0,
+    "volume_m3": 83.467,
+    "z_extent_m": 2.3
+   },
+   "0yJxLgIPfWpBPVkj9cB1a_": {
+    "name": "R13",
+    "footprint_area_m2": 52.25,
+    "footprint_perimeter_m": 46.8,
+    "volume_m3": 151.525,
+    "z_extent_m": 2.9
+   },
+   "3aFxBxYJMfwKcf_f2pfMh2": {
+    "name": "R14",
+    "footprint_area_m2": 46.53,
+    "footprint_perimeter_m": 42.8,
+    "volume_m3": 139.59,
+    "z_extent_m": 3.0
+   },
+   "0PgEgRKCrWRSDioumwIf1J": {
+    "name": "R15",
+    "footprint_area_m2": 22.8,
+    "footprint_perimeter_m": 19.6,
+    "volume_m3": 72.96,
+    "z_extent_m": 3.2
+   },
+   "3S$nLHOj4uvquK9pY_CJa8": {
+    "name": "R16",
+    "footprint_area_m2": 35.92,
+    "footprint_perimeter_m": 26.0,
+    "volume_m3": 100.576,
+    "z_extent_m": 2.8
+   },
+   "3BWAuBx2OFd4SjVt1bYyAp": {
+    "name": "R17",
+    "footprint_area_m2": 34.63,
+    "footprint_perimeter_m": 47.6,
+    "volume_m3": 90.038,
+    "z_extent_m": 2.6
+   },
+   "2WQbJMVJVLueyp$b8R4KJ2": {
+    "name": "R18",
+    "footprint_area_m2": 28.31,
+    "footprint_perimeter_m": 23.8,
+    "volume_m3": 73.606,
+    "z_extent_m": 2.6
+   },
+   "1eCFuMZUfXE$$KcXkQpk57": {
+    "name": "R19",
+    "footprint_area_m2": 103.24,
+    "footprint_perimeter_m": 58.0,
+    "volume_m3": 361.34,
+    "z_extent_m": 3.5
+   },
+   "0DFJUoOtTPs_G8ckbPaofW": {
+    "name": "R20",
+    "footprint_area_m2": 5.52,
+    "footprint_perimeter_m": 11.6,
+    "volume_m3": 13.248,
+    "z_extent_m": 2.4
+   },
+   "1xZItM9lT3dbg4Cbqehn20": {
+    "name": "R21",
+    "footprint_area_m2": 59.68,
+    "footprint_perimeter_m": 49.8,
+    "volume_m3": 143.232,
+    "z_extent_m": 2.4
+   },
+   "3Rt85A5JNIRQgh1a0mEjPo": {
+    "name": "R22",
+    "footprint_area_m2": 37.18,
+    "footprint_perimeter_m": 26.6,
+    "volume_m3": 81.796,
+    "z_extent_m": 2.2
+   },
+   "2Ua3VI17faimIOZjPHSzmu": {
+    "name": "R23",
+    "footprint_area_m2": 30.32,
+    "footprint_perimeter_m": 26.6,
+    "volume_m3": 106.12,
+    "z_extent_m": 3.5
+   },
+   "2ow1ZTozvxzjs$$SDLFNiO": {
+    "name": "R24",
+    "footprint_area_m2": 46.04,
+    "footprint_perimeter_m": 38.2,
+    "volume_m3": 124.308,
+    "z_extent_m": 2.7
+   },
+   "0LazIoCWHKMN9hg_fymkh6": {
+    "name": "R25",
+    "footprint_area_m2": 14.5,
+    "footprint_perimeter_m": 16.6,
+    "volume_m3": 40.6,
+    "z_extent_m": 2.8
+   },
+   "1Fv34AUpjiS77mjjZ3adEn": {
+    "name": "R26",
+    "footprint_area_m2": 20.06,
+    "footprint_perimeter_m": 18.4,
+    "volume_m3": 70.21,
+    "z_extent_m": 3.5
+   },
+   "3yyAxnAVo9M06uO_xpGinC": {
+    "name": "R27",
+    "footprint_area_m2": 90.64,
+    "footprint_perimeter_m": 62.6,
+    "volume_m3": 271.92,
+    "z_extent_m": 3.0
+   },
+   "2zQZ0TeA2GiTsyjU9VRolE": {
+    "name": "R28",
+    "footprint_area_m2": 47.29,
+    "footprint_perimeter_m": 44.8,
+    "volume_m3": 141.87,
+    "z_extent_m": 3.0
+   },
+   "1DPq6Nc7wvggu0GdBjxcbt": {
+    "name": "R29",
+    "footprint_area_m2": 44.12,
+    "footprint_perimeter_m": 32.6,
+    "volume_m3": 127.948,
+    "z_extent_m": 2.9
+   },
+   "3Im0HvCUJNX2EpjATK0n_H": {
+    "name": "R30",
+    "footprint_area_m2": 28.2,
+    "footprint_perimeter_m": 21.4,
+    "volume_m3": 90.24,
+    "z_extent_m": 3.2
+   },
+   "3pZBRAeKVmonwk1wKcUbK$": {
+    "name": "R31",
+    "footprint_area_m2": 88.3,
+    "footprint_perimeter_m": 60.6,
+    "volume_m3": 247.24,
+    "z_extent_m": 2.8
+   },
+   "200iiBfbXWpdmsc79BhUvl": {
+    "name": "R32",
+    "footprint_area_m2": 21.16,
+    "footprint_perimeter_m": 25.6,
+    "volume_m3": 67.712,
+    "z_extent_m": 3.2
+   },
+   "0SsamJlauLugWzr9$uj84R": {
+    "name": "R33",
+    "footprint_area_m2": 26.23,
+    "footprint_perimeter_m": 33.8,
+    "volume_m3": 78.69,
+    "z_extent_m": 3.0
+   },
+   "15fFNe3cMM5EHTGmcRAlFo": {
+    "name": "R34",
+    "footprint_area_m2": 25.24,
+    "footprint_perimeter_m": 31.0,
+    "volume_m3": 65.624,
+    "z_extent_m": 2.6
+   },
+   "2JIFVgkGRgBOp_l3TK0EL1": {
+    "name": "R35",
+    "footprint_area_m2": 10.8,
+    "footprint_perimeter_m": 15.6,
+    "volume_m3": 30.24,
+    "z_extent_m": 2.8
+   },
+   "1tYMc4l5FJHQkBM2ATduIf": {
+    "name": "R36",
+    "footprint_area_m2": 74.82,
+    "footprint_perimeter_m": 57.6,
+    "volume_m3": 164.604,
+    "z_extent_m": 2.2
+   },
+   "2FO73pd88RhxcUW88FDpcp": {
+    "name": "R37",
+    "footprint_area_m2": 23.85,
+    "footprint_perimeter_m": 23.4,
+    "volume_m3": 81.09,
+    "z_extent_m": 3.4
+   },
+   "1Ln05wsy1TbS6qZvB9gNX7": {
+    "name": "R38",
+    "footprint_area_m2": 44.68,
+    "footprint_perimeter_m": 29.2,
+    "volume_m3": 120.636,
+    "z_extent_m": 2.7
+   },
+   "2kxApGSxXMK5rr0qldpZNO": {
+    "name": "R39",
+    "footprint_area_m2": 26.92,
+    "footprint_perimeter_m": 24.8,
+    "volume_m3": 91.528,
+    "z_extent_m": 3.4
+   }
+  }
+ }
+}

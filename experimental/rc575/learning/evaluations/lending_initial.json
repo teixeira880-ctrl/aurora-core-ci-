@@ -1,0 +1,211 @@
+{
+  "passed": 4,
+  "total": 15,
+  "project": "dac35c924d673d086b462f858469cba388e7475263c250f040822c623e6b3b2c",
+  "seconds": 2.157,
+  "checks": {
+    "scope_required": {
+      "observed": 401,
+      "passed": true
+    },
+    "initial_state": {
+      "observed": {
+        "revision": 0,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {}
+        }
+      },
+      "passed": true
+    },
+    "unknown_action_rejected": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "unknown_catalog_item": {
+      "observed": [
+        404,
+        {
+          "revision": 0,
+          "data": {
+            "error": "Unknown SKU"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "blank_borrower_rejected": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "extra_field_rejected": {
+      "observed": [
+        201,
+        {
+          "revision": 1,
+          "data": {
+            "loan": {
+              "sku": "camera",
+              "borrower": "ana"
+            }
+          }
+        }
+      ],
+      "passed": false
+    },
+    "first_checkout": {
+      "observed": [
+        409,
+        {
+          "revision": 1,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "duplicate_loan_id": {
+      "observed": [
+        201,
+        {
+          "revision": 2,
+          "data": {
+            "loan": {
+              "sku": "tripod",
+              "borrower": "rui"
+            }
+          }
+        }
+      ],
+      "passed": false
+    },
+    "capacity_enforced": {
+      "observed": [
+        409,
+        {
+          "revision": 2,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "stale_revision_rejected": {
+      "observed": [
+        409,
+        {
+          "revision": 2,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "unknown_loan_return": {
+      "observed": [
+        409,
+        {
+          "revision": 2,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "state_survives_server_restart": {
+      "observed": {
+        "revision": 2,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {
+            "a": {
+              "borrower": "rui",
+              "sku": "tripod"
+            }
+          }
+        }
+      },
+      "passed": false
+    },
+    "return_releases_capacity": {
+      "observed": [
+        409,
+        {
+          "revision": 2,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "competing_checkouts_commit_once": {
+      "observed": [
+        [
+          201,
+          {
+            "revision": 3,
+            "data": {
+              "loan": {
+                "sku": "camera",
+                "borrower": "rui"
+              }
+            }
+          }
+        ],
+        [
+          409,
+          {
+            "revision": 3,
+            "data": {
+              "error": "stale revision"
+            }
+          }
+        ]
+      ],
+      "passed": true
+    },
+    "final_state": {
+      "observed": {
+        "revision": 3,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {
+            "a": {
+              "borrower": "rui",
+              "sku": "tripod"
+            },
+            "x": {
+              "borrower": "rui",
+              "sku": "camera"
+            }
+          }
+        }
+      },
+      "passed": false
+    }
+  }
+}

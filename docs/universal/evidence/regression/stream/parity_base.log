@@ -1,0 +1,32 @@
+PASS parity calc gateway==core 46.224
+PASS parity chat content ok:ola
+PASS guardian counts gateway call 
+PASS 401 no key 
+PASS 401 bad key 
+PASS x-api-key ok 
+PASS 401 not 402/quota 
+PASS blocked /v1/system 
+PASS blocked /v1/engines 
+PASS blocked /v1/core/ask 
+PASS blocked /v1/guardian/status 
+PASS blocked /v1/phoenix/status 
+PASS blocked /docs 
+PASS blocked /openapi.json 
+PASS blocked /../etc/passwd 
+PASS buffered SSE chat 
+PASS image part -> 400 
+PASS strict schema -> 400 
+PASS unknown model 404 
+PASS anthropic thinking 400 + shape 
+PASS web_search tool 400 
+PASS 413 body 
+PASS anthropic shape ok 
+PASS responses with tool history 
+PASS no capability AVAILABLE without ledger 
+PASS agents unavailable 
+PASS task completes 
+PASS task isolation 404 
+PASS scope: key without files/doc has no extra 
+PASS personal direct call during gateway job returns 200 or GUARDIAN_BUSY (never hangs) 200
+PASS burst: only 200/429/503 (per-key concurrency cap, queue, overload) [200, 200, 200, 200, 200, 200]
+31 / 31 passed

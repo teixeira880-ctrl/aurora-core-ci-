@@ -1,0 +1,1412 @@
+{
+ "retrieved_utc": "2026-12-04T09:16:46Z",
+ "source": "https://huggingface.co/api/models/{repo}",
+ "models": {
+  "bge-m3": {
+   "repo": "BAAI/bge-m3",
+   "createdAt": "2024-01-27T17:07:29.000Z",
+   "downloads_30d": 37581329,
+   "likes": 3658,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 13704659878
+  },
+  "granite-3.3-2b-instruct": {
+   "repo": "ibm-granite/granite-3.3-2b-instruct",
+   "createdAt": "2025-04-09T11:40:55.000Z",
+   "downloads_30d": 29083,
+   "likes": 88,
+   "params_total": 2533539840,
+   "params_by_dtype": {
+    "BF16": 2533539840
+   },
+   "used_storage_bytes": 5067121552
+  },
+  "granite-3.3-8b-instruct": {
+   "repo": "ibm-granite/granite-3.3-8b-instruct",
+   "createdAt": "2025-04-09T11:41:39.000Z",
+   "downloads_30d": 84651,
+   "likes": 163,
+   "params_total": 8170864640,
+   "params_by_dtype": {
+    "BF16": 8170864640
+   },
+   "used_storage_bytes": 16341771384
+  },
+  "mistral-7b-instruct-v0.3": {
+   "repo": "mistralai/Mistral-7B-Instruct-v0.3",
+   "createdAt": "2024-05-22T09:57:04.000Z",
+   "downloads_30d": 1654258,
+   "likes": 2872,
+   "params_total": 7248023552,
+   "params_by_dtype": {
+    "BF16": 7248023552
+   },
+   "used_storage_bytes": 28992746844
+  },
+  "qwen2.5-coder-7b-instruct": {
+   "repo": "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "createdAt": "2024-09-17T13:38:49.000Z",
+   "downloads_30d": 1631591,
+   "likes": 869,
+   "params_total": 7615616512,
+   "params_by_dtype": {
+    "BF16": 7615616512
+   },
+   "used_storage_bytes": 15231271864
+  },
+  "qwen2.5-7b-instruct": {
+   "repo": "Qwen/Qwen2.5-7B-Instruct",
+   "createdAt": "2024-09-16T11:55:40.000Z",
+   "downloads_30d": 5428717,
+   "likes": 1600,
+   "params_total": 7615616512,
+   "params_by_dtype": {
+    "BF16": 7615616512
+   },
+   "used_storage_bytes": 15255453428
+  },
+  "qwen3-vl-4b-instruct": {
+   "repo": "Qwen/Qwen3-VL-4B-Instruct",
+   "createdAt": "2025-10-11T07:23:22.000Z",
+   "downloads_30d": 1456342,
+   "likes": 536,
+   "params_total": 4437815808,
+   "params_by_dtype": {
+    "BF16": 4437815808
+   },
+   "used_storage_bytes": 8875719344
+  },
+  "qwen3-4b": {
+   "repo": "Qwen/Qwen3-4B",
+   "createdAt": "2025-04-27T03:41:29.000Z",
+   "downloads_30d": 3181247,
+   "likes": 759,
+   "params_total": 4022468096,
+   "params_by_dtype": {
+    "BF16": 4022468096
+   },
+   "used_storage_bytes": 8056404654
+  },
+  "qwen3-4b-instruct-2507": {
+   "repo": "Qwen/Qwen3-4B-Instruct-2507",
+   "createdAt": "2025-08-05T10:58:03.000Z",
+   "downloads_30d": 17200741,
+   "likes": 1057,
+   "params_total": 4022468096,
+   "params_by_dtype": {
+    "BF16": 4022468096
+   },
+   "used_storage_bytes": 64383326441
+  },
+  "sam2.1-hiera-large": {
+   "repo": "facebook/sam2.1-hiera-large",
+   "createdAt": "2024-09-24T01:00:03.000Z",
+   "downloads_30d": 405178,
+   "likes": 152,
+   "params_total": 224447154,
+   "params_by_dtype": {
+    "F32": 224447154
+   },
+   "used_storage_bytes": 2694070080
+  },
+  "sam3": {
+   "repo": "facebook/sam3",
+   "createdAt": "2025-11-07T05:17:48.000Z",
+   "downloads_30d": 1595408,
+   "likes": 7733,
+   "params_total": 859922360,
+   "params_by_dtype": {
+    "F32": 859922360
+   },
+   "used_storage_bytes": 10329938097
+  },
+  "sam3.1": {
+   "repo": "facebook/sam3.1",
+   "createdAt": "2026-03-26T01:25:54.000Z",
+   "downloads_30d": 82321,
+   "likes": 1790,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 7005267516
+  },
+  "grounding-dino-base": {
+   "repo": "IDEA-Research/grounding-dino-base",
+   "createdAt": "2023-09-25T01:27:30.000Z",
+   "downloads_30d": 1487108,
+   "likes": 222,
+   "params_total": 232810880,
+   "params_by_dtype": {
+    "I64": 497664,
+    "F32": 232313216
+   },
+   "used_storage_bytes": 2805157461
+  },
+  "dinov3-vitl16-pretrain-lvd1689m": {
+   "repo": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+   "createdAt": "2025-08-06T06:19:51.000Z",
+   "downloads_30d": 639957,
+   "likes": 2671,
+   "params_total": 303129600,
+   "params_by_dtype": {
+    "F32": 303129600
+   },
+   "used_storage_bytes": 1212559808
+  },
+  "dinov2-base": {
+   "repo": "facebook/dinov2-base",
+   "createdAt": "2023-07-17T16:44:29.000Z",
+   "downloads_30d": 4372212,
+   "likes": 214,
+   "params_total": 86580480,
+   "params_by_dtype": {
+    "F32": 86580480
+   },
+   "used_storage_bytes": 1731734032
+  },
+  "florence-2-large": {
+   "repo": "microsoft/Florence-2-large",
+   "createdAt": "2024-06-15T00:34:55.000Z",
+   "downloads_30d": 249617,
+   "likes": 1863,
+   "params_total": 776721497,
+   "params_by_dtype": {
+    "F16": 776721497
+   },
+   "used_storage_bytes": 7983031730
+  },
+  "paddleocr-vl-1.8": {
+   "repo": "PaddlePaddle/PaddleOCR-VL-1.8",
+   "createdAt": "2026-08-31T14:40:35.000Z",
+   "downloads_30d": 51,
+   "likes": 379,
+   "params_total": 958588736,
+   "params_by_dtype": {
+    "BF16": 958588736
+   },
+   "used_storage_bytes": 3847315359
+  },
+  "pp-ocrv5_server_rec": {
+   "repo": "PaddlePaddle/PP-OCRv5_server_rec",
+   "createdAt": "2025-06-04T12:29:23.000Z",
+   "downloads_30d": 160348,
+   "likes": 32,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 84390117
+  },
+  "pp-doclayoutv3_safetensors": {
+   "repo": "PaddlePaddle/PP-DocLayoutV3_safetensors",
+   "createdAt": "2026-01-20T09:56:56.000Z",
+   "downloads_30d": 454958,
+   "likes": 54,
+   "params_total": 33288957,
+   "params_by_dtype": {
+    "F32": 33288957
+   },
+   "used_storage_bytes": 133270468
+  },
+  "deepseek-ocr-2": {
+   "repo": "deepseek-ai/DeepSeek-OCR-2",
+   "createdAt": "2026-01-27T02:56:54.000Z",
+   "downloads_30d": 131304,
+   "likes": 1135,
+   "params_total": 3389119360,
+   "params_by_dtype": {
+    "BF16": 3389119360
+   },
+   "used_storage_bytes": 6779402071
+  },
+  "deepseek-ocr": {
+   "repo": "deepseek-ai/DeepSeek-OCR",
+   "createdAt": "2025-10-17T06:22:05.000Z",
+   "downloads_30d": 1901935,
+   "likes": 3349,
+   "params_total": 3336106240,
+   "params_by_dtype": {
+    "BF16": 3336106240
+   },
+   "used_storage_bytes": 6711407201
+  },
+  "glm-ocr": {
+   "repo": "zai-org/GLM-OCR",
+   "createdAt": "2026-01-30T04:24:21.000Z",
+   "downloads_30d": 2520495,
+   "likes": 2226,
+   "params_total": 1325258240,
+   "params_by_dtype": {
+    "BF16": 1325258240
+   },
+   "used_storage_bytes": 2650754336
+  },
+  "granite-docling-v2-2b": {
+   "repo": "ibm-granite/granite-docling-v2-2b",
+   "createdAt": "2026-11-23T14:03:57.000Z",
+   "downloads_30d": 6054,
+   "likes": 439,
+   "params_total": 2683522544,
+   "params_by_dtype": {
+    "BF16": 2683522544
+   },
+   "used_storage_bytes": 9813363190
+  },
+  "granite-docling-258m": {
+   "repo": "ibm-granite/granite-docling-258M",
+   "createdAt": "2025-05-19T19:53:11.000Z",
+   "downloads_30d": 626831,
+   "likes": 1304,
+   "params_total": 257517120,
+   "params_by_dtype": {
+    "BF16": 257517120
+   },
+   "used_storage_bytes": 3045691426
+  },
+  "docling-layout-heron": {
+   "repo": "docling-project/docling-layout-heron",
+   "createdAt": "2025-04-15T12:36:48.000Z",
+   "downloads_30d": 1800665,
+   "likes": 65,
+   "params_total": 42889979,
+   "params_by_dtype": {
+    "F32": 42889979
+   },
+   "used_storage_bytes": 684066047
+  },
+  "docling-models": {
+   "repo": "docling-project/docling-models",
+   "createdAt": "2024-07-02T12:26:11.000Z",
+   "downloads_30d": 1236895,
+   "likes": 225,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 2364186086
+  },
+  "olmocr-2-7b-1025": {
+   "repo": "allenai/olmOCR-2-7B-1025",
+   "createdAt": "2025-10-06T21:16:59.000Z",
+   "downloads_30d": 84009,
+   "likes": 163,
+   "params_total": 8292166656,
+   "params_by_dtype": {
+    "BF16": 8292166656
+   },
+   "used_storage_bytes": 16584414416
+  },
+  "mineru2.5-pro-2605-1.2b": {
+   "repo": "opendatalab/MinerU2.5-Pro-2605-1.2B",
+   "createdAt": "2026-05-20T11:00:43.000Z",
+   "downloads_30d": 30915,
+   "likes": 120,
+   "params_total": 1156026624,
+   "params_by_dtype": {
+    "BF16": 1156026624
+   },
+   "used_storage_bytes": 4647100380
+  },
+  "mineru2.5-2509-1.2b": {
+   "repo": "opendatalab/MinerU2.5-2509-1.2B",
+   "createdAt": "2025-09-17T02:42:29.000Z",
+   "downloads_30d": 78584,
+   "likes": 375,
+   "params_total": 1156026624,
+   "params_by_dtype": {
+    "BF16": 1156026624
+   },
+   "used_storage_bytes": 4624253248
+  },
+  "dots.ocr": {
+   "repo": "dots-studio/dots.ocr",
+   "createdAt": "2025-07-30T09:55:44.000Z",
+   "downloads_30d": 182411,
+   "likes": 1338,
+   "params_total": 3039179264,
+   "params_by_dtype": {
+    "BF16": 3039179264
+   },
+   "used_storage_bytes": 6078431736
+  },
+  "hunyuanocr": {
+   "repo": "tencent/HunyuanOCR",
+   "createdAt": "2025-11-18T04:08:56.000Z",
+   "downloads_30d": 598069,
+   "likes": 642,
+   "params_total": 1119925744,
+   "params_by_dtype": {
+    "BF16": 1119925744
+   },
+   "used_storage_bytes": 4597009948
+  },
+  "trocr-base-printed": {
+   "repo": "microsoft/trocr-base-printed",
+   "createdAt": "2022-03-02T23:29:05.000Z",
+   "downloads_30d": 284293,
+   "likes": 228,
+   "params_total": 333331200,
+   "params_by_dtype": {
+    "F32": 333331200
+   },
+   "used_storage_bytes": 2666892949
+  },
+  "lightonocr-3-1b": {
+   "repo": "lightonai/LightOnOCR-3-1B",
+   "createdAt": "2026-10-07T09:25:46.000Z",
+   "downloads_30d": 5850,
+   "likes": 35,
+   "params_total": 1005647872,
+   "params_by_dtype": {
+    "BF16": 1005647872
+   },
+   "used_storage_bytes": 2024438598
+  },
+  "lightonocr-2-1b": {
+   "repo": "lightonai/LightOnOCR-2-1B",
+   "createdAt": "2026-01-16T16:00:31.000Z",
+   "downloads_30d": 375665,
+   "likes": 848,
+   "params_total": 1005647872,
+   "params_by_dtype": {
+    "BF16": 1005647872
+   },
+   "used_storage_bytes": 2023467964
+  },
+  "unlimited-ocr-2": {
+   "repo": "baidu/Unlimited-OCR-2",
+   "createdAt": "2026-10-26T03:57:46.000Z",
+   "downloads_30d": 517882,
+   "likes": 710,
+   "params_total": 3343978497,
+   "params_by_dtype": {
+    "I64": 257,
+    "BF16": 3343978240
+   },
+   "used_storage_bytes": 7119584517
+  },
+  "chandra-ocr-2": {
+   "repo": "datalab-to/chandra-ocr-2",
+   "createdAt": "2026-03-16T20:47:07.000Z",
+   "downloads_30d": 1096875,
+   "likes": 611,
+   "params_total": 5295564288,
+   "params_by_dtype": {
+    "BF16": 5295564288
+   },
+   "used_storage_bytes": 10611732952
+  },
+  "surya-ocr-2.5": {
+   "repo": "datalab-to/surya-ocr-2.5",
+   "createdAt": "2026-10-25T20:57:58.000Z",
+   "downloads_30d": 185274,
+   "likes": 60,
+   "params_total": 689356864,
+   "params_by_dtype": {
+    "BF16": 689356864
+   },
+   "used_storage_bytes": 1390933091
+  },
+  "nvidia-nemotron-parse-2.0": {
+   "repo": "nvidia/NVIDIA-Nemotron-Parse-2.0",
+   "createdAt": "2026-06-30T20:14:50.000Z",
+   "downloads_30d": 1230115,
+   "likes": 168,
+   "params_total": 903049225,
+   "params_by_dtype": {
+    "I64": 3,
+    "F32": 903049222
+   },
+   "used_storage_bytes": 3620678360
+  },
+  "got-ocr-2.0-hf": {
+   "repo": "stepfun-ai/GOT-OCR-2.0-hf",
+   "createdAt": "2024-11-22T23:01:40.000Z",
+   "downloads_30d": 156066,
+   "likes": 243,
+   "params_total": 560528640,
+   "params_by_dtype": {
+    "BF16": 560528640
+   },
+   "used_storage_bytes": 7866423773
+  },
+  "vggt-1b": {
+   "repo": "facebook/VGGT-1B",
+   "createdAt": "2025-03-11T21:59:25.000Z",
+   "downloads_30d": 901351,
+   "likes": 154,
+   "params_total": 1256537516,
+   "params_by_dtype": {
+    "F32": 1256537516
+   },
+   "used_storage_bytes": 20106428179
+  },
+  "vggt-1b-commercial": {
+   "repo": "facebook/VGGT-1B-Commercial",
+   "createdAt": "2025-07-21T17:58:51.000Z",
+   "downloads_30d": 3941,
+   "likes": 181,
+   "params_total": 1256537516,
+   "params_by_dtype": {
+    "F32": 1256537516
+   },
+   "used_storage_bytes": 10053271056
+  },
+  "map-anything-apache-v1": {
+   "repo": "facebook/map-anything-apache-v1",
+   "createdAt": "2025-12-18T06:21:04.000Z",
+   "downloads_30d": 383,
+   "likes": 6,
+   "params_total": 563336150,
+   "params_by_dtype": {
+    "F32": 563336150
+   },
+   "used_storage_bytes": 2253444224
+  },
+  "map-anything-v1": {
+   "repo": "facebook/map-anything-v1",
+   "createdAt": "2025-12-18T05:48:15.000Z",
+   "downloads_30d": 1337,
+   "likes": 26,
+   "params_total": 563336150,
+   "params_by_dtype": {
+    "F32": 563336150
+   },
+   "used_storage_bytes": 2253444224
+  },
+  "dust3r_vitlarge_basedecoder_512_dpt": {
+   "repo": "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+   "createdAt": "2024-06-24T07:49:20.000Z",
+   "downloads_30d": 11724,
+   "likes": 18,
+   "params_total": 571171208,
+   "params_by_dtype": {
+    "F32": 571171208
+   },
+   "used_storage_bytes": 2284790056
+  },
+  "mast3r_vitlarge_basedecoder_512_catmlpdpt_metric": {
+   "repo": "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+   "createdAt": "2024-07-09T12:00:35.000Z",
+   "downloads_30d": 65818,
+   "likes": 21,
+   "params_total": 688638856,
+   "params_by_dtype": {
+    "F32": 688638856
+   },
+   "used_storage_bytes": 2754661648
+  },
+  "blast3r-matcher": {
+   "repo": "naver/blast3r-matcher",
+   "createdAt": "2026-09-03T08:22:44.000Z",
+   "downloads_30d": 100,
+   "likes": 1,
+   "params_total": 550228738,
+   "params_by_dtype": {
+    "F32": 550228738
+   },
+   "used_storage_bytes": 2477824352
+  },
+  "moge-3-vitl": {
+   "repo": "Ruicheng/moge-3-vitl",
+   "createdAt": "2026-08-18T07:37:06.000Z",
+   "downloads_30d": 0,
+   "likes": 10,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 1481333394
+  },
+  "moge-2-vitl-normal": {
+   "repo": "Ruicheng/moge-2-vitl-normal",
+   "createdAt": "2025-06-10T11:28:41.000Z",
+   "downloads_30d": 0,
+   "likes": 23,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 2647631808
+  },
+  "da3metric-large": {
+   "repo": "depth-anything/DA3METRIC-LARGE",
+   "createdAt": "2025-11-13T18:49:18.000Z",
+   "downloads_30d": 251276,
+   "likes": 31,
+   "params_total": 334171394,
+   "params_by_dtype": {
+    "F32": 334171394
+   },
+   "used_storage_bytes": 1336734448
+  },
+  "da3-giant-1.1": {
+   "repo": "depth-anything/DA3-GIANT-1.1",
+   "createdAt": "2025-12-11T09:01:31.000Z",
+   "downloads_30d": 33340,
+   "likes": 19,
+   "params_total": 1355674125,
+   "params_by_dtype": {
+    "F32": 1355674125
+   },
+   "used_storage_bytes": 5422814644
+  },
+  "depth-anything-v2-small-hf": {
+   "repo": "depth-anything/Depth-Anything-V2-Small-hf",
+   "createdAt": "2024-06-18T10:01:15.000Z",
+   "downloads_30d": 1189649,
+   "likes": 65,
+   "params_total": 24785089,
+   "params_by_dtype": {
+    "F32": 24785089
+   },
+   "used_storage_bytes": 99173660
+  },
+  "depth-anything-v2-large": {
+   "repo": "depth-anything/Depth-Anything-V2-Large",
+   "createdAt": "2024-06-13T16:15:11.000Z",
+   "downloads_30d": 118001,
+   "likes": 191,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 1341395338
+  },
+  "depthpro2-l": {
+   "repo": "apple/DepthPro2-L",
+   "createdAt": "2026-11-05T01:27:47.000Z",
+   "downloads_30d": 3806,
+   "likes": 8,
+   "params_total": 333958465,
+   "params_by_dtype": {
+    "F32": 333958465
+   },
+   "used_storage_bytes": 1335873268
+  },
+  "bge-reranker-v2-m3": {
+   "repo": "BAAI/bge-reranker-v2-m3",
+   "createdAt": "2024-03-15T13:32:18.000Z",
+   "downloads_30d": 13939226,
+   "likes": 1233,
+   "params_total": 567755777,
+   "params_by_dtype": {
+    "F32": 567755777
+   },
+   "used_storage_bytes": 7975830160
+  },
+  "qwen3-embedding-0.6b": {
+   "repo": "Qwen/Qwen3-Embedding-0.6B",
+   "createdAt": "2025-06-03T14:25:32.000Z",
+   "downloads_30d": 5503110,
+   "likes": 1305,
+   "params_total": 595776512,
+   "params_by_dtype": {
+    "BF16": 595776512
+   },
+   "used_storage_bytes": 10170768124
+  },
+  "qwen3-embedding-8b": {
+   "repo": "Qwen/Qwen3-Embedding-8B",
+   "createdAt": "2025-06-03T14:39:10.000Z",
+   "downloads_30d": 2075437,
+   "likes": 863,
+   "params_total": 7567295488,
+   "params_by_dtype": {
+    "BF16": 7567295488
+   },
+   "used_storage_bytes": 60585337250
+  },
+  "qwen3-reranker-0.6b": {
+   "repo": "Qwen/Qwen3-Reranker-0.6B",
+   "createdAt": "2025-05-29T13:30:45.000Z",
+   "downloads_30d": 1328380,
+   "likes": 433,
+   "params_total": 595776512,
+   "params_by_dtype": {
+    "BF16": 595776512
+   },
+   "used_storage_bytes": 1203010934
+  },
+  "qwen3-reranker-8b": {
+   "repo": "Qwen/Qwen3-Reranker-8B",
+   "createdAt": "2025-05-29T13:30:18.000Z",
+   "downloads_30d": 57984,
+   "likes": 292,
+   "params_total": 8188548096,
+   "params_by_dtype": {
+    "BF16": 8188548096
+   },
+   "used_storage_bytes": 16388564926
+  },
+  "qwen3-vl-embedding-2b": {
+   "repo": "Qwen/Qwen3-VL-Embedding-2B",
+   "createdAt": "2026-01-07T03:03:25.000Z",
+   "downloads_30d": 317866,
+   "likes": 487,
+   "params_total": 2127532032,
+   "params_by_dtype": {
+    "BF16": 2127532032
+   },
+   "used_storage_bytes": 4266564017
+  },
+  "qwen3-vl-reranker-2b": {
+   "repo": "Qwen/Qwen3-VL-Reranker-2B",
+   "createdAt": "2026-01-07T03:10:13.000Z",
+   "downloads_30d": 362807,
+   "likes": 230,
+   "params_total": 2127532032,
+   "params_by_dtype": {
+    "BF16": 2127532032
+   },
+   "used_storage_bytes": 4266562966
+  },
+  "colqwen2-v1.0": {
+   "repo": "vidore/colqwen2-v1.0",
+   "createdAt": "2024-11-03T15:12:07.000Z",
+   "downloads_30d": 52268,
+   "likes": 122,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 234508575
+  },
+  "colpali-v1.3": {
+   "repo": "vidore/colpali-v1.3",
+   "createdAt": "2024-11-08T16:27:42.000Z",
+   "downloads_30d": 9857,
+   "likes": 101,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 114275335
+  },
+  "colqwen2.5-v0.2": {
+   "repo": "vidore/colqwen2.5-v0.2",
+   "createdAt": "2025-01-31T13:26:42.000Z",
+   "downloads_30d": 10843,
+   "likes": 106,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 252286184
+  },
+  "nomic-embed-text-v2-moe": {
+   "repo": "nomic-ai/nomic-embed-text-v2-moe",
+   "createdAt": "2025-02-07T22:50:07.000Z",
+   "downloads_30d": 529175,
+   "likes": 505,
+   "params_total": 475292928,
+   "params_by_dtype": {
+    "F32": 475292928
+   },
+   "used_storage_bytes": 5725713481
+  },
+  "gte-multilingual-base": {
+   "repo": "Alibaba-NLP/gte-multilingual-base",
+   "createdAt": "2024-07-20T08:37:28.000Z",
+   "downloads_30d": 7379224,
+   "likes": 385,
+   "params_total": 305369089,
+   "params_by_dtype": {
+    "F16": 305369089
+   },
+   "used_storage_bytes": 2511190920
+  },
+  "snowflake-arctic-embed-l-v2.0": {
+   "repo": "Snowflake/snowflake-arctic-embed-l-v2.0",
+   "createdAt": "2024-11-08T16:55:31.000Z",
+   "downloads_30d": 7142555,
+   "likes": 256,
+   "params_total": 567754752,
+   "params_by_dtype": {
+    "F32": 567754752
+   },
+   "used_storage_bytes": 10583047197
+  },
+  "jina-embeddings-v3": {
+   "repo": "jinaai/jina-embeddings-v3",
+   "createdAt": "2024-09-05T11:56:46.000Z",
+   "downloads_30d": 998993,
+   "likes": 1168,
+   "params_total": 572310396,
+   "params_by_dtype": {
+    "BF16": 572310396
+   },
+   "used_storage_bytes": 9214444714
+  },
+  "jina-reranker-v3.5": {
+   "repo": "jinaai/jina-reranker-v3.5",
+   "createdAt": "2026-07-14T10:01:14.000Z",
+   "downloads_30d": 111479,
+   "likes": 59,
+   "params_total": 596836352,
+   "params_by_dtype": {
+    "BF16": 596836352
+   },
+   "used_storage_bytes": 1205131377
+  },
+  "mistral-multimodal-embed-1b": {
+   "repo": "mistralai/Mistral-Multimodal-Embed-1B",
+   "createdAt": "2026-11-18T10:39:58.000Z",
+   "downloads_30d": 5017,
+   "likes": 359,
+   "params_total": 1241620225,
+   "params_by_dtype": {
+    "F32": 1,
+    "BF16": 1241620224
+   },
+   "used_storage_bytes": 2501305227
+  },
+  "embeddinggemma-2": {
+   "repo": "google/embeddinggemma-2",
+   "createdAt": "2026-09-14T14:53:42.000Z",
+   "downloads_30d": 448535,
+   "likes": 3286,
+   "params_total": 744371512,
+   "params_by_dtype": {
+    "BF16": 744371512
+   },
+   "used_storage_bytes": 3015790420
+  },
+  "nemotron-3.5-rerank-1b-bf16": {
+   "repo": "nvidia/Nemotron-3.5-Rerank-1B-BF16",
+   "createdAt": "2026-11-13T12:05:59.000Z",
+   "downloads_30d": 9358,
+   "likes": 21,
+   "params_total": 1554712576,
+   "params_by_dtype": {
+    "BF16": 1554712576
+   },
+   "used_storage_bytes": 9345511883
+  },
+  "mxbai-rerank-large-v2": {
+   "repo": "mixedbread-ai/mxbai-rerank-large-v2",
+   "createdAt": "2025-03-03T08:21:49.000Z",
+   "downloads_30d": 93541,
+   "likes": 146,
+   "params_total": 1543714304,
+   "params_by_dtype": {
+    "F16": 1543714304
+   },
+   "used_storage_bytes": 3098888704
+  },
+  "gte-moderncolbert-v1": {
+   "repo": "lightonai/GTE-ModernColBERT-v1",
+   "createdAt": "2025-04-30T12:43:25.000Z",
+   "downloads_30d": 16251,
+   "likes": 181,
+   "params_total": 149015808,
+   "params_by_dtype": {
+    "F32": 149015808
+   },
+   "used_storage_bytes": 1343403470
+  },
+  "qwen3.8-27b": {
+   "repo": "Qwen/Qwen3.8-27B",
+   "createdAt": "2026-08-05T08:22:59.000Z",
+   "downloads_30d": 4634656,
+   "likes": 20926,
+   "params_total": 27781427952,
+   "params_by_dtype": {
+    "BF16": 27781427952
+   },
+   "used_storage_bytes": 55621276969
+  },
+  "qwen3.8-flash-next": {
+   "repo": "Qwen/Qwen3.8-Flash-Next",
+   "createdAt": "2026-08-24T08:24:59.000Z",
+   "downloads_30d": 672098,
+   "likes": 7021,
+   "params_total": 179999981459,
+   "params_by_dtype": {
+    "BF16": 179999981424,
+    "I64": 35
+   },
+   "used_storage_bytes": 360065103050
+  },
+  "qwen4-35b-a3b": {
+   "repo": "Qwen/Qwen4-35B-A3B",
+   "createdAt": "2026-12-03T02:45:46.000Z",
+   "downloads_30d": 12,
+   "likes": 2468,
+   "params_total": 56823261843,
+   "params_by_dtype": {
+    "BF16": 56823261808,
+    "I64": 35
+   },
+   "used_storage_bytes": 113664855284
+  },
+  "qwen3.5-9b": {
+   "repo": "Qwen/Qwen3.5-9B",
+   "createdAt": "2026-02-27T12:58:26.000Z",
+   "downloads_30d": 5354462,
+   "likes": 2394,
+   "params_total": 9653104368,
+   "params_by_dtype": {
+    "BF16": 9653100528,
+    "F32": 3840
+   },
+   "used_storage_bytes": 19319118862
+  },
+  "qwen3-vl-8b-instruct": {
+   "repo": "Qwen/Qwen3-VL-8B-Instruct",
+   "createdAt": "2025-10-11T07:23:39.000Z",
+   "downloads_30d": 3831491,
+   "likes": 1230,
+   "params_total": 8767123696,
+   "params_by_dtype": {
+    "BF16": 8767123696
+   },
+   "used_storage_bytes": 17534339512
+  },
+  "deepseek-v4.1-flash": {
+   "repo": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "createdAt": "2026-09-10T02:17:58.000Z",
+   "downloads_30d": 667337,
+   "likes": 4943,
+   "params_total": 763205315794,
+   "params_by_dtype": {
+    "BF16": 1976441856,
+    "F32": 42307282,
+    "F8_E4M3": 204015223296,
+    "I8": 557171343360
+   },
+   "used_storage_bytes": 510401750635
+  },
+  "deepseek-v4-pro-0813": {
+   "repo": "deepseek-ai/DeepSeek-V4-Pro-0813",
+   "createdAt": "2026-08-13T03:05:06.000Z",
+   "downloads_30d": 38824,
+   "likes": 877,
+   "params_total": 1650497936906,
+   "params_by_dtype": {
+    "BF16": 2954820352,
+    "I64": 2327040,
+    "F32": 90530058,
+    "F8_E4M3": 23952621568,
+    "I8": 1623497637888
+   },
+   "used_storage_bytes": 1781787608346
+  },
+  "nvidia-nemotron-3-nano-30b-a3b-bf16": {
+   "repo": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+   "createdAt": "2025-12-04T03:37:11.000Z",
+   "downloads_30d": 493296,
+   "likes": 832,
+   "params_total": 31577937344,
+   "params_by_dtype": {
+    "F32": 5888,
+    "BF16": 31577934400
+   },
+   "used_storage_bytes": 63174529404
+  },
+  "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4": {
+   "repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+   "createdAt": "2026-08-04T19:10:45.000Z",
+   "downloads_30d": 736881,
+   "likes": 491,
+   "params_total": 32913266252,
+   "params_by_dtype": {
+    "BF16": 1828973120,
+    "F8_E4M3": 890265600,
+    "F32": 7916556,
+    "U8": 30186110976
+   },
+   "used_storage_bytes": 25179445672
+  },
+  "nvidia-nemotron-nano-9b-v2": {
+   "repo": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+   "createdAt": "2025-08-12T22:43:32.000Z",
+   "downloads_30d": 298585,
+   "likes": 527,
+   "params_total": 8888227328,
+   "params_by_dtype": {
+    "BF16": 8888227328
+   },
+   "used_storage_bytes": 17794621091
+  },
+  "kimi-k3": {
+   "repo": "moonshotai/Kimi-K3",
+   "createdAt": "2026-06-13T06:42:57.000Z",
+   "downloads_30d": 502924,
+   "likes": 11899,
+   "params_total": 2779931837184,
+   "params_by_dtype": {
+    "F32": 11122432,
+    "BF16": 57179884544,
+    "U8": 2722740830208
+   },
+   "used_storage_bytes": 1561018243668
+  },
+  "kimi-linear-48b-a3b-instruct": {
+   "repo": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+   "createdAt": "2025-10-30T12:37:31.000Z",
+   "downloads_30d": 31500,
+   "likes": 618,
+   "params_total": 49122681728,
+   "params_by_dtype": {
+    "BF16": 49122599168,
+    "F32": 82560
+   },
+   "used_storage_bytes": 98270961861
+  },
+  "gpt-oss-20b": {
+   "repo": "openai/gpt-oss-20b",
+   "createdAt": "2025-08-04T22:33:29.000Z",
+   "downloads_30d": 5330788,
+   "likes": 5273,
+   "params_total": 20914757184,
+   "params_by_dtype": {
+    "BF16": 1804459584,
+    "U8": 19110297600
+   },
+   "used_storage_bytes": 41382448021
+  },
+  "gpt-oss-120b": {
+   "repo": "openai/gpt-oss-120b",
+   "createdAt": "2025-08-04T22:33:06.000Z",
+   "downloads_30d": 2124267,
+   "likes": 5458,
+   "params_total": 116829156672,
+   "params_by_dtype": {
+    "BF16": 2167371072,
+    "U8": 114661785600
+   },
+   "used_storage_bytes": 195851052807
+  },
+  "glm-5.3-flash": {
+   "repo": "zai-org/GLM-5.3-Flash",
+   "createdAt": "2026-08-25T06:43:14.000Z",
+   "downloads_30d": 5644729,
+   "likes": 3226,
+   "params_total": 321323031390,
+   "params_by_dtype": {
+    "BF16": 6926096640,
+    "F8_E4M3": 314396639232,
+    "F32": 295518
+   },
+   "used_storage_bytes": 656694929761
+  },
+  "glm-5.3": {
+   "repo": "zai-org/GLM-5.3",
+   "createdAt": "2026-08-25T06:42:50.000Z",
+   "downloads_30d": 637603,
+   "likes": 2499,
+   "params_total": 753329940480,
+   "params_by_dtype": {
+    "BF16": 2103729152,
+    "F8_E4M3": 751226191872,
+    "F32": 19456
+   },
+   "used_storage_bytes": 755681496428
+  },
+  "mistral-small-3.2-24b-instruct-2506": {
+   "repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "createdAt": "2025-06-19T17:41:13.000Z",
+   "downloads_30d": 112298,
+   "likes": 631,
+   "params_total": 24011361280,
+   "params_by_dtype": {
+    "BF16": 24011361280
+   },
+   "used_storage_bytes": 96082070772
+  },
+  "mistral-large-4-1t-a52b": {
+   "repo": "mistralai/Mistral-Large-4-1T-A52B",
+   "createdAt": "2026-09-30T18:35:13.000Z",
+   "downloads_30d": 21151,
+   "likes": 1675,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 1060619283859
+  },
+  "mistral-medium-3.5-128b": {
+   "repo": "mistralai/Mistral-Medium-3.5-128B",
+   "createdAt": "2026-03-31T09:50:20.000Z",
+   "downloads_30d": 13951,
+   "likes": 483,
+   "params_total": 127704210176,
+   "params_by_dtype": {
+    "BF16": 5901622016,
+    "F8_E4M3": 121802588160
+   },
+   "used_storage_bytes": 267248709697
+  },
+  "minimax-m3": {
+   "repo": "MiniMaxAI/MiniMax-M3",
+   "createdAt": "2026-06-02T07:49:31.000Z",
+   "downloads_30d": 373294,
+   "likes": 1325,
+   "params_total": 427040140160,
+   "params_by_dtype": {
+    "BF16": 426993800960,
+    "F32": 46339200
+   },
+   "used_storage_bytes": 1708357470332
+  },
+  "granite-4.2-8b": {
+   "repo": "ibm-granite/granite-4.2-8b",
+   "createdAt": "2026-08-07T16:29:09.000Z",
+   "downloads_30d": 53858,
+   "likes": 135,
+   "params_total": 8791592960,
+   "params_by_dtype": {
+    "BF16": 8791592960
+   },
+   "used_storage_bytes": 17583228032
+  },
+  "granite-4.2-30b": {
+   "repo": "ibm-granite/granite-4.2-30b",
+   "createdAt": "2026-08-07T16:29:50.000Z",
+   "downloads_30d": 30629,
+   "likes": 152,
+   "params_total": 29276770304,
+   "params_by_dtype": {
+    "BF16": 29276770304
+   },
+   "used_storage_bytes": 58553607904
+  },
+  "granite-vision-5.0-4b": {
+   "repo": "ibm-granite/granite-vision-5.0-4b",
+   "createdAt": "2026-10-14T15:47:02.000Z",
+   "downloads_30d": 994,
+   "likes": 87,
+   "params_total": 3997203904,
+   "params_by_dtype": {
+    "BF16": 3997203904
+   },
+   "used_storage_bytes": 15995272608
+  },
+  "gemma-4-e4b-it": {
+   "repo": "google/gemma-4-E4B-it",
+   "createdAt": "2026-03-02T19:57:40.000Z",
+   "downloads_30d": 3782915,
+   "likes": 1989,
+   "params_total": 7996156490,
+   "params_by_dtype": {
+    "BF16": 7996156490
+   },
+   "used_storage_bytes": 48122055643
+  },
+  "gemma-4-31b-it": {
+   "repo": "google/gemma-4-31B-it",
+   "createdAt": "2026-03-11T18:22:36.000Z",
+   "downloads_30d": 5096160,
+   "likes": 4434,
+   "params_total": 31273088876,
+   "params_by_dtype": {
+    "BF16": 31273088876
+   },
+   "used_storage_bytes": 175739734665
+  },
+  "phi-4": {
+   "repo": "microsoft/phi-4",
+   "createdAt": "2024-12-11T11:47:29.000Z",
+   "downloads_30d": 180084,
+   "likes": 2329,
+   "params_total": 14659507200,
+   "params_by_dtype": {
+    "BF16": 14659507200
+   },
+   "used_storage_bytes": 29319042992
+  },
+  "phi-4-mini-instruct": {
+   "repo": "microsoft/Phi-4-mini-instruct",
+   "createdAt": "2025-02-19T01:00:58.000Z",
+   "downloads_30d": 300316,
+   "likes": 889,
+   "params_total": 3836021760,
+   "params_by_dtype": {
+    "BF16": 3836021760
+   },
+   "used_storage_bytes": 7687590311
+  },
+  "aion-1.0-instruct-2.3b": {
+   "repo": "microsoft/Aion-1.0-Instruct-2.3B",
+   "createdAt": "2026-11-18T17:05:50.000Z",
+   "downloads_30d": 9952,
+   "likes": 168,
+   "params_total": 2288831488,
+   "params_by_dtype": {
+    "BF16": 2288831488
+   },
+   "used_storage_bytes": 4594057626
+  },
+  "olmo-3-7b-instruct": {
+   "repo": "allenai/Olmo-3-7B-Instruct",
+   "createdAt": "2025-11-19T20:49:53.000Z",
+   "downloads_30d": 113088,
+   "likes": 162,
+   "params_total": 7298011136,
+   "params_by_dtype": {
+    "BF16": 7298011136
+   },
+   "used_storage_bytes": 131364678409
+  },
+  "molmo3-8b": {
+   "repo": "allenai/Molmo3-8B",
+   "createdAt": "2026-12-02T17:07:11.000Z",
+   "downloads_30d": 4,
+   "likes": 28,
+   "params_total": 8695178240,
+   "params_by_dtype": {
+    "F32": 8695178240
+   },
+   "used_storage_bytes": 34792446978
+  },
+  "aya-expanse-8b": {
+   "repo": "CohereLabs/aya-expanse-8b",
+   "createdAt": "2024-10-23T06:34:13.000Z",
+   "downloads_30d": 12022,
+   "likes": 469,
+   "params_total": 8028033024,
+   "params_by_dtype": {
+    "F16": 8028033024
+   },
+   "used_storage_bytes": 16069804590
+  },
+  "tiny-aya-global": {
+   "repo": "CohereLabs/tiny-aya-global",
+   "createdAt": "2026-02-13T09:13:01.000Z",
+   "downloads_30d": 30896,
+   "likes": 213,
+   "params_total": 3349227520,
+   "params_by_dtype": {
+    "BF16": 3349227520
+   },
+   "used_storage_bytes": 6722863008
+  },
+  "command-a-plus-05-2026-bf16": {
+   "repo": "CohereLabs/command-a-plus-05-2026-bf16",
+   "createdAt": "2026-05-11T12:31:04.000Z",
+   "downloads_30d": 15628,
+   "likes": 142,
+   "params_total": 218750277872,
+   "params_by_dtype": {
+    "BF16": 218750277872
+   },
+   "used_storage_bytes": 437558836098
+  },
+  "lfm3-1.7b": {
+   "repo": "LiquidAI/LFM3-1.7B",
+   "createdAt": "2026-10-23T21:35:42.000Z",
+   "downloads_30d": 132564,
+   "likes": 1385,
+   "params_total": 1728801536,
+   "params_by_dtype": {
+    "BF16": 1728801536
+   },
+   "used_storage_bytes": 3475757943
+  },
+  "lfm3-vl-2b": {
+   "repo": "LiquidAI/LFM3-VL-2B",
+   "createdAt": "2026-10-19T19:51:46.000Z",
+   "downloads_30d": 29531,
+   "likes": 291,
+   "params_total": 1918181888,
+   "params_by_dtype": {
+    "BF16": 1918181888
+   },
+   "used_storage_bytes": 3854326178
+  },
+  "internvl3_5-8b": {
+   "repo": "OpenGVLab/InternVL3_5-8B",
+   "createdAt": "2025-08-25T16:38:47.000Z",
+   "downloads_30d": 189294,
+   "likes": 109,
+   "params_total": 8528318464,
+   "params_by_dtype": {
+    "BF16": 8528318464
+   },
+   "used_storage_bytes": 17068153732
+  },
+  "minicpm-v-4.7-1b": {
+   "repo": "openbmb/MiniCPM-V-4.7-1B",
+   "createdAt": "2026-10-06T17:40:13.000Z",
+   "downloads_30d": 506323,
+   "likes": 237,
+   "params_total": 1554476272,
+   "params_by_dtype": {
+    "BF16": 1554476272
+   },
+   "used_storage_bytes": 3295937680
+  },
+  "minicpm5-15b-a2.5b": {
+   "repo": "openbmb/MiniCPM5-15B-A2.5B",
+   "createdAt": "2026-11-18T12:49:58.000Z",
+   "downloads_30d": 15,
+   "likes": 477,
+   "params_total": 15002556640,
+   "params_by_dtype": {
+    "BF16": 15002552320,
+    "F32": 4320
+   },
+   "used_storage_bytes": 30006764160
+  },
+  "ernie-5.5-flash-preview": {
+   "repo": "baidu/ERNIE-5.5-Flash-Preview",
+   "createdAt": "2026-11-23T09:00:29.000Z",
+   "downloads_30d": 10418,
+   "likes": 425,
+   "params_total": 299559241286,
+   "params_by_dtype": {
+    "BF16": 2100706952,
+    "F32": 38864830,
+    "F8_E4M3": 7509377024,
+    "I8": 289910292480
+   },
+   "used_storage_bytes": 165935820459
+  },
+  "llama-4-scout-17b-16e-instruct": {
+   "repo": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+   "createdAt": "2025-04-02T13:34:17.000Z",
+   "downloads_30d": 106866,
+   "likes": 1399,
+   "params_total": 108641793536,
+   "params_by_dtype": {
+    "BF16": 108641793536
+   },
+   "used_storage_bytes": 217343257722
+  },
+  "hy3": {
+   "repo": "tencent/Hy3",
+   "createdAt": "2026-07-02T13:23:54.000Z",
+   "downloads_30d": 101164,
+   "likes": 981,
+   "params_total": 298786155776,
+   "params_by_dtype": {
+    "BF16": 298786140416,
+    "F32": 15360
+   },
+   "used_storage_bytes": 597584438620
+  },
+  "step-3.7-flash": {
+   "repo": "stepfun-ai/Step-3.7-Flash",
+   "createdAt": "2026-05-23T02:13:46.000Z",
+   "downloads_30d": 12566,
+   "likes": 453,
+   "params_total": 201365316160,
+   "params_by_dtype": {
+    "BF16": 201365304064,
+    "F32": 12096
+   },
+   "used_storage_bytes": 402731781945
+  },
+  "seed-oss-36b-instruct": {
+   "repo": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+   "createdAt": "2025-08-20T15:03:26.000Z",
+   "downloads_30d": 51085,
+   "likes": 506,
+   "params_total": 36151104512,
+   "params_by_dtype": {
+    "BF16": 36151104512
+   },
+   "used_storage_bytes": 72314372178
+  },
+  "flux.2-klein-4b": {
+   "repo": "black-forest-labs/FLUX.2-klein-4B",
+   "createdAt": "2026-01-14T13:42:59.000Z",
+   "downloads_30d": 484870,
+   "likes": 1168,
+   "params_total": 3875544576,
+   "params_by_dtype": {
+    "BF16": 3875544576
+   },
+   "used_storage_bytes": 23735489815
+  },
+  "flux.2-dev": {
+   "repo": "black-forest-labs/FLUX.2-dev",
+   "createdAt": "2025-11-22T15:07:08.000Z",
+   "downloads_30d": 295200,
+   "likes": 2638,
+   "params_total": 32223281152,
+   "params_by_dtype": {
+    "BF16": 32223281152
+   },
+   "used_storage_bytes": 177642924581
+  },
+  "z-image-turbo": {
+   "repo": "Tongyi-MAI/Z-Image-Turbo",
+   "createdAt": "2025-11-25T15:09:48.000Z",
+   "downloads_30d": 868169,
+   "likes": 5355,
+   "params_total": 6154908736,
+   "params_by_dtype": {
+    "F32": 6154908736
+   },
+   "used_storage_bytes": 53980637826
+  },
+  "wan2.2-ti2v-5b-diffusers": {
+   "repo": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+   "createdAt": "2025-07-28T09:03:29.000Z",
+   "downloads_30d": 218765,
+   "likes": 181,
+   "params_total": 4999787712,
+   "params_by_dtype": {
+    "F32": 4999787712
+   },
+   "used_storage_bytes": 34202702139
+  },
+  "trellis.2-4b": {
+   "repo": "microsoft/TRELLIS.2-4B",
+   "createdAt": "2025-12-01T02:25:40.000Z",
+   "downloads_30d": 2403400,
+   "likes": 1575,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 16248305356
+  },
+  "whisper-large-v3-turbo": {
+   "repo": "openai/whisper-large-v3-turbo",
+   "createdAt": "2024-10-01T07:39:28.000Z",
+   "downloads_30d": 4314105,
+   "likes": 3496,
+   "params_total": 808878080,
+   "params_by_dtype": {
+    "F16": 808878080
+   },
+   "used_storage_bytes": 5096208915
+  },
+  "qwen3-tts-12hz-1.7b-base": {
+   "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "createdAt": "2026-01-21T08:57:11.000Z",
+   "downloads_30d": 4266216,
+   "likes": 615,
+   "params_total": 1928677440,
+   "params_by_dtype": {
+    "BF16": 1928677440
+   },
+   "used_storage_bytes": 4539846851
+  },
+  "hunyuan3d-2.1": {
+   "repo": "tencent/Hunyuan3D-2.1",
+   "createdAt": "2025-06-13T16:10:02.000Z",
+   "downloads_30d": 146235,
+   "likes": 1424,
+   "params_total": null,
+   "params_by_dtype": null,
+   "used_storage_bytes": 14955698875
+  },
+  "cosmos3-nano": {
+   "repo": "nvidia/Cosmos3-Nano",
+   "createdAt": "2026-03-10T23:01:40.000Z",
+   "downloads_30d": 2327348,
+   "likes": 428,
+   "params_total": 15750057456,
+   "params_by_dtype": {
+    "BF16": 15750057456
+   },
+   "used_storage_bytes": 177776872268
+  },
+  "gr00t-n1.7-3b": {
+   "repo": "nvidia/GR00T-N1.7-3B",
+   "createdAt": "2026-02-25T00:39:18.000Z",
+   "downloads_30d": 30578,
+   "likes": 200,
+   "params_total": 3144016000,
+   "params_by_dtype": {
+    "BF16": 3455180928
+   },
+   "used_storage_bytes": 13421964025
+  },
+  "cosmos-reason2-2b": {
+   "repo": "nvidia/Cosmos-Reason2-2B",
+   "createdAt": "2025-12-12T17:50:45.000Z",
+   "downloads_30d": 408687,
+   "likes": 466,
+   "params_total": 2438696960,
+   "params_by_dtype": {
+    "BF16": 2438696960
+   },
+   "used_storage_bytes": 9755691186
+  }
+ }
+}

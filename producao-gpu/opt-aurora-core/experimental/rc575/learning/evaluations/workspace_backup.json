@@ -1,0 +1,14 @@
+{
+  "passed": 8,
+  "total": 8,
+  "checks": {
+    "original_committed": true,
+    "scoped_manifest": true,
+    "excludes_identity_credentials": true,
+    "restored_inventory": true,
+    "restored_skill": true,
+    "revocation_survives_workspace_recovery": true,
+    "restore_does_not_replace_workspace": true,
+    "corruption_rejected_before_publication": true
+  }
+}

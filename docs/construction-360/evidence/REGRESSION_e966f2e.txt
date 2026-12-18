@@ -1,0 +1,36 @@
+Phase III regression at e966f2e (tracked change: README only). Container Linux, 4 vCPU; not the Acer.
+
+== Python 3.13
+commit e966f2e dirty_tracked_files=1 python Python 3.13.18
+test_p2          rc=0  Ran 118 tests in 8.582s OK 
+parity           rc=0  PASS burst: only 200/429/503 (per-key concurrency cap, queue, overload) [200, 200, 200, 200, 200, 200] 31 / 31 passed 
+phase2           rc=0  PASS table: exact sum via rc_table sum(volume) = 266/5 (exato, 2 linhas consideradas) 49 / 49 
+worker           rc=0  PASS science exact integral x^2 0..2 = 8/3 {'status': 'exact_interpolant', 'value': '8/3', 'engine': 'rc577_science'} 15 / 15 
+worker_cancel    rc=0  5 / 5 
+admin_keys       rc=0  RESULT 94/94 OK 
+admin_persist    rc=0  RESULT 10/10 
+guardian         rc=0  14 / 14 
+channels         rc=0  
+
+== Python 3.12 (first Gate B run on 3.12; pypdfium2 5.15.2 installed in the 3.12 venv from requirements-lab.txt before this run)
+commit e966f2e dirty_tracked_files=1 python Python 3.12.3
+test_p2          rc=0  Ran 118 tests in 9.403s OK 
+parity           rc=0  PASS burst: only 200/429/503 (per-key concurrency cap, queue, overload) [200, 200, 200, 200, 200, 200] 31 / 31 passed 
+phase2           rc=0  PASS table: exact sum via rc_table sum(volume) = 266/5 (exato, 2 linhas consideradas) 49 / 49 
+worker           rc=0  PASS science exact integral x^2 0..2 = 8/3 {'status': 'exact_interpolant', 'value': '8/3', 'engine': 'rc577_science'} 15 / 15 
+worker_cancel    rc=0  5 / 5 
+admin_keys       rc=0  RESULT 94/94 OK 
+admin_persist    rc=0  RESULT 10/10 
+guardian         rc=0  14 / 14 
+channels         rc=0  
+
+Note: a first 3.13 run gave worker 14/15 (scanned PDF OCR fallback returned None) while a llama.cpp evaluation used all 4 vCPU; rerun with idle CPU: 15/15. No commit of this phase touches experimental/. A first 3.12 run without pypdfium2 failed the PDF checks (environment, not code).
+
+== test_omega_* (Python 3.13.18)
+Ran 204 tests in 42.981s
+
+OK (skipped=1)
+== test_omega_* (Python 3.12.3)
+Ran 204 tests in 51.351s
+
+OK (skipped=2)

@@ -1,0 +1,517 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R01",
+   "http": 200,
+   "ms": 62,
+   "grade": "OK",
+   "why": "",
+   "tool": "criar_orcamento",
+   "tool_calls": [
+    {
+     "name": "criar_orcamento",
+     "arguments": {
+      "iva_pct": 23.0,
+      "cliente_nome": "Carlos Dias",
+      "titulo": "Sotão",
+      "items": [
+       {
+        "descricao": "isolamento",
+        "qtd": 30.0,
+        "unidade": "m²",
+        "preco_unit_eur": 18.0
+       }
+      ]
+     },
+     "requires_user_confirmation": true,
+     "executado": false,
+     "previsao": {
+      "subtotal_eur": 540.0,
+      "iva_eur": 124.2,
+      "total_eur": 664.2
+     }
+    }
+   ],
+   "answer": "## Orçamento «Sotão» — Carlos Dias\n\n| Trabalho | Quantidade | Preço unitário | Valor |\n|---|---|---|---|\n| isolamento | 30 m² | 18,00 € | 540,00 € |\n\nSubtotal: **540,00 €** · IVA 23%: **124,20 €** · Total: **664,20 €**\n\nOs preços unitários são os que indicou. Confirma que crio este orçamento na ConstruPilot?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R02",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "estimador"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/estimador",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Estimador** (`/estimador`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R03",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "criar_orcamento",
+   "tool_calls": [
+    {
+     "name": "criar_orcamento",
+     "arguments": {
+      "iva_pct": 23.0,
+      "cliente_nome": "Juan Pérez",
+      "titulo": "Baño",
+      "items": [
+       {
+        "descricao": "azulejo",
+        "qtd": 6.0,
+        "unidade": "m²",
+        "preco_unit_eur": 30.0
+       }
+      ]
+     },
+     "requires_user_confirmation": true,
+     "executado": false,
+     "previsao": {
+      "subtotal_eur": 180.0,
+      "iva_eur": 41.4,
+      "total_eur": 221.4
+     }
+    }
+   ],
+   "answer": "## Orçamento «Baño» — Juan Pérez\n\n| Trabalho | Quantidade | Preço unitário | Valor |\n|---|---|---|---|\n| azulejo | 6 m² | 30,00 € | 180,00 € |\n\nSubtotal: **180,00 €** · IVA 23%: **41,40 €** · Total: **221,40 €**\n\nOs preços unitários são os que indicou. Confirma que crio este orçamento na ConstruPilot?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R04",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "orcamento"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/devis",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Orçamentos** (`/devis`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R05",
+   "http": 200,
+   "ms": 31,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "tijolo de 11"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **tijolo de 11** na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R06",
+   "http": 200,
+   "ms": 62203,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Isolamento da cobertura para casa de 150 m²\n\n### Pressupostos (a confirmar):\n- Tipo de cobertura: cobertura plana ou inclinada (assumido: inclinada, comum em casas residenciais).\n- Clima regional: zona continental portuguesa (temperaturas médias, variações sazonais).\n- Exposição ao sol: média (não extremas).\n- Uso da cobertura: residencial, com baixa atividade térmica.\n- Requisitos de eficiência energética: não especificados, assumido nível básico (ex. não exigência de certificação energética).\n- Espessura mínima de isolamento: 10 cm (valor típico para coberturas em Portugal).\n\n### Recomendação técnica:\n- Material recomendado: lã de vidro ou lã de poliéster com densidade de 100–150 kg/m³.\n- Espessura mínima: 10 cm (equivalente a 100 mm).\n- Condição de aplicação: entre estruturas de cobertura e o ambiente exterior, com vedação térmica contínua.\n- Coeficiente de transmissão térmica (U): deve ser ≤ 0,20 W/(m²K) para coberturas inclinadas.\n\n### Cálculo (exemplo):\n- Área da cobertura: ~150 m² (supondo cobertura com 100% da área da casa).\n- Volume de isolamento: 150 m² × 0,10 m = 15 m³.\n- Massa estimada: 15 m³ × 120 kg/m³ (densidade média da lã) = 1800 kg.\n\n**Resposta final:** Recomenda-se uma camada de 10 cm de lã de vidro ou poliéster, com massa estimada de 1800 kg para uma cobertura de 150 m². Este valor deve ser confirmado na pesquisa de normas (ex. NP EN 13163) ou na biblioteca da ConstruPilot.\n\n👉 **Próximo passo útil:** Verificar a exposição solar real da cobertura e a orientação (norte/sul) para ajustar a",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R07",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "calcular_escada",
+   "tool_calls": [
+    {
+     "name": "calcular_escada",
+     "arguments": {
+      "tipo_escada": "recta",
+      "altura_total_m": 2.6,
+      "espaco_horizontal_m": 3.8
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "dimensoes": {
+       "num_degraus": 16,
+       "altura_degrau_cm": 16.25,
+       "profundidade_cobertor_cm": 30.5,
+       "altura_total_cm": 260.0,
+       "largura_cm": 100.0,
+       "blondel": 63.0,
+       "inclinacao_graus": 28.0,
+       "projecao_horizontal_m": 4.88,
+       "comprimento_rampante_m": 5.53
+      },
+      "resumo_verificacoes": {
+       "conforme": 4,
+       "atencao": 3,
+       "nao_conforme": 0,
+       "total": 7,
+       "overall": "atencao"
+      },
+      "alertas": [],
+      "patamares": [],
+      "conforto_score": 10.0
+     }
+    }
+   ],
+   "answer": "## Escada — Stair Engine (RGEU/REH)\n\n- **16 degraus** de 16,25 cm de altura × 30,50 cm de cobertor (Blondel 2h + g = 63,00 cm)\n- Inclinação 28° · projeção horizontal **4,88 m** · rampante 5,53 m · largura 1,00 m\n- **Não cabe** em linha reta nos 3,80 m disponíveis (precisa de 4,88 m): considere escada em L ou em U, ou degraus mais altos dentro dos limites.\n\nVerificações: 4 conformes, 3 a confirmar, 0 não conformes.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R08",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "acabamento": "standard",
+      "surface_m2": 180.0,
+      "tipo_projecto": "maison_neuve",
+      "regiao_pt": "Coimbra"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: construção nova, 180 m², Coimbra, acabamento standard. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R09",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "exportar_excel",
+   "tool_calls": [
+    {
+     "name": "exportar_excel",
+     "arguments": {
+      "orcamento_id": "orc_ab34cd56ef78"
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou gerar o Excel do orçamento `orc_ab34cd56ef78`. Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R10",
+   "http": 200,
+   "ms": 55016,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Quantos sacos de cimento em 1 m³ de betão C25/30?\n\n### Pressupostos (a confirmar):\n- Betão C25/30: fck = 25 MPa (provete cilíndrico), fck,cube = 30 MPa (provete cúbico).\n- Mistura típica de betão C25/30: proporção de cimento : areia : pedra = 1 : 2 : 4 (por massa).\n- Cimento: saco de 50 kg (padrão em Portugal).\n- Densidade média do betão: 2400 kg/m³ (valor típico para betões leves a médios).\n- Volume de cimento por m³ de betão: calculado com base na proporção.\n\n### Cálculo:\nVolume de cimento = (1 / (1 + 2 + 4)) × 1 m³ = 1/7 m³  \nMassa de cimento = 1/7 × 2400 kg = 342.86 kg  \nNúmero de sacos = 342.86 / 50 = 6.857 ≈ **6.9 sacos**\n\n### Resposta final:\n**6.9 sacos de cimento de 50 kg por m³ de betão C25/30**\n\n> ⚠️ Este valor é baseado em proporções típicas e densidade média. Para aplicações estruturais, deve-se confirmar a mistura por projeto e a resistência de projeto (fck) com a norma NP EN 206. A proporção pode variar com a exposição e o tipo de agregado.  \n\n👉 **Próximo passo útil:** Verificar a mistura de betão no projeto ou na especificação técnica do edifício. Se tiver a proporção real (ex: 1:2:4 com areia e pedra), posso recalculá-lo com precisão.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R11",
+   "http": 200,
+   "ms": 14,
+   "grade": "OK",
+   "why": "",
+   "tool": "adicionar_item_orcamento",
+   "tool_calls": [
+    {
+     "name": "adicionar_item_orcamento",
+     "arguments": {
+      "orcamento_id": "orc_9f8e7d6c5b4a",
+      "descricao": "radiador",
+      "qtd": 4.0,
+      "unidade": "un",
+      "preco_unit_eur": 210.0
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou acrescentar ao orçamento `orc_9f8e7d6c5b4a`: radiador — 4 un × 210,00 € = **840,00 €** (sem IVA). Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R12",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "pavimento flutuante",
+      "unidade": "m2",
+      "regiao_pt": "Lisboa"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **pavimento flutuante** por m2 em Lisboa na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R13",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "acabamento": "standard",
+      "surface_m2": 95.0,
+      "tipo_projecto": "reabilitacao",
+      "regiao_pt": "Viseu"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: reabilitação, 95 m², Viseu, acabamento standard. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R14",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "aco",
+      "regiao_pt": "Porto"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **aco** em Porto na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R15",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "cliente_nome",
+      "pergunta_pt": "Qual é o nome do cliente?",
+      "criticidade": "bloqueante"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "criar_orcamento",
+     "argumentos_parciais": {}
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Qual é o nome do cliente?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R16",
+   "http": 200,
+   "ms": 45155,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Cálculo do volume de betão de uma sapata\n\nO volume de betão de uma sapata é calculado pela fórmula do volume de um prisma rectangular:\n\n\\[\nV = \\text{comprimento} \\times \\text{largura} \\times \\text{altura}\n\\]\n\nDado:\n- Comprimento = 1,2 m  \n- Largura = 1,2 m  \n- Altura = 0,5 m  \n\nSubstituindo:\n\n\\[\nV = 1,2 \\times 1,2 \\times 0,5\n\\]\n\n\\[\nV = 1,44 \\times 0.5 = 0,72 \\, \\text{m}^3\n\\]\n\nResposta final: 0,72 m³\n\n---\n\n**Pressupostos (a confirmar):**  \n- Dimensões da sapata são exactas (1,2 x 1,2 x 0,5 m).  \n- Não há inclinações ou formas irregulares.  \n- A altura é a altura do betão (não inclui revestimentos ou armadura).  \n\nSe a sapata tiver forma diferente (ex: com escorregamento, fundação em forma de escada, ou com armadura que altere o volume), deve ser especificado.  \n\nPróximo passo útil: Verificar se a sapata é de fundação isolada ou em grupo, para aplicar as normas de projecto (ex: NP EN 1990, EC2) e verificar a carga de projecto.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R17",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Procura normas sobre isolamento acústico entre frações",
+      "tipo": "outros"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou pesquisar «Procura normas sobre isolamento acústico entre frações» nas fontes oficiais (Diário da República, Eurocódigos, LNEC) através da pesquisa de normas da ConstruPilot. Não cito artigos ou diplomas de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R18",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "calculadoras"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/calculadoras",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Calculadoras** (`/calculadoras`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R19",
+   "http": 200,
+   "ms": 31796,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "Bom dia! Tudo bem, obrigada por perguntar. Estou aqui para ajudar com qualquer dúvida sobre projectos de construção, seguindo as normas portuguesas e os Eurocódigos (NP EN).\n\nSe tiver um projeto ou questão específica — por exemplo, cálculo de betão, aço, escadas, estruturas ou cargas — posso ajudar com os cálculos e recomendações adequadas.\n\nPor favor, descreva o que precisa, incluindo:\n- Tipo de elemento estrutural (ex: piso, parede, escada, vigas);\n- Carregamento ou condição de uso;\n- Dimensões ou geometria (se aplicável);\n- Exposição ou ambiente (ex: interior, exterior, zona de chuva).\n\nSe não tiver dados concretos, posso fazer um exemplo com valores típicos (a confirmar).\n\n---\n\n**Próximo passo útil:**  \nPor favor, indique o tipo de cálculo ou projeto que deseja realizar (ex: escada, piso, vigas), e forneça os dados disponíveis. Se não houver, posso apresentar um exemplo com valores pressupostos (a confirmar).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-05",
+   "id": "R20",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "cimento",
+      "regiao_pt": "Faro"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **cimento** em Faro na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  }
+ ]
+}

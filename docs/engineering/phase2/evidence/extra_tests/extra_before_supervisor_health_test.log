@@ -1,0 +1,21 @@
+PASS Ollama já a correr (adotado) e lento (4 s): fica ONLINE, não 'sem resposta' ('ONLINE', 'ok · 1 modelo(s) · 4004 ms')
+PASS o diagnóstico expõe a latência real da API {'listening': True, 'http': True, 'level': 'ready', 'latency_ms': 4004, 'live_ms': 43, 'ready': True, 'detail': 'ok · 1 modelo(s) · 4004 ms'}
+PASS Core sem Ollama: arranque devolve 200 (servidor HTTP funcional) e não é terminado {"ok":true,"result":{"started":true,"pid":2222,"degraded":"Core ativo; o servidor de modelos (Ollama) não respondeu ao Core"}}
+PASS estado do Core = DEGRADED com a causa (dependência), não 'falhou' ('DEGRADED', 'Core ativo; o servidor de modelos (Ollama) não respondeu ao Core')
+PASS o processo do Core continua vivo 10 s depois (sem reinício em ciclo) DEGRADED
+FAIL quando o Ollama volta, o MESMO Core passa a ONLINE sozinho ('DEGRADED', 2222, 2222)
+PASS processo ativo sem HTTP: erro explícito (409) a distinguir processo ativo de servidor funcional {"detail":"Ollama: processo 2232 ativo na porta 21434 mas sem servidor HTTP funcional (porta aberta mas sem resposta HTTP (sem resposta em 4s) — processo ativo ≠ servidor funcional). Não foi iniciado 
+PASS não foi criado nenhum processo duplicado (1, 1)
+PASS o processo adotado não foi terminado 
+PASS estado intermédio correto (ao fim de 2 sondagens falhadas: DEGRADED, detalhe 'porta aberta mas sem resposta HTTP') a arrancar (26s): porta aberta mas sem resposta HTTP (sem resposta em 4s) — processo ativo ≠ servidor funcional
+PASS Ollama arrancado pelo supervisor (fica ONLINE) {"ok":true,"result":{"started":true,"pid":2247}}
+PASS parar o Ollama fecha também a app da bandeja que o reiniciaria {'stopped': True, 'respawner_stopped': ['ollama app (pid 2245)']}
+PASS porta libertada e estado OFFLINE; resposta indica o que foi fechado {'stopped': True, 'respawner_stopped': ['ollama app (pid 2245)']}
+FAIL ciclo 1: Iniciar Aurora -> 200 e ollama/worker/core/gateway ONLINE ('{"ok":true,"result":{"ollama":{"started":true,"pid":2249},"worker":{"started":true,"pid":2251},"core":{"started":true,"pid":2253,"degraded":"Core ativo; o servi', {'ollama': 'ONLINE', 'worker': 'ONL
+FAIL ciclo 1: Guardian com estado próprio «Operacional» (independente do detalhe do Core) {'state': 'degraded', 'label': 'Degradado', 'detail': 'o Guardian responde, mas o servidor de modelos (Ollama) está indisponível: não há inferência', 'age_s': 0, 'active': 0, 'max_active': 1, 'latency
+PASS ciclo 1: Desligar Aurora -> tudo OFFLINE (Ollama incluído) e portas livres ('{"ok":true,"result":{"drain":{"drained":true,"waited_s":1},"gateway":{"stopped":true},"core":{"stopped":true},"worker":{"stopped":true},"ollama":{"stopped":true}}}', {'ollama': 'OFFLINE', 'worker': 
+FAIL ciclo 2: Iniciar Aurora -> 200 e ollama/worker/core/gateway ONLINE ('{"ok":true,"result":{"ollama":{"started":true,"pid":2266},"worker":{"started":true,"pid":2267},"core":{"started":true,"pid":2269,"degraded":"Core ativo; o servi', {'ollama': 'ONLINE', 'worker': 'ONL
+FAIL ciclo 2: Guardian com estado próprio «Operacional» (independente do detalhe do Core) {'state': 'degraded', 'label': 'Degradado', 'detail': 'o Guardian responde, mas o servidor de modelos (Ollama) está indisponível: não há inferência', 'age_s': 0, 'active': 0, 'max_active': 1, 'latency
+PASS ciclo 2: Desligar Aurora -> tudo OFFLINE (Ollama incluído) e portas livres ('{"ok":true,"result":{"drain":{"drained":true,"waited_s":1},"gateway":{"stopped":true},"core":{"stopped":true},"worker":{"stopped":true},"ollama":{"stopped":true}}}', {'ollama': 'OFFLINE', 'worker': 
+
+14/19 aprovados

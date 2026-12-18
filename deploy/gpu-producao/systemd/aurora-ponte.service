@@ -1,0 +1,9 @@
+[Unit]
+Description=Aurora ponte Ollama→vLLM para o qwen4 (127.0.0.1:11437); o resto e a reserva seguem para o Ollama
+After=network.target
+[Service]
+ExecStart=/usr/bin/python3 /opt/aurora-vllm/ponte_vllm.py
+Restart=always
+RestartSec=3
+[Install]
+WantedBy=multi-user.target

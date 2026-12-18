@@ -1,0 +1,71 @@
+{
+  "state": "MULTIAGENT_V1_CONTROLLED_LAB_PASS",
+  "source_zip_sha256": "cbeb4019e9ff49dced6827d778bc1b176ba723e5748c49fb98e6b61f9d595e25",
+  "environment": {
+    "platform": "Linux",
+    "python": "3.13.5"
+  },
+  "tests": {
+    "new": 15,
+    "regressions": 15,
+    "passed": 30,
+    "total": 30,
+    "commands": [
+      "python -m unittest -v test_rc_multiagent test_rc_agent test_rc_identity test_rc_conversation"
+    ],
+    "details": [
+      "test_abstention_does_not_save_partial_plan (test_rc_multiagent.MultiagentTests.test_abstention_does_not_save_partial_plan) ... ok",
+      "test_budget_rejects_excess_steps (test_rc_multiagent.MultiagentTests.test_budget_rejects_excess_steps) ... ok",
+      "test_credential_revoked_during_inference (test_rc_multiagent.MultiagentTests.test_credential_revoked_during_inference) ... ok",
+      "test_duplicate_json_rejected (test_rc_multiagent.MultiagentTests.test_duplicate_json_rejected) ... ok",
+      "test_http_isolation_backup_and_resume (test_rc_multiagent.MultiagentTests.test_http_isolation_backup_and_resume) ... ok",
+      "test_http_revocation_during_team_proposal (test_rc_multiagent.MultiagentTests.test_http_revocation_during_team_proposal) ... ok",
+      "test_internal_dependency_renamed (test_rc_multiagent.MultiagentTests.test_internal_dependency_renamed) ... ok",
+      "test_librarian_missing_skill_stops_team (test_rc_multiagent.MultiagentTests.test_librarian_missing_skill_stops_team) ... ok",
+      "test_proposal_separate_calls_and_no_tool_execution (test_rc_multiagent.MultiagentTests.test_proposal_separate_calls_and_no_tool_execution) ... ok",
+      "test_real_tools_one_step_and_recovery (test_rc_multiagent.MultiagentTests.test_real_tools_one_step_and_recovery) ... ok",
+      "test_reject_invalid_delegation_metadata (test_rc_multiagent.MultiagentTests.test_reject_invalid_delegation_metadata) ... ok",
+      "test_scope_abstains_without_inference (test_rc_multiagent.MultiagentTests.test_scope_abstains_without_inference) ... ok",
+      "test_separate_capability_schemas (test_rc_multiagent.MultiagentTests.test_separate_capability_schemas) ... ok",
+      "test_specialist_cannot_use_another_roles_tool (test_rc_multiagent.MultiagentTests.test_specialist_cannot_use_another_roles_tool) ... ok",
+      "test_unavailable_or_duplicate_role_rejected (test_rc_multiagent.MultiagentTests.test_unavailable_or_duplicate_role_rejected) ... ok",
+      "test_abstention_stops_following_steps (test_rc_agent.AgentTests.test_abstention_stops_following_steps) ... ok",
+      "test_concurrent_recovery_does_not_duplicate_committed_read (test_rc_agent.AgentTests.test_concurrent_recovery_does_not_duplicate_committed_read) ... ok",
+      "test_interruption_rolls_back_step_and_resumes (test_rc_agent.AgentTests.test_interruption_rolls_back_step_and_resumes) ... ok",
+      "test_planner_abstains_without_execution (test_rc_agent.AgentTests.test_planner_abstains_without_execution) ... ok",
+      "test_planner_cannot_propose_tool_outside_authorized_catalog (test_rc_agent.AgentTests.test_planner_cannot_propose_tool_outside_authorized_catalog) ... ok",
+      "test_rejects_forward_refs_unknown_tools_and_oversized_plans (test_rc_agent.AgentTests.test_rejects_forward_refs_unknown_tools_and_oversized_plans) ... ok",
+      "test_resume_real_research_and_science_with_dependency (test_rc_agent.AgentTests.test_resume_real_research_and_science_with_dependency) ... ok",
+      "test_retry_budget_persists_through_restart (test_rc_agent.AgentTests.test_retry_budget_persists_through_restart) ... ok",
+      "test_scope_and_owner_checked_before_tools (test_rc_agent.AgentTests.test_scope_and_owner_checked_before_tools) ... ok",
+      "test_expiry_and_token_persisted_only_as_digest (test_rc_identity.IdentityTests.test_expiry_and_token_persisted_only_as_digest) ... ok",
+      "test_rotation_revocation_and_no_token_reuse (test_rc_identity.IdentityTests.test_rotation_revocation_and_no_token_reuse) ... ok",
+      "test_unknown_scope_rejected_and_separate_workspace_locations (test_rc_identity.IdentityTests.test_unknown_scope_rejected_and_separate_workspace_locations) ... ok",
+      "test_changed_credential_cannot_commit_turn (test_rc_conversation.ConversationTests.test_changed_credential_cannot_commit_turn) ... ok",
+      "test_isolated_history_survives_reopen (test_rc_conversation.ConversationTests.test_isolated_history_survives_reopen) ... ok",
+      "test_stale_revision_does_not_invoke_inference (test_rc_conversation.ConversationTests.test_stale_revision_does_not_invoke_inference) ... ok"
+    ]
+  },
+  "benchmark_harness": {
+    "passed": 4,
+    "total": 4,
+    "mock_inference_calls": 8,
+    "mode": "controlled inference, real HTTP and tools, not live model benchmark"
+  },
+  "javascript_syntax": "PASS",
+  "full_baseline": {
+    "tests_reported_run": 78,
+    "errors": 31,
+    "wasmtime_missing_errors": 30,
+    "windows_environment_missing_errors": 1,
+    "status": "ENVIRONMENT_BLOCKED"
+  },
+  "browser": {
+    "status": "BLOCKED",
+    "reason": "Chromium ERR_BLOCKED_BY_ADMINISTRATOR on loopback; no browser test approval"
+  },
+  "live_inference_tested": false,
+  "production_ready": false,
+  "engineering_verified": false,
+  "autonomous_learning_verified": false
+}

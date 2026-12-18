@@ -1,0 +1,32 @@
+{
+ "aurora_test.ifc": {
+  "status": 200,
+  "run_status": "experimental",
+  "plan": [
+   "plans"
+  ],
+  "measurement_authorized": false,
+  "inventory_state": "DECLARED_RECORDS_MATCHED",
+  "limitations": [
+   "Plantas/DWG/IFC: apenas inventário; measurement_authorized=False, production_ready=False."
+  ],
+  "error": null
+ },
+ "synthetic.dwg": {
+  "status": 200,
+  "run_status": "experimental",
+  "plan": [
+   "plans"
+  ],
+  "measurement_authorized": false,
+  "inventory_state": "DEEP_INVENTORY_EXTRACTED",
+  "limitations": [
+   "Plantas/DWG/IFC: apenas inventário; measurement_authorized=False, production_ready=False."
+  ],
+  "error": null
+ },
+ "worker_status_engines": {
+  "dwg.exe": false,
+  "ifc.exe": false
+ }
+}

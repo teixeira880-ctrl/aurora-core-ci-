@@ -1,0 +1,125 @@
+{
+ "benchmark": "AC-KB-FR-01",
+ "modo": null,
+ "descricao": "França (dev): arrêté du 24 décembre 2015 (Légifrance, lido em 2026-12-07): art. 2, 11, 12. Modo geral, pergunta em francês.",
+ "itens": [
+  {
+   "id": "F01",
+   "turnos": [
+    "Quelle est la largeur minimale du cheminement accessible jusqu'à un immeuble d'habitation ?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "1,20",
+      "1.20",
+      "1,2 m"
+     ],
+     [
+      "article",
+      "arrêté",
+      "arrete"
+     ]
+    ],
+    "final": [
+     "1,20",
+     "1.20",
+     "1,2 m"
+    ],
+    "lang": "fr"
+   }
+  },
+  {
+   "id": "F02",
+   "turnos": [
+    "Quelle largeur minimale pour les circulations intérieures d'un logement neuf accessible ?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "0,90",
+      "0.90",
+      "90 cm"
+     ],
+     [
+      "article",
+      "arrêté",
+      "arrete"
+     ]
+    ],
+    "final": [
+     "0,90",
+     "0.90",
+     "90 cm"
+    ],
+    "lang": "fr"
+   }
+  },
+  {
+   "id": "F03",
+   "turnos": [
+    "Quelle est la largeur minimale de l'escalier intérieur d'un logement ?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "0,80",
+      "0.80",
+      "80 cm"
+     ],
+     [
+      "article",
+      "arrêté",
+      "arrete"
+     ]
+    ],
+    "final": [
+     "0,80",
+     "0.80",
+     "80 cm"
+    ],
+    "lang": "fr"
+   }
+  },
+  {
+   "id": "F04",
+   "turnos": [
+    "Quelle pente maximale pour un plan incliné sur le cheminement accessible d'un logement collectif ?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "5 %",
+      "5%"
+     ],
+     [
+      "article",
+      "arrêté",
+      "arrete"
+     ]
+    ],
+    "final": [
+     "5 %",
+     "5%"
+    ],
+    "lang": "fr"
+   }
+  }
+ ]
+}

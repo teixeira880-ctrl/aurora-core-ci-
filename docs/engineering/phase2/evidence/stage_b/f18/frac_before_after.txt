@@ -1,0 +1,4 @@
+python 3.12.3
+BEFORE (plain Fraction, as frac() did): Fraction('1e10000000') parse s=7.997
+BEFORE: one arithmetic op on it s=0.015
+AFTER: worker.frac('1e10000000') -> exponent out of range s=0.00002

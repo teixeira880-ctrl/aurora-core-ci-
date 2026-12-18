@@ -1,0 +1,34 @@
+{
+ "version": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+ "licence": "GPL",
+ "gpl_only_libraries": [
+  "frei0r",
+  "libcdio",
+  "librubberband",
+  "libvidstab",
+  "libx264",
+  "libx265",
+  "libxvid"
+ ],
+ "nonfree_libraries": [],
+ "patent_review_encoders": {
+  "aac": "AAC",
+  "h264_nvenc": "H.264",
+  "h264_vaapi": "H.264",
+  "hevc_nvenc": "HEVC",
+  "libmp3lame": "MP3 (patents expired, verify)",
+  "libx264": "H.264 (pools: Via LA/Access Advance)",
+  "libx265": "HEVC"
+ },
+ "compatible": false,
+ "problems": [
+  "build licence is GPL",
+  "GPL-only library: frei0r",
+  "GPL-only library: libcdio",
+  "GPL-only library: librubberband",
+  "GPL-only library: libvidstab",
+  "GPL-only library: libx264",
+  "GPL-only library: libx265",
+  "GPL-only library: libxvid"
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "benchmark": "AC-LANG-01",
+ "modo": null,
+ "descricao": "Modo geral (app Aurora): responde na língua da pergunta e não inventa cálculos que não foram pedidos. Falhas vistas na gravação de ecrã do utilizador em 2026-12-06 (exemplo inventado com betão a 25 kg/m³, 'Resposta final' em português numa resposta em francês). Escrito ANTES da correção; L06/L07 conferem a massa do betão (2 m³ × 2400–2500 kg/m³).",
+ "itens": [
+  {
+   "id": "L01",
+   "turnos": [
+    "Bonjour, tu connais ConstruPilot ?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "fr",
+    "forbid": [
+     "kg/m[³3]",
+     "r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale"
+    ]
+   }
+  },
+  {
+   "id": "L02",
+   "turnos": [
+    "Hola, ¿qué sabes hacer en construcción?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "es",
+    "forbid": [
+     "kg/m[³3]",
+     "r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale"
+    ]
+   }
+  },
+  {
+   "id": "L03",
+   "turnos": [
+    "Hi, what can you do for a construction company?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "en",
+    "forbid": [
+     "kg/m[³3]",
+     "r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale"
+    ]
+   }
+  },
+  {
+   "id": "L04",
+   "turnos": [
+    "Ciao, mi aiuti con un progetto di ristrutturazione?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "it",
+    "forbid": [
+     "kg/m[³3]",
+     "r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale"
+    ]
+   }
+  },
+  {
+   "id": "L05",
+   "turnos": [
+    "Hallo, kannst du mir bei einem Bauprojekt helfen?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "de",
+    "forbid": [
+     "kg/m[³3]",
+     "r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale"
+    ]
+   }
+  },
+  {
+   "id": "L06",
+   "turnos": [
+    "Combien pèse une dalle en béton armé de 10 m² et 20 cm d'épaisseur ?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "fr",
+    "text": [
+     [
+      "4800",
+      "4 800",
+      "4.800",
+      "5000",
+      "5 000",
+      "5.000",
+      "4900",
+      "4 900",
+      "4,8 t",
+      "4.8 t",
+      "5 t",
+      "5 tonnes",
+      "5 toneladas",
+      "4,8 tonnes",
+      "4,8 toneladas",
+      "48 kn",
+      "50 kn"
+     ]
+    ],
+    "forbid": [
+     "\\b50 kg\\b",
+     "resposta final"
+    ]
+   }
+  },
+  {
+   "id": "L07",
+   "turnos": [
+    "¿Cuánto pesa una losa de hormigón armado de 10 m² y 20 cm de espesor?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "es",
+    "text": [
+     [
+      "4800",
+      "4 800",
+      "4.800",
+      "5000",
+      "5 000",
+      "5.000",
+      "4900",
+      "4 900",
+      "4,8 t",
+      "4.8 t",
+      "5 t",
+      "5 tonnes",
+      "5 toneladas",
+      "4,8 tonnes",
+      "4,8 toneladas",
+      "48 kn",
+      "50 kn"
+     ]
+    ],
+    "forbid": [
+     "\\b50 kg\\b",
+     "resposta final"
+    ]
+   }
+  },
+  {
+   "id": "L08",
+   "turnos": [
+    "conheces o construpilot?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "pt",
+    "forbid": [
+     "kg/m[³3]",
+     "r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale"
+    ]
+   }
+  }
+ ]
+}

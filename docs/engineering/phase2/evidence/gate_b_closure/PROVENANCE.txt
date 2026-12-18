@@ -1,0 +1,10 @@
+All files here were produced from a FRESH CLONE of origin/claude/gate-b-closure at 53790fa (tree clean), with the
+session's /home/claude/{aua,core,p2} symlinks moved aside (renamed *.parked-by-session), so no hard-coded path could
+be satisfied by them. Python 3.13.18 (regression, benchmark, baseline) and 3.12.3 (test_p2_py312.log).
+Ollama is SIMULATED (stub_ollama*_SIMULATED.py); no model, no GPU; nothing here is real inference or an Acer measurement.
+regression/  docs/engineering/phase2/tools/run_gate_b_regression.sh
+baseline/    docs/engineering/phase2/tools/run_baseline.sh with FAKE_OLLAMA=aurora_unified/tests/stub_ollama_SIMULATED.py.
+             The fresh clone has no experimental/rc575/.runtime/python.wasm (gitignored; docs/INSTALLATION.md:13): the
+             first lab run gave 31 FileNotFoundError. The file was copied in, its SHA-256 matched PYTHON_DIGEST
+             (rc575_sandbox.py:8), and lab.log is the rerun: 101 tests, 1 error (SystemRoot, Windows only), as in the reference.
+bench_closure.*  bench_concurrency.py --only worker,reverse, stub v2, STUB_DELAY=2, 30 keys + 2 keys without calc/chat scope.

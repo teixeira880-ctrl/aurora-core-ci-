@@ -1,0 +1,8 @@
+OK   rollback: chave escrita pela nova autentica na anterior {"found": true, "state": "active", "scopes": ["chat", "vision"], "engines": ["chat", "video", "imagegen"], "daily_requests": 50, "rev_state": "revoked", "day_requests": 1}
+OK   rollback: scopes, motores e limites preservados {"found": true, "state": "active", "scopes": ["chat", "vision"], "engines": ["chat", "video", "imagegen"], "daily_requests": 50, "rev_state": "revoked", "day_requests": 1}
+OK   rollback: uso registado pela nova conta na anterior {"found": true, "state": "active", "scopes": ["chat", "vision"], "engines": ["chat", "video", "imagegen"], "daily_requests": 50, "rev_state": "revoked", "day_requests": 1}
+OK   rollback: revogação feita na nova continua a valer {"found": true, "state": "active", "scopes": ["chat", "vision"], "engines": ["chat", "video", "imagegen"], "daily_requests": 50, "rev_state": "revoked", "day_requests": 1}
+OK   voltar a avançar: chave escrita pela anterior autentica na nova {"found": true, "state": "active", "scopes": ["chat", "vision"], "engines": ["chat"], "daily_requests": 50, "rev_state": "revoked", "day_requests": 1}
+OK   voltar a avançar: chave original continua válida {"found": true, "state": "active", "scopes": ["chat", "vision"], "engines": ["chat", "video", "imagegen"], "daily_requests": 50, "rev_state": "revoked", "day_requests": 1}
+pasta de dados do ensaio: <tmp>
+comando: python3 ops/rollback_rehearsal.py <phase2 @ e3ddc19> <producao bbbf1bc>

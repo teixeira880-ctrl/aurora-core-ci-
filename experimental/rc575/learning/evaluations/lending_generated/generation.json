@@ -1,0 +1,7 @@
+{
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "modules": {
+    "policy": "ef74530b28a1055c9b081bc3e0d2ede3b3d4958ecd61c38d760624ac49f53070",
+    "app": "242c634680cbac3dfd2938389b2f991bcff2b3ce9c2c8b517151ac8e3c78999f"
+  }
+}

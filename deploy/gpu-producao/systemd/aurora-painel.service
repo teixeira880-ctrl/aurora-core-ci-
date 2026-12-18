@@ -1,0 +1,6 @@
+[Unit]
+Description=Aurora painel de pedidos e alertas
+[Service]
+Type=oneshot
+Environment=AURORA_GPU_EUR_HORA=2.73 AURORA_ORCAMENTO_DIA=80
+ExecStart=/usr/bin/python3 /opt/aurora/painel/painel.py 14

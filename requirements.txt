@@ -1,0 +1,16 @@
+# Direct dependencies from the Windows source installation, with pypdf updated for clean installs.
+fastapi==0.165.0
+# fastapi 0.165.0 telemetry calls opentelemetry._logs.get_logger() with positional args; opentelemetry-api 1.46.0 made them
+# keyword-only -> TypeError on every request (CI run 47393786321, 63 errors). Reproduced in a clean venv; 1.45.3 passes.
+opentelemetry-api<1.46
+httpx==0.29.0
+numpy==2.5.5
+pillow==13.0.0
+psutil==7.2.2
+pydantic==2.14.4
+pypdf==7.2.0
+# PDFium binding for the production PDF route (worker op pdf.read); moved from requirements-lab.txt in Phase IV.
+# Licence and security review: docs/construction-360/licences/REVISAO_PYPDFIUM2.md. Not approved for commercial use until the owner signs it.
+pypdfium2==5.15.2
+rank-bm25==0.2.2
+uvicorn==0.55.0

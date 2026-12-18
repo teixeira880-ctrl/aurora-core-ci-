@@ -1,0 +1,8 @@
+{
+  "profile": "diagnostic repair",
+  "model": "qwen2.5-coder:7b",
+  "stage": "policy",
+  "status": "generation_timeout",
+  "http_timeout_seconds": 90,
+  "http_checks_run": 0
+}

@@ -1,0 +1,130 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-DIAG-07",
+   "id": "05-P10",
+   "area": "Medições",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58000,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor paredes_compartimento): perimetro_m = 15; area_bruta_m2 = 39; area_vaos_m2 = 4; area_liquida_paredes_m2 = 35.\n\nDado:  \n- Dimensões do quarto: 4 m (comprimento) × 3,5 m (largura)  \n- Pé-direito: 2,60 m (não utilizado diretamente na área líquida de paredes)  \n- Porta: 0,80 m × 2,00 m  \n- Janelas: duas, cada uma de 1,20 m × 1,00 m  \n\nÁrea bruta das paredes (perímetro × pé-direito):  \nPerímetro do quarto = 2 × (4 + 3,5) = 2 × 7,5 = 15 m  \nÁrea bruta das paredes = perímetro × pé-direito = 15 × 2,60 = 39,00 m²  \n\nÁrea das aberturas (porta + janelas):  \nÁrea da porta = 0,80 × 2,00 = 1,60 m²  \nÁrea de uma janela = 1,20 × 1,00 = 1,20 m²  \nÁrea de duas janelas = 2 × 1,20 = 2,40 m²  \nTotal de aberturas = 1,60 + 2,40 = 4,00 m²  \n\nÁrea líquida das paredes = área bruta – área das aberturas  \n= 39,00 – 4,00 = 35,00 m²  \n\nResposta final: 35,00 m²",
+   "calc_engine": "paredes_compartimento",
+   "calc_params": {
+    "comprimento_m": 4,
+    "largura_m": 3.5,
+    "pe_direito_m": 2.6,
+    "vaos": [
+     [
+      0.8,
+      2.0,
+      1
+     ],
+     [
+      1.2,
+      1.0,
+      2
+     ]
+    ],
+    "incluir_teto": null
+   },
+   "limitations": [
+    "Valores de paredes_compartimento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-07",
+   "id": "05-P10",
+   "area": "Medições",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54313,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor paredes_compartimento): perimetro_m = 15; area_bruta_m2 = 39; area_vaos_m2 = 4; area_liquida_paredes_m2 = 35.\n\nDado:  \n- Dimensões do quarto: 4 m (comprimento) × 3,5 m (largura)  \n- Pé-direito: 2,60 m (não utilizado diretamente na área líquida de paredes)  \n- Porta: 0,80 m × 2,00 m  \n- Janelas: duas, cada uma de 1,20 m × 1,00 m  \n\nÁrea bruta das paredes (perímetro × pé-direito):  \nPerímetro do quarto = 2 × (4 + 3,5) = 2 × 7,5 = 15 m  \nÁrea bruta das paredes = perímetro × pé-direito = 15 × 2,60 = 39,00 m²  \n\nÁrea das aberturas (porta + janelas):  \nÁrea da porta = 0,80 × 2,00 = 1,60 m²  \nÁrea de uma janela = 1,20 × 4,00 = 1,20 × 1,00 = 1,20 m²  \nÁrea de duas janelas = 2 × 1,20 = 2,40 m²  \nÁrea total das aberturas = 1,60 + 2,40 = 4,00 m²  \n\nÁrea líquida das paredes = área bruta – área das aberturas  \n= 39,00 – 4,00 = 35,00 m²  \n\nResposta final: 35,00 m²",
+   "calc_engine": "paredes_compartimento",
+   "calc_params": {
+    "comprimento_m": 4,
+    "largura_m": 3.5,
+    "pe_direito_m": 2.6,
+    "vaos": [
+     [
+      0.8,
+      2.0,
+      1
+     ],
+     [
+      1.2,
+      1.0,
+      2
+     ]
+    ],
+    "incluir_teto": null
+   },
+   "limitations": [
+    "Valores de paredes_compartimento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-07",
+   "id": "04-P20",
+   "area": "Acabamentos",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58875,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor paredes_compartimento): perimetro_m = 18; area_bruta_m2 = 48,6; area_vaos_m2 = 3,69; area_liquida_paredes_m2 = 44,91.\n\nDados fornecidos:  \n- Dimensões da sala: 5 m (comprimento) × 4 m (largura)  \n- Pé-direito: 2,70 m (não relevante para área de paredes)  \n- Porta: 0,90 m × 2,10 m  \n- Janela: 1,50 m × 1,20 m  \n\nCálculo da área total das paredes:  \nAs paredes têm 4 lados:  \n- Duas paredes de 5 m × 2,70 m  \n- Duas paredes de 4 m × 2,70 m  \n\nÁrea total das paredes:  \n= 2 × (5 × 2,70) + 2 × (4 × 2,70)  \n= 2 × 13,50 + 2 × 5,40  \n= 27,00 + 10,80  \n= 37,80 m²  \n\nÁrea da porta:  \n= 0,90 × 2,10 = 1,89 m²  \n\nÁrea da janela:  \n= 1,50 × 1,20 = 1,80 m²  \n\nÁrea total a descontar (porta + janela):  \n= 1,89 + 1,80 = 3,69 m²  \n\nÁrea líquida das paredes a pintar:  \n= 37,80 – 3,69 = 34,11 m²  \n\nResposta final: 34,11 m²",
+   "calc_engine": "paredes_compartimento",
+   "calc_params": {
+    "comprimento_m": 5,
+    "largura_m": 4,
+    "pe_direito_m": 2.7,
+    "vaos": [
+     [
+      0.9,
+      2.1,
+      1
+     ],
+     [
+      1.5,
+      1.2,
+      1
+     ]
+    ],
+    "incluir_teto": null
+   },
+   "limitations": [
+    "Valores de paredes_compartimento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  }
+ ]
+}

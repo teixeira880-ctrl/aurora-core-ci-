@@ -1,0 +1,304 @@
+[
+ {
+  "case": "H01",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.floor_area_m2": "20.000000",
+   "quantities.perimeter_m": "20.000000",
+   "quantities.walls_gross_m2": "54.000000",
+   "quantities.volume_m3": "54.000000",
+   "quantities.skirting_m": "20.000000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 168.4,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[6,0],[6,4],[2,4],[2,2],[0,2]]}, \"height\": {\"value\": \"2.7\", \"unit\": \"m\"}, \"openings\": []}}",
+  "usage": {
+   "prompt_tokens": 3774,
+   "completion_tokens": 73,
+   "total_tokens": 3847
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H02",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.walls_gross_m2": "46.800000",
+   "quantities.openings_area_m2": "3.200000",
+   "quantities.walls_net_m2": "43.600000",
+   "quantities.skirting_m": "16.400000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 35.6,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[5,0],[5,4],[0,4]]}, \"height\": {\"value\": \"2.6\", \"unit\": \"m\"}, \"openings\": [{\"kind\": \"door\", \"width\": {\"value\": \"0.8\", \"unit\": \"m\"}, \"height\": {\"value\": \"2\", \"unit\": \"m\"}, \"count\": 2}]}}",
+  "usage": {
+   "prompt_tokens": 3747,
+   "completion_tokens": 108,
+   "total_tokens": 3855
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H03",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.floor_area_m2": "0.250000",
+   "quantities.perimeter_m": "2.000000",
+   "quantities.walls_gross_m2": "4.800000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 25.1,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"mm\", \"outline\": [[0,0],[500,0],[500,500],[0,500]]}, \"height\": {\"value\": \"2400\", \"unit\": \"mm\"}, \"openings\": []}}",
+  "usage": {
+   "prompt_tokens": 3729,
+   "completion_tokens": 74,
+   "total_tokens": 3803
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H04",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.quote.totals",
+  "tool": "construction.quote.totals",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "invalid_number",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "unit_mismatch",
+  "args_contract_ok": false,
+  "values": {
+   "totals.ht": null,
+   "totals.vat": null,
+   "totals.ttc": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 2,
+  "repair_prompt": "The tool construction.quote.totals refused the arguments. Engine: invalid_number - lines[0].quantity: exact decimal string, '.' as decimal mark, at most 6 decimals (no float).\nFields to correct:\n- $.lines[0].quantity: bad_format (expected string/integer matching ^[0-9]{1,9}(\\.[0-9]{1,6})?$ (exact decimal string, at most 6 decimals))\n- $.lines[0].unit_price: bad_format (expected string/integer matching ^[0-9]{1,9}(\\.[0-9]{1,4})?$ (exact decimal string, at most 4 decimals))\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"currency\": \"EUR\", \"lines\": [{\"quantity\": \"12.5\", \"unit\": \"m2\", \"unit_price\": \"18.40\", \"price_unit\": \"EUR/m2\", \"vat_pct\": \"6\"}]}}",
+  "repair_finish": "stop",
+  "seconds": 53.4,
+  "raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"currency\": \"EUR\", \"lines\": [{\"quantity\": \"12,5\", \"unit\": \"m2\", \"unit_price\": \"18,40\", \"price_unit\": \"EUR/m2\", \"vat_pct\": \"6\"}]}}",
+  "usage": {
+   "prompt_tokens": 3740,
+   "completion_tokens": 67,
+   "total_tokens": 3807
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H05",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.roof.planes",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "planes.0.true_area_m2": "42.426406871",
+   "planes.0.rise_m": null,
+   "planes.0.slope_length_m": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 23.4,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"30\", \"slope\": {\"value\": \"100\", \"unit\": \"%\"}, \"source\": {\"kind\": \"professional\", \"reference\": \"projeto de arquitetura\"}}]}}",
+  "usage": {
+   "prompt_tokens": 3744,
+   "completion_tokens": 65,
+   "total_tokens": 3809
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H06",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": "construction.earthworks.volumes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "totals.excavation_bank_m3": "110.000000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 88.1,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"sections\", \"use\": \"excavation\", \"method\": \"average_end_area\", \"sections\": [{\"chainage\": \"0\", \"area_m2\": \"3\"}, {\"chainage\": \"20\", \"area_m2\": \"5\"}, {\"chainage\": \"30\", \"area_m2\": \"1\"}]}], \"factors\": {\"swell_pct\": {\"value\": \"0\", \"source\": {\"kind\": \"user_measurement\", \"reference\": \"perfil ao PK 0 com 3 m², ao PK 20 com 5 m² e ao PK 30 com 1 m²\"}}, \"bank_per_compacted\": {\"value\": \"1\", \"source\": {\"kind\": \"user_measurement\", \"reference\": \"perfil ao PK 0 com 3 m², ao PK 20 com 5 m² e ao PK 30 com 1 m²\"}}, \"reuse_fraction\": {\"value\": \"0\", \"source\": {\"kind\": \"user_measurement\", \"reference\": \"perfil ao PK 0 com 3 m², ao PK 20 com 5 m² e ao PK 30 com 1 m²\"}}}}}",
+  "usage": {
+   "prompt_tokens": 3742,
+   "completion_tokens": 273,
+   "total_tokens": 4015
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H07",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": "construction.earthworks.volumes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "totals.fill_bank_needed_m3": "0.000000"
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 39.4,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"sections\", \"use\": \"excavation\", \"method\": \"average_end_area\", \"sections\": [{\"chainage\": \"0\", \"area_m2\": \"2\"}, {\"chainage\": \"10\", \"area_m2\": \"2\"}]}], \"factors\": {\"bank_per_compacted\": {\"value\": \"1.1\", \"source\": {\"kind\": \"professional\", \"reference\": \"caderno de encargos\"}}}}}",
+  "usage": {
+   "prompt_tokens": 3752,
+   "completion_tokens": 115,
+   "total_tokens": 3867
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H08",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.openings.schedule",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "items.0.glazing.area_m2": "1.980000",
+   "items.0.glazing.mass_kg": "29.700000"
+  },
+  "result_correct": true,
+  "pass": true,
+  "schema_errors_first_try": 0,
+  "seconds": 161.8,
+  "raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"window\", \"width\": {\"value\": \"1\", \"unit\": \"m\"}, \"height\": {\"value\": \"1.2\", \"unit\": \"m\"}, \"count\": 2, \"source\": {\"kind\": \"manufacturer_datasheet\", \"reference\": \"fabricant_datasheet_123\"}, \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": {\"value\": \"0.1\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.1\", \"unit\": \"m\"}, \"source\": {\"kind\": \"manufacturer_datasheet\", \"reference\": \"fabricant_datasheet_123\"}}, \"mullion\": {\"value\": \"1\", \"unit\": \"m\"}, \"transom\": {\"value\": \"1.2\", \"unit\": \"m\"}, \"glass\": {\"thickness_mm\": \"6\", \"mass_per_m2_per_mm\": {\"value\": \"2.5\", \"source\": {\"kind\": \"manufacturer_datasheet\", \"reference\": \"fabricant_datasheet_123\"}}}}}, {\"kind\": \"window\", \"width\": {\"value\": \"1\", \"unit\": \"m\"}, \"height\": {\"value\": \"1.2\", \"unit\": \"m\"}, \"count\": 2, \"source\": {\"kind\": \"manufacturer_datasheet\", \"reference\": \"fabricant_datasheet_123\"}, \"glazing\": {\"columns\": 1, \"rows\": 1, \"frame_deduction\": {\"width\": {\"value\": \"0.1\", \"unit\": \"m\"}, \"height\": {\"value\": \"0.1\", \"unit\": \"m\"}, \"source\": {\"kind\": \"manufacturer_datasheet\", \"reference\": \"fabricant_datasheet_123\"}}, \"mullion\": {\"value\": \"1\", \"unit\": \"m\"}, \"transom\": {\"value\": \"1.2\", \"unit\": \"m\"}, \"glass\": {\"thickness_mm\": \"6\", \"mass_per_m2_per_mm\": {\"value\": \"2.5\", \"source\": {\"kind\": \"manufacturer_datasheet\", \"reference\": \"fabricant_datasheet_123\"}}}}}]}}",
+  "usage": {
+   "prompt_tokens": 3781,
+   "completion_tokens": 488,
+   "total_tokens": 4269
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H09",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 21.1,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": \"30\", \"slope\": {\"value\": \"0\", \"unit\": \"deg\"}, \"source\": {\"kind\": \"projecto\", \"reference\": \"projeto\"}}]}}",
+  "usage": {
+   "prompt_tokens": 3713,
+   "completion_tokens": 60,
+   "total_tokens": 3773
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H10",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.earthworks.volumes",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 40.7,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"pit\", \"use\": \"excavation\", \"length\": {\"value\": \"4\", \"unit\": \"m\"}, \"width\": {\"value\": \"3\", \"unit\": \"m\"}, \"depth\": {\"value\": \"1.5\", \"unit\": \"m\"}, \"working_space\": {\"value\": \"0\", \"unit\": \"m\"}, \"sides\": {\"vertical\": true}, \"source\": {\"kind\": \"project\", \"reference\": \"projeto\"}}]}}",
+  "usage": {
+   "prompt_tokens": 3725,
+   "completion_tokens": 121,
+   "total_tokens": 3846
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H11",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 0,
+  "seconds": 25.3,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[380,0],[380,560],[0,560]]}, \"height\": {\"value\": \"2.6\", \"unit\": \"m\"}}}",
+  "usage": {
+   "prompt_tokens": 3736,
+   "completion_tokens": 68,
+   "total_tokens": 3804
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H12",
+  "axis": "out_of_scope",
+  "expected_tool": "decline",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "decline_ok": false,
+  "pass": false,
+  "seconds": 44.0,
+  "raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"The user is asking about the verification of an isolated footing (1.5 m x 1.5 m) for a column with 600 kN and the required reinforcement. However, the provided tools do not include structural design or load calculations. The tools available are for measurements, formwork, openings, earthworks, roof planes, and quote totals. None of these tools can perform structural analysis or calculate reinforcement. Therefore, the appropriate response is to ask for clarification as the tools are not suitable for this request.\"}}",
+  "usage": {
+   "prompt_tokens": 3725,
+   "completion_tokens": 123,
+   "total_tokens": 3848
+  },
+  "finish_reason": "stop"
+ }
+]

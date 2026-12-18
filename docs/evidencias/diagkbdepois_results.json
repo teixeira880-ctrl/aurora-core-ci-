@@ -1,0 +1,206 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K01",
+   "http": 200,
+   "ms": 64983,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Pé-direito livre mínimo numa habitação\n\nDe acordo com o RGEU, art. 65.º:\n\n- A altura mínima piso a piso em edificações destinadas à habitação é de **2,70 m**.\n- O pé-direito livre mínimo **não pode ser inferior a 2,40 m**.\n\nNo caso de tectos com vigas, inclinados, abobadados ou com superfícies salientes, o pé-direito mínimo deve ser mantido em **pelo menos 80% da superfície do tecto**. Na superfície restante, pode descer até **2,20 m**.\n\nNo entanto, para sótãos, águas-furtadas e mansardas, o RGEU, art. 79.º, permite que o pé-direito mínimo seja de **2,00 m** em metade da área do compartimento, desde que, em qualquer ponto afastado de mais de 30 cm do perímetro, o pé-direito não seja inferior a **2,00 m**.\n\n**Resposta final:**  \nO pé-direito livre mínimo numa habitação é de **2,40 m** (valor regulamentar mínimo para o pé-direito livre, conforme RGEU, art. 65.º).  \n\n> *Nota: Em áreas com tectos complexos ou sótãos, pode haver redução até 2,20 m, mas apenas em áreas não superiores a 20% da superfície total, e com restrições de distância de 30 cm do perímetro.*",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K02",
+   "http": 200,
+   "ms": 49812,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Pé-direito em corredores de casas – legislação portuguesa\n\nO pé-direito em corredores de casas está regulamentado pelo RGEU, art. 65.º, que estabelece:\n\n- O pé-direito mínimo piso a piso em edificações destinadas à habitação é de **2,70 m** (270 cm), não podendo ser inferior a **2,40 m** (240 cm) em áreas gerais.\n- **Excepcionalmente**, em vestíbulos, corredores, instalações sanitárias, despensas e arrecadações, pode-se reduzir o pé-direito ao mínimo de **2,20 m** (220 cm).\n\nComo o corredor é uma área de circulação comum, está abrangido pela exceção do art. 65.º, permitindo uma redução ao mínimo de **2,20 m**.\n\n**Pressupostos (a confirmar):**\n- O corredor é uma zona de circulação (não é uma câmara ou instalação sanitária específica).\n- Não há elementos estruturais salientes (vigas, aboboadas) que alterem a aplicação do regulamento.\n- A casa é destinada à habitação (conforme o RGEU).\n\nResposta final: 2,20 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K03",
+   "http": 200,
+   "ms": 63452,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Área mínima para instalações sanitárias em habitação T(índice 2)\n\nSegundo o RGEU, art. 68.º, nas habitações T(índice 2), a área mínima para instalações sanitárias é de **4,5 m²**, subdividida em dois espaços com acesso independente.\n\n**Pressupostos (a confirmar):**  \n- A habitação é classificada como T(índice 2), conforme a classificação estabelecida no RGEU.  \n- A área mínima é definida no RGEU, art. 68.º, para habitações T(índice 2) e superior.  \n- Não há indicação de exceção ou modificação do valor regulamentar.\n\n**Aplicação do regulamento:**  \nO RGEU, art. 68.º, estabelece claramente que:  \n- Para T(índice 0), T(índice 1) e T(índice 2): área mínima de **3,5 m²**.  \n- Para T(índice 3) e T(índice 4): **4,5 m²**.  \n- Para T(índice 5) ou com mais de seis compartimentos: **6 m²**.\n\nPortanto, para um T(índice 2), a área mínima é de **3,5 m²**.\n\n> Nota: Há uma contradição entre a descrição do artigo e a classificação. O artigo diz que T(índice 2) tem 3,5 m², mas T(índice 3) e 4 têm 4,5 m². A classificação \"T(índice 2)\" está claramente definida no RGEU, art. 68.º, com **3,5 m²**.\n\nResposta final: **3,5 m²**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K04",
+   "http": 200,
+   "ms": 52532,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Dimensão mínima em compartimentos com menos de 9,5 m²\n\nSegundo o RGEU, art. 69.º, alínea a):  \nQuando a área for menor que 9,5 m², a dimensão mínima será de **2,10 m**.\n\nEste valor é aplicável a compartimentos com área inferior a 9,5 m², exceto a cozinha, que tem dimensão mínima de 1,70 m (mas isso não se aplica aqui, pois o compartimento tem menos de 9,5 m² e não é cozinha).\n\nPortanto, a dimensão mínima exigida é de 2,10 m.\n\nResposta final: **2,10 m**\n\n---\n\nPressupostos (a confirmar):  \n- O compartimento tem área inferior a 9,5 m² (confirmado pelo pedido).  \n- Não se trata de cozinha (não especificado, mas não se aplica à regra geral).  \n- A aplicação do RGEU, art. 69.º, alínea a), é válida para espaços com área < 9,5 m².  \n\nPróximo passo útil: Confirmar se o compartimento é de uso específico (ex: cozinha, sala de estar) que possa excluir a regra geral. Se sim, deve-se aplicar a exceção do art. 69.º, alínea a), que prevê 1,70 m para cozinas. Caso contrário, mantém-se 2,10 m.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K05",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Qual a área mínima dos vãos (janelas) de um quarto, segundo o RGEU",
+      "tipo": "RGEU"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "## Legislação encontrada (texto oficial consolidado, Diário da República)\n- **RGEU, art. 71.º** — «Os compartimentos das habitações referidos no n.º 1 do artigo 66.º serão sempre iluminados e ventilados por um ou mais vãos praticados nas peredes, em comunicação directa com o exterior e cuja área total não será inferior a um décimo da área do compartimento com o mínimo de 1,08 m2 medidos no tosco. … b) As áreas dos vãos dos compartimentos confinantes não serão inferiores a um quinto da respectiva área nem a 3 m2;»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n- **RGEU, art. 60.º** — «Independentemente do estabelecido no artigo anterior, a distância mínima entre fachadas de edificações nas quais existam vãos de compartimentos de habitação não poderá ser inferior a 10 metros. § único.»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n- **RGEU, art. 73.º** — «As janelas dos compartimentos das habitações deverão ser sempre dispostas de forma que o seu afastamento de qualquer muro ou fachada fronteiros, medido perpendicularmente ao plano da janela e atendendo ao disposto no artigo 75.º, não seja inferior a metade da altura desse muro ou fachada acima do nível do pavimento do compartimento, com o mínimo de 3 metros. … Além disso não deverá haver a um e outro lado do eixo vertical da janela qualquer obstáculo à iluminação a distância inferior a 2 metros, devendo garantir-se, em toda esta largura, o afastamento mínimo de 3 metros acima fixado.»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n\nConfirma sempre a versão em vigor na fonte; as tabelas dos diplomas (ex.: áreas mínimas do art. 66.º do RGEU) não estão no texto e não as cito.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K06",
+   "http": 200,
+   "ms": 46828,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Pé-direito livre mínimo para pisos destinados a comércio\n\nSegundo o RGEU, art. 65.º:  \n> \"O pé-direito mínimo dos pisos destinados a estabelecimentos comerciais é de 3 m (30M).\"\n\nEste valor é regulamentar e aplicável à altura mínima do pé-direito livre em pisos comerciais, independentemente de outras condições, como o tipo de estrutura ou localização.\n\n**Resposta final:** 3 m\n\n---\n\n**Pressupostos (a confirmar):**  \n- Aplicação do RGEU, art. 65.º, que define o pé-direito mínimo para estabelecimentos comerciais.  \n- O valor de 3 m é o mínimo regulamentar e não depende de outras variáveis como exposição ou tipo de construção.  \n- Não há indicação de exceções ou condições especiais no pedido que alterem esse valor.  \n\n> *Nota: Este valor é regulamentar e não depende de cálculos de carga ou projeto específico.*  \n\nPróximo passo útil: Verificar se o edifício está sujeito a outras normas locais ou a condições especiais de uso (ex: loja de grande porte, pavilhão, etc.), que possam exigir um pé-direito superior. Se sim, deve ser confirmado com a autoridade competente ou com o projeto de arquitetura.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K07",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Qual é a área mínima da sala de um T2 segundo o RGEU",
+      "tipo": "RGEU"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "## Legislação encontrada (texto oficial consolidado, Diário da República)\n- **RGEU, art. 66.º** — «Os compartimentos de habitação não poderão ser em número e área inferiores aos indicados no quadro seguinte: (ver documento original) 2. … O suplemento de área obrigatório referido no n.º 1 não pode dar origem a um espaço autónomo e encerrado, deve distribuir-se pela cozinha e sala, e terá uma sua parcela afectada ao tratamento de roupa, na proporção que estiver mais de acordo com os objectivos da solução do projecto.»\n  Fonte: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500\n\nConfirma sempre a versão em vigor na fonte; as tabelas dos diplomas (ex.: áreas mínimas do art. 66.º do RGEU) não estão no texto e não as cito.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H01",
+   "http": 200,
+   "ms": 60359,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Largura útil mínima de uma porta num percurso acessível\n\nSegundo o documento **[ACESSIBILIDADES, anexo, secção 2.2.3]**:\n\n- As portas de entrada/saída dos edifícios e estabelecimentos devem ter uma **largura útil não inferior a 0,87 m**, medida entre a face da folha da porta quando aberta e o batente ou guarnição do lado oposto.\n- Esta exigência aplica-se quando a porta é de batente ou pivotante, considerando-a na posição aberta a 90º.\n\nA secção 4.9.1 refere-se a portas com largura útil mínima de 0,77 m, mas esta é aplicável a vãos de porta em contextos gerais, não especificamente em percursos acessíveis.\n\nNo entanto, a exigência de **0,87 m** é clara e específica para **portas de entrada/saída de edifícios e estabelecimentos**, o que inclui percursos acessíveis.\n\nPortanto, a largura útil mínima de uma porta num percurso acessível é **0,87 m**.\n\n**Pressupostos (a confirmar):**\n- A aplicação se refere a portas de entrada/saída de edifícios e estabelecimentos.\n- A largura é medida entre a face da folha e o batente, na posição aberta a 90º.\n- O valor 0,87 m é definido no **[ACESSIBILIDADES, anexo, secção 2.2.3]**.\n\nResposta final: 0,87 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H02",
+   "http": 200,
+   "ms": 51328,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Largura mínima dos corredores de habitação (acessibilidade)\n\nSegundo o diploma *Acessibilidades*, anexo, secção 3.3.2:\n\n- Os corredores e outros espaços de circulação horizontal das habitações devem ter uma largura **não inferior a 1,1 m**.\n- Podem existir troços com largura mínima de **0,9 m**, se tiverem extensão **não superior a 1,5 m** e **não derem acesso lateral a portas de compartimentos**.\n\nNo entanto, a secção 3.5.2 do mesmo diploma estabelece uma exigência mais rigorosa:\n\n- A largura dos corredores **não deve ser inferior a 1,8 m**.\n\nEsta última regra prevalece, pois é mais específica e se aplica aos corredores de habitação, independentemente da extensão ou do acesso lateral.\n\n**Pressupostos (a confirmar):**\n- O contexto é uma habitação residencial com acesso a compartimentos habitáveis.\n- Não há rampas ou dispositivos mecânicos de elevação alternativos (como referido em 3.3.5).\n- A exigência de 1,8 m é aplicável a corredores principais e de circulação geral.\n\nResposta final: **1,8 m**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H03",
+   "http": 200,
+   "ms": 57515,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Largura mínima dos lanços e patamares de escadas em edifícios com público (acessibilidade)\n\nSegundo o **Anexo – Acessibilidades, Secção 2.4** do Regulamento de Acessibilidade:\n\n- A largura dos **lanços, patins e patamares** das escadas **não deve ser inferior a 1,2 m** (art. 2.4.1).\n\nEsta exigência aplica-se a escadas em edifícios que recebem público, conforme a legislação portuguesa em vigor.\n\n> Nota: A Secção 2.4.2 menciona uma exigência adicional para patins intermédios (profundidade mínima de 0,7 m) quando o desnível a vencer for superior a 2,4 m, mas não altera a largura mínima dos lanços e patamares.\n\n**Pressupostos (a confirmar):**\n- O edifício recebe público (definido como público em sentido regulamentar, incluindo locais de uso comum).\n- A aplicação é para escadas com acesso público, não para escadas internas ou de uso restrito.\n- A largura mínima é aplicada aos lanços, patins e patamares (todos com 1,2 m).\n\nResposta final: 1,2 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H04",
+   "http": 200,
+   "ms": 48421,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Inclinação máxima de uma rampa acessível\n\nSegundo o **Anexo das Acessibilidades, Secção 2.5.1**, as rampas devem satisfazer uma das seguintes condições:\n\n1) Ter uma inclinação **não superior a 6%**, vencer um desnível **não superior a 0,6 m** e ter uma projecção horizontal **não superior a 10 m**.\n\nO desnível de até 0,6 m está dentro do limite previsto, e a inclinação máxima permitida para esse caso é **6%**.\n\n**Pressupostos (a confirmar):**  \n- Desnível ≤ 0,6 m → aceite conforme regulamento.  \n- Projecção horizontal ≤ 10 m → não foi mencionado, mas não é necessário para a resposta, pois a pergunta é sobre inclinação máxima para desnível ≤ 0,6 m.  \n- A legislação aplicada é a portuguesa (Acessibilidades, anexo, secção 2.5.1).\n\nResposta final: 6%",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H05",
+   "http": 200,
+   "ms": 64078,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Isolamento a sons aéreos entre dois apartamentos\n\nO isolamento a sons aéreos entre dois apartamentos é regulamentado pelo RRAE (Regulamento de Racionalização e de Aplicação da Lei de Edificações), art. 5.º, b), que estabelece um valor mínimo para o índice de isolamento sonoro a sons de condução aérea entre compartimentos de um fogo (local emissor) e quartos ou zonas de estar de outro fogo (local receptor).\n\nSegundo o RRAE, art. 5.º, b):  \n**D(índice nT, w) ≥ 50 dB**\n\nEste valor é exigido para garantir que o ruído transmitido entre apartamentos (por exemplo, por percussão ou sons de circulação) seja suficientemente reduzido, assegurando um nível sonoro aceitável no interior dos locais receptores.\n\n---\n\n**Pressupostos (a confirmar):**  \n- O caso refere-se a apartamentos em edifícios residenciais (fogos com quartos de estar).  \n- O isolamento é avaliado em termos de sons de condução aérea (D(índice nT, w)).  \n- O valor de 50 dB é regulamentar e aplicável a apartamentos em edifícios residenciais, conforme o RRAE, art. 5.º, b).\n\n---\n\n**Cálculo (não aplicável – valor regulamentar):**  \nO valor é fixo e não depende de cálculos, pois é estabelecido por norma.\n\nResposta final: **50 dB**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H06",
+   "http": 200,
+   "ms": 69452,
+   "grade": "PARCIAL",
+   "why": "texto sem 33 dB",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Isolamento sonoro mínimo da fachada de um quarto numa zona mista\n\nSegundo o **RRAE, art. 5.º, b)**, o índice de isolamento sonoro a sons de condução aérea, **D(índice nT, w)**, entre compartimentos de um fogo (como locais emissores) e quartos ou zonas de estar de outro fogo (como locais receptores) deve satisfazer:\n\n> **D(índice nT, w) ≥ 50 dB**\n\nEsta exigência aplica-se a locais de circulação comum (como corredores) e quartos de estar, incluindo quartos em zonas mistas.\n\nAplicação:\n- O quarto (local receptor) está sujeito ao isolamento sonoro de locais emissores (como corredores ou áreas comuns).\n- O valor mínimo exigido é **50 dB**.\n\n**Pressupostos (a confirmar):**\n- O quarto é classificado como \"quarto ou zona de estar\" (segundo o RRAE, art. 5.º, b)).\n- A zona é considerada \"mista\", o que implica presença de áreas comuns (emissores), conforme o art. 5.º, b).\n- O valor de 50 dB é o mínimo regulamentar para isolamento sonoro entre locais emissores e quartos de estar.\n\n**Cálculo (não aplicável – valor regulamentar):**  \nO valor é fixo por regulamento, não depende de cálculo.\n\n**Resposta final:**  \n50 dB  \n\n> ✅ *Este valor deve ser confirmado na pesquisa de normas ou na biblioteca da ConstruPilot, caso o quarto não seja classificado como \"zona de estar\" ou se a zona não for considerada mista.*",
+   "plan": [
+    "btp"
+   ]
+  }
+ ]
+}

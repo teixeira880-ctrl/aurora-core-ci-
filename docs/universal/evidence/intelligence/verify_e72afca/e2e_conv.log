@@ -1,0 +1,23 @@
+{
+ "ready": 200,
+ "context_recalled_47": true,
+ "edit_branch_answer_has_42": true,
+ "regenerate_status": 200,
+ "messages_kept": 7,
+ "other_key_get": 404,
+ "other_key_list_empty": true,
+ "pro_model_answered": true,
+ "engineering_has_46.224": true,
+ "cancel_status": "cancelled",
+ "runtime_aborted_generation": true,
+ "after_cancel_roles": [
+  "user",
+  "assistant",
+  "user"
+ ],
+ "after_cancel_next_turn_ok": true,
+ "after_cancel_next_turn_seconds": 1.63,
+ "gateway_restart_ready": 200,
+ "after_restart_messages": 7
+}
+rc=0

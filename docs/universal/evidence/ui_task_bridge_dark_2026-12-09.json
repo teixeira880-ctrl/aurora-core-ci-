@@ -1,0 +1,14 @@
+{
+ "checks": {
+  "second_answer": "47.",
+  "regenerate_shows_2_of_2": true,
+  "edited_answer": "42",
+  "branch_switch_back": true,
+  "search_hits": 1,
+  "search_miss": 0,
+  "after_cancel_status": "geração cancelada",
+  "after_cancel_ai_messages": 0,
+  "after_cancel_marked_interrupted": 0
+ },
+ "console_errors": []
+}

@@ -1,0 +1,100 @@
+{
+ "ficheiro": "racbasicsampleproject.rvt",
+ "bytes": 18608128,
+ "results": [
+  {
+   "pergunta": "Quantas paredes, pavimentos (lajes), portas e janelas tem este modelo, e qual a área total das paredes e dos pavimentos?",
+   "http": 200,
+   "ms": 54842,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "steps": [
+    {
+     "step": "aps",
+     "engine": "autodesk/model-derivative",
+     "status": "ok",
+     "ms": 5219
+    },
+    {
+     "step": "llm",
+     "engine": "aurora-core/aurora-pro",
+     "status": "ok",
+     "ms": 49437
+    }
+   ],
+   "file": {
+    "nome": "racbasicsampleproject.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "RVT",
+     "megabytes": 17.7
+    },
+    "pre_visualizacao": false,
+    "autodesk": {
+     "vistas": [
+      {
+       "nome": "{3D}",
+       "papel": "3d",
+       "objetos": 625
+      }
+     ],
+     "cache": false
+    }
+   },
+   "answer": "Paredes: 55 elementos  \nPavimentos (lajes): 8 elementos  \nPortas: 11 elementos  \nJanelas: 17 elementos  \n\nÁrea total das paredes: 1058,87 m²  \nÁrea total dos pavimentos: 442,33 m²  \n\nResposta final:  \nParedes: 55  \nPavimentos: 8  \nPortas: 11  \nJanelas: 17  \nÁrea total das paredes: 1058,87 m²  \nÁrea total dos pavimentos: 442,33 m²",
+   "limitations": [
+    "Elementos e quantidades lidos do modelo nativo pela Autodesk APS (Model Derivative); totais = soma das propriedades Dimensions dos elementos.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "pergunta": "Qual o volume total das paredes deste modelo?",
+   "http": 200,
+   "ms": 31657,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "steps": [
+    {
+     "step": "aps",
+     "engine": "autodesk/model-derivative",
+     "status": "ok",
+     "ms": 16
+    },
+    {
+     "step": "llm",
+     "engine": "aurora-core/aurora-pro",
+     "status": "ok",
+     "ms": 31578
+    }
+   ],
+   "file": {
+    "nome": "racbasicsampleproject.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "RVT",
+     "megabytes": 17.7
+    },
+    "pre_visualizacao": false,
+    "autodesk": {
+     "vistas": [
+      {
+       "nome": "{3D}",
+       "papel": "3d",
+       "objetos": 625
+      }
+     ],
+     "cache": true
+    }
+   },
+   "answer": "O volume total das paredes é directamente indicado no conteúdo lido: **198,96 m³**.\n\nEste valor já está especificado na seção \"Walls (Paredes)\" com os seguintes dados:  \n- 55 elementos  \n- Total de 379,51 m (comprimento)  \n- 1058,87 m² (área)  \n- **198,96 m³ (volume)**  \n\nNão é necessário cálculo adicional, pois o volume já está fornecido e não há indicação de que se trate de um valor estimado ou derivado de outra fórmula.\n\nResposta final: 198,96 m³",
+   "limitations": [
+    "Elementos e quantidades lidos do modelo nativo pela Autodesk APS (Model Derivative); totais = soma das propriedades Dimensions dos elementos.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# Development and tests (UI tests with Playwright, PDF fixtures with reportlab). Not part of the commercial installation.
+-r workers.txt
+playwright==1.65.3
+reportlab==5.1.3

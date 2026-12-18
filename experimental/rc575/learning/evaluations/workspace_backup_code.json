@@ -1,0 +1,18 @@
+{
+  "passed": 12,
+  "total": 12,
+  "checks": {
+    "original_committed": true,
+    "original_plan_saved": true,
+    "scoped_manifest": true,
+    "excludes_identity_credentials": true,
+    "restored_inventory": true,
+    "restored_skill": true,
+    "restored_conversation": true,
+    "restored_plan_executes": true,
+    "restored_code_draft": true,
+    "revocation_survives_workspace_recovery": true,
+    "restore_does_not_replace_workspace": true,
+    "corruption_rejected_before_publication": true
+  }
+}

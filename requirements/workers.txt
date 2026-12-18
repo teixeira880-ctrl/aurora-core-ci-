@@ -1,0 +1,6 @@
+# Production workers (aurora_unified/worker.py -> experimental/rc575 engines rc_pdf, rc_ocr, rc_vision, rc_table,
+# rc577_science, rc59_research, rc_pdf_search). Commercial installation = requirements.txt + this file.
+# Transitive imports checked with an AST walk: only pypdfium2 (rc_pdf_worker) and Pillow (rc_vision, already in core).
+# rc_ocr calls the Tesseract executable (native tool, catalogued separately, not a pip package).
+-r ../requirements.txt
+pypdfium2==5.15.2

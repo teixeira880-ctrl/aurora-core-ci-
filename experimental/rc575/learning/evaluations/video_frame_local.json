@@ -1,0 +1,21 @@
+{
+  "video_sha256": "ab118e2002f0309738c8fafa9fd6c131b16f3d56586e17fd9867fb2b95e5e523",
+  "requested_seconds": 155.0,
+  "frame_index": 2325,
+  "nominal_frame_seconds": 155.0,
+  "observation": {
+    "status": "observed",
+    "answer": "Calculate within the evidence",
+    "model": "qwen3-vl:4b-instruct-q4_K_M",
+    "mode": "text",
+    "source_sha256": "f6980e5bbba5e174e0f17c8ccaade50d3ed3f81b29945447a44bb342d471b09a",
+    "visual_input_sha256": "4364ce19661a1886cf69c3093b6a15a7d614ee53e951c44ec49d1320019a10a9",
+    "input_size": [
+      960,
+      540
+    ],
+    "crop": null
+  },
+  "expected": "Calculate within the evidence",
+  "passed": true
+}

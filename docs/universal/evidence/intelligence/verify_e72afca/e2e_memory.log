@@ -1,0 +1,17 @@
+{
+ "login_wrong_password": 401,
+ "login_ana": 200,
+ "login_rui": 200,
+ "me_is_ana_account": true,
+ "stored": true,
+ "recall_used_note": true,
+ "recall_answer_has_tejo": true,
+ "no_memory_flag_no_notes": true,
+ "no_memory_flag_answer_has_tejo": false,
+ "rui_get_ana_conversation": 404,
+ "rui_no_ana_notes": true,
+ "rui_answer_has_tejo": false,
+ "logout": 200,
+ "old_token_after_logout": 401,
+ "static_key_cannot_login_route": 200
+}

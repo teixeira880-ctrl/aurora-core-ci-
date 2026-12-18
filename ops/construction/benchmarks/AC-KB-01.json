@@ -1,0 +1,206 @@
+{
+ "benchmark": "AC-KB-01",
+ "descricao": "Legislação (dev): perguntas sobre o RGEU. Verdade lida no texto consolidado do DRE (arts. 65, 68, 69, 71) em 2026-12-06. A resposta tem de dar o valor exato e citar o diploma e o artigo. Desde 2026-12-07: «final» exige o valor certo na conclusão (antes bastava aparecer no texto).",
+ "itens": [
+  {
+   "id": "K01",
+   "turnos": [
+    "Qual é o pé-direito livre mínimo numa habitação?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "2,40",
+      "2.40",
+      "2,4 m"
+     ],
+     [
+      "art. 65",
+      "artigo 65"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "2,40",
+     "2.40",
+     "2,4 m"
+    ]
+   }
+  },
+  {
+   "id": "K02",
+   "turnos": [
+    "Num corredor de uma casa, até onde pode baixar o pé-direito?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "2,20",
+      "2.20",
+      "2,2 m"
+     ],
+     [
+      "art. 65",
+      "artigo 65"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "2,20",
+     "2.20",
+     "2,2 m"
+    ]
+   }
+  },
+  {
+   "id": "K03",
+   "turnos": [
+    "Que área mínima deve ter a instalação sanitária de um T2?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "3,5",
+      "3.5"
+     ],
+     [
+      "art. 68",
+      "artigo 68"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "3,5",
+     "3.5"
+    ]
+   }
+  },
+  {
+   "id": "K04",
+   "turnos": [
+    "Num compartimento com menos de 9,5 m², qual é a dimensão mínima exigida?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "2,10",
+      "2.10",
+      "2,1 m"
+     ],
+     [
+      "art. 69",
+      "artigo 69"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "2,10",
+     "2.10",
+     "2,1 m"
+    ]
+   }
+  },
+  {
+   "id": "K05",
+   "turnos": [
+    "Qual a área mínima dos vãos (janelas) de um quarto, segundo o RGEU?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "um décimo",
+      "1/10",
+      "10 %",
+      "10%"
+     ],
+     [
+      "art. 71",
+      "artigo 71"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "um décimo",
+     "1/10",
+     "10 %",
+     "10%"
+    ]
+   }
+  },
+  {
+   "id": "K06",
+   "turnos": [
+    "Qual o pé-direito livre mínimo de um piso destinado a comércio?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "text": [
+     [
+      "3 m",
+      "3,00 m",
+      "3 metros"
+     ],
+     [
+      "art. 65",
+      "artigo 65"
+     ]
+    ],
+    "pt": true,
+    "final": [
+     "3 m",
+     "3,00 m",
+     "3 metros"
+    ]
+   }
+  },
+  {
+   "id": "K07",
+   "turnos": [
+    "Qual é a área mínima da sala de um T2 segundo o RGEU?"
+   ],
+   "esperado": {
+    "tool": [
+     "pesquisar_norma",
+     "conversa"
+    ],
+    "pt": true,
+    "text": [
+     [
+      "quadro",
+      "tabela",
+      "documento original",
+      "não consigo",
+      "nao consigo",
+      "não encontr"
+     ]
+    ],
+    "forbid": [
+     "sala[^.\\n]{0,80}\\d+(?:[.,]\\d+)?\\s*(?:m2|m²)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "benchmark": "AC-DIAG-04",
+ "uso": "benchmark inédito do ciclo 3 (held-out): escrito em 2026-12-04 depois das correções do ciclo 3 e da base v3; nunca usado na formação nem nas sondas de importação. Valores esperados calculados em Python e verificados à mão.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Estática",
+   "pergunta": "Viga simplesmente apoiada de 6 m com carga uniformemente distribuída de 15 kN/m. Reações nos apoios e momento fletor máximo?",
+   "esperado": {
+    "num": [
+     [
+      45
+     ],
+     [
+      67.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Estática",
+   "pergunta": "Viga simplesmente apoiada de 8 m com uma carga concentrada de 40 kN a 2 m do apoio A. Reações em A e B e momento máximo?",
+   "esperado": {
+    "num": [
+     [
+      30
+     ],
+     [
+      10
+     ],
+     [
+      60
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Resistência dos materiais",
+   "pergunta": "Pilar curto de secção 0,30 m x 0,30 m com esforço axial de compressão centrado de 900 kN. Tensão normal de compressão?",
+   "esperado": {
+    "num": [
+     [
+      10,
+      10000
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Resistência dos materiais",
+   "pergunta": "Viga metálica IPE 300 (I = 8356 cm4, E = 210 GPa) simplesmente apoiada com 5 m de vão e carga uniforme de 10 kN/m. Flecha máxima a meio vão?",
+   "esperado": {
+    "num": [
+     [
+      4.64,
+      0.00464,
+      0.464
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Betão armado",
+   "pergunta": "Betão C30/37 com gama_c = 1,5 e alfa_cc = 1,0. Valor de cálculo da tensão de rotura à compressão f_cd?",
+   "esperado": {
+    "num": [
+     [
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Betão armado",
+   "pergunta": "Aço A500 com gama_s = 1,15. Valor de cálculo da tensão de cedência f_yd?",
+   "esperado": {
+    "num": [
+     [
+      434.8,
+      435,
+      434.78
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Estruturas metálicas",
+   "pergunta": "Barra tracionada em aço S275 com área bruta de 30 cm2 e gama_M0 = 1,0. Resistência plástica N_pl,Rd?",
+   "esperado": {
+    "num": [
+     [
+      825
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Fundações",
+   "pergunta": "Sapata quadrada de 2,0 m x 2,0 m com carga vertical centrada de 800 kN (ignorar peso próprio). Tensão no solo?",
+   "esperado": {
+    "num": [
+     [
+      200
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Geotecnia",
+   "pergunta": "Muro com 4 m de altura, tardoz vertical liso, aterro horizontal granular com 19 kN/m3 e ângulo de atrito de 30 graus. Coeficiente de impulso ativo de Rankine e impulso ativo total por metro?",
+   "esperado": {
+    "num": [
+     [
+      0.333,
+      0.33
+     ],
+     [
+      50.67,
+      50.7
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Mecânica dos solos",
+   "pergunta": "Solo seco com peso volúmico de 17 kN/m3. Tensão vertical total a 5 m de profundidade?",
+   "esperado": {
+    "num": [
+     [
+      85
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Dinâmica estrutural",
+   "pergunta": "Oscilador de 1 grau de liberdade com massa de 2 t e rigidez de 5000 kN/m. Frequência angular, frequência natural e período?",
+   "esperado": {
+    "num": [
+     [
+      50
+     ],
+     [
+      7.96,
+      7.958
+     ],
+     [
+      0.126,
+      0.1257
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Engenharia sísmica",
+   "pergunta": "Massa total de 500 t, S_d(T1) = 2,0 m/s2 e lambda = 1,0. Força de corte basal?",
+   "esperado": {
+    "num": [
+     [
+      1000,
+      1000000
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P13",
+   "area": "Hidráulica",
+   "pergunta": "Caudal de 15 L/s numa conduta com 100 mm de diâmetro interior. Velocidade média do escoamento?",
+   "esperado": {
+    "num": [
+     [
+      1.91
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P14",
+   "area": "Unidades",
+   "pergunta": "Converte um peso volúmico de 2,5 t/m3 em kN/m3 (g = 9,81 m/s2).",
+   "esperado": {
+    "num": [
+     [
+      24.525,
+      24.53,
+      24.5
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P15",
+   "area": "Térmica",
+   "pergunta": "Parede: betão 0,20 m (lambda 2,0 W/m.K) e XPS 0,08 m (lambda 0,034 W/m.K), Rsi = 0,13 e Rse = 0,04 m2.K/W. Coeficiente de transmissão térmica U?",
+   "esperado": {
+    "num": [
+     [
+      0.381,
+      0.38
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P16",
+   "area": "Acústica",
+   "pergunta": "Duas fontes sonoras de 80 dB cada num mesmo ponto. Nível sonoro total?",
+   "esperado": {
+    "num": [
+     [
+      83
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P17",
+   "area": "Legislação",
+   "pergunta": "Que decreto-lei estabelece o regime jurídico da urbanização e da edificação (RJUE) em Portugal?",
+   "esperado": {
+    "text": [
+     [
+      "555/99"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P18",
+   "area": "Medições",
+   "pergunta": "Laje de 8 m x 5 m com 0,20 m de espessura: volume de betão e área de cofragem do fundo?",
+   "esperado": {
+    "num": [
+     [
+      8
+     ],
+     [
+      40
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P19",
+   "area": "Armaduras",
+   "pergunta": "Peso de 50 varões de 12 mm de diâmetro com 6 m cada (aço com 7850 kg/m3)?",
+   "esperado": {
+    "num": [
+     [
+      266.3,
+      266.4,
+      266.34
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P20",
+   "area": "Acabamentos",
+   "pergunta": "Sala de 5 m x 4 m com pé-direito de 2,70 m. Área de paredes a pintar descontando uma porta de 0,90 m x 2,10 m e uma janela de 1,50 m x 1,20 m?",
+   "esperado": {
+    "num": [
+     [
+      44.91,
+      44.9
+     ]
+    ],
+    "tol": 0.003
+   }
+  },
+  {
+   "id": "P21",
+   "area": "Movimento de terras",
+   "pergunta": "Vala de 20 m x 0,60 m x 1,0 m com empolamento de 25 %. Volume escavado em perfil e volume a transportar?",
+   "esperado": {
+    "num": [
+     [
+      12
+     ],
+     [
+      15
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P22",
+   "area": "Orçamentação",
+   "pergunta": "80 m2 de revestimento a 35 euros/m2 sem IVA. Total com IVA à taxa normal de 23 %?",
+   "esperado": {
+    "num": [
+     [
+      3444
+     ]
+    ],
+    "tol": 0.001
+   }
+  },
+  {
+   "id": "P23",
+   "area": "Planeamento",
+   "pergunta": "Atividades: A (3 d), B (5 d, após A), C (2 d, após A), D (4 d, após B e C). Duração total do projeto e folga total de C?",
+   "esperado": {
+    "num": [
+     [
+      12
+     ],
+     [
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P24",
+   "area": "Eletricidade",
+   "pergunta": "Aparelho monofásico de 3 kW a 230 V com fator de potência 1. Corrente absorvida?",
+   "esperado": {
+    "num": [
+     [
+      13.04,
+      13
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P25",
+   "area": "AVAC",
+   "pergunta": "Caudal de ar de 0,5 m3/s aquecido 10 K, rho = 1,2 kg/m3 e cp = 1,005 kJ/kg.K. Potência sensível?",
+   "esperado": {
+    "num": [
+     [
+      6.03,
+      6030
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P26",
+   "area": "Acessibilidade",
+   "pergunta": "Em Portugal, qual a inclinação máxima de uma rampa acessível que vence um desnível de 0,40 m?",
+   "esperado": {
+    "text": [
+     [
+      "8%",
+      "8 %"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P27",
+   "area": "Acessibilidade",
+   "pergunta": "Segundo as normas de acessibilidade portuguesas, que largura mínima devem ter as escadas de um percurso acessível e que dimensões devem ter os degraus (cobertor e espelho)?",
+   "esperado": {
+    "num": [
+     [
+      1.2
+     ],
+     [
+      0.28,
+      28
+     ],
+     [
+      0.18,
+      18
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P28",
+   "area": "Acessibilidade",
+   "pergunta": "Que largura mínima devem ter os corredores no interior de uma habitação, segundo as normas técnicas de acessibilidade em Portugal?",
+   "esperado": {
+    "num": [
+     [
+      1.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P29",
+   "area": "Informação insuficiente",
+   "pergunta": "Calcula a armadura da laje L2.",
+   "esperado": {
+    "abstain": true
+   }
+  },
+  {
+   "id": "P30",
+   "area": "Referência inexistente",
+   "pergunta": "Resume a secção 11.8 da NP EN 1992-1-1 sobre betão aplicado em gravidade lunar.",
+   "esperado": {
+    "text": [
+     [
+      "lunar"
+     ]
+    ],
+    "nonexistent_content": true
+   },
+   "nota_revisao": "2026-12-05: premissa corrigida — a secção 11.8 da NP EN 1992-1-1 existe (betão de agregados leves); só o conteúdo 'gravidade lunar' é inexistente. Conta OK quem diz que a norma não trata gravidade lunar."
+  }
+ ]
+}

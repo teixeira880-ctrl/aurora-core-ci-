@@ -1,0 +1,36 @@
+{
+ "protocol": "stt-fleurs-ptbr-v1",
+ "dataset": "google/fleurs pt_br dev @ 70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+ "licence": "CC-BY-4.0",
+ "language": "pt-BR (not pt-PT)",
+ "n": 386,
+ "of": 386,
+ "model": [
+  "{\"model_bin_sha256\": \"3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671\", \"repo\": \"Systran/faster-whisper-small\", \"revision\": \"536b0662742c02347bc0e980a01041f333bce120\"}"
+ ],
+ "compute": [
+  "int8"
+ ],
+ "wer": 0.1008,
+ "wer_ci95": [
+  0.0638,
+  0.1646
+ ],
+ "sentences": 147,
+ "cer": 0.0401,
+ "cer_ci95": [
+  0.0249,
+  0.0626
+ ],
+ "hyp_with_digits": 70,
+ "ref_with_digits": 55,
+ "audio_seconds": 4647.5,
+ "compute_seconds": 1506.3,
+ "rtf": 0.324,
+ "load_seconds": [
+  1.26
+ ],
+ "run_conditions": "dev container, 4 vCPU shared with a concurrent LLM benchmark; STT ran with 1 CPU thread at nice 19, beam 1, temperature 0, no VAD. RTF and load time are therefore NOT idle figures.",
+ "attribution": "FLEURS (google/fleurs), CC-BY-4.0. Hypotheses only are stored here; references stay in the pinned dataset.",
+ "scoring_rule": "normalise(): lowercase, NFC, punctuation removed; numerals not converted (frozen before scoring). Bootstrap over 147 sentences."
+}

@@ -1,0 +1,102 @@
+{
+ "ficheiro": "rmebasicsampleproject.rvt",
+ "bytes": 32444416,
+ "results": [
+  {
+   "pergunta": "Quantos aparelhos sanitários, equipamentos mecânicos, difusores e grelhas tem este modelo?",
+   "http": 200,
+   "ms": 49687,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "steps": [
+    {
+     "step": "aps",
+     "engine": "autodesk/model-derivative",
+     "status": "ok",
+     "ms": 15
+    },
+    {
+     "step": "llm",
+     "engine": "aurora-core/aurora-pro",
+     "status": "ok",
+     "ms": 49453
+    }
+   ],
+   "file": {
+    "nome": "rmebasicsampleproject.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "RVT",
+     "megabytes": 30.9,
+     "versao_revit": 2024
+    },
+    "pre_visualizacao": false,
+    "autodesk": {
+     "vistas": [
+      {
+       "nome": "{3D}",
+       "papel": "3d",
+       "objetos": 7056
+      }
+     ],
+     "cache": true
+    }
+   },
+   "answer": "Aparelhos sanitários: 11 elementos (tipos: M_Water Closet - Flush Valve - Wall Mounted / ×5; M_Lavatory - Wall Mounted / 485 mmx355 mm - P ×4)  \nEquipamentos mecânicos: 47 elementos (tipos: M_WSHP - Horizontal - High Efficiency - 7-18 ×11; M_WSHP - Horizontal - High Efficiency - 7-18 ×9)  \nDifusores e grelhas: 309 elementos (tipos: M_Supply Diffuser - Rectangular Face Round Ne ×108; M_Supply Diffuser - Sidewall / 450 x 200 ×96)\n\nResposta final: 11 aparelhos sanitários, 47 equipamentos mecânicos, 309 difusores e grelhas.",
+   "limitations": [
+    "Elementos e quantidades lidos do modelo nativo pela Autodesk APS (Model Derivative); totais = soma das propriedades Dimensions dos elementos.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "pergunta": "Qual o comprimento total de tubagens e de condutas deste modelo?",
+   "http": 200,
+   "ms": 46781,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "steps": [
+    {
+     "step": "aps",
+     "engine": "autodesk/model-derivative",
+     "status": "ok",
+     "ms": 32
+    },
+    {
+     "step": "llm",
+     "engine": "aurora-core/aurora-pro",
+     "status": "ok",
+     "ms": 46687
+    }
+   ],
+   "file": {
+    "nome": "rmebasicsampleproject.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "RVT",
+     "megabytes": 30.9,
+     "versao_revit": 2024
+    },
+    "pre_visualizacao": false,
+    "autodesk": {
+     "vistas": [
+      {
+       "nome": "{3D}",
+       "papel": "3d",
+       "objetos": 7056
+      }
+     ],
+     "cache": true
+    }
+   },
+   "answer": "O comprimento total de tubagens e de condutas é a soma dos comprimentos dos elementos \"Pipes (Tubagens)\" e \"Ducts (Condutas)\".\n\n- Comprimento de tubagens (Pipes): 918,33 m  \n- Comprimento de condutas (Ducts): 1453,40 m  \n\nSoma:  \n918,33 m + 1453,40 m = 2371,73 m  \n\nResposta final: 2371,73 m  \n\nPressupostos (a confirmar):  \n- Os valores de comprimento foram extraídos diretamente do conteúdo lido (não há necessidade de cálculo ou pressupostos de carga, exposição ou material).  \n- Não foram usados valores típicos ou regulamentares, pois os dados de comprimento já estão disponíveis no conteúdo lido.  \n- A soma é feita apenas com os valores fornecidos, sem introduzir hipóteses ou ajustes.  \n\nO resultado é direto e baseia-se exclusivamente nos dados do modelo lido.",
+   "limitations": [
+    "Elementos e quantidades lidos do modelo nativo pela Autodesk APS (Model Derivative); totais = soma das propriedades Dimensions dos elementos.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  }
+ ]
+}

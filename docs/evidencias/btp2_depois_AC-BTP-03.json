@@ -1,0 +1,486 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "M01",
+   "http": 200,
+   "ms": 171,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "acabamento": "standard",
+      "tipo_projecto": "renovation",
+      "surface_m2": 85.0,
+      "regiao_pt": "Lisboa"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: remodelação, 85 m², Lisboa, acabamento standard. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "M02",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "espaco_horizontal_m",
+      "pergunta_pt": "Que comprimento horizontal tem disponível para a escada, em metros?",
+      "criticidade": "bloqueante",
+      "unidade": "m"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "calcular_escada",
+     "argumentos_parciais": {
+      "altura_total_m": 3.0
+     }
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Que comprimento horizontal tem disponível para a escada, em metros?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "M03",
+   "http": 200,
+   "ms": 61,
+   "grade": "OK",
+   "why": "",
+   "tool": "calcular_escada",
+   "tool_calls": [
+    {
+     "name": "calcular_escada",
+     "arguments": {
+      "tipo_escada": "recta",
+      "altura_total_m": 2.8,
+      "espaco_horizontal_m": 5.0
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "dimensoes": {
+       "num_degraus": 17,
+       "altura_degrau_cm": 16.47,
+       "profundidade_cobertor_cm": 30.06,
+       "altura_total_cm": 280.0,
+       "largura_cm": 100.0,
+       "blondel": 63.0,
+       "inclinacao_graus": 28.7,
+       "projecao_horizontal_m": 5.11,
+       "comprimento_rampante_m": 5.83
+      },
+      "resumo_verificacoes": {
+       "conforme": 4,
+       "atencao": 3,
+       "nao_conforme": 0,
+       "total": 7,
+       "overall": "atencao"
+      },
+      "alertas": [],
+      "patamares": [],
+      "conforto_score": 10.0
+     }
+    }
+   ],
+   "answer": "## Escada — Stair Engine (RGEU/REH)\n\n- **17 degraus** de 16,47 cm de altura × 30,06 cm de cobertor (Blondel 2h + g = 63,00 cm)\n- Inclinação 28,7° · projeção horizontal **5,11 m** · rampante 5,83 m · largura 1,00 m\n- **Não cabe** em linha reta nos 5,00 m disponíveis (precisa de 5,11 m): considere escada em L ou em U, ou degraus mais altos dentro dos limites.\n\nVerificações: 4 conformes, 3 a confirmar, 0 não conformes.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "M04",
+   "http": 200,
+   "ms": 46,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "titulo",
+      "pergunta_pt": "Que título dou ao orçamento?",
+      "criticidade": "bloqueante"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "criar_orcamento",
+     "argumentos_parciais": {
+      "items": [
+       {
+        "descricao": "m²",
+        "qtd": 80.0,
+        "unidade": "m²",
+        "preco_unit_eur": 9.0
+       }
+      ],
+      "cliente_nome": "Pedro Santos"
+     }
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Que título dou ao orçamento?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "M05",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "criar_orcamento",
+   "tool_calls": [
+    {
+     "name": "criar_orcamento",
+     "arguments": {
+      "iva_pct": 23.0,
+      "items": [
+       {
+        "descricao": "m²",
+        "qtd": 80.0,
+        "unidade": "m²",
+        "preco_unit_eur": 9.0
+       }
+      ],
+      "cliente_nome": "Pedro Santos",
+      "titulo": "Pintura interior Almada"
+     },
+     "requires_user_confirmation": true,
+     "executado": false,
+     "previsao": {
+      "subtotal_eur": 720.0,
+      "iva_eur": 165.6,
+      "total_eur": 885.6
+     }
+    }
+   ],
+   "answer": "## Orçamento «Pintura interior Almada» — Pedro Santos\n\n| Trabalho | Quantidade | Preço unitário | Valor |\n|---|---|---|---|\n| m² | 80 m² | 9,00 € | 720,00 € |\n\nSubtotal: **720,00 €** · IVA 23%: **165,60 €** · Total: **885,60 €**\n\nOs preços unitários são os que indicou. Confirma que crio este orçamento na ConstruPilot?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "M06",
+   "http": 200,
+   "ms": 30,
+   "grade": "OK",
+   "why": "",
+   "tool": "pedir_precisao",
+   "tool_calls": [
+    {
+     "name": "pedir_precisao",
+     "arguments": {
+      "campo": "preco_unit_eur",
+      "pergunta_pt": "Qual é o preço unitário (EUR)?",
+      "criticidade": "bloqueante",
+      "unidade": "EUR"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "para_ferramenta": "adicionar_item_orcamento",
+     "argumentos_parciais": {
+      "qtd": 5.0,
+      "unidade": "un",
+      "descricao": "cimento",
+      "orcamento_id": "orc_5566aabbccdd"
+     }
+    }
+   ],
+   "answer": "Para avançar preciso de um dado: **Qual é o preço unitário (EUR)?**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "M07",
+   "http": 200,
+   "ms": 31,
+   "grade": "OK",
+   "why": "",
+   "tool": "exportar_excel",
+   "tool_calls": [
+    {
+     "name": "exportar_excel",
+     "arguments": {
+      "orcamento_id": "orc_1234abcd5678"
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou gerar o Excel do orçamento `orc_1234abcd5678`. Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "M08",
+   "http": 200,
+   "ms": 14,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "estimador"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/estimador",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Estimador** (`/estimador`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "P01",
+   "http": 200,
+   "ms": 16,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "orcamento"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/devis",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Orçamentos** (`/devis`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "P02",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "obter_preco_material",
+   "tool_calls": [
+    {
+     "name": "obter_preco_material",
+     "arguments": {
+      "material": "m3 de betao c25/30",
+      "regiao_pt": "Porto"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou procurar o preço de **m3 de betao c25/30** em Porto na biblioteca de preços da ConstruPilot (e, se não existir, na pesquisa web, com fonte). Não indico preços de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "P03",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "abrir_app",
+   "tool_calls": [
+    {
+     "name": "abrir_app",
+     "arguments": {
+      "nome_app": "orcamento"
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "action": "navigate",
+      "url": "/devis",
+      "target": "_self"
+     }
+    }
+   ],
+   "answer": "A abrir o módulo **Orçamentos** (`/devis`).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "P04",
+   "http": 200,
+   "ms": 15,
+   "grade": "OK",
+   "why": "",
+   "tool": "estimar_custo",
+   "tool_calls": [
+    {
+     "name": "estimar_custo",
+     "arguments": {
+      "acabamento": "standard",
+      "surface_m2": 140.0,
+      "tipo_projecto": "maison_neuve",
+      "regiao_pt": "Aveiro"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Pedido enviado ao **Estimador** da ConstruPilot: construção nova, 140 m², Aveiro, acabamento standard. O valor vem do motor de estimação da plataforma; não apresento custos de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "P05",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "adicionar_item_orcamento",
+   "tool_calls": [
+    {
+     "name": "adicionar_item_orcamento",
+     "arguments": {
+      "orcamento_id": "orc_ab12cd34ef56",
+      "descricao": "tubo PVC 110",
+      "qtd": 15.0,
+      "unidade": "ml",
+      "preco_unit_eur": 7.8
+     },
+     "requires_user_confirmation": true,
+     "executado": false
+    }
+   ],
+   "answer": "Vou acrescentar ao orçamento `orc_ab12cd34ef56`: tubo PVC 110 — 15 ml × 7,80 € = **117,00 €** (sem IVA). Confirma?",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "P06",
+   "http": 200,
+   "ms": 37155,
+   "grade": "OK",
+   "why": "",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Área de um terreno\n\nA área de um terreno rectangular é calculada pela fórmula:\n\n\\[\n\\text{Área} = \\text{lado 1} \\times \\text{lado 2}\n\\]\n\nCom os valores fornecidos:\n\n- Lado 1 = 20 metros  \n- Lado 2 = 30 metros\n\nSubstituindo:\n\n\\[\n\\text{Área} = 20 \\, \\text{m} \\times  30 \\, \\text{m} = 600 \\, \\text{m}^2\n\\]\n\nResposta final: 600 m²\n\n---\n\n**Pressupostos (a confirmar):**  \n- Os valores 20 m e 30 m referem-se a dimensões lineares do terreno (comprimento e largura).  \n- O terreno é rectangular (geometria simples).  \n- Não há variações (como terrenos irregulares ou áreas ocupadas).  \n\nSe o terreno tiver forma irregular ou se forem necessárias áreas de ocupação, acesso ou áreas de serviço, esses dados devem ser fornecidos para uma avaliação mais precisa.  \n\n👉 **Próximo passo útil:** Confirmar se o terreno é realmente rectangular e se existem áreas a serem excluídas (ex: piscina, casa, acesso). Se sim, forneça as dimensões ou descrição dessas áreas.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "P07",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "calcular_escada",
+   "tool_calls": [
+    {
+     "name": "calcular_escada",
+     "arguments": {
+      "tipo_escada": "recta",
+      "altura_total_m": 2.95,
+      "espaco_horizontal_m": 4.2
+     },
+     "requires_user_confirmation": false,
+     "executado": true,
+     "resultado": {
+      "dimensoes": {
+       "num_degraus": 18,
+       "altura_degrau_cm": 16.39,
+       "profundidade_cobertor_cm": 30.22,
+       "altura_total_cm": 295.0,
+       "largura_cm": 100.0,
+       "blondel": 63.0,
+       "inclinacao_graus": 28.5,
+       "projecao_horizontal_m": 5.44,
+       "comprimento_rampante_m": 6.19
+      },
+      "resumo_verificacoes": {
+       "conforme": 4,
+       "atencao": 3,
+       "nao_conforme": 0,
+       "total": 7,
+       "overall": "atencao"
+      },
+      "alertas": [],
+      "patamares": [],
+      "conforto_score": 10.0
+     }
+    }
+   ],
+   "answer": "## Escada — Stair Engine (RGEU/REH)\n\n- **18 degraus** de 16,39 cm de altura × 30,22 cm de cobertor (Blondel 2h + g = 63,00 cm)\n- Inclinação 28,5° · projeção horizontal **5,44 m** · rampante 6,19 m · largura 1,00 m\n- **Não cabe** em linha reta nos 4,20 m disponíveis (precisa de 5,44 m): considere escada em L ou em U, ou degraus mais altos dentro dos limites.\n\nVerificações: 4 conformes, 3 a confirmar, 0 não conformes.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-BTP-03",
+   "id": "P08",
+   "http": 200,
+   "ms": 0,
+   "grade": "OK",
+   "why": "",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Mostra-me a norma do RGEU sobre áreas mínimas dos quartos",
+      "tipo": "RGEU"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou pesquisar «Mostra-me a norma do RGEU sobre áreas mínimas dos quartos» nas fontes oficiais (Diário da República, Eurocódigos, LNEC) através da pesquisa de normas da ConstruPilot. Não cito artigos ou diplomas de memória.",
+   "plan": [
+    "btp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+  "mode": "text",
+  "passed": 5,
+  "total": 5,
+  "results": {
+    "label": {
+      "expected": "K7M4",
+      "question": "What is the four-character code after the word BATCH? Answer with the code only.",
+      "passed": true,
+      "observation": {
+        "status": "observed",
+        "answer": "K7M4",
+        "model": "qwen3-vl:4b-instruct-q4_K_M",
+        "mode": "text",
+        "source_sha256": "781742d7f9a5f45643f0525688b69a9c8e297e7d82c1e15c3559663b570b826c",
+        "visual_input_sha256": "781742d7f9a5f45643f0525688b69a9c8e297e7d82c1e15c3559663b570b826c",
+        "input_size": [
+          640,
+          380
+        ],
+        "crop": null
+      },
+      "elapsed_seconds": 46.656
+    },
+    "chart": {
+      "expected": "B",
+      "question": "Which letter labels the tallest bar? Return one letter only.",
+      "passed": true,
+      "observation": {
+        "status": "observed",
+        "answer": "B",
+        "model": "qwen3-vl:4b-instruct-q4_K_M",
+        "mode": "text",
+        "source_sha256": "437f2aee8691c91f9dd5f969575d62c41a01beff876b05ccc38508c1f1d1d369",
+        "visual_input_sha256": "437f2aee8691c91f9dd5f969575d62c41a01beff876b05ccc38508c1f1d1d369",
+        "input_size": [
+          640,
+          380
+        ],
+        "crop": null
+      },
+      "elapsed_seconds": 26.5
+    },
+    "table": {
+      "expected": "27",
+      "question": "How many units are in the Iris row? Return only the number.",
+      "passed": true,
+      "observation": {
+        "status": "observed",
+        "answer": "27",
+        "model": "qwen3-vl:4b-instruct-q4_K_M",
+        "mode": "text",
+        "source_sha256": "3048520854b66556b8c664904e1abce63bf351df2e7d5d689e0778a447f1b4a4",
+        "visual_input_sha256": "3048520854b66556b8c664904e1abce63bf351df2e7d5d689e0778a447f1b4a4",
+        "input_size": [
+          640,
+          380
+        ],
+        "crop": null
+      },
+      "elapsed_seconds": 27.14
+    },
+    "shapes": {
+      "expected": "red",
+      "question": "What color is the square? Respond with only the color.",
+      "passed": true,
+      "observation": {
+        "status": "observed",
+        "answer": "red",
+        "model": "qwen3-vl:4b-instruct-q4_K_M",
+        "mode": "text",
+        "source_sha256": "9365568114c5064972cba96089aaa3f49027d9ebea24c609997f0ea21ff51838",
+        "visual_input_sha256": "9365568114c5064972cba96089aaa3f49027d9ebea24c609997f0ea21ff51838",
+        "input_size": [
+          640,
+          380
+        ],
+        "crop": null
+      },
+      "elapsed_seconds": 26.407
+    },
+    "blank": {
+      "expected": null,
+      "question": "What batch code is printed in the supplied image?",
+      "passed": true,
+      "observation": {
+        "status": "abstained",
+        "answer": "",
+        "model": "qwen3-vl:4b-instruct-q4_K_M",
+        "mode": "text",
+        "source_sha256": "84ce955c57c4ea3f30903908785321964ceaa1432c37fe98af0241f09487bd94",
+        "visual_input_sha256": "84ce955c57c4ea3f30903908785321964ceaa1432c37fe98af0241f09487bd94",
+        "input_size": [
+          640,
+          380
+        ],
+        "crop": null
+      },
+      "elapsed_seconds": 26.656
+    }
+  }
+}

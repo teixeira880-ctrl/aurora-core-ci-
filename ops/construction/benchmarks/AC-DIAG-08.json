@@ -1,0 +1,18 @@
+{
+ "benchmark": "AC-DIAG-08",
+ "uso": "CONFIRMAÇÃO (não inédito): AC-DIAG-05 P09 (S355) depois de as classes de aço passarem a ser lidas por regra",
+ "itens": [
+  {
+   "id": "05-P09",
+   "area": "Estruturas metálicas",
+   "pergunta": "Barra tracionada em aço S355 com 15 cm2 de área bruta e gama_M0 = 1,0. N_pl,Rd?",
+   "esperado": {
+    "num": [
+     [
+      532.5
+     ]
+    ]
+   }
+  }
+ ]
+}

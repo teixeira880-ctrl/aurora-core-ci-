@@ -1,0 +1,1378 @@
+{
+ "linux-3.12-lab": {
+  "annotated-doc": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.0.7"
+  },
+  "annotated-types": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.8.0"
+  },
+  "anyio": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "4.16.0"
+  },
+  "certifi": {
+   "bundled_native_libraries": [],
+   "declared": "MPL-2.0",
+   "licence_files": 1,
+   "markers": [
+    "MPL"
+   ],
+   "version": "2026.11.20"
+  },
+  "charset-normalizer": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "3.5.3"
+  },
+  "click": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "8.5.1"
+  },
+  "fastapi": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.165.0"
+  },
+  "greenlet": {
+   "bundled_native_libraries": [],
+   "declared": "MIT AND PSF-2.0",
+   "licence_files": 2,
+   "markers": [],
+   "version": "3.5.6"
+  },
+  "h11": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.16.0"
+  },
+  "httpcore": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.0.9"
+  },
+  "httpx": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.29.0"
+  },
+  "idna": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "3.21"
+  },
+  "numpy": {
+   "bundled_native_libraries": [
+    "numpy.libs/libscipy_openblas64_-4b78795a.so"
+   ],
+   "declared": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+   "licence_files": 20,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "2.5.5"
+  },
+  "opencv-contrib-python": {
+   "bundled_native_libraries": [
+    "cv2/qt/plugins/platforms/libqxcb.so",
+    "opencv_contrib_python.libs/libQt5Core-e6d3f451.so.5.15.13",
+    "opencv_contrib_python.libs/libQt5Gui-5dea4132.so.5.15.13",
+    "opencv_contrib_python.libs/libQt5Test-d435aae7.so.5.15.13",
+    "opencv_contrib_python.libs/libQt5Widgets-e392eaf8.so.5.15.13",
+    "opencv_contrib_python.libs/libQt5XcbQpa-3bf8a55a.so.5.15.13",
+    "opencv_contrib_python.libs/libX11-xcb-0e257303.so.1.0.0",
+    "opencv_contrib_python.libs/libXau-00ec42fe.so.6.0.0",
+    "opencv_contrib_python.libs/libavcodec-9aae324f.so.59.37.100",
+    "opencv_contrib_python.libs/libavformat-3ff1be5b.so.59.27.100",
+    "opencv_contrib_python.libs/libavutil-a0a0531e.so.57.28.100",
+    "opencv_contrib_python.libs/libcrypto-337dac8b.so.1.1",
+    "opencv_contrib_python.libs/libgfortran-91cc3cb1.so.3.0.0",
+    "opencv_contrib_python.libs/libopenblas-r0-f650aae0.3.3.so",
+    "opencv_contrib_python.libs/libpng16-1bde1c40.so.16.43.0",
+    "opencv_contrib_python.libs/libquadmath-96973f99.so.0.0.0",
+    "opencv_contrib_python.libs/libssl-28bef1ac.so.1.1",
+    "opencv_contrib_python.libs/libswresample-2ec4394e.so.4.7.100",
+    "opencv_contrib_python.libs/libswscale-2c3c8be7.so.6.7.100",
+    "opencv_contrib_python.libs/libvpx-c3a7933e.so.9.0.0",
+    "opencv_contrib_python.libs/libxcb-icccm-413c9f41.so.4.0.0",
+    "opencv_contrib_python.libs/libxcb-image-e82a276d.so.0.0.0",
+    "opencv_contrib_python.libs/libxcb-keysyms-21015570.so.1.0.0",
+    "opencv_contrib_python.libs/libxcb-randr-a96a5a87.so.0.1.0",
+    "opencv_contrib_python.libs/libxcb-render-637b984a.so.0.0.0",
+    "opencv_contrib_python.libs/libxcb-render-util-43ce00f5.so.0.0.0",
+    "opencv_contrib_python.libs/libxcb-shape-25c2b258.so.0.0.0",
+    "opencv_contrib_python.libs/libxcb-shm-7a199f70.so.0.0.0",
+    "opencv_contrib_python.libs/libxcb-sync-89374f40.so.1.0.0",
+    "opencv_contrib_python.libs/libxcb-util-4d666913.so.1.0.0",
+    "opencv_contrib_python.libs/libxcb-xfixes-9be3ba6f.so.0.0.0",
+    "opencv_contrib_python.libs/libxcb-xinerama-ae147f87.so.0.0.0",
+    "opencv_contrib_python.libs/libxcb-xkb-9ba31ab3.so.1.0.0",
+    "opencv_contrib_python.libs/libxkbcommon-71ae2972.so.0.0.0",
+    "opencv_contrib_python.libs/libxkbcommon-x11-c65ed502.so.0.0.0"
+   ],
+   "declared": "Apache 2.0",
+   "licence_files": 4,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GPL",
+    "LGPL",
+    "MPL",
+    "PATENT_GRANT"
+   ],
+   "version": "4.10.0.84"
+  },
+  "opentelemetry-api": {
+   "bundled_native_libraries": [],
+   "declared": "Apache-2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "1.45.3"
+  },
+  "pillow": {
+   "bundled_native_libraries": [
+    "pillow.libs/libXau-154567c4.so.6.0.0",
+    "pillow.libs/libavif-c6062d5f.so.16.4.2",
+    "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+    "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+    "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+    "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+    "pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+    "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+    "pillow.libs/liblzma-de26b416.so.5.8.4",
+    "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+    "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+    "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+    "pillow.libs/libtiff-20b7e810.so.6.3.0",
+    "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+    "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+    "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+    "pillow.libs/libxcb-9065bb12.so.1.1.0",
+    "pillow.libs/libzstd-40ad5e7e.so.1.5.7"
+   ],
+   "declared": "MIT-CMU",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "13.0.0"
+  },
+  "playwright": {
+   "bundled_native_libraries": [],
+   "declared": "Apache-2.0",
+   "licence_files": 4,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GPL",
+    "PATENT_GRANT"
+   ],
+   "version": "1.65.3"
+  },
+  "psutil": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.2"
+  },
+  "pydantic": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.14.4"
+  },
+  "pydantic_core": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.50.5"
+  },
+  "pypdf": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.0"
+  },
+  "pypdfium2": {
+   "bundled_native_libraries": [
+    "pypdfium2_raw/libpdfium.so"
+   ],
+   "declared": "BSD-3-Clause, Apache-2.0, dependency licenses",
+   "licence_files": 37,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "PATENT_GRANT"
+   ],
+   "version": "5.15.2"
+  },
+  "rank-bm25": {
+   "bundled_native_libraries": [],
+   "declared": "Apache2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "0.2.2"
+  },
+  "reportlab": {
+   "bundled_native_libraries": [],
+   "declared": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+   "licence_files": 1,
+   "markers": [],
+   "version": "5.1.3"
+  },
+  "starlette": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.10.0"
+  },
+  "typing-inspection": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.4.5"
+  },
+  "typing_extensions": {
+   "bundled_native_libraries": [],
+   "declared": "PSF-2.0",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GPL"
+   ],
+   "version": "4.16.0"
+  },
+  "uvicorn": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.55.0"
+  },
+  "wasmtime": {
+   "bundled_native_libraries": [
+    "wasmtime/linux-x86_64/_libwasmtime.so"
+   ],
+   "declared": "Apache-2.0 WITH LLVM-exception",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "51.0.0"
+  }
+ },
+ "linux-3.12-workers": {
+  "annotated-doc": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.0.7"
+  },
+  "annotated-types": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.8.0"
+  },
+  "anyio": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "4.16.0"
+  },
+  "certifi": {
+   "bundled_native_libraries": [],
+   "declared": "MPL-2.0",
+   "licence_files": 1,
+   "markers": [
+    "MPL"
+   ],
+   "version": "2026.11.20"
+  },
+  "click": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "8.5.1"
+  },
+  "fastapi": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.165.0"
+  },
+  "h11": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.16.0"
+  },
+  "httpcore": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.0.9"
+  },
+  "httpx": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.29.0"
+  },
+  "idna": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "3.21"
+  },
+  "numpy": {
+   "bundled_native_libraries": [
+    "numpy.libs/libscipy_openblas64_-4b78795a.so"
+   ],
+   "declared": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+   "licence_files": 20,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "2.5.5"
+  },
+  "opentelemetry-api": {
+   "bundled_native_libraries": [],
+   "declared": "Apache-2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "1.45.3"
+  },
+  "pillow": {
+   "bundled_native_libraries": [
+    "pillow.libs/libXau-154567c4.so.6.0.0",
+    "pillow.libs/libavif-c6062d5f.so.16.4.2",
+    "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+    "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+    "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+    "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+    "pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+    "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+    "pillow.libs/liblzma-de26b416.so.5.8.4",
+    "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+    "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+    "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+    "pillow.libs/libtiff-20b7e810.so.6.3.0",
+    "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+    "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+    "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+    "pillow.libs/libxcb-9065bb12.so.1.1.0",
+    "pillow.libs/libzstd-40ad5e7e.so.1.5.7"
+   ],
+   "declared": "MIT-CMU",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "13.0.0"
+  },
+  "psutil": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.2"
+  },
+  "pydantic": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.14.4"
+  },
+  "pydantic_core": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.50.5"
+  },
+  "pypdf": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.0"
+  },
+  "pypdfium2": {
+   "bundled_native_libraries": [
+    "pypdfium2_raw/libpdfium.so"
+   ],
+   "declared": "BSD-3-Clause, Apache-2.0, dependency licenses",
+   "licence_files": 37,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "PATENT_GRANT"
+   ],
+   "version": "5.15.2"
+  },
+  "rank-bm25": {
+   "bundled_native_libraries": [],
+   "declared": "Apache2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "0.2.2"
+  },
+  "starlette": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.10.0"
+  },
+  "typing-inspection": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.4.5"
+  },
+  "typing_extensions": {
+   "bundled_native_libraries": [],
+   "declared": "PSF-2.0",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GPL"
+   ],
+   "version": "4.16.0"
+  },
+  "uvicorn": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.55.0"
+  }
+ },
+ "linux-3.13-workers": {
+  "annotated-doc": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.0.7"
+  },
+  "annotated-types": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.8.0"
+  },
+  "anyio": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "4.16.0"
+  },
+  "certifi": {
+   "bundled_native_libraries": [],
+   "declared": "MPL-2.0",
+   "licence_files": 1,
+   "markers": [
+    "MPL"
+   ],
+   "version": "2026.11.20"
+  },
+  "click": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "8.5.1"
+  },
+  "fastapi": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.165.0"
+  },
+  "h11": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.16.0"
+  },
+  "httpcore": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.0.9"
+  },
+  "httpx": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.29.0"
+  },
+  "idna": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "3.21"
+  },
+  "numpy": {
+   "bundled_native_libraries": [
+    "numpy.libs/libscipy_openblas64_-4b78795a.so"
+   ],
+   "declared": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+   "licence_files": 20,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "2.5.5"
+  },
+  "opentelemetry-api": {
+   "bundled_native_libraries": [],
+   "declared": "Apache-2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "1.45.3"
+  },
+  "pillow": {
+   "bundled_native_libraries": [
+    "pillow.libs/libXau-154567c4.so.6.0.0",
+    "pillow.libs/libavif-c6062d5f.so.16.4.2",
+    "pillow.libs/libbrotlicommon-53534446.so.1.2.0",
+    "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0",
+    "pillow.libs/libfreetype-57f805ba.so.6.20.6",
+    "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0",
+    "pillow.libs/libjpeg-6dc8d115.so.62.4.0",
+    "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+    "pillow.libs/liblzma-de26b416.so.5.8.4",
+    "pillow.libs/libopenjp2-e530e1bf.so.2.5.4",
+    "pillow.libs/libpng16-1d1ba958.so.16.58.0",
+    "pillow.libs/libsharpyuv-0066295b.so.0.1.2",
+    "pillow.libs/libtiff-20b7e810.so.6.3.0",
+    "pillow.libs/libwebp-51b0b3f7.so.7.2.0",
+    "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17",
+    "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2",
+    "pillow.libs/libxcb-9065bb12.so.1.1.0",
+    "pillow.libs/libzstd-40ad5e7e.so.1.5.7"
+   ],
+   "declared": "MIT-CMU",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "13.0.0"
+  },
+  "psutil": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.2"
+  },
+  "pydantic": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.14.4"
+  },
+  "pydantic_core": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.50.5"
+  },
+  "pypdf": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.0"
+  },
+  "pypdfium2": {
+   "bundled_native_libraries": [
+    "pypdfium2_raw/libpdfium.so"
+   ],
+   "declared": "BSD-3-Clause, Apache-2.0, dependency licenses",
+   "licence_files": 37,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "PATENT_GRANT"
+   ],
+   "version": "5.15.2"
+  },
+  "rank-bm25": {
+   "bundled_native_libraries": [],
+   "declared": "Apache2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "0.2.2"
+  },
+  "starlette": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.10.0"
+  },
+  "typing-inspection": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.4.5"
+  },
+  "typing_extensions": {
+   "bundled_native_libraries": [],
+   "declared": "PSF-2.0",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GPL"
+   ],
+   "version": "4.16.0"
+  },
+  "uvicorn": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.55.0"
+  }
+ },
+ "windows-3.12-lab": {
+  "annotated-doc": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.0.7"
+  },
+  "annotated-types": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.8.0"
+  },
+  "anyio": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "4.16.0"
+  },
+  "certifi": {
+   "bundled_native_libraries": [],
+   "declared": "MPL-2.0",
+   "licence_files": 1,
+   "markers": [
+    "MPL"
+   ],
+   "version": "2026.11.20"
+  },
+  "charset-normalizer": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "3.5.3"
+  },
+  "click": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "8.5.1"
+  },
+  "fastapi": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.165.0"
+  },
+  "greenlet": {
+   "bundled_native_libraries": [],
+   "declared": "MIT AND PSF-2.0",
+   "licence_files": 2,
+   "markers": [],
+   "version": "3.5.6"
+  },
+  "h11": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.16.0"
+  },
+  "httpcore": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.0.9"
+  },
+  "httpx": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.29.0"
+  },
+  "idna": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "3.21"
+  },
+  "numpy": {
+   "bundled_native_libraries": [
+    "numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+    "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll"
+   ],
+   "declared": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+   "licence_files": 20,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "2.5.5"
+  },
+  "opencv-contrib-python": {
+   "bundled_native_libraries": [
+    "cv2/opencv_videoio_ffmpeg4100_64.dll"
+   ],
+   "declared": "Apache 2.0",
+   "licence_files": 4,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GPL",
+    "LGPL",
+    "MPL",
+    "PATENT_GRANT"
+   ],
+   "version": "4.10.0.84"
+  },
+  "opentelemetry-api": {
+   "bundled_native_libraries": [],
+   "declared": "Apache-2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "1.45.3"
+  },
+  "pillow": {
+   "bundled_native_libraries": [],
+   "declared": "MIT-CMU",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "13.0.0"
+  },
+  "playwright": {
+   "bundled_native_libraries": [],
+   "declared": "Apache-2.0",
+   "licence_files": 4,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GPL",
+    "PATENT_GRANT"
+   ],
+   "version": "1.65.3"
+  },
+  "psutil": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.2"
+  },
+  "pydantic": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.14.4"
+  },
+  "pydantic_core": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.50.5"
+  },
+  "pypdf": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.0"
+  },
+  "pypdfium2": {
+   "bundled_native_libraries": [
+    "pypdfium2_raw/pdfium.dll"
+   ],
+   "declared": "BSD-3-Clause, Apache-2.0, dependency licenses",
+   "licence_files": 37,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "PATENT_GRANT"
+   ],
+   "version": "5.15.2"
+  },
+  "rank-bm25": {
+   "bundled_native_libraries": [],
+   "declared": "Apache2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "0.2.2"
+  },
+  "reportlab": {
+   "bundled_native_libraries": [],
+   "declared": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+   "licence_files": 1,
+   "markers": [],
+   "version": "5.1.3"
+  },
+  "starlette": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.10.0"
+  },
+  "typing-inspection": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.4.5"
+  },
+  "typing_extensions": {
+   "bundled_native_libraries": [],
+   "declared": "PSF-2.0",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GPL"
+   ],
+   "version": "4.16.0"
+  },
+  "uvicorn": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.55.0"
+  },
+  "wasmtime": {
+   "bundled_native_libraries": [
+    "wasmtime/win32-x86_64/_wasmtime.dll"
+   ],
+   "declared": "Apache-2.0 WITH LLVM-exception",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "51.0.0"
+  }
+ },
+ "windows-3.12-workers": {
+  "annotated-doc": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.0.7"
+  },
+  "annotated-types": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.8.0"
+  },
+  "anyio": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "4.16.0"
+  },
+  "certifi": {
+   "bundled_native_libraries": [],
+   "declared": "MPL-2.0",
+   "licence_files": 1,
+   "markers": [
+    "MPL"
+   ],
+   "version": "2026.11.20"
+  },
+  "click": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "8.5.1"
+  },
+  "fastapi": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.165.0"
+  },
+  "h11": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.16.0"
+  },
+  "httpcore": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.0.9"
+  },
+  "httpx": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.29.0"
+  },
+  "idna": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "3.21"
+  },
+  "numpy": {
+   "bundled_native_libraries": [
+    "numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+    "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll"
+   ],
+   "declared": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+   "licence_files": 20,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "2.5.5"
+  },
+  "opentelemetry-api": {
+   "bundled_native_libraries": [],
+   "declared": "Apache-2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "1.45.3"
+  },
+  "pillow": {
+   "bundled_native_libraries": [],
+   "declared": "MIT-CMU",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "13.0.0"
+  },
+  "psutil": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.2"
+  },
+  "pydantic": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.14.4"
+  },
+  "pydantic_core": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.50.5"
+  },
+  "pypdf": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.0"
+  },
+  "pypdfium2": {
+   "bundled_native_libraries": [
+    "pypdfium2_raw/pdfium.dll"
+   ],
+   "declared": "BSD-3-Clause, Apache-2.0, dependency licenses",
+   "licence_files": 37,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "PATENT_GRANT"
+   ],
+   "version": "5.15.2"
+  },
+  "rank-bm25": {
+   "bundled_native_libraries": [],
+   "declared": "Apache2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "0.2.2"
+  },
+  "starlette": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.10.0"
+  },
+  "typing-inspection": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.4.5"
+  },
+  "typing_extensions": {
+   "bundled_native_libraries": [],
+   "declared": "PSF-2.0",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GPL"
+   ],
+   "version": "4.16.0"
+  },
+  "uvicorn": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.55.0"
+  }
+ },
+ "windows-3.13-workers": {
+  "annotated-doc": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.0.7"
+  },
+  "annotated-types": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.8.0"
+  },
+  "anyio": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "4.16.0"
+  },
+  "certifi": {
+   "bundled_native_libraries": [],
+   "declared": "MPL-2.0",
+   "licence_files": 1,
+   "markers": [
+    "MPL"
+   ],
+   "version": "2026.11.20"
+  },
+  "click": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "8.5.1"
+  },
+  "fastapi": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.165.0"
+  },
+  "h11": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.16.0"
+  },
+  "httpcore": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.0.9"
+  },
+  "httpx": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.29.0"
+  },
+  "idna": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "3.21"
+  },
+  "numpy": {
+   "bundled_native_libraries": [
+    "numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+    "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll"
+   ],
+   "declared": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+   "licence_files": 20,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "2.5.5"
+  },
+  "opentelemetry-api": {
+   "bundled_native_libraries": [],
+   "declared": "Apache-2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "1.45.3"
+  },
+  "pillow": {
+   "bundled_native_libraries": [],
+   "declared": "MIT-CMU",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GPL",
+    "LGPL",
+    "PATENT_GRANT"
+   ],
+   "version": "13.0.0"
+  },
+  "psutil": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.2"
+  },
+  "pydantic": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.14.4"
+  },
+  "pydantic_core": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "2.50.5"
+  },
+  "pypdf": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "7.2.0"
+  },
+  "pypdfium2": {
+   "bundled_native_libraries": [
+    "pypdfium2_raw/pdfium.dll"
+   ],
+   "declared": "BSD-3-Clause, Apache-2.0, dependency licenses",
+   "licence_files": 37,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "FREETYPE_FTL",
+    "GCC_RUNTIME_EXCEPTION",
+    "GPL",
+    "PATENT_GRANT"
+   ],
+   "version": "5.15.2"
+  },
+  "rank-bm25": {
+   "bundled_native_libraries": [],
+   "declared": "Apache2.0",
+   "licence_files": 1,
+   "markers": [
+    "PATENT_GRANT"
+   ],
+   "version": "0.2.2"
+  },
+  "starlette": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "1.10.0"
+  },
+  "typing-inspection": {
+   "bundled_native_libraries": [],
+   "declared": "MIT",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.4.5"
+  },
+  "typing_extensions": {
+   "bundled_native_libraries": [],
+   "declared": "PSF-2.0",
+   "licence_files": 1,
+   "markers": [
+    "ADVERTISING_CREDIT",
+    "GPL"
+   ],
+   "version": "4.16.0"
+  },
+  "uvicorn": {
+   "bundled_native_libraries": [],
+   "declared": "BSD-3-Clause",
+   "licence_files": 1,
+   "markers": [],
+   "version": "0.55.0"
+  }
+ }
+}

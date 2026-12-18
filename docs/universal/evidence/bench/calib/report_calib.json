@@ -1,0 +1,252 @@
+{
+ "by_arm_suite": [
+  {
+   "arm": "direct-fast",
+   "suite": "arc_challenge",
+   "n": 60,
+   "correct": 39,
+   "accuracy": 0.65,
+   "wilson95": [
+    0.524,
+    0.758
+   ],
+   "unparseable": 0,
+   "errors": 0,
+   "truncated": 1,
+   "median_seconds": 1.59,
+   "mean_completion_tokens": 5.3
+  },
+  {
+   "arm": "direct-fast",
+   "suite": "gsm8k",
+   "n": 60,
+   "correct": 43,
+   "accuracy": 0.717,
+   "wilson95": [
+    0.592,
+    0.815
+   ],
+   "unparseable": 2,
+   "errors": 0,
+   "truncated": 3,
+   "median_seconds": 19.58,
+   "mean_completion_tokens": 225.3
+  },
+  {
+   "arm": "direct-fast",
+   "suite": "gsm8k_exact",
+   "n": 60,
+   "correct": 29,
+   "accuracy": 0.483,
+   "wilson95": [
+    0.362,
+    0.607
+   ],
+   "unparseable": 20,
+   "errors": 0,
+   "truncated": 0,
+   "median_seconds": 11.54,
+   "mean_completion_tokens": 158.2
+  },
+  {
+   "arm": "direct-fast",
+   "suite": "humaneval",
+   "n": 60,
+   "correct": 35,
+   "accuracy": 0.583,
+   "wilson95": [
+    0.457,
+    0.699
+   ],
+   "unparseable": 0,
+   "errors": 0,
+   "truncated": 0,
+   "median_seconds": 13.53,
+   "mean_completion_tokens": 175.3
+  },
+  {
+   "arm": "direct-fast",
+   "suite": "mbpp",
+   "n": 60,
+   "correct": 34,
+   "accuracy": 0.567,
+   "wilson95": [
+    0.441,
+    0.684
+   ],
+   "unparseable": 0,
+   "errors": 0,
+   "truncated": 0,
+   "median_seconds": 3.88,
+   "mean_completion_tokens": 47.6
+  },
+  {
+   "arm": "direct-fast",
+   "suite": "mmlu",
+   "n": 60,
+   "correct": 34,
+   "accuracy": 0.567,
+   "wilson95": [
+    0.441,
+    0.684
+   ],
+   "unparseable": 0,
+   "errors": 0,
+   "truncated": 0,
+   "median_seconds": 1.88,
+   "mean_completion_tokens": 3.8
+  },
+  {
+   "arm": "direct-pro",
+   "suite": "arc_challenge",
+   "n": 60,
+   "correct": 49,
+   "accuracy": 0.817,
+   "wilson95": [
+    0.701,
+    0.894
+   ],
+   "unparseable": 0,
+   "errors": 0,
+   "truncated": 13,
+   "median_seconds": 3.13,
+   "mean_completion_tokens": 13.9
+  },
+  {
+   "arm": "direct-pro",
+   "suite": "gsm8k",
+   "n": 60,
+   "correct": 55,
+   "accuracy": 0.917,
+   "wilson95": [
+    0.819,
+    0.964
+   ],
+   "unparseable": 0,
+   "errors": 0,
+   "truncated": 0,
+   "median_seconds": 17.18,
+   "mean_completion_tokens": 146.5
+  },
+  {
+   "arm": "direct-pro",
+   "suite": "gsm8k_exact",
+   "n": 60,
+   "correct": 53,
+   "accuracy": 0.883,
+   "wilson95": [
+    0.778,
+    0.942
+   ],
+   "unparseable": 2,
+   "errors": 0,
+   "truncated": 0,
+   "median_seconds": 11.6,
+   "mean_completion_tokens": 115.4
+  },
+  {
+   "arm": "direct-pro",
+   "suite": "humaneval",
+   "n": 60,
+   "correct": 51,
+   "accuracy": 0.85,
+   "wilson95": [
+    0.739,
+    0.919
+   ],
+   "unparseable": 0,
+   "errors": 0,
+   "truncated": 0,
+   "median_seconds": 21.49,
+   "mean_completion_tokens": 195.1
+  },
+  {
+   "arm": "direct-pro",
+   "suite": "mbpp",
+   "n": 60,
+   "correct": 35,
+   "accuracy": 0.583,
+   "wilson95": [
+    0.457,
+    0.699
+   ],
+   "unparseable": 0,
+   "errors": 0,
+   "truncated": 0,
+   "median_seconds": 4.85,
+   "mean_completion_tokens": 44.2
+  },
+  {
+   "arm": "direct-pro",
+   "suite": "mmlu",
+   "n": 60,
+   "correct": 40,
+   "accuracy": 0.667,
+   "wilson95": [
+    0.541,
+    0.773
+   ],
+   "unparseable": 0,
+   "errors": 0,
+   "truncated": 24,
+   "median_seconds": 3.72,
+   "mean_completion_tokens": 14.3
+  }
+ ],
+ "paired": [
+  {
+   "suite": "arc_challenge",
+   "a": "direct-fast",
+   "b": "direct-pro",
+   "n": 60,
+   "only_a": 4,
+   "only_b": 14,
+   "mcnemar_p": 0.0309
+  },
+  {
+   "suite": "gsm8k",
+   "a": "direct-fast",
+   "b": "direct-pro",
+   "n": 60,
+   "only_a": 1,
+   "only_b": 13,
+   "mcnemar_p": 0.0018
+  },
+  {
+   "suite": "gsm8k_exact",
+   "a": "direct-fast",
+   "b": "direct-pro",
+   "n": 60,
+   "only_a": 1,
+   "only_b": 25,
+   "mcnemar_p": 0.0
+  },
+  {
+   "suite": "humaneval",
+   "a": "direct-fast",
+   "b": "direct-pro",
+   "n": 60,
+   "only_a": 2,
+   "only_b": 18,
+   "mcnemar_p": 0.0004
+  },
+  {
+   "suite": "mbpp",
+   "a": "direct-fast",
+   "b": "direct-pro",
+   "n": 60,
+   "only_a": 6,
+   "only_b": 7,
+   "mcnemar_p": 1.0
+  },
+  {
+   "suite": "mmlu",
+   "a": "direct-fast",
+   "b": "direct-pro",
+   "n": 60,
+   "only_a": 8,
+   "only_b": 14,
+   "mcnemar_p": 0.2863
+  }
+ ]
+}

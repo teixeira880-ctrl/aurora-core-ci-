@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/148917314181/scratchpad/uni/aurora_unified/tests/admin_keys_test.py", line 5, in <module>
+    os.environ.setdefault("AUA_DATA", "/tmp/adm_d"); sys.path.insert(0, "/home/claude/aua"); import keystore
+                                                                                             ^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'keystore'
+rc=1

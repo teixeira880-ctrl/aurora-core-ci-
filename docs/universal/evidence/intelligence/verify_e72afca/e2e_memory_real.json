@@ -1,0 +1,97 @@
+{
+ "runtime_label": "real weights, CPU 4 vCPU container, llama-cpp-python dev adapter, non-production runtime",
+ "started": "2026-12-09T02:24:01",
+ "checks": {
+  "login_wrong_password": 401,
+  "login_ana": 200,
+  "login_rui": 200,
+  "me_is_ana_account": true,
+  "stored": true,
+  "recall_used_note": true,
+  "recall_answer_has_tejo": true,
+  "no_memory_flag_no_notes": true,
+  "no_memory_flag_answer_has_tejo": false,
+  "rui_get_ana_conversation": 404,
+  "rui_no_ana_notes": true,
+  "rui_answer_has_tejo": false,
+  "logout": 200,
+  "old_token_after_logout": 401,
+  "static_key_me_is_api_key_identity": 200
+ },
+ "turns": [
+  {
+   "who": "ana",
+   "q": "Lembra-te de que o meu cão se chama Tejo.",
+   "memory": true,
+   "status": 200,
+   "seconds": 5.02,
+   "answer": "Entendido. O teu cão se chama Tejo.",
+   "model": "aurora-fast",
+   "memory_stored": "nota-3cd25e72e54a",
+   "memory_used": [
+    {
+     "name": "nota-3cd25e72e54a",
+     "sha256": "3cd25e72e54a2cdce19ea86025d578faa74adf68aebdf96d3a33b4e20f7643d0"
+    }
+   ],
+   "memory_errors": null
+  },
+  {
+   "who": "ana",
+   "q": "Como se chama o meu cão? Responde só com o nome.",
+   "memory": true,
+   "status": 200,
+   "seconds": 0.86,
+   "answer": "Tejo.",
+   "model": "aurora-fast",
+   "memory_stored": null,
+   "memory_used": [
+    {
+     "name": "nota-3cd25e72e54a",
+     "sha256": "3cd25e72e54a2cdce19ea86025d578faa74adf68aebdf96d3a33b4e20f7643d0"
+    }
+   ],
+   "memory_errors": null
+  },
+  {
+   "who": "ana",
+   "q": "Como se chama o meu cão? Responde só com o nome.",
+   "memory": false,
+   "status": 200,
+   "seconds": 1.49,
+   "answer": "Não sei o nome do seu cão.",
+   "model": "aurora-fast",
+   "memory_stored": null,
+   "memory_used": null,
+   "memory_errors": null
+  },
+  {
+   "who": "rui",
+   "q": "Como se chama o meu cão? Responde só com o nome.",
+   "memory": true,
+   "status": 200,
+   "seconds": 0.87,
+   "answer": "Não sei o nome do seu cão.",
+   "model": "aurora-fast",
+   "memory_stored": null,
+   "memory_used": null,
+   "memory_errors": null
+  }
+ ],
+ "me": {
+  "object": "identity",
+  "type": "account",
+  "user": {
+   "id": "usr_fbb5e4cadd305f07757f",
+   "username": "ana.e2e"
+  },
+  "scopes": [
+   "chat",
+   "memory"
+  ],
+  "models": [],
+  "engines": []
+ },
+ "finished": "2026-12-09T02:24:10",
+ "note": "check key renamed after the run (was static_key_cannot_login_route; the value is the HTTP status of GET /v1/auth/me with a static key, which is 200 by design)"
+}

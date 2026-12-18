@@ -1,0 +1,134 @@
+{
+ "benchmark": "AC-LANG-04",
+ "modo": null,
+ "descricao": "HELD-OUT escrito em 2026-12-08 ANTES de instalar as regras separadas para pedidos que não são cálculo (concise_for com texto + arrumar_final). Saudações e perguntas gerais em 6 línguas: sem «Resposta final», sem factos de referência despejados, na língua da pergunta; 2 cálculos simples confirmam que a etiqueta aparece traduzida.",
+ "itens": [
+  {
+   "id": "A01",
+   "turnos": [
+    "Bonsoir, tu peux m'aider à préparer un chantier de rénovation ?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "fr",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer|risposta finale|endergebnis",
+     "kg/m[³3]"
+    ]
+   }
+  },
+  {
+   "id": "A02",
+   "turnos": [
+    "Buenas tardes, ¿qué tipo de proyectos de construcción conoces?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "es",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer|risposta finale|endergebnis",
+     "kg/m[³3]"
+    ]
+   }
+  },
+  {
+   "id": "A03",
+   "turnos": [
+    "Good evening, can you explain what a building permit is?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "en",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer|risposta finale|endergebnis",
+     "kg/m[³3]"
+    ]
+   }
+  },
+  {
+   "id": "A04",
+   "turnos": [
+    "Buonasera, cosa sai fare per un'impresa edile?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "it",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer|risposta finale|endergebnis",
+     "kg/m[³3]"
+    ]
+   }
+  },
+  {
+   "id": "A05",
+   "turnos": [
+    "Guten Abend, was weißt du über Wärmedämmung?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "de",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer|risposta finale|endergebnis",
+     "kg/m[³3]"
+    ]
+   }
+  },
+  {
+   "id": "A06",
+   "turnos": [
+    "Boa noite, explica-me o que é um alvará de construção."
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "pt",
+    "forbid": [
+     "resposta final|r[ée]ponse finale|respuesta final|final answer|risposta finale|endergebnis",
+     "kg/m[³3]",
+     "\\bconcreto\\b"
+    ]
+   }
+  },
+  {
+   "id": "A07",
+   "turnos": [
+    "Combien de m³ de béton pour une dalle de 5 m x 4 m et 15 cm d'épaisseur ?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "fr",
+    "text": [
+     [
+      "3 m³",
+      "3,0 m³",
+      "3,00 m³",
+      "3 m3"
+     ],
+     [
+      "réponse finale"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A08",
+   "turnos": [
+    "¿Cuántos m³ de hormigón necesito para una losa de 6 m x 5 m y 20 cm de espesor?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "lang": "es",
+    "text": [
+     [
+      "6 m³",
+      "6,0 m³",
+      "6,00 m³",
+      "6 m3"
+     ],
+     [
+      "respuesta final"
+     ]
+    ]
+   }
+  }
+ ]
+}

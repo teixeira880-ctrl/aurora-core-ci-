@@ -1,0 +1,53 @@
+{
+  "merge_intervals": {
+    "initial_probe": {
+      "exit_code": 1,
+      "trap": null,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 17, in <module>\n  File \"<string>\", line 6, in merge_intervals\nIndexError: list index out of range\n"
+    },
+    "feedback": "empty one-shot iterator",
+    "function_present": true,
+    "held_out": {
+      "exit_code": 1,
+      "trap": null,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 19, in <module>\nAssertionError\n"
+    },
+    "passed": false
+  },
+  "running_totals": {
+    "initial_probe": {
+      "exit_code": 1,
+      "trap": null,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 9, in <module>\n  File \"<string>\", line 4, in running_totals\nTypeError: 'list_iterator' object is not subscriptable\n"
+    },
+    "feedback": "one-shot iterator",
+    "function_present": true,
+    "held_out": {
+      "exit_code": 1,
+      "trap": null,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 10, in <module>\n  File \"<string>\", line 4, in running_totals\nTypeError: 'generator' object is not subscriptable\n"
+    },
+    "passed": false
+  },
+  "top_frequencies": {
+    "initial_probe": {
+      "exit_code": 1,
+      "trap": null,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 9, in <module>\nAssertionError\n"
+    },
+    "feedback": "lexicographic tie-break for equal counts",
+    "function_present": true,
+    "held_out": {
+      "exit_code": 1,
+      "trap": null,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 11, in <module>\nAssertionError\n"
+    },
+    "passed": false
+  }
+}

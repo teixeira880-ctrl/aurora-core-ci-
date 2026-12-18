@@ -1,0 +1,65 @@
+{
+  "seed": 59156,
+  "planned": 48,
+  "executed": 5,
+  "passed": 4,
+  "final_revision": 1,
+  "trace": [
+    {
+      "action": {
+        "op": "return",
+        "id": "r5"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 0,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r2",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 0,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r4",
+        "borrower": "ana",
+        "sku": "lamp"
+      },
+      "expected_status": 404,
+      "status": 404,
+      "revision": 0,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "checkout",
+        "id": "r3",
+        "borrower": "ana",
+        "sku": "tripod"
+      },
+      "expected_status": 201,
+      "status": 201,
+      "revision": 1,
+      "passed": true
+    },
+    {
+      "action": {
+        "op": "return",
+        "id": "r3"
+      },
+      "expected_status": 200,
+      "status": 502,
+      "revision": null,
+      "passed": false
+    }
+  ]
+}

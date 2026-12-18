@@ -1,0 +1,12 @@
+[Unit]
+Description=Aurora leitor de documentos e ecras (PaddleOCR-VL + GUI-Owl)
+After=network.target
+[Service]
+Environment=HF_HUB_OFFLINE=1
+Environment=HF_HOME=/opt/aurora-visao/hf
+Environment=PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+ExecStart=/opt/aurora-visao/venv/bin/python /opt/aurora-visao/servico_visao.py
+Restart=always
+RestartSec=5
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,74 @@
+{
+  "state": "ALGORITHM_PROPOSAL_LAB_COMPLETE",
+  "review_sha256": "f41da287510b204f6fbc23f7d038aeb480bea32361d67165c82e50f09133bc3c",
+  "evidence_sha256": "e899a8dea6d39adc49e7abbdf739cc61ad19a32b8915067437ac4c9996e583ee",
+  "source": "https://math.libretexts.org/Bookshelves/Differential_Equations/Elementary_Differential_Equations_with_Boundary_Value_Problems_%28Trench%29/12%253A_Fourier_Solutions_of_Partial_Differential_Equations/12.01%253A_The_Heat_Equation",
+  "source_sha256": "e622093cc3978c19f6fa62ad1689d4f10c99c9bbb92411438fcf03d6a96ec44b",
+  "evidence_ids": [
+    144,
+    145,
+    146,
+    148,
+    149,
+    150,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    205
+  ],
+  "human_curated_scopes": true,
+  "attempts": [
+    {
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "status": "ERROR",
+      "error": "timed out",
+      "seconds": 180.047
+    },
+    {
+      "model": "qwen2.5:7b",
+      "raw_response": "{\n  \"method\": \"Finite Difference Method for 1D Heat Equation\",\n  \"inputs\": \"Initial temperature distribution f(x) over the interval [0, L], diffusivity constant a, time step Δt, spatial step Δx, number of time steps N, number of spatial steps M\",\n  \"assumptions\": \"The bar is one-dimensional, the temperature is constant along the cross-section, and the thermal properties are constant and independent of position and time.\",\n  \"steps\": \"1. Discretize the spatial domain [0, L] into M+1 points with step size Δx. 2. Discretize the time domain [0, T] into N+1 points with step size Δt. 3. Use the forward difference for the time derivative and central difference for the spatial second derivative. 4. Solve the resulting system of equations at each time step.\",\n  \"stability\": \"The method is stable if the Courant-Friedrichs-Lewy (CFL) condition is satisfied: Δt ≤ (Δx^2) / (2 * a^2).\",\n  \"validation\": \"Validate the method by comparing the numerical solution with the analytical solution for a simple case, such as a step function initial condition.\",\n  \"limitations\": \"The method may not be accurate for large time steps or spatial steps, and it assumes constant diffusivity and homogeneous Dirichlet boundary conditions. The method also requires a sufficiently fine grid to capture the solution accurately.\",\n  \"citations\": [\n    144,\n    145,\n    146,\n    148,\n    188,\n    189,\n    190,\n    191,\n    192,\n    193,\n    194,\n    195,\n    196,\n    205\n  ]\n}",
+      "done_reason": "stop",
+      "proposal": {
+        "method": "Finite Difference Method for 1D Heat Equation",
+        "inputs": "Initial temperature distribution f(x) over the interval [0, L], diffusivity constant a, time step Δt, spatial step Δx, number of time steps N, number of spatial steps M",
+        "assumptions": "The bar is one-dimensional, the temperature is constant along the cross-section, and the thermal properties are constant and independent of position and time.",
+        "steps": "1. Discretize the spatial domain [0, L] into M+1 points with step size Δx. 2. Discretize the time domain [0, T] into N+1 points with step size Δt. 3. Use the forward difference for the time derivative and central difference for the spatial second derivative. 4. Solve the resulting system of equations at each time step.",
+        "stability": "The method is stable if the Courant-Friedrichs-Lewy (CFL) condition is satisfied: Δt ≤ (Δx^2) / (2 * a^2).",
+        "validation": "Validate the method by comparing the numerical solution with the analytical solution for a simple case, such as a step function initial condition.",
+        "limitations": "The method may not be accurate for large time steps or spatial steps, and it assumes constant diffusivity and homogeneous Dirichlet boundary conditions. The method also requires a sufficiently fine grid to capture the solution accurately.",
+        "citations": [
+          144,
+          145,
+          146,
+          148,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          205
+        ]
+      },
+      "status": "SCHEMA_VALID_CANDIDATE",
+      "seconds": 94.515
+    }
+  ],
+  "candidates": 1,
+  "live_inference_tested": true,
+  "claims_verified": 0,
+  "approved_engines": 0,
+  "production_ready": false,
+  "engineering_verified": false,
+  "autonomous_learning_verified": false,
+  "code_execution_authorized": false
+}

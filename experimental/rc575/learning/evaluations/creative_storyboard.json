@@ -1,0 +1,42 @@
+{
+  "title": "Field notes / from sample to record",
+  "voice": "Microsoft David Desktop",
+  "scenes": [
+    {
+      "title": "Start with a traceable sample",
+      "duration": 51,
+      "points": ["Choose a stable identifier", "Keep the original observation", "Write down the collection context"],
+      "narration": "Every usable field record begins with an observation that can be traced. Assign the sample a stable identifier before it is moved or summarized. Keep the original reading in its original units and record where it was collected. If a number came from an instrument, note the instrument and its relevant settings. A clear identifier connects the raw observation, the later analysis, and any corrections. This first step makes the record useful to someone who was not at the collection site."
+    },
+    {
+      "title": "Separate readings from notes",
+      "duration": 51,
+      "points": ["Reserve one column for the reading", "Record units beside each measure", "Keep comments as separate fields"],
+      "narration": "Use a table to separate measurements from comments. Give each column a single meaning. A reading column should contain readings, while a notes field can explain context, such as a delay or a change in conditions. Use a consistent convention for missing information, and distinguish a missing reading from a value of zero. Before calculating a total or an average, check the units and confirm that the selected rows describe comparable observations. Clear structure makes regular checks possible."
+    },
+    {
+      "title": "Preserve the visible evidence",
+      "duration": 51,
+      "points": ["Capture the full label", "Keep the relevant page or region", "Mark text derived through OCR"],
+      "narration": "Photographs and scans can preserve details that a table does not capture. Frame the full label, and keep enough surrounding context for another reader to recognize what the image shows. Optical character recognition can help locate a value in a scan, but the result is still a reading of the image. Keep the page number or the marked region next to any copied text. If a printed code is faint or ambiguous, retain the original photograph and record that uncertainty."
+    },
+    {
+      "title": "Calculate within the evidence",
+      "duration": 51,
+      "points": ["State the operation explicitly", "Tie results to the selected rows", "Report uncertainty when relevant"],
+      "narration": "A useful calculation states exactly what was computed. Identify the chosen rows, the units and the operation, such as a mean across a group or a total over a fixed interval. If the operation estimates something between measurements, record what assumptions make that estimate acceptable. Keep the intermediate result beside the inputs when practical. If the evidence is too sparse for the required precision, say that the result is unresolved. A clear limit can be more informative than a confident number."
+    },
+    {
+      "title": "Review with a second reader",
+      "duration": 51,
+      "points": ["Reopen the original source", "Reproduce one representative result", "Document corrections and reasons"],
+      "narration": "A second reader should be able to follow a record from its summary back to the original evidence. Ask the reader to reopen the source, find a representative observation and reproduce one calculation. If an interpretation changes, keep the former record and note the reason for the correction. Review does not need to recreate every step on every occasion. It should check the parts where mistakes are most likely to alter the conclusion, especially units, selection criteria, and uncertain readings."
+    },
+    {
+      "title": "Archive a reproducible record",
+      "duration": 51,
+      "points": ["Save the inputs and the method", "Retain the review trail", "Keep a clear point of recovery"],
+      "narration": "Finish by saving the source material, the method used to analyze it and the reviewed result. Keep the collection context and the reasons for any changes. A stable archive allows a later user to recover the record even when the working session has ended. For a small project, a consistent folder layout and a short manifest may be enough. For a larger project, versions and a tested recovery process can help. The final record should make the next responsible action clear."
+    }
+  ]
+}

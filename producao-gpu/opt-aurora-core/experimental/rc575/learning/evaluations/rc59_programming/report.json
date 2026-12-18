@@ -1,0 +1,30 @@
+{
+  "seed": 59111,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "results": {
+    "account_balance": {
+      "status": "pass",
+      "source_sha256": "18d1222a7383f009caf9fb4f6fdb2f7383e5ae5c562c805e244f0c0d196f2f8a",
+      "passed": 9,
+      "total": 9,
+      "failures": [],
+      "elapsed_seconds": 13.203
+    },
+    "compress_runs": {
+      "status": "pass",
+      "source_sha256": "a1841940ae3ce45049344f518de9ba8be13c6fb736acee49ae2110d2455ab5a1",
+      "passed": 9,
+      "total": 9,
+      "failures": [],
+      "elapsed_seconds": 12.922
+    },
+    "inventory_deficits": {
+      "status": "pass",
+      "source_sha256": "f64b927dca7f27ae576f686516d4d0067cae00c6bcc30905e5d056f49fd0232c",
+      "passed": 9,
+      "total": 9,
+      "failures": [],
+      "elapsed_seconds": 9.765
+    }
+  }
+}

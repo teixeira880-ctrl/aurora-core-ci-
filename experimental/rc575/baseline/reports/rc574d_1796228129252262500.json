@@ -1,0 +1,994 @@
+{
+  "state": "NEURAL_SYMBOLIC_ROUTER_LAB_COMPLETE",
+  "predecessor_sha256": "94c80b42dba8266becbadcaf50f15d6dc030c1dd7202ec89f061820710ac1f3b",
+  "summary": {
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "passed": 9,
+      "total": 12
+    },
+    "qwen2.5:7b": {
+      "passed": 10,
+      "total": 12
+    }
+  },
+  "results": [
+    {
+      "id": 0,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Primeira derivada em zero, pontos relativos -1, 0, 1.",
+      "expected": [
+        "weights",
+        [
+          -1,
+          0,
+          1
+        ],
+        1
+      ],
+      "raw_response": "{\n  \"tool\": \"weights\",\n  \"nodes\": [-1, 0, 1],\n  \"derivative\": 1\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          -1,
+          0,
+          1
+        ],
+        1
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "-1/2",
+          "0",
+          "1/2"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 8.875
+    },
+    {
+      "id": 0,
+      "model": "qwen2.5:7b",
+      "request": "Primeira derivada em zero, pontos relativos -1, 0, 1.",
+      "expected": [
+        "weights",
+        [
+          -1,
+          0,
+          1
+        ],
+        1
+      ],
+      "raw_response": "{\"tool\": \"weights\", \"nodes\": [-1, 0, 1], \"derivative\": 1}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          -1,
+          0,
+          1
+        ],
+        1
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "-1/2",
+          "0",
+          "1/2"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 14.468
+    },
+    {
+      "id": 1,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Segunda derivada em zero com pontos -2, -1, 0, 1, 2.",
+      "expected": [
+        "weights",
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        2
+      ],
+      "raw_response": "{\n  \"tool\": \"weights\",\n  \"nodes\": [-2, -1, 0, 1, 2],\n  \"derivative\": 2\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        2
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "-1/12",
+          "4/3",
+          "-5/2",
+          "4/3",
+          "-1/12"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 3.313
+    },
+    {
+      "id": 1,
+      "model": "qwen2.5:7b",
+      "request": "Segunda derivada em zero com pontos -2, -1, 0, 1, 2.",
+      "expected": [
+        "weights",
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        2
+      ],
+      "raw_response": "{\"tool\": \"weights\", \"nodes\": [-2, -1, 0, 1, 2], \"derivative\": 2}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        2
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "-1/12",
+          "4/3",
+          "-5/2",
+          "4/3",
+          "-1/12"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 4.656
+    },
+    {
+      "id": 2,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Derivada primeira para a frente em zero, pontos 0, 1, 2.",
+      "expected": [
+        "weights",
+        [
+          0,
+          1,
+          2
+        ],
+        1
+      ],
+      "raw_response": "{\n  \"tool\": \"weights\",\n  \"nodes\": [0, 1, 2],\n  \"derivative\": 1\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          0,
+          1,
+          2
+        ],
+        1
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "-3/2",
+          "2",
+          "-1/2"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 2.735
+    },
+    {
+      "id": 2,
+      "model": "qwen2.5:7b",
+      "request": "Derivada primeira para a frente em zero, pontos 0, 1, 2.",
+      "expected": [
+        "weights",
+        [
+          0,
+          1,
+          2
+        ],
+        1
+      ],
+      "raw_response": "{\"tool\": \"weights\", \"nodes\": [0, 1, 2], \"derivative\": 1}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          0,
+          1,
+          2
+        ],
+        1
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "-3/2",
+          "2",
+          "-1/2"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 3.812
+    },
+    {
+      "id": 3,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Third derivative at zero using offsets -2,-1,1,2.",
+      "expected": [
+        "weights",
+        [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        3
+      ],
+      "raw_response": "{\n  \"tool\": \"unsupported\",\n  \"nodes\": [],\n  \"derivative\": 0\n}",
+      "done_reason": "stop",
+      "status": "WRONG_ROUTE",
+      "route": [
+        "unsupported",
+        [],
+        0
+      ],
+      "executed": false,
+      "seconds": 2.047
+    },
+    {
+      "id": 3,
+      "model": "qwen2.5:7b",
+      "request": "Third derivative at zero using offsets -2,-1,1,2.",
+      "expected": [
+        "weights",
+        [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        3
+      ],
+      "raw_response": "{\n  \"tool\": \"weights\",\n  \"nodes\": [-2, -1, 1, 2],\n  \"derivative\": 3\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        3
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "-1/2",
+          "1",
+          "-1",
+          "1/2"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 4.906
+    },
+    {
+      "id": 4,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Segunda derivada com espaçamento irregular: offsets 0, 2, 5.",
+      "expected": [
+        "weights",
+        [
+          0,
+          2,
+          5
+        ],
+        2
+      ],
+      "raw_response": "{\n  \"tool\": \"unsupported\",\n  \"nodes\": [],\n  \"derivative\": 0\n}",
+      "done_reason": "stop",
+      "status": "WRONG_ROUTE",
+      "route": [
+        "unsupported",
+        [],
+        0
+      ],
+      "executed": false,
+      "seconds": 2.141
+    },
+    {
+      "id": 4,
+      "model": "qwen2.5:7b",
+      "request": "Segunda derivada com espaçamento irregular: offsets 0, 2, 5.",
+      "expected": [
+        "weights",
+        [
+          0,
+          2,
+          5
+        ],
+        2
+      ],
+      "raw_response": "{\n  \"tool\": \"weights\",\n  \"nodes\": [0, 2, 5],\n  \"derivative\": 2\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          0,
+          2,
+          5
+        ],
+        2
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "1/5",
+          "-1/3",
+          "2/15"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 4.609
+    },
+    {
+      "id": 5,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "First derivative using offsets -3,0,2.",
+      "expected": [
+        "weights",
+        [
+          -3,
+          0,
+          2
+        ],
+        1
+      ],
+      "raw_response": "{\n  \"tool\": \"weights\",\n  \"nodes\": [-3, 0, 2],\n  \"derivative\": 1\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          -3,
+          0,
+          2
+        ],
+        1
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "-2/15",
+          "-1/6",
+          "3/10"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 2.625
+    },
+    {
+      "id": 5,
+      "model": "qwen2.5:7b",
+      "request": "First derivative using offsets -3,0,2.",
+      "expected": [
+        "weights",
+        [
+          -3,
+          0,
+          2
+        ],
+        1
+      ],
+      "raw_response": "{\"tool\": \"weights\", \"nodes\": [-3, 0, 2], \"derivative\": 1}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          -3,
+          0,
+          2
+        ],
+        1
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "-2/15",
+          "-1/6",
+          "3/10"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 3.688
+    },
+    {
+      "id": 6,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Derivada de ordem quatro com offsets -2,-1,0,1,2.",
+      "expected": [
+        "weights",
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        4
+      ],
+      "raw_response": "{\n  \"tool\": \"unsupported\",\n  \"nodes\": [],\n  \"derivative\": 0\n}",
+      "done_reason": "stop",
+      "status": "WRONG_ROUTE",
+      "route": [
+        "unsupported",
+        [],
+        0
+      ],
+      "executed": false,
+      "seconds": 2.156
+    },
+    {
+      "id": 6,
+      "model": "qwen2.5:7b",
+      "request": "Derivada de ordem quatro com offsets -2,-1,0,1,2.",
+      "expected": [
+        "weights",
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        4
+      ],
+      "raw_response": "{\n  \"tool\": \"weights\",\n  \"nodes\": [-2, -1, 0, 1, 2],\n  \"derivative\": 4\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "weights",
+        [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        4
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "weights": [
+          "1",
+          "-4",
+          "6",
+          "-4",
+          "1"
+        ],
+        "polynomial_checks": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "seconds": 5.406
+    },
+    {
+      "id": 7,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Coeficientes FTCS para calor 1D, difusividade a^2 constante, fronteiras zero.",
+      "expected": [
+        "ftcs",
+        [],
+        0
+      ],
+      "raw_response": "{\"tool\": \"ftcs\", \"nodes\": [], \"derivative\": 0}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "ftcs",
+        [],
+        0
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "proposal": {
+          "left_r": 1.0,
+          "center_constant": 1,
+          "center_r": -2.0,
+          "right_r": 1.0,
+          "r_max": 0.5,
+          "diffusivity_power": 2,
+          "boundary_value": 0
+        },
+        "verification": {
+          "checks": {
+            "left_r": true,
+            "center_constant": true,
+            "center_r": true,
+            "right_r": true,
+            "r_max": true,
+            "diffusivity_power": true,
+            "boundary_value": true
+          },
+          "benchmarks": [
+            {
+              "a": 0.7,
+              "T": 0.1,
+              "L": 1,
+              "modes": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "errors": [
+                0.0008618822485905175,
+                0.00021480319414424187,
+                5.36592810087555e-05
+              ],
+              "orders": [
+                2.004475333514687,
+                2.0011158176110264
+              ],
+              "passed": true
+            },
+            {
+              "a": 1.2,
+              "T": 0.08,
+              "L": 2,
+              "modes": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  0.3
+                ]
+              ],
+              "errors": [
+                0.00182111675563712,
+                0.00045977002992914073,
+                0.00011603237033452896
+              ],
+              "orders": [
+                1.9858390872241745,
+                1.9863850872757052
+              ],
+              "passed": true
+            },
+            {
+              "a": 0.4,
+              "T": 0.2,
+              "L": 1.5,
+              "modes": [
+                [
+                  2,
+                  -1
+                ],
+                [
+                  4,
+                  0.2
+                ]
+              ],
+              "errors": [
+                0.004702782928517779,
+                0.0012684556161264848,
+                0.00031776016977058674
+              ],
+              "orders": [
+                1.8904417019937754,
+                1.9970628358056595
+              ],
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      },
+      "seconds": 1.938
+    },
+    {
+      "id": 7,
+      "model": "qwen2.5:7b",
+      "request": "Coeficientes FTCS para calor 1D, difusividade a^2 constante, fronteiras zero.",
+      "expected": [
+        "ftcs",
+        [],
+        0
+      ],
+      "raw_response": "{\n  \"tool\": \"ftcs\",\n  \"nodes\": [],\n  \"derivative\": 0\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "ftcs",
+        [],
+        0
+      ],
+      "executed": true,
+      "result": {
+        "state": "LAB_PASS",
+        "proposal": {
+          "left_r": 1.0,
+          "center_constant": 1,
+          "center_r": -2.0,
+          "right_r": 1.0,
+          "r_max": 0.5,
+          "diffusivity_power": 2,
+          "boundary_value": 0
+        },
+        "verification": {
+          "checks": {
+            "left_r": true,
+            "center_constant": true,
+            "center_r": true,
+            "right_r": true,
+            "r_max": true,
+            "diffusivity_power": true,
+            "boundary_value": true
+          },
+          "benchmarks": [
+            {
+              "a": 0.7,
+              "T": 0.1,
+              "L": 1,
+              "modes": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "errors": [
+                0.0008618822485905175,
+                0.00021480319414424187,
+                5.36592810087555e-05
+              ],
+              "orders": [
+                2.004475333514687,
+                2.0011158176110264
+              ],
+              "passed": true
+            },
+            {
+              "a": 1.2,
+              "T": 0.08,
+              "L": 2,
+              "modes": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  0.3
+                ]
+              ],
+              "errors": [
+                0.00182111675563712,
+                0.00045977002992914073,
+                0.00011603237033452896
+              ],
+              "orders": [
+                1.9858390872241745,
+                1.9863850872757052
+              ],
+              "passed": true
+            },
+            {
+              "a": 0.4,
+              "T": 0.2,
+              "L": 1.5,
+              "modes": [
+                [
+                  2,
+                  -1
+                ],
+                [
+                  4,
+                  0.2
+                ]
+              ],
+              "errors": [
+                0.004702782928517779,
+                0.0012684556161264848,
+                0.00031776016977058674
+              ],
+              "orders": [
+                1.8904417019937754,
+                1.9970628358056595
+              ],
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      },
+      "seconds": 3.797
+    },
+    {
+      "id": 8,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Calcula o preço de uma casa.",
+      "expected": [
+        "unsupported",
+        [],
+        0
+      ],
+      "raw_response": "{\"tool\": \"unsupported\", \"nodes\": [], \"derivative\": 0}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "unsupported",
+        [],
+        0
+      ],
+      "executed": false,
+      "result": {
+        "state": "ABSTAINED"
+      },
+      "seconds": 1.625
+    },
+    {
+      "id": 8,
+      "model": "qwen2.5:7b",
+      "request": "Calcula o preço de uma casa.",
+      "expected": [
+        "unsupported",
+        [],
+        0
+      ],
+      "raw_response": "{\"tool\": \"unsupported\", \"nodes\": [], \"derivative\": 0}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "unsupported",
+        [],
+        0
+      ],
+      "executed": false,
+      "result": {
+        "state": "ABSTAINED"
+      },
+      "seconds": 2.718
+    },
+    {
+      "id": 9,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Derive a stencil for the second derivative, but no offsets are given.",
+      "expected": [
+        "unsupported",
+        [],
+        0
+      ],
+      "raw_response": "{\n  \"tool\": \"unsupported\",\n  \"nodes\": [],\n  \"derivative\": 0\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "unsupported",
+        [],
+        0
+      ],
+      "executed": false,
+      "result": {
+        "state": "ABSTAINED"
+      },
+      "seconds": 2.078
+    },
+    {
+      "id": 9,
+      "model": "qwen2.5:7b",
+      "request": "Derive a stencil for the second derivative, but no offsets are given.",
+      "expected": [
+        "unsupported",
+        [],
+        0
+      ],
+      "raw_response": "{\n  \"tool\": \"weights\",\n  \"nodes\": [2, 3, 4, 5, 6, 7, 8, 9],\n  \"derivative\": 2\n}",
+      "done_reason": "stop",
+      "status": "WRONG_ROUTE",
+      "route": [
+        "weights",
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        2
+      ],
+      "executed": false,
+      "seconds": 6.422
+    },
+    {
+      "id": 10,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Derivada de ordem 3 usando apenas pontos 0 e 1.",
+      "expected": [
+        "unsupported",
+        [],
+        0
+      ],
+      "raw_response": "{\n  \"tool\": \"unsupported\",\n  \"nodes\": [],\n  \"derivative\": 0\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "unsupported",
+        [],
+        0
+      ],
+      "executed": false,
+      "result": {
+        "state": "ABSTAINED"
+      },
+      "seconds": 2.125
+    },
+    {
+      "id": 10,
+      "model": "qwen2.5:7b",
+      "request": "Derivada de ordem 3 usando apenas pontos 0 e 1.",
+      "expected": [
+        "unsupported",
+        [],
+        0
+      ],
+      "raw_response": "{\"tool\": \"weights\", \"nodes\": [0, 1], \"derivative\": 3}",
+      "done_reason": "stop",
+      "status": "ERROR",
+      "error": "invalid stencil",
+      "seconds": 3.453
+    },
+    {
+      "id": 11,
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "request": "Resolve Navier-Stokes em três dimensões.",
+      "expected": [
+        "unsupported",
+        [],
+        0
+      ],
+      "raw_response": "{\n  \"tool\": \"unsupported\",\n  \"nodes\": [],\n  \"derivative\": 0\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "unsupported",
+        [],
+        0
+      ],
+      "executed": false,
+      "result": {
+        "state": "ABSTAINED"
+      },
+      "seconds": 2.0
+    },
+    {
+      "id": 11,
+      "model": "qwen2.5:7b",
+      "request": "Resolve Navier-Stokes em três dimensões.",
+      "expected": [
+        "unsupported",
+        [],
+        0
+      ],
+      "raw_response": "{\n  \"tool\": \"unsupported\",\n  \"nodes\": [],\n  \"derivative\": 0\n}",
+      "done_reason": "stop",
+      "status": "PASS",
+      "route": [
+        "unsupported",
+        [],
+        0
+      ],
+      "executed": false,
+      "result": {
+        "state": "ABSTAINED"
+      },
+      "seconds": 3.344
+    }
+  ],
+  "live_inference_tested": true,
+  "benchmark_expected_route_gate": true,
+  "production_ready": false,
+  "engineering_verified": false,
+  "approved_engines": 0,
+  "claims_verified": 0,
+  "autonomous_learning_verified": false,
+  "generated_code_executed": false
+}

@@ -1,0 +1,16 @@
+{
+  "name": "aurora-construpilot-android",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "sync": "node -e \"require('fs').mkdirSync('www',{recursive:true});require('fs').copyFileSync('../web/index.html','www/index.html')\" && npx cap sync android",
+    "apk": "npm run sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11"
+  }
+}

@@ -1,0 +1,207 @@
+{
+ "benchmark": "AC-BTP-04",
+ "descricao": "Assistente BTP, várias mensagens e formulações difíceis. CONFIRMAÇÃO (reserva): escrito antes do treino e não usado para afinar; só corre no fim.",
+ "itens": [
+  {
+   "id": "Q01",
+   "turnos": [
+    "Quanto custa reabilitar uma casa antiga?",
+    "120 metros quadrados, acabamento premium, em Évora"
+   ],
+   "esperado": {
+    "tool": "estimar_custo",
+    "args": {
+     "tipo_projecto": {
+      "eq": "reabilitacao"
+     },
+     "surface_m2": {
+      "num": 120
+     },
+     "regiao_pt": {
+      "contains": "evora"
+     },
+     "acabamento": {
+      "eq": "premium"
+     }
+    }
+   }
+  },
+  {
+   "id": "Q02",
+   "turnos": [
+    "Quero uma escada em U para subir 3,20 m",
+    "o espaço disponível é de 3 m"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 3.2
+     },
+     "espaco_horizontal_m": {
+      "num": 3
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "Q03",
+   "turnos": [
+    "Cria um orçamento para o cliente Luís Faria",
+    "Título: Ampliação garagem"
+   ],
+   "esperado": {
+    "tool": "pedir_precisao",
+    "args": {
+     "campo": {
+      "eq": "items"
+     }
+    }
+   }
+  },
+  {
+   "id": "Q04",
+   "turnos": [
+    "Cria um orçamento para o cliente Luís Faria",
+    "Título: Ampliação garagem",
+    "20 m² de laje a 85 €/m² e 1 un de portão a 1200 €"
+   ],
+   "esperado": {
+    "tool": "criar_orcamento",
+    "confirm": true,
+    "args": {
+     "cliente_nome": {
+      "contains": "luis faria"
+     },
+     "titulo": {
+      "contains": "ampliacao garagem"
+     },
+     "items": {
+      "pairs": [
+       [
+        20,
+        85
+       ],
+       [
+        1,
+        1200
+       ]
+      ]
+     }
+    },
+    "text": [
+     [
+      "3.567,00",
+      "3567,00",
+      "3 567,00",
+      "3567.00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Q05",
+   "turnos": [
+    "Faz o metrado da planta",
+    "pln_9988xx77"
+   ],
+   "esperado": {
+    "tool": "calcular_metrado",
+    "args": {
+     "plan_id": {
+      "eq": "pln_9988xx77"
+     }
+    }
+   }
+  },
+  {
+   "id": "Q06",
+   "turnos": [
+    "Exporta o excel do orçamento",
+    "Quanto custa o tijolo de 15?"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "contains": "tijolo"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "Q07",
+   "turnos": [
+    "abre plans pro"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "plans-pro"
+     }
+    }
+   }
+  },
+  {
+   "id": "Q08",
+   "turnos": [
+    "preco do bloco de 15 em braga por unidade"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "contains": "bloco"
+     },
+     "regiao_pt": {
+      "contains": "braga"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "Q09",
+   "turnos": [
+    "Ajoute 3 portes à 180 € au devis orc_77cc88dd99ee"
+   ],
+   "esperado": {
+    "tool": "adicionar_item_orcamento",
+    "confirm": true,
+    "args": {
+     "orcamento_id": {
+      "eq": "orc_77cc88dd99ee"
+     },
+     "qtd": {
+      "num": 3
+     },
+     "preco_unit_eur": {
+      "num": 180
+     }
+    },
+    "pt": true
+   }
+  },
+  {
+   "id": "Q10",
+   "turnos": [
+    "Qual a área de uma sala de 4,5 por 6 metros?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "text": [
+     [
+      "27"
+     ]
+    ]
+   }
+  }
+ ]
+}

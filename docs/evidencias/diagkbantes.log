@@ -1,0 +1,20 @@
+23:44:59  AC-KB-01 K01 http=200 PARCIAL conversa                  60842ms texto sem art. 65
+23:45:51  AC-KB-01 K02 http=200 PARCIAL conversa                  44360ms texto sem 2,20; texto sem art. 65
+23:46:49  AC-KB-01 K03 http=200 PARCIAL conversa                  50516ms texto sem 3,5; texto sem art. 68
+23:47:53  AC-KB-01 K04 http=200 PARCIAL conversa                  56531ms texto sem 2,10; texto sem art. 69
+23:48:01  AC-KB-01 K05 http=200 PARCIAL pesquisar_norma              15ms texto sem um décimo; texto sem art. 71
+23:48:56  AC-KB-01 K06 http=200 PARCIAL conversa                  47828ms texto sem 3 m; texto sem art. 65
+23:49:04  AC-KB-01 K07 http=200 PARCIAL pesquisar_norma               0ms texto sem quadro
+23:49:10  RESUMO AC-KB-01: 3.5/7 = 50 %
+23:49:50  AC-KB-02 H01 http=200 PARCIAL conversa                  38671ms texto sem 0,77
+23:50:36  AC-KB-02 H02 http=200 PARCIAL conversa                  38671ms texto sem 1,1 m
+23:52:02    tentativa 1 falhou: HTTP 504 {"error":{"message":"Inference timeout","type":"timeout","param":null,"code":"timeout"}}; espera 10s
+23:53:32    tentativa 2 falhou: HTTP 504 {"error":{"message":"Inference timeout","type":"timeout","param":null,"code":"timeout"}}; espera 20s
+23:55:12    tentativa 3 falhou: HTTP 504 {"error":{"message":"Inference timeout","type":"timeout","param":null,"code":"timeout"}}; espera 30s
+23:57:03    tentativa 4 falhou: HTTP 504 {"error":{"message":"Inference timeout","type":"timeout","param":null,"code":"timeout"}}; espera 40s
+23:58:44  AC-KB-02 H03 http=200 PARCIAL conversa                  60530ms texto sem 1,2 m
+00:00:07  AC-KB-02 H04 http=200 PARCIAL conversa                  75546ms texto sem 6 %
+00:01:28  AC-KB-02 H05 http=200 PARCIAL conversa                  73782ms texto sem RRAE
+00:02:31  AC-KB-02 H06 http=200 PARCIAL conversa                  54937ms texto sem 33 dB; texto sem RRAE
+00:02:37  RESUMO AC-KB-02: 3.0/6 = 50 %
+00:02:37  FIM

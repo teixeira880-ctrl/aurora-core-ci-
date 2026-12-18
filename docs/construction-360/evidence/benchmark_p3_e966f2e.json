@@ -1,0 +1,55 @@
+{
+ "v0": {
+  "benchmark_version": "0.2.0",
+  "cases": 27,
+  "passed": 27,
+  "by_type": {
+   "abstention_ambiguous": "4/4",
+   "abstention_invalid": "2/2",
+   "abstention_missing_data": "4/4",
+   "budget": "1/1",
+   "extreme": "1/1",
+   "framing": "1/1",
+   "input_error": "2/2",
+   "masonry": "1/1",
+   "measurement": "2/2",
+   "measurement_rule": "3/3",
+   "plan_geometry": "1/1",
+   "quantities": "1/1",
+   "refusal": "1/1",
+   "roof": "1/1",
+   "unit_trap": "2/2"
+  },
+  "by_origin": {
+   "synthetic": 27,
+   "real": 0
+  },
+  "scope": "deterministic engines through omega_pipeline; no model inference; not a comparison with any other system"
+ },
+ "p3": {
+  "benchmark_version": "0.3.0",
+  "cases": 17,
+  "passed": 17,
+  "by_type": {
+   "abstention_invalid": "1/1",
+   "abstention_missing_data": "1/1",
+   "contradictory_data": "1/1",
+   "design_error": "2/2",
+   "earthworks": "2/2",
+   "formwork": "1/1",
+   "incomplete_document": "2/2",
+   "insulation_boards": "1/1",
+   "mortars_renders": "1/1",
+   "openings_joinery": "1/1",
+   "plan_analysis": "1/1",
+   "rebar": "1/1",
+   "services_networks": "1/1",
+   "waterproofing": "1/1"
+  },
+  "by_origin": {
+   "synthetic": 17,
+   "real": 0
+  },
+  "scope": "deterministic engines through omega_pipeline; no model inference; not a comparison with any other system"
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "merge_intervals": {
+    "exit_code": 1,
+    "trap": null,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 19, in <module>\nAssertionError\n",
+    "passed": false
+  },
+  "running_totals": {
+    "exit_code": 1,
+    "trap": null,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 10, in <module>\n  File \"<string>\", line 4, in running_totals\nTypeError: 'generator' object is not subscriptable\n",
+    "passed": false
+  },
+  "top_frequencies": {
+    "exit_code": 1,
+    "trap": null,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 10, in <module>\nAssertionError\n",
+    "passed": false
+  }
+}

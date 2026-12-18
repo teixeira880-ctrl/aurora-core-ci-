@@ -1,0 +1,159 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-DIAG-06",
+   "id": "05-P08",
+   "area": "Estruturas metálicas",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 66203,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor perfil_aco_ec3): fy_MPa = 275; W_cm3 = 366,8; fy_mpa = 275; section_class = 1; mc_rd_knm = 100,9; mc_rd_eff_knm = 100,9; med_knm = 0; vpl_rd_kn = 304,1; ved_kn = 0.\n\nPara calcular o momento resistente plástico \\( M_{pl,Rd} \\) do perfil IPE 240 em aço S275, de secção de classe 1, aplicam-se as seguintes premissas:\n\n- O aço é S275, com resistência à tração \\( f_y = 275 \\, \\text{MPa} \\).\n- A secção é de classe 1, o que permite o uso do momento plástico.\n- A fórmula para o momento resistente plástico é:\n\n\\[\nM_{pl,Rd} = \\frac{f_y \\cdot W_{pl}}{1.0}\n\\]\n\nOnde:\n- \\( f_y = 275 \\, \\text{MPa} \\)\n- \\( W_{pl} \\) é o momento de inércia plástico (valor tabelado para IPE 240).\n\nValor tabelado de \\( W_{pl} \\) para IPE 240 (NP EN 10296):  \n\\( W_{pl} = 366,8 \\, \\text{cm}^3 = 366,8 \\times 10^{-6} \\, \\text{m}^3 \\)\n\nSubstituição:\n\n\\[\nM_{pl,R.} = \\frac{275 \\times 366,8 \\times 10^{-6}}{1.0}\n\\]\n\nCálculo:\n\n\\[\n275 \\times 366,8 = 100,91 \\times 10^3 = 100,91 \\, \\text{kN}\\cdot\\text{m}\n\\]\n\nResposta final:  \n\\( M_{pl,Rd} = 100,9 \\, \\text{kN}\\cdot\\text{m} \\)",
+   "calc_engine": "perfil_aco_ec3",
+   "calc_params": {
+    "perfil": "IPE240",
+    "aco": "S275",
+    "m_ed_knm": null,
+    "v_ed_kn": null,
+    "gamma_m0": 1.0
+   },
+   "limitations": [
+    "Valores de perfil_aco_ec3 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-06",
+   "id": "05-P08",
+   "area": "Estruturas metálicas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55891,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor perfil_aco_ec3): fy_MPa = 275; W_cm3 = 366,8; fy_mpa = 275; section_class = 1; mc_rd_knm = 100,9; mc_rd_eff_knm = 100,9; med_knm = 0; vpl_rd_kn = 304,1; ved_kn = 0.\n\nPara calcular o momento resistente plástico \\( M_{pl,Rd} \\) do perfil IPE 240 em aço S275, de secção de classe 1, aplicam-se as seguintes premissas:\n\n- O aço é S275, com resistência à tração \\( f_y = 275 \\, \\text{MPa} \\).\n- A secção é de classe 1, o que permite o uso do momento plástico.\n- A fórmula para o momento resistente plástico é:\n\n\\[\nM_{pl,Rd} = \\frac{f_y \\cdot W_{pl}}{1.0}\n\\]\n\nOnde:\n- \\( f_y = 275 \\, \\text{MPa} \\)\n- \\( W_{pl} \\) é o momento de inércia plástico (valor tabelado para IPE 240).\n\nValor tabelado de \\( W_{pl} \\) para IPE 240 (NP EN 10296):  \n\\( W_{pl} = 366,8 \\, \\text{cm}^3 = 366,8 \\times 10^{-6} \\, \\text{m}^3 \\)\n\nSubstituição:\n\n\\[\nM_{pl,R.} = \\frac{275 \\times 366,8 \\times 10^{-6}}{1.0}\n\\]\n\nCálculo:\n\n\\[\n275 \\times 366,8 = 100,91 \\times 10^3 = 100,91 \\, \\text{kN}\\cdot\\text{m}\n\\]\n\nResposta final:  \n\\( M_{pl,Rd} = 100,9 \\, \\text{kN}\\cdot\\text{m} \\)",
+   "calc_engine": "perfil_aco_ec3",
+   "calc_params": {
+    "perfil": "IPE240",
+    "aco": "S275",
+    "m_ed_knm": null,
+    "v_ed_kn": null,
+    "gamma_m0": 1.0
+   },
+   "limitations": [
+    "Valores de perfil_aco_ec3 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-06",
+   "id": "05-P10",
+   "area": "Medições",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 49421,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor paredes_compartimento): perimetro_m = 15; area_bruta_m2 = 39; area_vaos_m2 = 0; area_liquida_paredes_m2 = 39.\n\nDado:  \n- Dimensões do quarto: 4 m (comprimento) × 3,5 m (largura)  \n- Pé-direito: 2,60 m (não utilizado diretamente na área líquida de paredes)  \n- Área bruta do quarto: 4 × 3,5 = 14 m²  \n- Porta: 0,80 m × 2,00 m = 1,60 m²  \n- Janelas: duas, cada uma de 1,20 m × 1,00 m = 1,20 × 1,00 = 1,20 m² → total = 2 × 1,20 = 2,40 m²  \n\nÁrea total das aberturas (porta + janelas):  \n1,60 + 2,40 = 4,00 m²  \n\nÁrea líquida de paredes = Área bruta do quarto – Área das aberturas  \n= 14 – 4,00 = 10,00 m²  \n\nResposta final: 10,00 m²",
+   "calc_engine": "paredes_compartimento",
+   "calc_params": {
+    "comprimento_m": 4,
+    "largura_m": 3.5,
+    "pe_direito_m": 2.6,
+    "vaos": null,
+    "incluir_teto": null
+   },
+   "limitations": [
+    "Valores de paredes_compartimento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-06",
+   "id": "05-P10",
+   "area": "Medições",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53733,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor paredes_compartimento): perimetro_m = 15; area_bruta_m2 = 39; area_vaos_m2 = 0; area_liquida_paredes_m2 = 39.\n\nDado:  \n- Dimensões do quarto: 4 m (comprimento) × 3,5 m (largura)  \n- Pé-direito: 2,60 m (não utilizado diretamente na área líquida de paredes)  \n- Porta: 0,80 m × 2,00 m  \n- Janelas: duas, cada uma de 1,20 m × 1,00 m  \n\nÁrea bruta das paredes (perímetro × pé-direito):  \nPerímetro do quarto = 2 × (4 + 3,5) = 2 × 7,5 = 15 m  \nÁrea bruta das paredes = perimetro × pé-direito = 15 × 2,60 = 39,00 m²  \n\nÁrea das aberturas (porta + janelas):  \nÁrea da porta = 0,80 × 2,00 = 1,60 m²  \nÁrea de uma janela = 1,20 × 4,00 = 1,20 × 1,00 = 1,20 m²  \nÁrea de duas janelas = 2 × 1,20 = 2,40 m²  \nÁrea total das aberturas = 1,60 + 2,40 = 4,00 m²  \n\nÁrea líquida das paredes = área bruta – área das aberturas  \n= 39,00 – 4,00 = 35,00 m²  \n\nResposta final: 35,00 m²",
+   "calc_engine": "paredes_compartimento",
+   "calc_params": {
+    "comprimento_m": 4,
+    "largura_m": 3.5,
+    "pe_direito_m": 2.6,
+    "vaos": null,
+    "incluir_teto": null
+   },
+   "limitations": [
+    "Valores de paredes_compartimento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-DIAG-06",
+   "id": "04-P20",
+   "area": "Acabamentos",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50250,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor paredes_compartimento): perimetro_m = 18; area_bruta_m2 = 48,6; area_vaos_m2 = 0; area_liquida_paredes_m2 = 48,6.\n\nDado:  \n- Dimensões da sala: 5 m (comprimento) × 4 m (largura)  \n- Pé-direito: 2,70 m (não relevante para área de paredes, mas confirmado)  \n- Porta: 0,90 m × 2,10 m  \n- Janela: 1,50 m × 1,20 m  \n\nÁrea total das paredes (perímetro × pé-direito):  \nPerímetro da sala = 2 × (5 + 4) = 2 × 9 = 18 m  \nÁrea total das paredes = perimetro × pé-direito = 18 × 2,70 = 48,60 m²  \n\nÁrea da porta = 0,90 × 2,10 = 1,89 m²  \nÁrea da janela = 1,50 × 1.20 = 1,80 m²  \nÁrea total a descontar = 1,89 + 1,80 = 3,69 m²  \n\nÁrea líquida das paredes a pintar = 48,60 - 3,69 = 44,91 m²  \n\nResposta final: 44,91 m²",
+   "calc_engine": "paredes_compartimento",
+   "calc_params": {
+    "comprimento_m": 5,
+    "largura_m": 4,
+    "pe_direito_m": 2.7,
+    "vaos": null,
+    "incluir_teto": null
+   },
+   "limitations": [
+    "Valores de paredes_compartimento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  }
+ ]
+}

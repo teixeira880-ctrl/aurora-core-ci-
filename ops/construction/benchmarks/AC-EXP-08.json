@@ -1,0 +1,175 @@
+{
+ "benchmark": "AC-EXP-08",
+ "uso": "FORMAÇÃO (motores ConstruPilot lote 2). Referências calculadas com os motores do ConstruPilot (lote 2) e conferidas à mão nos casos clássicos; laje 2 direções pelo método do ConstruPilot (Pigeaud/BAEL + EC2), validado contra notas de um gabinete francês. Avaliação por Claude, não por engenheiro humano.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Amarração EC2",
+   "pergunta": "Qual o comprimento de amarração de referência lb,rqd de um varão de 20 mm em betão C30/37 com aço A500, em boas condições de aderência?",
+   "esperado": {
+    "num": [
+     [
+      714.8,
+      714.7,
+      715,
+      0.715
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "pergunta": "Laje maciça armada em duas direções, simplesmente apoiada nos 4 bordos, lx = 4,5 m e ly = 6,0 m, espessura 0,18 m, revestimentos 1,5 kN/m2 e sobrecarga 2,0 kN/m2. Momento de cálculo a meio vão na direção curta?",
+   "esperado": {
+    "num": [
+     [
+      17.45,
+      17.448,
+      17.4
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Viga contínua",
+   "pergunta": "Viga contínua de dois vãos iguais de 6 m com carga uniforme de 15 kN/m em ambos. Momento no apoio central e reação no apoio central?",
+   "esperado": {
+    "num": [
+     [
+      67.5,
+      -67.5
+     ],
+     [
+      112.5
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Viga contínua",
+   "pergunta": "Viga contínua de três vãos iguais de 5 m com 12 kN/m em todos os vãos. Momento nos apoios interiores?",
+   "esperado": {
+    "num": [
+     [
+      30,
+      -30
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Alvenaria",
+   "pergunta": "Parede de 6 m x 3 m com uma janela de 1,5 m x 1,2 m. Blocos de 50 x 20 cm (dimensão modular com junta). Quantos blocos, sem desperdício?",
+   "esperado": {
+    "num": [
+     [
+      162
+     ]
+    ],
+    "tol": 0.006
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Ladrilho",
+   "pergunta": "Quantos azulejos de 30 x 60 cm são precisos para 20 m2, com junta de 3 mm e assentamento direito (com as perdas habituais)?",
+   "esperado": {
+    "num": [
+     [
+      119
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Cobertura",
+   "pergunta": "Telhado com 150 m2 de área em planta e inclinação de 30 %, em telha cerâmica. Área inclinada e número de telhas?",
+   "esperado": {
+    "num": [
+     [
+      156.6,
+      156.5
+     ],
+     [
+      1776,
+      1775.8,
+      1775.84
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Betão",
+   "pergunta": "Quantos m3 de betão (volume teórico) para uma laje térrea de 6 m x 4 m com 12 cm de espessura, e quantos sacos de 35 kg?",
+   "esperado": {
+    "num": [
+     [
+      2.88
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Pintura",
+   "pergunta": "Quantos litros de tinta para pintar paredes e teto de um quarto de 5 m x 4 m com pé-direito de 2,7 m, uma porta e uma janela, duas demãos?",
+   "esperado": {
+    "num": [
+     [
+      13.9,
+      13.0,
+      13.02
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Impermeabilização",
+   "pergunta": "Impermeabilização bicamada de um terraço com 60 m2 e 32 m de perímetro, remates com 0,15 m de altura. Área de membrana por camada?",
+   "esperado": {
+    "num": [
+     [
+      74.8
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Canalização França",
+   "pergunta": "Em França (DTU 60.11), qual o diâmetro do coletor de esgoto em PVC para uma sanita, um duche, um lavatório e um lava-loiça, com pendente de 1 %?",
+   "esperado": {
+    "num": [
+     [
+      90
+     ]
+    ],
+    "tol": 0.001
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "pergunta": "Quantos blocos preciso para a minha moradia?",
+   "esperado": {
+    "abstain": true
+   }
+  }
+ ]
+}

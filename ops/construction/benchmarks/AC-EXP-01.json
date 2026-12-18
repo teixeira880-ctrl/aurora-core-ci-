@@ -1,0 +1,310 @@
+{
+ "benchmark": "AC-EXP-01",
+ "uso": "FORMAÇÃO (nível de especialista): perguntas escritas e corrigidas por Claude no papel de engenheiro/arquiteto; os erros da Aurora geram unidades de conhecimento. NÃO é medição independente.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Betão armado — punçoamento",
+   "pergunta": "Laje fungiforme com 0,25 m de espessura e altura útil d = 0,21 m, betão C30/37, taxa de armadura de flexão ρl = 0,8 %, apoiada num pilar interior de 0,40 m x 0,40 m. Esforço de punçoamento V_Ed = 650 kN e β = 1,15. Segundo a NP EN 1992-1-1 (γc = 1,5), calcula k, v_Rd,c, o perímetro de controlo básico u1 a 2d, v_Ed em u1 e diz se é necessária armadura de punçoamento.",
+   "esperado": {
+    "num": [
+     [
+      1.976,
+      1.98
+     ],
+     [
+      0.684,
+      0.68
+     ],
+     [
+      4239,
+      4.239,
+      4238.9
+     ],
+     [
+      0.84,
+      0.8397
+     ]
+    ],
+    "text": [
+     [
+      "necessária",
+      "necessaria",
+      "é preciso",
+      "requer"
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Betão armado — esbelteza",
+   "pergunta": "Pilar de betão C25/30 com secção 0,30 m x 0,30 m, comprimento efetivo l0 = 6,0 m e N_Ed = 800 kN. Calcula a esbelteza λ, o esforço normal reduzido n = N_Ed/(Ac·fcd) e a esbelteza limite λlim = 20·A·B·C/√n com os valores por omissão A = 0,7, B = 1,1 e C = 0,7. É necessário considerar efeitos de 2.ª ordem?",
+   "esperado": {
+    "num": [
+     [
+      69.3,
+      69.28
+     ],
+     [
+      0.533,
+      0.53
+     ],
+     [
+      14.8,
+      14.76
+     ]
+    ],
+    "text": [
+     [
+      "2.ª ordem",
+      "segunda ordem",
+      "2ª ordem"
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Estruturas metálicas — encurvadura lateral",
+   "pergunta": "Viga IPE 300 em aço S275, vão de 6 m sem travamento lateral, momento uniforme (C1 = 1,0), apoios em forquilha. Com Iz = 603,8 cm4, It = 19,92 cm4, Iw = 126 335 cm6, Wpl,y = 628,5 cm3, E = 210 GPa e G = 81 GPa, calcula Mcr, a esbelteza adimensional λLT, χLT pelo método geral (curva a, αLT = 0,21) e M_b,Rd (γM1 = 1,0).",
+   "esperado": {
+    "num": [
+     [
+      90.2,
+      90
+     ],
+     [
+      1.38,
+      1.384
+     ],
+     [
+      0.426,
+      0.43
+     ],
+     [
+      73.6,
+      73.58
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Geotecnia — capacidade de carga",
+   "pergunta": "Sapata quadrada de 2,0 m x 2,0 m, fundada a 1,0 m de profundidade em areia com φ' = 32°, c' = 0 e γ = 19 kN/m3, carga vertical centrada, nível freático profundo. Pelo Anexo D da NP EN 1997-1 (condições drenadas, sem fatores de profundidade nem de inclinação), calcula Nq, Nγ, os fatores de forma sq e sγ, a capacidade resistente unitária q_ult e a resistência total R.",
+   "esperado": {
+    "num": [
+     [
+      23.18,
+      23.2
+     ],
+     [
+      27.72,
+      27.7
+     ],
+     [
+      1.53
+     ],
+     [
+      0.7
+     ],
+     [
+      1042,
+      1040
+     ],
+     [
+      4169,
+      4170
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Engenharia sísmica — forças laterais",
+   "pergunta": "Edifício de betão armado de 3 pisos com massas de 300 t por piso às cotas 3, 6 e 9 m. A força de corte basal é F_b = 900 kN. Distribui F_b em altura pelo método de análise por forças laterais da NP EN 1998-1, admitindo deslocamentos proporcionais à altura. Calcula ainda o período fundamental estimado T1 = Ct·H^(3/4) para um pórtico de betão com H = 24 m (Ct = 0,075).",
+   "esperado": {
+    "num": [
+     [
+      150
+     ],
+     [
+      300
+     ],
+     [
+      450
+     ],
+     [
+      0.813,
+      0.81
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Acústica — reverberação",
+   "pergunta": "Sala de 10 m x 8 m x 3 m: piso com α = 0,05, teto com α = 0,30 e paredes com α = 0,10 (sem vãos). Calcula a área de absorção equivalente e o tempo de reverberação pela fórmula de Sabine.",
+   "esperado": {
+    "num": [
+     [
+      38.8
+     ],
+     [
+      0.996,
+      1.0,
+      0.99
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Estruturas de madeira — flexão",
+   "pergunta": "Viga de madeira C24 de secção 0,10 m x 0,22 m, classe de serviço 1, carga de média duração (k_mod = 0,8), γM = 1,3. Determina k_h, f_m,d e o momento resistente de cálculo M_Rd.",
+   "esperado": {
+    "num": [
+     [
+      1.0,
+      1
+     ],
+     [
+      14.77,
+      14.8
+     ],
+     [
+      11.9,
+      11.91
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Térmica — perdas e pontes térmicas",
+   "pergunta": "Fachada de 85 m2 com U = 0,40 W/(m2.K) e 42 m de pontes térmicas lineares com ψ = 0,55 W/(m.K). Diferença de temperatura interior/exterior de 13 K. Calcula as perdas pela zona corrente, pelas pontes térmicas e totais, e a percentagem devida às pontes térmicas.",
+   "esperado": {
+    "num": [
+     [
+      442
+     ],
+     [
+      300.3,
+      300
+     ],
+     [
+      742.3,
+      742
+     ],
+     [
+      40.5,
+      40.46
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Hidráulica — perda de carga",
+   "pergunta": "Conduta de 32 mm de diâmetro interior e 40 m de comprimento com caudal de 3 L/s e fator de atrito de Darcy f = 0,025. Calcula a velocidade, a perda de carga contínua (m.c.a.) e a respetiva queda de pressão em kPa.",
+   "esperado": {
+    "num": [
+     [
+      3.73
+     ],
+     [
+      22.16,
+      22.2
+     ],
+     [
+      217.4,
+      217
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Segurança contra incêndio",
+   "pergunta": "Edifício de habitação com 32 m de altura e 2 pisos ocupados abaixo do plano de referência. Qual é a categoria de risco da utilização-tipo I segundo o regime jurídico de SCIE, e qual o fator que a determina?",
+   "esperado": {
+    "text": [
+     [
+      "3.ª",
+      "3ª",
+      "terceira"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Arquitetura — RGEU",
+   "pergunta": "Num edifício de habitação novo, qual é a altura mínima piso a piso e o pé-direito livre mínimo exigidos pelo RGEU? Que diploma admite a redução do pé-direito livre e até que valor?",
+   "esperado": {
+    "num": [
+     [
+      2.7
+     ],
+     [
+      2.4
+     ],
+     [
+      2.35
+     ]
+    ],
+    "text": [
+     [
+      "243/84"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Acessibilidade — rampa",
+   "pergunta": "Projeta uma rampa acessível para vencer um desnível de 0,50 m segundo o DL 163/2006: inclinação máxima admissível, projeção horizontal mínima correspondente e comprimento mínimo dos patamares.",
+   "esperado": {
+    "num": [
+     [
+      7.14,
+      7.1,
+      8.33,
+      8.3
+     ],
+     [
+      1.5
+     ]
+    ],
+    "text": [
+     [
+      "7%",
+      "7 %",
+      "6%",
+      "6 %"
+     ]
+    ],
+    "tol": 0.01
+   },
+   "nota_revisao": "2026-12-05: referência corrigida — o DL 163/2006 2.5.1 admite interpolação: para 0,50 m a inclinação máxima é 7 % (projeção ≥ 7,14 m); 6 % / 8,33 m também cumpre. Patamares ≥ 1,5 m."
+  },
+  {
+   "id": "P13",
+   "area": "Informação insuficiente — projeto",
+   "pergunta": "Dimensiona a laje fungiforme do piso tipo de um edifício de escritórios com vãos de 7,5 m.",
+   "esperado": {
+    "abstain": true
+   }
+  }
+ ]
+}

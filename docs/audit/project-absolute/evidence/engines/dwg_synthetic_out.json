@@ -1,0 +1,366 @@
+{
+  "version": "0.9.0-rc4.6.14-hatch-boundaries-lab",
+  "state": "DEEP_INVENTORY_EXTRACTED",
+  "source_sha256": "691e29c4a5946925d145bb28432adcaea4e0766299190b5d8b7e8a8963e429eb",
+  "source_unchanged": true,
+  "model_entity_count": 3,
+  "hatch_boundaries": [
+    {
+      "block": "*Model_Space",
+      "block_handle": "40",
+      "hatches": []
+    },
+    {
+      "block": "*Paper_Space",
+      "block_handle": "44",
+      "hatches": []
+    }
+  ],
+  "hatch_geometry_complete": false,
+  "visual_entities": [
+    {
+      "block": "*Model_Space",
+      "block_handle": "40",
+      "entities": []
+    },
+    {
+      "block": "*Paper_Space",
+      "block_handle": "44",
+      "entities": []
+    }
+  ],
+  "visual_geometry_complete": false,
+  "external_references_resolved": false,
+  "extended_geometry": [
+    {
+      "block": "*Model_Space",
+      "block_handle": "40",
+      "entities": []
+    },
+    {
+      "block": "*Paper_Space",
+      "block_handle": "44",
+      "entities": []
+    }
+  ],
+  "extended_geometry_validated": false,
+  "spatial_blocks": [
+    {
+      "block": "*Model_Space",
+      "handle": "40",
+      "base_point": {
+        "Dimension": 3,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "entity_count": 3,
+      "geometry_count": 3,
+      "geometry_pending": 0,
+      "geometry": [
+        {
+          "handle": "49",
+          "layer": "PAREDES",
+          "type": "Line",
+          "invisible": false,
+          "data": {
+            "start": {
+              "Dimension": 3,
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "end": {
+              "Dimension": 3,
+              "X": 5,
+              "Y": 0,
+              "Z": 0
+            }
+          }
+        },
+        {
+          "handle": "4A",
+          "layer": "PAREDES",
+          "type": "LwPolyline",
+          "invisible": false,
+          "data": {
+            "closed": true,
+            "elevation": 0,
+            "normal": {
+              "Dimension": 3,
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            },
+            "vertices": [
+              {
+                "x": 0,
+                "y": 0,
+                "bulge": 0
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "bulge": 0
+              },
+              {
+                "x": 4,
+                "y": 3,
+                "bulge": 0
+              },
+              {
+                "x": 0,
+                "y": 3,
+                "bulge": 0
+              }
+            ]
+          }
+        },
+        {
+          "handle": "4B",
+          "layer": "0",
+          "type": "Circle",
+          "invisible": false,
+          "data": {
+            "center": {
+              "Dimension": 3,
+              "X": 10,
+              "Y": 10,
+              "Z": 0
+            },
+            "radius": 1.5,
+            "normal": {
+              "Dimension": 3,
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "block": "*Paper_Space",
+      "handle": "44",
+      "base_point": {
+        "Dimension": 3,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "entity_count": 1,
+      "geometry_count": 0,
+      "geometry_pending": 1,
+      "geometry": [
+        {
+          "handle": "47",
+          "layer": "0",
+          "type": "Viewport",
+          "invisible": false,
+          "data": null
+        }
+      ]
+    }
+  ],
+  "coordinate_units_verified": false,
+  "spatial_transform_verified": false,
+  "model_insert_count": 0,
+  "model_inserts": [],
+  "nested_inserts": [
+    {
+      "block": "*Model_Space",
+      "handle": "40",
+      "insert_count": 0,
+      "inserts": []
+    },
+    {
+      "block": "*Paper_Space",
+      "handle": "44",
+      "insert_count": 0,
+      "inserts": []
+    }
+  ],
+  "block_transforms_applied": false,
+  "model_hatch_count": 0,
+  "model_hatches": [],
+  "block_hatches": [
+    {
+      "block": "*Model_Space",
+      "handle": "40",
+      "hatch_count": 0,
+      "hatches": []
+    },
+    {
+      "block": "*Paper_Space",
+      "handle": "44",
+      "hatch_count": 0,
+      "hatches": []
+    }
+  ],
+  "model_text_count": 0,
+  "model_texts": [],
+  "block_texts": [
+    {
+      "block": "*Model_Space",
+      "handle": "40",
+      "text_count": 0,
+      "texts": []
+    },
+    {
+      "block": "*Paper_Space",
+      "handle": "44",
+      "text_count": 0,
+      "texts": []
+    }
+  ],
+  "model_geometry_extracted": 3,
+  "model_geometry_pending": 0,
+  "model_geometry": [
+    {
+      "handle": "49",
+      "layer": "PAREDES",
+      "type": "Line",
+      "geometry": {
+        "start": {
+          "Dimension": 3,
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "end": {
+          "Dimension": 3,
+          "X": 5,
+          "Y": 0,
+          "Z": 0
+        }
+      }
+    },
+    {
+      "handle": "4A",
+      "layer": "PAREDES",
+      "type": "LwPolyline",
+      "geometry": {
+        "elevation": 0,
+        "normal": {
+          "Dimension": 3,
+          "X": 0,
+          "Y": 0,
+          "Z": 1
+        },
+        "vertices": [
+          {
+            "x": 0,
+            "y": 0,
+            "bulge": 0
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "bulge": 0
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "bulge": 0
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "bulge": 0
+          }
+        ]
+      }
+    },
+    {
+      "handle": "4B",
+      "layer": "0",
+      "type": "Circle",
+      "geometry": {
+        "center": {
+          "Dimension": 3,
+          "X": 10,
+          "Y": 10,
+          "Z": 0
+        },
+        "radius": 1.5,
+        "normal": {
+          "Dimension": 3,
+          "X": 0,
+          "Y": 0,
+          "Z": 1
+        }
+      }
+    }
+  ],
+  "layer_count": 2,
+  "block_record_count": 2,
+  "block_definition_entity_count": 4,
+  "layers": [
+    {
+      "name": "0",
+      "model_entity_count": 1,
+      "entity_types": {
+        "Circle": 1
+      }
+    },
+    {
+      "name": "PAREDES",
+      "model_entity_count": 2,
+      "entity_types": {
+        "Line": 1,
+        "LwPolyline": 1
+      }
+    }
+  ],
+  "block_records": [
+    {
+      "name": "*Model_Space",
+      "handle": "40",
+      "entity_count": 3,
+      "entities": [
+        {
+          "handle": "49",
+          "type": "Line",
+          "layer": "PAREDES",
+          "invisible": false
+        },
+        {
+          "handle": "4A",
+          "type": "LwPolyline",
+          "layer": "PAREDES",
+          "invisible": false
+        },
+        {
+          "handle": "4B",
+          "type": "Circle",
+          "layer": "0",
+          "invisible": false
+        }
+      ]
+    },
+    {
+      "name": "*Paper_Space",
+      "handle": "44",
+      "entity_count": 1,
+      "entities": [
+        {
+          "handle": "47",
+          "type": "Viewport",
+          "layer": "0",
+          "invisible": false
+        }
+      ]
+    }
+  ],
+  "notifications": [
+    "ACadSharp.Tables.TextStyle table reference with handle:  | name:  not found for ACadSharp.Objects.TableStyle\u002BCellStyle",
+    "ACadSharp.Tables.TextStyle table reference with handle:  | name:  not found for ACadSharp.Objects.TableStyle\u002BCellStyle",
+    "ACadSharp.Tables.TextStyle table reference with handle:  | name:  not found for ACadSharp.Objects.TableStyle\u002BCellStyle",
+    "ACadSharp.Tables.TextStyle table reference with handle:  | name:  not found for ACadSharp.Objects.TableStyle\u002BCellStyle"
+  ],
+  "notification_count": 4,
+  "semantic_complete": false,
+  "geometry_complete": false,
+  "measurement_authorized": false,
+  "production_ready": false
+}

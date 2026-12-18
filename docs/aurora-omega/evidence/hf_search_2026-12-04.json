@@ -1,0 +1,4611 @@
+{
+ "retrieved_utc": "2026-12-04T09:06:16Z",
+ "source": "https://huggingface.co/api/models?search=",
+ "results": {
+  "DeepSeek-OCR": [
+   {
+    "id": "deepseek-ai/DeepSeek-OCR",
+    "createdAt": "2025-10-17T06:22:05.000Z",
+    "downloads": 1901935,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "deepseek-ai/DeepSeek-OCR-2",
+    "createdAt": "2026-01-27T02:56:54.000Z",
+    "downloads": 131304,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "optimum-intel-internal-testing/tiny-random-deepseek-ocr-2",
+    "createdAt": "2026-08-12T09:04:35.000Z",
+    "downloads": 35239,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "sabafallah/DeepSeek-OCR-2-GGUF",
+    "createdAt": "2026-05-27T10:46:19.000Z",
+    "downloads": 9854,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "ggml-org/DeepSeek-OCR-GGUF",
+    "createdAt": "2026-03-25T14:10:45.000Z",
+    "downloads": 7412,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "deepseek-community/DeepSeek-OCR-2",
+    "createdAt": "2026-05-27T15:51:59.000Z",
+    "downloads": 2502,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/DeepSeek-OCR-2",
+    "createdAt": "2026-01-27T04:28:48.000Z",
+    "downloads": 2020,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/DeepSeek-OCR-8bit",
+    "createdAt": "2025-10-27T11:24:22.000Z",
+    "downloads": 1949,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "JamePeng2023/DeepSeek-OCR-2-GGUF",
+    "createdAt": "2026-05-29T17:47:51.000Z",
+    "downloads": 1862,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "cstr/deepseek-ocr2-crispembed-GGUF",
+    "createdAt": "2026-06-16T15:56:40.000Z",
+    "downloads": 1527,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "sabafallah/DeepSeek-OCR-GGUF",
+    "createdAt": "2025-12-02T20:15:18.000Z",
+    "downloads": 1145,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "moonbox-dev/DeepSeek-OCR-2-GGUF",
+    "createdAt": "2026-11-22T09:00:24.000Z",
+    "downloads": 1047,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "dots.ocr": [
+   {
+    "id": "dots-studio/dots.ocr",
+    "createdAt": "2025-07-30T09:55:44.000Z",
+    "downloads": 182411,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "ggml-org/dots.ocr-GGUF",
+    "createdAt": "2026-04-05T18:41:48.000Z",
+    "downloads": 10529,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "dots-studio/dots.ocr.base",
+    "createdAt": "2025-10-31T09:28:01.000Z",
+    "downloads": 1879,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "kristaller486/dots.ocr-1.5",
+    "createdAt": "2026-02-18T10:29:45.000Z",
+    "downloads": 1608,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "prithivMLmods/dots.ocr-GGUF",
+    "createdAt": "2026-08-28T03:55:17.000Z",
+    "downloads": 1279,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mradermacher/dots.ocr-GGUF",
+    "createdAt": "2026-04-14T06:21:14.000Z",
+    "downloads": 902,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mradermacher/Dots.OCR-Latest-BF16-i1-GGUF",
+    "createdAt": "2026-04-14T06:00:14.000Z",
+    "downloads": 424,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mradermacher/dots.ocr-i1-GGUF",
+    "createdAt": "2026-04-15T10:00:57.000Z",
+    "downloads": 420,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mradermacher/Dots.OCR-Latest-BF16-GGUF",
+    "createdAt": "2026-04-14T05:56:12.000Z",
+    "downloads": 413,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mradermacher/old-church-slavonic-dots-ocr-GGUF",
+    "createdAt": "2026-04-14T06:33:02.000Z",
+    "downloads": 302,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mlx-community/dots.ocr-8bit",
+    "createdAt": "2026-02-17T00:09:12.000Z",
+    "downloads": 210,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "anthonym21/dots.ocr-GGUF",
+    "createdAt": "2026-02-24T22:21:19.000Z",
+    "downloads": 169,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   }
+  ],
+  "olmOCR": [
+   {
+    "id": "mlx-community/olmOCR-2-7B-1025-mlx-8bit",
+    "createdAt": "2025-10-29T08:07:19.000Z",
+    "downloads": 245669,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/olmOCR-2-7B-1025-FP8",
+    "createdAt": "2025-10-06T22:03:48.000Z",
+    "downloads": 128124,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/olmOCR-2-7B-1025",
+    "createdAt": "2025-10-06T21:16:59.000Z",
+    "downloads": 84009,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/olmOCR-7B-0225-preview",
+    "createdAt": "2025-01-15T21:14:47.000Z",
+    "downloads": 16444,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "lmstudio-community/olmOCR-2-7B-1025-GGUF",
+    "createdAt": "2025-10-24T15:02:31.000Z",
+    "downloads": 14799,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "bartowski/allenai_olmOCR-2-7B-1025-GGUF",
+    "createdAt": "2025-10-23T05:27:10.000Z",
+    "downloads": 6187,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "mradermacher/olmOCR-2-7B-1025-GGUF",
+    "createdAt": "2025-10-22T20:46:55.000Z",
+    "downloads": 5726,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "bartowski/allenai_olmOCR-7B-0225-preview-GGUF",
+    "createdAt": "2025-02-25T15:58:12.000Z",
+    "downloads": 2037,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/olmOCR-2-7B-1025-mlx-4bit",
+    "createdAt": "2025-10-29T08:09:26.000Z",
+    "downloads": 2022,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/olmOCR-2-7B-1025-4bit",
+    "createdAt": "2025-10-23T00:40:20.000Z",
+    "downloads": 2004,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/olmOCR-2-7B-1025-8bit",
+    "createdAt": "2025-10-25T07:14:33.000Z",
+    "downloads": 1930,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/olmOCR-2-7B-1025-bf16",
+    "createdAt": "2025-10-22T21:00:30.000Z",
+    "downloads": 1928,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "trocr": [
+   {
+    "id": "microsoft/trocr-small-handwritten",
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "downloads": 323084,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "microsoft/trocr-base-printed",
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "downloads": 284293,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "microsoft/trocr-base-handwritten",
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "downloads": 108175,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "microsoft/trocr-large-handwritten",
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "downloads": 96820,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "microsoft/trocr-large-printed",
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "downloads": 92408,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "Riksarkivet/trocr-base-handwritten-hist-swe-2",
+    "createdAt": "2024-08-15T08:13:02.000Z",
+    "downloads": 35630,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "team-lucid/trocr-small-korean",
+    "createdAt": "2023-06-30T16:00:43.000Z",
+    "downloads": 25294,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "microsoft/trocr-small-printed",
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "downloads": 20166,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "optimum-intel-internal-testing/trocr-small-handwritten",
+    "createdAt": "2025-10-21T10:07:32.000Z",
+    "downloads": 19031,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "agomberto/trocr-large-handwritten-fr",
+    "createdAt": "2023-05-09T15:26:28.000Z",
+    "downloads": 14218,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "agomberto/trocr-base-printed-fr",
+    "createdAt": "2023-05-04T08:39:53.000Z",
+    "downloads": 13892,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Xenova/trocr-small-handwritten",
+    "createdAt": "2023-10-30T14:33:55.000Z",
+    "downloads": 12431,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   }
+  ],
+  "Florence-2": [
+   {
+    "id": "microsoft/Florence-2-base",
+    "createdAt": "2024-06-15T00:57:24.000Z",
+    "downloads": 20748420,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "microsoft/Florence-2-large",
+    "createdAt": "2024-06-15T00:34:55.000Z",
+    "downloads": 249617,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "microsoft/Florence-2-base-ft",
+    "createdAt": "2024-06-15T00:58:07.000Z",
+    "downloads": 223154,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "aipib/Florence-2-VQAJP2",
+    "createdAt": "2025-02-27T00:17:56.000Z",
+    "downloads": 151271,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "florence-community/Florence-2-large",
+    "createdAt": "2025-09-11T11:51:41.000Z",
+    "downloads": 124886,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "florence-community/Florence-2-base",
+    "createdAt": "2025-09-11T12:19:36.000Z",
+    "downloads": 57364,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "microsoft/Florence-2-large-ft",
+    "createdAt": "2024-06-15T00:57:45.000Z",
+    "downloads": 31592,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "onnx-community/Florence-2-base-ft",
+    "createdAt": "2024-06-19T09:32:47.000Z",
+    "downloads": 27797,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "florence-community/Florence-2-base-ft",
+    "createdAt": "2025-09-11T12:17:46.000Z",
+    "downloads": 14623,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "MiaoshouAI/Florence-2-large-PromptGen-v2.0",
+    "createdAt": "2024-11-02T22:03:34.000Z",
+    "downloads": 12870,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "MiaoshouAI/Florence-2-base-PromptGen-v2.0",
+    "createdAt": "2024-10-30T07:11:08.000Z",
+    "downloads": 6967,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "MiaoshouAI/Florence-2-base-PromptGen",
+    "createdAt": "2024-07-12T03:57:00.000Z",
+    "downloads": 4376,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   }
+  ],
+  "sam2": [
+   {
+    "id": "facebook/sam2.1-hiera-large",
+    "createdAt": "2024-09-24T01:00:03.000Z",
+    "downloads": 405178,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "facebook/sam2.1-hiera-small",
+    "createdAt": "2024-09-24T01:49:48.000Z",
+    "downloads": 183329,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "facebook/sam2.1-hiera-tiny",
+    "createdAt": "2024-09-24T01:52:21.000Z",
+    "downloads": 165002,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "facebook/sam2.1-hiera-base-plus",
+    "createdAt": "2024-09-24T01:43:56.000Z",
+    "downloads": 44140,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "YxZhang/evf-sam2-multitask",
+    "createdAt": "2024-09-22T10:32:00.000Z",
+    "downloads": 29017,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "onnx-community/sam2.1-hiera-tiny-ONNX",
+    "createdAt": "2025-11-18T01:20:16.000Z",
+    "downloads": 25076,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "facebook/sam2-hiera-large",
+    "createdAt": "2024-08-02T19:41:47.000Z",
+    "downloads": 23814,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "timm/sam2_hiera_base_plus.fb_r896",
+    "createdAt": "2024-12-26T22:43:21.000Z",
+    "downloads": 22310,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "facebook/sam2-hiera-tiny",
+    "createdAt": "2024-08-02T19:45:47.000Z",
+    "downloads": 5199,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "apple/coreml-sam2.1-tiny",
+    "createdAt": "2024-10-01T11:49:49.000Z",
+    "downloads": 5127,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "facebook/sam2-hiera-base-plus",
+    "createdAt": "2024-08-02T19:09:30.000Z",
+    "downloads": 5112,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "facebook/sam2-hiera-small",
+    "createdAt": "2024-08-02T19:47:30.000Z",
+    "downloads": 4569,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "sam3": [
+   {
+    "id": "facebook/sam3",
+    "createdAt": "2025-11-07T05:17:48.000Z",
+    "downloads": 1595408,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "Comfy-Org/sam3.1",
+    "createdAt": "2026-04-14T21:14:07.000Z",
+    "downloads": 540573,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "facebook/sam3.1",
+    "createdAt": "2026-03-26T01:25:54.000Z",
+    "downloads": 82321,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "Comfy-Org/sam-3d-body",
+    "createdAt": "2026-05-25T22:53:52.000Z",
+    "downloads": 48087,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "facebook/sam-3d-body-dinov3",
+    "createdAt": "2025-11-17T18:44:24.000Z",
+    "downloads": 25805,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "jetjodh/sam3",
+    "createdAt": "2025-11-25T01:57:48.000Z",
+    "downloads": 14053,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "facebook/sam-3d-objects",
+    "createdAt": "2025-10-06T19:56:56.000Z",
+    "downloads": 9205,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "jetjodh/sam-3d-body-dinov3",
+    "createdAt": "2025-11-25T02:03:04.000Z",
+    "downloads": 6595,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "unsloth/sam3.1",
+    "createdAt": "2026-10-20T03:18:07.000Z",
+    "downloads": 6213,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "Asher-1/sam3-gguf",
+    "createdAt": "2026-08-28T04:31:12.000Z",
+    "downloads": 5101,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "vil-uob/sam3-litetext-s0",
+    "createdAt": "2026-03-26T19:59:11.000Z",
+    "downloads": 4555,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Asher-1/SAM_3D_OBJECTS_GGUF",
+    "createdAt": "2026-08-30T07:43:12.000Z",
+    "downloads": 4095,
+    "gated": false,
+    "license": []
+   }
+  ],
+  "dinov3": [
+   {
+    "id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+    "createdAt": "2025-08-06T06:19:51.000Z",
+    "downloads": 639957,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "camenduru/dinov3-vitl16-pretrain-lvd1689m",
+    "createdAt": "2025-12-17T08:19:47.000Z",
+    "downloads": 478224,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "timm/vit_small_patch16_dinov3.lvd1689m",
+    "createdAt": "2025-09-17T16:40:02.000Z",
+    "downloads": 476181,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "timm/vit_large_patch16_dinov3.lvd1689m",
+    "createdAt": "2025-09-17T16:36:50.000Z",
+    "downloads": 415355,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "timm/vit_base_patch16_dinov3.lvd1689m",
+    "createdAt": "2025-09-17T16:31:36.000Z",
+    "downloads": 381889,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "facebook/dinov3-vitb16-pretrain-lvd1689m",
+    "createdAt": "2025-08-05T09:33:19.000Z",
+    "downloads": 347134,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "facebook/dinov3-vits16-pretrain-lvd1689m",
+    "createdAt": "2025-08-05T09:33:03.000Z",
+    "downloads": 163994,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "timm/convnext_tiny.dinov3_lvd1689m",
+    "createdAt": "2025-09-11T18:09:43.000Z",
+    "downloads": 142337,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "facebook/dinov3-convnext-tiny-pretrain-lvd1689m",
+    "createdAt": "2025-08-06T08:24:14.000Z",
+    "downloads": 130350,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "timm/vit_base_patch16_dinov3_qkvb.lvd1689m",
+    "createdAt": "2025-09-17T16:31:53.000Z",
+    "downloads": 56069,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+    "createdAt": "2025-08-06T06:24:19.000Z",
+    "downloads": 51692,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "timm/vit_huge_plus_patch16_dinov3.lvd1689m",
+    "createdAt": "2025-09-17T16:32:27.000Z",
+    "downloads": 50871,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ],
+  "vggt": [
+   {
+    "id": "facebook/VGGT-1B",
+    "createdAt": "2025-03-11T21:59:25.000Z",
+    "downloads": 901351,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "Asher-1/map_anything_vggt",
+    "createdAt": "2026-09-27T10:08:05.000Z",
+    "downloads": 4840,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "Stable-X/vggt-object-v0-1",
+    "createdAt": "2025-08-31T13:32:19.000Z",
+    "downloads": 4157,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "facebook/VGGT-1B-Commercial",
+    "createdAt": "2025-07-21T17:58:51.000Z",
+    "downloads": 3941,
+    "gated": "manual",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "Asher-1/querysplat_vggto",
+    "createdAt": "2026-10-20T14:03:15.000Z",
+    "downloads": 510,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "gguf-org/vggt-omega-gguf",
+    "createdAt": "2026-11-25T21:47:08.000Z",
+    "downloads": 449,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/vgg-ttt",
+    "createdAt": "2025-12-10T22:23:19.000Z",
+    "downloads": 348,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "oxide-lab/VGGT-1B-GGUF",
+    "createdAt": "2026-11-12T19:42:45.000Z",
+    "downloads": 273,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "zd11024/vgllm-3d-vggt-8b",
+    "createdAt": "2025-09-23T08:50:06.000Z",
+    "downloads": 123,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "zd11024/vgllm-qa-vggt-4b",
+    "createdAt": "2025-06-02T03:15:39.000Z",
+    "downloads": 106,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "mlx-community/VGGT-Omega-1B-512-bf16",
+    "createdAt": "2026-09-28T22:18:57.000Z",
+    "downloads": 103,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "chenkangjie1123/VGGT-Diff-Trajectory-480x832",
+    "createdAt": "2026-10-04T17:57:18.000Z",
+    "downloads": 93,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ],
+  "map-anything": [
+   {
+    "id": "facebook/map-anything-apache",
+    "createdAt": "2025-09-08T04:30:56.000Z",
+    "downloads": 114985,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "facebook/map-anything",
+    "createdAt": "2025-09-08T04:32:06.000Z",
+    "downloads": 27788,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "Asher-1/map_anything_vggt",
+    "createdAt": "2026-09-27T10:08:05.000Z",
+    "downloads": 4840,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "facebook/map-anything-v1",
+    "createdAt": "2025-12-18T05:48:15.000Z",
+    "downloads": 1337,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "facebook/map-anything-apache-v1",
+    "createdAt": "2025-12-18T06:21:04.000Z",
+    "downloads": 383,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/map-anything-apache-fp16",
+    "createdAt": "2026-09-29T07:20:10.000Z",
+    "downloads": 48,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/map-anything-fp16",
+    "createdAt": "2026-09-29T07:14:07.000Z",
+    "downloads": 36,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "kwyoung04/ACR-Mapanything_yopo-Cuboid",
+    "createdAt": "2026-06-07T07:21:23.000Z",
+    "downloads": 23,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "Yiru9953/4D_MapAnything_Lite",
+    "createdAt": "2025-11-09T13:23:56.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "kk6333/map-anything-v1",
+    "createdAt": "2026-01-21T16:02:15.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "ShayManor/merlin-mapanything-student",
+    "createdAt": "2026-06-20T01:06:07.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "fastforks/mapanything",
+    "createdAt": "2026-10-31T08:20:51.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "Qwen3-Embedding": [
+   {
+    "id": "Qwen/Qwen3-Embedding-0.6B",
+    "createdAt": "2025-06-03T14:25:32.000Z",
+    "downloads": 5503110,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-Embedding-8B",
+    "createdAt": "2025-06-03T14:39:10.000Z",
+    "downloads": 2075437,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-Embedding-4B",
+    "createdAt": "2025-06-03T14:31:33.000Z",
+    "downloads": 1536312,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-VL-Embedding-2B",
+    "createdAt": "2026-01-07T03:03:25.000Z",
+    "downloads": 317866,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "createdAt": "2025-06-05T08:34:51.000Z",
+    "downloads": 236364,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "alexliap/Qwen3-Embedding-8B-NVFP4",
+    "createdAt": "2026-02-18T14:18:13.000Z",
+    "downloads": 225845,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-VL-Embedding-8B",
+    "createdAt": "2026-01-07T03:02:55.000Z",
+    "downloads": 196993,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/Qwen3-Embedding-4B",
+    "createdAt": "2026-01-22T14:30:59.000Z",
+    "downloads": 189346,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "drawais/Qwen3-Embedding-8B-AWQ-INT4",
+    "createdAt": "2026-05-03T03:35:51.000Z",
+    "downloads": 164360,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "optimum-intel-internal-testing/tiny-random-qwen3-vl-embedding",
+    "createdAt": "2026-06-05T09:49:39.000Z",
+    "downloads": 101908,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-Embedding-4B-GGUF",
+    "createdAt": "2025-06-05T08:17:17.000Z",
+    "downloads": 67639,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-Embedding-8B-GGUF",
+    "createdAt": "2025-06-05T07:59:05.000Z",
+    "downloads": 45474,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "Qwen3-Reranker": [
+   {
+    "id": "Qwen/Qwen3-Reranker-4B",
+    "createdAt": "2025-06-03T14:46:47.000Z",
+    "downloads": 2437970,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-Reranker-0.6B",
+    "createdAt": "2025-05-29T13:30:45.000Z",
+    "downloads": 1328380,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-VL-Reranker-2B",
+    "createdAt": "2026-01-07T03:10:13.000Z",
+    "downloads": 362807,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF",
+    "createdAt": "2025-10-03T10:14:11.000Z",
+    "downloads": 118286,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-Reranker-8B",
+    "createdAt": "2025-05-29T13:30:18.000Z",
+    "downloads": 57984,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "tomaarsen/Qwen3-Reranker-0.6B-seq-cls",
+    "createdAt": "2025-06-06T16:36:00.000Z",
+    "downloads": 55748,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "danielchalef/Qwen3-Reranker-4B-seq-cls-vllm-fixed",
+    "createdAt": "2025-08-12T04:40:07.000Z",
+    "downloads": 48736,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "throwerdopey0/Qwen3-Reranker-4B-seq-cls-NVFP4",
+    "createdAt": "2026-07-21T01:32:02.000Z",
+    "downloads": 33174,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-VL-Reranker-8B",
+    "createdAt": "2026-01-07T03:11:53.000Z",
+    "downloads": 27313,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Voodisss/Qwen3-Reranker-0.6B-GGUF-llama_cpp",
+    "createdAt": "2026-03-09T20:42:15.000Z",
+    "downloads": 8807,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Voodisss/Qwen3-Reranker-4B-GGUF-llama_cpp",
+    "createdAt": "2026-03-09T08:43:48.000Z",
+    "downloads": 8161,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mradermacher/Qwen3-VL-Reranker-8B-GGUF",
+    "createdAt": "2026-01-10T06:04:41.000Z",
+    "downloads": 7590,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "granite-docling": [
+   {
+    "id": "ibm-granite/granite-docling-258M",
+    "createdAt": "2025-05-19T19:53:11.000Z",
+    "downloads": 626831,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-docling-v2-2b",
+    "createdAt": "2026-11-23T14:03:57.000Z",
+    "downloads": 6054,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-docling-v2-500m",
+    "createdAt": "2026-07-24T12:09:02.000Z",
+    "downloads": 4700,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "huggingface-mic/granite-docling-258M-mic",
+    "createdAt": "2026-10-30T21:24:00.000Z",
+    "downloads": 4046,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "ibm-granite/granite-docling-258M-mlx",
+    "createdAt": "2025-07-08T18:38:25.000Z",
+    "downloads": 3767,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ggml-org/granite-docling-258M-GGUF",
+    "createdAt": "2025-10-05T11:22:38.000Z",
+    "downloads": 2870,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-docling-258M-GGUF",
+    "createdAt": "2025-10-23T15:23:06.000Z",
+    "downloads": 2083,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "onnx-community/granite-docling-258M-ONNX",
+    "createdAt": "2025-10-03T22:15:03.000Z",
+    "downloads": 1868,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-docling-v2-2b-mlx",
+    "createdAt": "2026-11-26T13:22:59.000Z",
+    "downloads": 862,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-docling-v2-500m-mlx",
+    "createdAt": "2026-11-26T13:23:52.000Z",
+    "downloads": 671,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "docling-project/granite-docling-2stage-258m",
+    "createdAt": "2026-03-11T14:00:11.000Z",
+    "downloads": 537,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "prithivMLmods/granite-docling-258M-f32-GGUF",
+    "createdAt": "2025-11-11T15:30:45.000Z",
+    "downloads": 316,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "HunyuanOCR": [
+   {
+    "id": "tencent/HunyuanOCR",
+    "createdAt": "2025-11-18T04:08:56.000Z",
+    "downloads": 598069,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "prithivMLmods/HunyuanOCR-1.5-GGUF-Updated",
+    "createdAt": "2026-07-22T09:38:52.000Z",
+    "downloads": 22602,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ggml-org/HunyuanOCR-GGUF",
+    "createdAt": "2026-04-05T22:03:44.000Z",
+    "downloads": 7525,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "huggingface-mic/HunyuanOCR-mic",
+    "createdAt": "2026-10-29T20:27:18.000Z",
+    "downloads": 3798,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "mradermacher/HunyuanOCR-GGUF",
+    "createdAt": "2026-04-07T15:59:43.000Z",
+    "downloads": 875,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "mradermacher/HunyuanOCR-i1-GGUF",
+    "createdAt": "2026-04-07T17:14:17.000Z",
+    "downloads": 602,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "kinyeah/BiMai-HunyuanOCR-1.5-Caoshu",
+    "createdAt": "2026-11-18T23:57:22.000Z",
+    "downloads": 592,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "mradermacher/HunYuanOCR-SFT-i1-GGUF",
+    "createdAt": "2026-04-10T13:57:21.000Z",
+    "downloads": 312,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "UGREENDEV/RK182X-OCR-HunyuanOCR-1.5",
+    "createdAt": "2026-11-20T02:23:59.000Z",
+    "downloads": 205,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "kinyeah/BiMai-HunyuanOCR-1.5-Caoshu-Cursive",
+    "createdAt": "2026-12-01T00:17:24.000Z",
+    "downloads": 163,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "mradermacher/HunYuanOCR-SFT-GGUF",
+    "createdAt": "2026-04-09T12:31:10.000Z",
+    "downloads": 162,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "AnandSingh/hunyuanocr-GGUF",
+    "createdAt": "2026-05-04T04:39:48.000Z",
+    "downloads": 152,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ],
+  "GLM-OCR": [
+   {
+    "id": "zai-org/GLM-OCR",
+    "createdAt": "2026-01-30T04:24:21.000Z",
+    "downloads": 2520495,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "ggml-org/GLM-OCR-GGUF",
+    "createdAt": "2026-02-17T00:04:10.000Z",
+    "downloads": 104353,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "unsloth/GLM-OCR",
+    "createdAt": "2026-02-03T14:20:24.000Z",
+    "downloads": 33205,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mlx-community/GLM-OCR-8bit",
+    "createdAt": "2026-02-03T11:59:12.000Z",
+    "downloads": 4067,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "huggingface-mic/GLM-OCR-mic",
+    "createdAt": "2026-10-29T19:47:38.000Z",
+    "downloads": 3810,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "mradermacher/GLM-OCR-GGUF",
+    "createdAt": "2026-02-21T06:00:08.000Z",
+    "downloads": 3261,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mlx-community/GLM-OCR-bf16",
+    "createdAt": "2026-02-03T12:04:19.000Z",
+    "downloads": 2560,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "cstr/glm-ocr-crispembed-GGUF",
+    "createdAt": "2026-06-13T05:57:06.000Z",
+    "downloads": 2190,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "prithivMLmods/GLM-OCR-GGUF",
+    "createdAt": "2026-11-25T11:31:17.000Z",
+    "downloads": 2008,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mlx-community/GLM-OCR-4bit",
+    "createdAt": "2026-02-03T11:24:07.000Z",
+    "downloads": 1145,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "onnx-community/GLM-OCR-ONNX",
+    "createdAt": "2026-03-16T02:10:11.000Z",
+    "downloads": 1069,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "turintech/GLM-OCR-Artemis-GGUF",
+    "createdAt": "2026-11-23T11:00:19.000Z",
+    "downloads": 733,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   }
+  ],
+  "Nemotron": [
+   {
+    "id": "nvidia/NVIDIA-Nemotron-Parse-2.0",
+    "createdAt": "2026-06-30T20:14:50.000Z",
+    "downloads": 1230115,
+    "gated": false,
+    "license": [
+     "openmdw-1.1"
+    ]
+   },
+   {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "createdAt": "2026-08-04T19:10:45.000Z",
+    "downloads": 736881,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4",
+    "createdAt": "2025-12-20T09:12:40.000Z",
+    "downloads": 722754,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+    "createdAt": "2026-10-23T09:47:55.000Z",
+    "downloads": 646318,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+    "createdAt": "2026-03-10T18:32:14.000Z",
+    "downloads": 644755,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "createdAt": "2026-03-10T18:33:04.000Z",
+    "downloads": 556574,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "createdAt": "2026-06-03T14:50:04.000Z",
+    "downloads": 537947,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "handy-computer/nemotron-3.5-asr-streaming-0.6b-gguf",
+    "createdAt": "2026-06-07T00:46:51.000Z",
+    "downloads": 523277,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+    "createdAt": "2025-12-04T03:37:11.000Z",
+    "downloads": 493296,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/nemotron-3.5-asr-streaming-0.6b",
+    "createdAt": "2026-05-15T21:52:25.000Z",
+    "downloads": 392012,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/llama-nemotron-embed-1b-v2",
+    "createdAt": "2025-10-16T22:44:33.000Z",
+    "downloads": 353315,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+    "createdAt": "2026-10-28T16:10:23.000Z",
+    "downloads": 327100,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ],
+  "gemma-4": [
+   {
+    "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
+    "createdAt": "2026-04-01T14:42:29.000Z",
+    "downloads": 5271584,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "google/gemma-4-31B-it",
+    "createdAt": "2026-03-11T18:22:36.000Z",
+    "downloads": 5096160,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "google/gemma-4-26B-A4B-it",
+    "createdAt": "2026-03-11T21:25:57.000Z",
+    "downloads": 4009658,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "google/gemma-4-E4B-it",
+    "createdAt": "2026-03-02T19:57:40.000Z",
+    "downloads": 3782915,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "google/gemma-4-E2B-it",
+    "createdAt": "2026-03-02T19:58:09.000Z",
+    "downloads": 2482251,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "turintech/gemma-4-E2B-it-Artemis-GGUF",
+    "createdAt": "2026-10-12T20:52:18.000Z",
+    "downloads": 2192426,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/gemma-4-12b-it-GGUF",
+    "createdAt": "2026-05-29T11:25:59.000Z",
+    "downloads": 2157184,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "nvidia/Gemma-4-26B-A4B-NVFP4",
+    "createdAt": "2026-05-01T01:26:06.000Z",
+    "downloads": 1754008,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "turintech/gemma-4-E4B-it-Artemis-GGUF",
+    "createdAt": "2026-10-12T13:07:26.000Z",
+    "downloads": 1705012,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "litert-community/gemma-4-E2B-it-litert-lm",
+    "createdAt": "2026-03-25T23:59:22.000Z",
+    "downloads": 1668506,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "google/gemma-4-12B-it",
+    "createdAt": "2026-05-23T01:17:15.000Z",
+    "downloads": 1544483,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "litert-community/gemma-4-E4B-it-litert-lm",
+    "createdAt": "2026-03-26T00:20:57.000Z",
+    "downloads": 1274606,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "Phi-5": [
+   {
+    "id": "microsoft/phi-1_5",
+    "createdAt": "2023-09-10T04:03:46.000Z",
+    "downloads": 72981,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Melvin56/Phi-4-mini-instruct-abliterated-GGUF",
+    "createdAt": "2025-03-02T23:06:28.000Z",
+    "downloads": 2054,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "philip324mark/mark5",
+    "createdAt": "2025-05-10T17:57:36.000Z",
+    "downloads": 1888,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "TKDKid1000/phi-1_5-GGUF",
+    "createdAt": "2023-12-19T02:28:32.000Z",
+    "downloads": 995,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "muhammad-taqi512/LYRA-PHI-3",
+    "createdAt": "2026-09-26T13:13:53.000Z",
+    "downloads": 581,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mradermacher/R3-Phi-4-reasoning-plus-LoRA-5K-v1.1-i1-GGUF",
+    "createdAt": "2025-07-23T13:35:24.000Z",
+    "downloads": 541,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "philipjohnbasile/GLM-5.2-Demolition-q4a4-soul-MLX",
+    "createdAt": "2026-06-18T11:04:33.000Z",
+    "downloads": 465,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Ashishkr/phi-1_5-medical_consultation",
+    "createdAt": "2023-12-13T12:53:51.000Z",
+    "downloads": 464,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "mlc-ai/phi-1_5-q4f16_1-MLC",
+    "createdAt": "2023-12-28T12:35:09.000Z",
+    "downloads": 398,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "RichardErkhov/IntelLabs_-_sqft-phi-3-mini-4k-50-base-gguf",
+    "createdAt": "2024-10-23T14:18:59.000Z",
+    "downloads": 388,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "mradermacher/sqft-sparsepeft-phi-3-mini-4k-50-math-heu-i1-GGUF",
+    "createdAt": "2025-04-25T10:42:35.000Z",
+    "downloads": 375,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "EricWesthoff/phi-1_5-finetuned-SQL",
+    "createdAt": "2023-10-22T00:50:31.000Z",
+    "downloads": 371,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ],
+  "Phi-4": [
+   {
+    "id": "philbert440/Qwen3.8-27B-Uncensored-Cyber-GGUF",
+    "createdAt": "2026-08-17T15:52:57.000Z",
+    "downloads": 616917,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "microsoft/Phi-3-mini-4k-instruct",
+    "createdAt": "2024-04-22T16:18:17.000Z",
+    "downloads": 304180,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "microsoft/Phi-4-mini-instruct",
+    "createdAt": "2025-02-19T01:00:58.000Z",
+    "downloads": 300316,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "philbert440/Qwen3.8-27B-W4A16-AWQ",
+    "createdAt": "2026-08-14T18:38:44.000Z",
+    "downloads": 198084,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "microsoft/phi-4",
+    "createdAt": "2024-12-11T11:47:29.000Z",
+    "downloads": 180084,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "unsloth/Phi-4-mini-instruct-GGUF",
+    "createdAt": "2025-02-28T22:22:06.000Z",
+    "downloads": 114034,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+    "createdAt": "2025-02-26T23:53:36.000Z",
+    "downloads": 102117,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "microsoft/Phi-4-mini-reasoning",
+    "createdAt": "2025-04-29T19:15:55.000Z",
+    "downloads": 91923,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "MaziyarPanahi/phi-4-GGUF",
+    "createdAt": "2025-01-08T18:32:11.000Z",
+    "downloads": 91742,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "MaziyarPanahi/Phi-4-mini-instruct-GGUF",
+    "createdAt": "2025-03-01T10:43:15.000Z",
+    "downloads": 91692,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "microsoft/Phi-4-multimodal-instruct",
+    "createdAt": "2025-02-24T22:33:32.000Z",
+    "downloads": 74720,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "microsoft/Phi-3-mini-4k-instruct-gguf",
+    "createdAt": "2024-04-22T17:02:08.000Z",
+    "downloads": 31388,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   }
+  ],
+  "OLMo": [
+   {
+    "id": "mlx-community/olmOCR-2-7B-1025-mlx-8bit",
+    "createdAt": "2025-10-29T08:07:19.000Z",
+    "downloads": 245669,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "katuni4ka/tiny-random-olmo-hf",
+    "createdAt": "2024-04-23T07:52:14.000Z",
+    "downloads": 187136,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "allenai/OLMo-2-0425-1B",
+    "createdAt": "2025-04-17T22:45:45.000Z",
+    "downloads": 169961,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/OLMoE-1B-7B-0125-Instruct",
+    "createdAt": "2025-01-27T18:54:09.000Z",
+    "downloads": 135089,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/olmOCR-2-7B-1025-FP8",
+    "createdAt": "2025-10-06T22:03:48.000Z",
+    "downloads": 128124,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/Olmo-3-1025-7B",
+    "createdAt": "2025-09-12T19:24:57.000Z",
+    "downloads": 114487,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/Olmo-3-7B-Instruct",
+    "createdAt": "2025-11-19T20:49:53.000Z",
+    "downloads": 113088,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/olmOCR-2-7B-1025",
+    "createdAt": "2025-10-06T21:16:59.000Z",
+    "downloads": 84009,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/Olmo-3-7B-Think",
+    "createdAt": "2025-11-18T01:22:27.000Z",
+    "downloads": 79590,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/Olmo-3-7B-Instruct-SFT",
+    "createdAt": "2025-11-17T23:35:35.000Z",
+    "downloads": 61457,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/OLMo-2-0425-1B-Instruct",
+    "createdAt": "2025-04-29T18:57:17.000Z",
+    "downloads": 61448,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "allenai/OLMo-2-1124-7B",
+    "createdAt": "2024-10-29T21:08:22.000Z",
+    "downloads": 49849,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "aya-expanse": [
+   {
+    "id": "CohereLabs/aya-expanse-8b",
+    "createdAt": "2024-10-23T06:34:13.000Z",
+    "downloads": 12022,
+    "gated": "auto",
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "bartowski/aya-expanse-8b-GGUF",
+    "createdAt": "2024-10-24T16:19:23.000Z",
+    "downloads": 10442,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "CohereLabs/aya-expanse-32b",
+    "createdAt": "2024-10-23T06:42:44.000Z",
+    "downloads": 4743,
+    "gated": "auto",
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "huggingface-mic/aya-expanse-8b-ungated-mic",
+    "createdAt": "2026-10-30T11:00:32.000Z",
+    "downloads": 3997,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "duyntnet/aya-expanse-8b-imatrix-GGUF",
+    "createdAt": "2024-10-25T02:53:16.000Z",
+    "downloads": 2957,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "bartowski/aya-expanse-32b-GGUF",
+    "createdAt": "2024-10-24T16:19:57.000Z",
+    "downloads": 1934,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "adamo1139/aya-expanse-8b-ungated",
+    "createdAt": "2024-10-29T21:18:41.000Z",
+    "downloads": 1485,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "RichardErkhov/adamo1139_-_aya-expanse-32b-ungated-gguf",
+    "createdAt": "2024-11-12T14:45:51.000Z",
+    "downloads": 1145,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "lmstudio-community/aya-expanse-8b-GGUF",
+    "createdAt": "2024-10-24T16:19:24.000Z",
+    "downloads": 910,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "mradermacher/aya-expanse-32b-heretic-i1-GGUF",
+    "createdAt": "2026-01-03T15:10:14.000Z",
+    "downloads": 832,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "mradermacher/aya-expanse-8b-esa-grpo-safe-GGUF",
+    "createdAt": "2026-11-22T01:49:34.000Z",
+    "downloads": 808,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   },
+   {
+    "id": "mradermacher/aya-expanse-8b-abliterated-i1-GGUF",
+    "createdAt": "2024-11-14T01:07:45.000Z",
+    "downloads": 702,
+    "gated": false,
+    "license": [
+     "cc-by-nc-4.0"
+    ]
+   }
+  ],
+  "InternVL": [
+   {
+    "id": "OpenGVLab/InternVL2-1B",
+    "createdAt": "2024-07-08T05:28:49.000Z",
+    "downloads": 1068281,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview-HF",
+    "createdAt": "2025-08-29T13:16:54.000Z",
+    "downloads": 652594,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL2_5-4B-MPO",
+    "createdAt": "2024-12-20T17:31:11.000Z",
+    "downloads": 245348,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL3_5-8B",
+    "createdAt": "2025-08-25T16:38:47.000Z",
+    "downloads": 189294,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL2-2B",
+    "createdAt": "2024-06-27T09:59:37.000Z",
+    "downloads": 110270,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL3-1B-hf",
+    "createdAt": "2025-04-18T12:46:21.000Z",
+    "downloads": 63207,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "OpenGVLab/Mini-InternVL-Chat-2B-V1-5",
+    "createdAt": "2024-05-13T16:32:04.000Z",
+    "downloads": 51927,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL3-2B-hf",
+    "createdAt": "2025-04-18T12:48:19.000Z",
+    "downloads": 50513,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL3-1B",
+    "createdAt": "2025-04-10T16:40:33.000Z",
+    "downloads": 46159,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL3-8B",
+    "createdAt": "2025-04-10T16:40:17.000Z",
+    "downloads": 35477,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL3-2B",
+    "createdAt": "2025-04-10T16:40:29.000Z",
+    "downloads": 34265,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "cyankiwi/InternVL3_5-14B-AWQ-4bit",
+    "createdAt": "2025-08-29T21:08:20.000Z",
+    "downloads": 24369,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "MiniCPM-V": [
+   {
+    "id": "openbmb/MiniCPM-V-4.7-35B-A3B",
+    "createdAt": "2026-10-07T07:07:30.000Z",
+    "downloads": 822363,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "AtomicChat/MiniCPM-V-4.7-35B-A3B-Uncensored-GGUF",
+    "createdAt": "2026-10-12T17:10:19.000Z",
+    "downloads": 665980,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openbmb/MiniCPM-V-4.7-1B",
+    "createdAt": "2026-10-06T17:40:13.000Z",
+    "downloads": 506323,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
+    "createdAt": "2026-10-06T18:05:14.000Z",
+    "downloads": 398922,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "BAAI/bge-reranker-v2-minicpm-layerwise",
+    "createdAt": "2024-03-16T15:19:29.000Z",
+    "downloads": 179571,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openbmb/MiniCPM-V-4.7-1B-gguf",
+    "createdAt": "2026-10-06T18:05:12.000Z",
+    "downloads": 179397,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openbmb/MiniCPM-V-4.6",
+    "createdAt": "2026-04-13T09:12:47.000Z",
+    "downloads": 161437,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openbmb/MiniCPM-V-4.7-1B-DSpark",
+    "createdAt": "2026-10-08T04:26:19.000Z",
+    "downloads": 113088,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openbmb/MiniCPM-V-4.7-35B-A3B-DSpark",
+    "createdAt": "2026-10-08T04:26:20.000Z",
+    "downloads": 98921,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openbmb/MiniCPM-V-4.7-1B-DSpark-gguf",
+    "createdAt": "2026-10-14T16:53:55.000Z",
+    "downloads": 92061,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf",
+    "createdAt": "2026-10-14T16:55:00.000Z",
+    "downloads": 91842,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openbmb/MiniCPM-V-4.7-1B-int4",
+    "createdAt": "2026-10-06T17:40:16.000Z",
+    "downloads": 80380,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "FLUX": [
+   {
+    "id": "Comfy-Org/Flux-2-Klein-4B",
+    "createdAt": "2026-01-15T03:24:40.000Z",
+    "downloads": 1721473,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Comfy-Org/Flux-1-Dev",
+    "createdAt": "2024-08-03T20:04:30.000Z",
+    "downloads": 1438163,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "Comfy-Org/Flux-2-Dev",
+    "createdAt": "2025-11-25T02:18:57.000Z",
+    "downloads": 1409215,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "black-forest-labs/flux-3-image-klein-comfy",
+    "createdAt": "2026-10-14T12:00:13.000Z",
+    "downloads": 822055,
+    "gated": "auto",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "Comfy-Org/Flux-2-Klein-9B",
+    "createdAt": "2026-01-15T15:50:37.000Z",
+    "downloads": 764606,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "black-forest-labs/FLUX.2-klein-4b-fp8",
+    "createdAt": "2026-01-14T22:32:43.000Z",
+    "downloads": 711361,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "black-forest-labs/FLUX.2-klein-base-4B",
+    "createdAt": "2026-01-14T13:42:28.000Z",
+    "downloads": 602251,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Kijai/flux-fp8",
+    "createdAt": "2024-08-01T19:40:38.000Z",
+    "downloads": 599578,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "unsloth/flux-3-image-klein-GGUF",
+    "createdAt": "2026-10-16T03:46:36.000Z",
+    "downloads": 509962,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "unsloth/FLUX.2-klein-4B-GGUF",
+    "createdAt": "2026-01-15T17:14:51.000Z",
+    "downloads": 509290,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "black-forest-labs/FLUX.2-klein-4B",
+    "createdAt": "2026-01-14T13:42:59.000Z",
+    "downloads": 484870,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/FLUX.2-klein-9B-GGUF",
+    "createdAt": "2026-01-15T17:15:23.000Z",
+    "downloads": 478304,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ],
+  "Z-Image": [
+   {
+    "id": "Comfy-Org/Z-Image-Turbo",
+    "createdAt": "2025-11-26T01:00:52.000Z",
+    "downloads": 11506060,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/Z-Image-Turbo-GGUF",
+    "createdAt": "2025-12-21T22:47:59.000Z",
+    "downloads": 1088220,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Tongyi-MAI/Z-Image-Turbo",
+    "createdAt": "2025-11-25T15:09:48.000Z",
+    "downloads": 868169,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/Z-Image-Turbo",
+    "createdAt": "2026-08-06T14:04:40.000Z",
+    "downloads": 500959,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "nphSi/Z-Image-Lora",
+    "createdAt": "2025-12-01T06:21:24.000Z",
+    "downloads": 419769,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "leejet/Z-Image-Turbo-GGUF",
+    "createdAt": "2025-11-30T15:34:37.000Z",
+    "downloads": 398757,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Comfy-Org/Z-Image",
+    "createdAt": "2026-01-27T01:23:23.000Z",
+    "downloads": 347564,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/Z-Image-GGUF",
+    "createdAt": "2026-01-27T23:10:23.000Z",
+    "downloads": 215746,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "lesliemore/z-image-turbo-nsfw-v2-GGUF",
+    "createdAt": "2026-08-16T06:17:17.000Z",
+    "downloads": 192096,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/Z-Image-Turbo-FP8",
+    "createdAt": "2026-07-17T02:32:43.000Z",
+    "downloads": 139068,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1",
+    "createdAt": "2025-12-11T12:09:52.000Z",
+    "downloads": 130297,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "T5B/Z-Image-Turbo-FP8",
+    "createdAt": "2025-11-26T20:43:17.000Z",
+    "downloads": 111260,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "Wan2": [
+   {
+    "id": "Comfy-Org/Wan-2.2",
+    "createdAt": "2025-07-27T06:56:12.000Z",
+    "downloads": 11337672,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Comfy-Org/Wan-2.1",
+    "createdAt": "2025-02-25T21:27:12.000Z",
+    "downloads": 5672897,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "QuantStack/Wan2.2-I2V-A14B-GGUF",
+    "createdAt": "2025-07-28T14:21:18.000Z",
+    "downloads": 1312444,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "DeepBeepMeep/Wan2.1",
+    "createdAt": "2025-02-28T09:39:06.000Z",
+    "downloads": 1307966,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "DeepBeepMeep/Wan2.2",
+    "createdAt": "2025-07-28T23:53:40.000Z",
+    "downloads": 633714,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "QuantStack/Wan2.2-TI2V-5B-GGUF",
+    "createdAt": "2025-07-28T13:24:36.000Z",
+    "downloads": 607024,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "QuantStack/Wan2.2-T2V-A14B-GGUF",
+    "createdAt": "2025-07-28T15:20:19.000Z",
+    "downloads": 561210,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+    "createdAt": "2025-03-01T08:39:07.000Z",
+    "downloads": 443237,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "alibaba-pai/Wan2.2-VACE-Fun-A14B",
+    "createdAt": "2025-09-10T06:30:42.000Z",
+    "downloads": 427744,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "QuantStack/Wan2.2-Animate-14B-GGUF",
+    "createdAt": "2025-09-19T14:53:08.000Z",
+    "downloads": 390878,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "lopi999/Wan2.2-I2V_General-NSFW-LoRA",
+    "createdAt": "2025-09-17T03:01:26.000Z",
+    "downloads": 372237,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "unsloth/Wan2.2-TI2V-5B-GGUF",
+    "createdAt": "2026-08-06T05:22:32.000Z",
+    "downloads": 346861,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "TRELLIS": [
+   {
+    "id": "microsoft/TRELLIS-image-large",
+    "createdAt": "2024-12-02T13:02:21.000Z",
+    "downloads": 2415072,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "microsoft/TRELLIS.2-4B",
+    "createdAt": "2025-12-01T02:25:40.000Z",
+    "downloads": 2403400,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Comfy-Org/TRELLIS.2",
+    "createdAt": "2026-05-15T00:59:09.000Z",
+    "downloads": 503885,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "ilintar/trellis2-gguf",
+    "createdAt": "2026-06-28T14:55:35.000Z",
+    "downloads": 224625,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "gqk/TRELLIS-image-large-fork",
+    "createdAt": "2025-04-19T06:43:35.000Z",
+    "downloads": 65909,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Aero-Ex/Trellis2-GGUF",
+    "createdAt": "2026-01-10T11:30:16.000Z",
+    "downloads": 54092,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "jetx/trellis-image-large",
+    "createdAt": "2025-05-14T19:51:56.000Z",
+    "downloads": 32280,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "LocalAI-io/TRELLIS.2-4B-GGUF",
+    "createdAt": "2026-07-16T11:59:24.000Z",
+    "downloads": 24054,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Stable-X/trellis-normal-v0-1",
+    "createdAt": "2025-03-26T12:29:30.000Z",
+    "downloads": 19535,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "microsoft/TRELLIS-text-xlarge",
+    "createdAt": "2025-03-24T12:44:58.000Z",
+    "downloads": 11188,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "hyukudan/DeepSeek-V4.1-Flash-1017-strix-trellis-EXL3",
+    "createdAt": "2026-10-26T06:11:01.000Z",
+    "downloads": 9262,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "microsoft/TRELLIS-text-large",
+    "createdAt": "2025-03-24T12:44:15.000Z",
+    "downloads": 7472,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   }
+  ],
+  "whisper": [
+   {
+    "id": "argmaxinc/whisperkit-coreml",
+    "createdAt": "2024-02-28T08:05:21.000Z",
+    "downloads": 105830946,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Systran/faster-whisper-small",
+    "createdAt": "2023-11-23T09:53:51.000Z",
+    "downloads": 7959151,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "openai/whisper-base",
+    "createdAt": "2022-09-26T06:50:46.000Z",
+    "downloads": 5192451,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openai/whisper-large-v3-turbo",
+    "createdAt": "2024-10-01T07:39:28.000Z",
+    "downloads": 4314105,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "openai/whisper-small",
+    "createdAt": "2022-09-26T06:51:27.000Z",
+    "downloads": 4279424,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "dropbox-dash/faster-whisper-large-v3-turbo",
+    "createdAt": "2024-10-08T08:28:11.000Z",
+    "downloads": 3206199,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Systran/faster-whisper-base",
+    "createdAt": "2023-11-23T09:52:40.000Z",
+    "downloads": 2962334,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "openai/whisper-large-v3",
+    "createdAt": "2023-11-07T18:41:14.000Z",
+    "downloads": 2958091,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Systran/faster-whisper-medium",
+    "createdAt": "2023-11-23T09:51:42.000Z",
+    "downloads": 2513199,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Systran/faster-whisper-tiny",
+    "createdAt": "2023-11-23T09:53:30.000Z",
+    "downloads": 2124606,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Systran/faster-whisper-small.en",
+    "createdAt": "2023-11-23T09:55:25.000Z",
+    "downloads": 1977912,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Systran/faster-whisper-base.en",
+    "createdAt": "2023-11-23T09:54:08.000Z",
+    "downloads": 1964689,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   }
+  ],
+  "Qwen3-TTS": [
+   {
+    "id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "createdAt": "2026-01-21T08:57:11.000Z",
+    "downloads": 4266216,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Serveurperso/Qwen3-TTS-GGUF",
+    "createdAt": "2026-05-11T16:54:36.000Z",
+    "downloads": 1813102,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+    "createdAt": "2026-01-21T08:58:06.000Z",
+    "downloads": 922395,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "createdAt": "2026-01-21T08:56:49.000Z",
+    "downloads": 921164,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "createdAt": "2026-01-21T08:55:55.000Z",
+    "downloads": 754845,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+    "createdAt": "2026-01-21T08:57:38.000Z",
+    "downloads": 517326,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ggml-org/Qwen3-TTS-12Hz-1.7B-Base-GGUF",
+    "createdAt": "2026-08-03T19:52:36.000Z",
+    "downloads": 60619,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "sakasegawa/Qwen3-TTS-12Hz-1.7B-CustomVoice-GGUF",
+    "createdAt": "2026-09-29T09:41:51.000Z",
+    "downloads": 54298,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Qwen/Qwen3-TTS-Tokenizer-12Hz",
+    "createdAt": "2026-01-21T08:56:20.000Z",
+    "downloads": 52164,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "librellama/qwen3-tts-GGUF",
+    "createdAt": "2026-06-21T11:16:45.000Z",
+    "downloads": 40510,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "sakasegawa/Qwen3-TTS-12Hz-0.6B-CustomVoice-GGUF",
+    "createdAt": "2026-10-05T16:18:09.000Z",
+    "downloads": 23612,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+    "createdAt": "2026-01-22T22:21:54.000Z",
+    "downloads": 23396,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "Cosmos": [
+   {
+    "id": "nvidia/Cosmos3-Nano",
+    "createdAt": "2026-03-10T23:01:40.000Z",
+    "downloads": 2327348,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/Cosmos-Reason2-2B",
+    "createdAt": "2025-12-12T17:50:45.000Z",
+    "downloads": 408687,
+    "gated": "auto",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/Cosmos-Embed1-224p",
+    "createdAt": "2025-05-26T00:51:32.000Z",
+    "downloads": 338420,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/Cosmos-Reason2-32B",
+    "createdAt": "2026-04-29T23:38:24.000Z",
+    "downloads": 71232,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/Cosmos3-Super",
+    "createdAt": "2026-03-10T22:59:21.000Z",
+    "downloads": 48363,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/Cosmos-Reason2-8B",
+    "createdAt": "2025-12-12T17:50:27.000Z",
+    "downloads": 41358,
+    "gated": "auto",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/Cosmos3-Edge",
+    "createdAt": "2026-07-01T21:54:04.000Z",
+    "downloads": 39474,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/Cosmos-Predict2-2B-Video2World",
+    "createdAt": "2025-04-25T22:17:22.000Z",
+    "downloads": 20786,
+    "gated": "auto",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/Cosmos-Transfer2.5-2B",
+    "createdAt": "2025-07-18T17:51:53.000Z",
+    "downloads": 18868,
+    "gated": "auto",
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/Cosmos-Reason1-7B",
+    "createdAt": "2025-04-18T17:52:36.000Z",
+    "downloads": 16300,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "ytu-ce-cosmos/Turkish-Llama-8b-Instruct-v0.1-GGUF",
+    "createdAt": "2024-07-14T17:07:17.000Z",
+    "downloads": 15877,
+    "gated": false,
+    "license": [
+     "llama3"
+    ]
+   },
+   {
+    "id": "Comfy-Org/Cosmos-Predict2",
+    "createdAt": "2025-06-15T02:42:22.000Z",
+    "downloads": 14489,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ],
+  "GR00T": [
+   {
+    "id": "nvidia/GR00T-N1.7-3B",
+    "createdAt": "2026-02-25T00:39:18.000Z",
+    "downloads": 30578,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "0xAnkitSingh/GR00T-N1.6-LIBERO",
+    "createdAt": "2026-03-18T05:57:18.000Z",
+    "downloads": 10632,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "nvidia/GR00T-N1.6-3B",
+    "createdAt": "2025-12-01T23:33:22.000Z",
+    "downloads": 7996,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "nvidia/GR00T-N1.5-3B",
+    "createdAt": "2025-05-28T21:18:10.000Z",
+    "downloads": 2340,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "nvidia/gr00t17-lerobot-libero_10-640",
+    "createdAt": "2026-07-05T06:17:17.000Z",
+    "downloads": 1972,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "nvidia/GR00T-H",
+    "createdAt": "2026-03-14T03:14:00.000Z",
+    "downloads": 1717,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/GR00T-N1.7-DROID",
+    "createdAt": "2026-03-17T16:44:57.000Z",
+    "downloads": 1702,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/GR00T-H-N1.7",
+    "createdAt": "2026-05-30T14:40:32.000Z",
+    "downloads": 1383,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "nvidia/GR00T-N1.6-bridge",
+    "createdAt": "2025-12-05T05:12:50.000Z",
+    "downloads": 1359,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "nvidia/gr00t17-lerobot-libero_spatial-640",
+    "createdAt": "2026-07-05T05:57:59.000Z",
+    "downloads": 852,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "taeyoungrlwlrd/cosmos3-ap-robocasa-gr00t-auxonly-hi-camonpx-lam10-b256-16k",
+    "createdAt": "2026-11-22T22:01:25.000Z",
+    "downloads": 841,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "nvidia/GR00T-N1.7-SimplerEnv-Bridge",
+    "createdAt": "2026-03-17T16:45:55.000Z",
+    "downloads": 765,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ],
+  "Granite-4": [
+   {
+    "id": "taronaeo/Granite-4.2-3B-BE-GGUF",
+    "createdAt": "2026-10-18T08:31:03.000Z",
+    "downloads": 358598,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-4.1-30b-fp8",
+    "createdAt": "2026-04-20T17:44:14.000Z",
+    "downloads": 333975,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-4.2-8b-GGUF",
+    "createdAt": "2026-08-12T15:58:45.000Z",
+    "downloads": 303177,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-4.2-3b-GGUF",
+    "createdAt": "2026-08-12T15:58:45.000Z",
+    "downloads": 288054,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "taronaeo/Granite-4.0-3B-Vision-BE-GGUF",
+    "createdAt": "2026-10-18T09:01:24.000Z",
+    "downloads": 267111,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-4.2-30b-GGUF",
+    "createdAt": "2026-08-12T15:58:46.000Z",
+    "downloads": 264850,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-4.1-3b",
+    "createdAt": "2026-04-06T13:18:12.000Z",
+    "downloads": 258225,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-speech-4.1-2b-nar",
+    "createdAt": "2026-03-10T12:21:20.000Z",
+    "downloads": 163658,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "taronaeo/Granite-4.0-H-1B-BE-GGUF",
+    "createdAt": "2026-10-18T08:55:18.000Z",
+    "downloads": 160914,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-4.0-1b-speech",
+    "createdAt": "2026-02-27T22:26:19.000Z",
+    "downloads": 123630,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ibm-granite/granite-speech-5.0-470m-turboctc-nc",
+    "createdAt": "2026-08-17T17:29:48.000Z",
+    "downloads": 104114,
+    "gated": false,
+    "license": [
+     "cc-by-nc-sa-4.0"
+    ]
+   },
+   {
+    "id": "taronaeo/Granite-4.0-1B-BE-GGUF",
+    "createdAt": "2026-10-18T08:54:15.000Z",
+    "downloads": 82848,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "gpt-oss": [
+   {
+    "id": "openai/gpt-oss-20b",
+    "createdAt": "2025-08-04T22:33:29.000Z",
+    "downloads": 5330788,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "openai/gpt-oss-120b",
+    "createdAt": "2025-08-04T22:33:06.000Z",
+    "downloads": 2124267,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "OpenGVLab/InternVL3_5-GPT-OSS-20B-A4B-Preview-HF",
+    "createdAt": "2025-08-29T13:16:54.000Z",
+    "downloads": 652594,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/gpt-oss-20b-GGUF",
+    "createdAt": "2025-08-05T17:12:17.000Z",
+    "downloads": 595661,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ggml-org/gpt-oss-20b-GGUF",
+    "createdAt": "2025-08-02T10:45:18.000Z",
+    "downloads": 553926,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "ggml-org/gpt-oss-120b-GGUF",
+    "createdAt": "2025-08-02T16:09:37.000Z",
+    "downloads": 494775,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/gpt-oss-20b-MXFP4-Q8",
+    "createdAt": "2025-08-29T17:57:36.000Z",
+    "downloads": 174368,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "trl-internal-testing/tiny-GptOssForCausalLM",
+    "createdAt": "2025-08-05T16:11:54.000Z",
+    "downloads": 160138,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "nvidia/gpt-oss-120b-Eagle3-short-context",
+    "createdAt": "2025-10-06T23:47:11.000Z",
+    "downloads": 156223,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "unsloth/gpt-oss-120b-GGUF",
+    "createdAt": "2025-08-05T17:11:45.000Z",
+    "downloads": 141946,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "lmstudio-community/gpt-oss-20b-GGUF",
+    "createdAt": "2025-08-05T17:23:35.000Z",
+    "downloads": 124893,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mradermacher/gpt-oss-120b-abliterated-i1-GGUF",
+    "createdAt": "2026-04-23T23:48:40.000Z",
+    "downloads": 110770,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "Kimi-K3": [
+   {
+    "id": "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-GGUF",
+    "createdAt": "2026-09-16T13:10:13.000Z",
+    "downloads": 954912,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "moonshotai/Kimi-K3",
+    "createdAt": "2026-06-13T06:42:57.000Z",
+    "downloads": 502924,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "meshllm/Kimi-K3-UD-Q4_K_XL-layers",
+    "createdAt": "2026-09-09T08:12:11.000Z",
+    "downloads": 171012,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "unsloth/Kimi-K3-GGUF",
+    "createdAt": "2026-07-27T17:24:30.000Z",
+    "downloads": 169907,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "moonshotai/Kimi-K3.1-Pro",
+    "createdAt": "2026-11-02T04:13:51.000Z",
+    "downloads": 143262,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "RadixArk/Kimi-K3-DSpark",
+    "createdAt": "2026-07-27T10:51:18.000Z",
+    "downloads": 38282,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "KarLexAI/Kimi-K3.1-Pro-GGUF",
+    "createdAt": "2026-11-08T16:51:04.000Z",
+    "downloads": 30080,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "RadixArk/Kimi-K3.1-Dflash2-Preview",
+    "createdAt": "2026-11-04T06:53:44.000Z",
+    "downloads": 27094,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Inferact/Kimi-K3.1-Pro-DSpark",
+    "createdAt": "2026-11-09T21:13:26.000Z",
+    "downloads": 9342,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "mradermacher/Qwen3.5-9B-Kimi-k3-Distilled-i1-GGUF",
+    "createdAt": "2026-09-16T13:51:34.000Z",
+    "downloads": 5911,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Inferact/Kimi-K3.1-Pro-DSpark-preview",
+    "createdAt": "2026-10-28T21:01:02.000Z",
+    "downloads": 5414,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "SentieAI/Sentie1.0-3B-Claude-Fable-5-GPT5.2-Sol-Kimi-K3-GLM-5.2-GGUF",
+    "createdAt": "2026-08-07T19:53:31.000Z",
+    "downloads": 5318,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "GLM-5": [
+   {
+    "id": "zai-org/GLM-5.3-Flash",
+    "createdAt": "2026-08-25T06:43:14.000Z",
+    "downloads": 5644729,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+    "createdAt": "2026-10-07T07:25:49.000Z",
+    "downloads": 2083954,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "kindlingai/glm-5.3-exlr8-k2-k3-k4",
+    "createdAt": "2026-10-08T03:20:20.000Z",
+    "downloads": 1813411,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "zai-org/GLM-5.2",
+    "createdAt": "2026-06-16T07:39:20.000Z",
+    "downloads": 911647,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "unsloth/GLM-5.3-Flash-GGUF",
+    "createdAt": "2026-08-26T14:21:15.000Z",
+    "downloads": 782568,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "zai-org/GLM-5.3",
+    "createdAt": "2026-08-25T06:42:50.000Z",
+    "downloads": 637603,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "SyndicateLabs/GLM-5.3-Flash-CYBERSECURITY-GGUF",
+    "createdAt": "2026-09-13T11:11:08.000Z",
+    "downloads": 446374,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "unsloth/GLM-5.3-GGUF",
+    "createdAt": "2026-08-28T04:05:14.000Z",
+    "downloads": 360428,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "BoldingBuilds/GLM-5.3-Flash-Uncensored-GGUF",
+    "createdAt": "2026-09-05T16:42:32.000Z",
+    "downloads": 196907,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "zai-org/GLM-5",
+    "createdAt": "2026-02-11T04:55:46.000Z",
+    "downloads": 172628,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+    "createdAt": "2026-09-26T04:52:38.000Z",
+    "downloads": 144456,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "nvidia/GLM-5.3-NVFP4",
+    "createdAt": "2026-09-14T17:58:21.000Z",
+    "downloads": 122902,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ],
+  "Mistral-Small": [
+   {
+    "id": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+    "createdAt": "2025-03-11T17:04:58.000Z",
+    "downloads": 170158,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+    "createdAt": "2025-06-19T17:41:13.000Z",
+    "downloads": 112298,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "MaziyarPanahi/Mistral-Small-24B-Instruct-2501-GGUF",
+    "createdAt": "2025-01-30T16:46:36.000Z",
+    "downloads": 93215,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "MaziyarPanahi/Mistral-Small-Instruct-2409-GGUF",
+    "createdAt": "2024-09-17T19:35:09.000Z",
+    "downloads": 92678,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "MaziyarPanahi/mistral-small-3.1-24b-instruct-2503-hf-GGUF",
+    "createdAt": "2025-03-18T10:00:14.000Z",
+    "downloads": 92509,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+    "createdAt": "2025-06-20T22:27:21.000Z",
+    "downloads": 87583,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "bartowski/mistralai_Devstral-Small-2-24B-Instruct-2512-GGUF",
+    "createdAt": "2025-12-09T16:50:05.000Z",
+    "downloads": 83439,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mistralai/Mistral-Small-24B-Instruct-2501",
+    "createdAt": "2025-01-28T13:30:13.000Z",
+    "downloads": 73638,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+    "createdAt": "2025-06-20T19:03:22.000Z",
+    "downloads": 69770,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Rioky/Mistral-Small-4-119B-2603-heretic-i1-gguf",
+    "createdAt": "2026-04-23T19:05:47.000Z",
+    "downloads": 69630,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "lmstudio-community/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+    "createdAt": "2025-06-20T20:56:45.000Z",
+    "downloads": 29880,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mradermacher/Mistral-Small-3.2-24B-Instruct-2506-ARA-heretic-i1-GGUF",
+    "createdAt": "2026-11-06T15:59:32.000Z",
+    "downloads": 26547,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "Qwen4": [
+   {
+    "id": "chewwt/dm_qwen4b_emulator",
+    "createdAt": "2026-04-13T06:18:28.000Z",
+    "downloads": 267788,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "chewwt/hpo_qwen4b_emulator",
+    "createdAt": "2026-04-13T06:08:30.000Z",
+    "downloads": 97811,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "AJ-Gonzalez/coder-lfm3-1.7b-qwen4-max",
+    "createdAt": "2026-11-16T10:37:33.000Z",
+    "downloads": 36444,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "Lord-H4D3ZS/qwen4-neon-abliterated",
+    "createdAt": "2026-12-01T04:02:11.000Z",
+    "downloads": 7438,
+    "gated": "auto",
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "stealth-model/Qwen3.8-Flash-Next__Qwen4-news",
+    "createdAt": "2026-10-31T21:36:03.000Z",
+    "downloads": 5097,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "FritzStack/HiTOP-QWEN4B-mlx-Q4",
+    "createdAt": "2026-02-23T10:23:43.000Z",
+    "downloads": 3149,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "PeetPedro/qwen4_exp-8b-obliterated-abliterated-kompress-ultra",
+    "createdAt": "2026-11-08T22:51:50.000Z",
+    "downloads": 1619,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "lynaNSFW/QWEN4PLAY_NSFW",
+    "createdAt": "2026-07-14T13:02:50.000Z",
+    "downloads": 1418,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "sysrobson/Qwen-4B-Sagui-Vision-Thinking-Code-GGUF",
+    "createdAt": "2026-11-10T23:25:36.000Z",
+    "downloads": 1367,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "thestashthai/BeQwause_no_qwen4-GGUF",
+    "createdAt": "2026-12-02T14:34:48.000Z",
+    "downloads": 1187,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "mradermacher/Qwen-4B-Thai-Reasoning-Opus4.6-Distilled-GGUF",
+    "createdAt": "2026-04-06T05:00:09.000Z",
+    "downloads": 1101,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mradermacher/Qwen-4B-Instruct-2507-Self-correct-GGUF",
+    "createdAt": "2025-11-16T18:07:06.000Z",
+    "downloads": 926,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "DeepSeek-V4": [
+   {
+    "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+    "createdAt": "2026-10-23T09:43:05.000Z",
+    "downloads": 2696248,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+    "createdAt": "2026-11-12T19:06:12.000Z",
+    "downloads": 1427103,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
+    "createdAt": "2026-10-17T20:36:06.000Z",
+    "downloads": 1177963,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "createdAt": "2026-07-31T07:30:24.000Z",
+    "downloads": 865580,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF",
+    "createdAt": "2026-05-26T10:31:39.000Z",
+    "downloads": 860239,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "deepseek-ai/DeepSeek-V4-Flash",
+    "createdAt": "2026-04-22T06:04:20.000Z",
+    "downloads": 826645,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "jesdga/DeepSeek-V4.1-Flash-1017-Basalt",
+    "createdAt": "2026-11-05T17:00:47.000Z",
+    "downloads": 707371,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "createdAt": "2026-09-10T02:17:58.000Z",
+    "downloads": 667337,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF",
+    "createdAt": "2026-11-02T13:52:10.000Z",
+    "downloads": 586301,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "createdAt": "2026-10-17T02:40:38.000Z",
+    "downloads": 549434,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "antirez/deepseek-v4-gguf",
+    "createdAt": "2026-04-26T07:54:05.000Z",
+    "downloads": 506619,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF",
+    "createdAt": "2026-11-12T19:46:25.000Z",
+    "downloads": 439845,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "mast3r": [
+   {
+    "id": "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+    "createdAt": "2024-07-09T12:00:35.000Z",
+    "downloads": 65818,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "kvuong2711/checkpoint-aerial-mast3r",
+    "createdAt": "2025-04-20T21:07:22.000Z",
+    "downloads": 378,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "Mast3R-AI/Qwen3-1.7b_for_cybersec",
+    "createdAt": "2026-08-09T19:53:08.000Z",
+    "downloads": 14,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "camenduru/mast3r",
+    "createdAt": "2024-09-27T15:33:23.000Z",
+    "downloads": 11,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "dibaainiyou/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+    "createdAt": "2026-05-08T01:51:19.000Z",
+    "downloads": 2,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "geyongtao/mast3r-matching",
+    "createdAt": "2024-10-26T08:57:42.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "pablovela5620/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+    "createdAt": "2024-11-03T23:35:31.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "pablovela5620/mast3r-slam",
+    "createdAt": "2025-03-06T17:16:37.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": [
+     "cc-by-nc-sa-4.0"
+    ]
+   },
+   {
+    "id": "vslamlab/mast3rslam",
+    "createdAt": "2025-05-06T05:05:02.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": [
+     "cc-by-nc-sa-4.0"
+    ]
+   },
+   {
+    "id": "vslamlab/mast3rslam_weights",
+    "createdAt": "2025-06-12T05:42:09.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "Aedelon/mast3r-vit-large-fp16",
+    "createdAt": "2025-12-25T01:28:00.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": [
+     "cc-by-nc-sa-4.0"
+    ]
+   },
+   {
+    "id": "vslamlab/mast3rslam-vslamlab",
+    "createdAt": "2025-12-31T02:14:25.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": [
+     "cc-by-nc-sa-4.0"
+    ]
+   }
+  ],
+  "dust3r": [
+   {
+    "id": "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+    "createdAt": "2024-06-24T07:49:20.000Z",
+    "downloads": 11724,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "naver/DUSt3R_ViTLarge_BaseDecoder_512_linear",
+    "createdAt": "2024-06-21T07:52:49.000Z",
+    "downloads": 2661,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "naver/DUSt3R_ViTLarge_BaseDecoder_224_linear",
+    "createdAt": "2024-06-19T08:21:44.000Z",
+    "downloads": 395,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "nielsr/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+    "createdAt": "2024-03-06T21:37:25.000Z",
+    "downloads": 147,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "kvuong2711/checkpoint-aerial-dust3r",
+    "createdAt": "2025-04-20T21:04:56.000Z",
+    "downloads": 48,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "jgaubil/und3rstand-dust3r-224-linear",
+    "createdAt": "2026-01-21T10:32:08.000Z",
+    "downloads": 37,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "jgaubil/und3rstand-dust3r-512-dpt",
+    "createdAt": "2026-02-03T20:05:06.000Z",
+    "downloads": 25,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "pablovela5620/dust3r",
+    "createdAt": "2025-03-20T18:06:37.000Z",
+    "downloads": 24,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "not-lain/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+    "createdAt": "2024-03-13T05:11:35.000Z",
+    "downloads": 10,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "not-lain/DUSt3R_ViTLarge_BaseDecoder_512_dpt_bis",
+    "createdAt": "2024-03-06T22:18:56.000Z",
+    "downloads": 7,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "camenduru/dust3r",
+    "createdAt": "2024-03-02T20:21:50.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "Jai1432002/dust3r",
+    "createdAt": "2024-05-23T08:08:30.000Z",
+    "downloads": 0,
+    "gated": false,
+    "license": []
+   }
+  ],
+  "moge": [
+   {
+    "id": "Comfy-Org/MoGe",
+    "createdAt": "2026-05-13T18:45:15.000Z",
+    "downloads": 227169,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "litert-community/MoGe-2-LiteRT",
+    "createdAt": "2026-08-06T03:35:38.000Z",
+    "downloads": 531,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mradermacher/DialoGPT-Mogens-GGUF",
+    "createdAt": "2025-05-25T01:39:55.000Z",
+    "downloads": 193,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "mradermacher/DialoGPT-Mogens-i1-GGUF",
+    "createdAt": "2025-05-25T16:02:23.000Z",
+    "downloads": 157,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "1kaiser/moge3-litert",
+    "createdAt": "2026-09-20T19:05:10.000Z",
+    "downloads": 139,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mlx-community/moge-3-vitl-mlx-fp32",
+    "createdAt": "2026-09-02T17:59:28.000Z",
+    "downloads": 131,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mogesh2004/Kural-LLM",
+    "createdAt": "2026-11-11T02:13:09.000Z",
+    "downloads": 131,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mlboydaisuke/MoGe-2-ViT-S-ExecuTorch",
+    "createdAt": "2026-08-14T05:31:09.000Z",
+    "downloads": 94,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "1kaiser/moge-jax-lite",
+    "createdAt": "2026-07-04T21:35:05.000Z",
+    "downloads": 88,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "OzzyGT/MoGe_2_ViTL",
+    "createdAt": "2026-10-17T04:45:13.000Z",
+    "downloads": 78,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "mogesa/amharic_summarization_mt5",
+    "createdAt": "2025-02-25T08:42:32.000Z",
+    "downloads": 47,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "mlx-community/moge-3-vitg-mlx-fp32",
+    "createdAt": "2026-09-02T17:59:38.000Z",
+    "downloads": 34,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   }
+  ],
+  "colqwen": [
+   {
+    "id": "vidore/colqwen2-v1.0",
+    "createdAt": "2024-11-03T15:12:07.000Z",
+    "downloads": 52268,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "TomoroAI/tomoro-colqwen3-embed-4b",
+    "createdAt": "2025-11-25T13:46:14.000Z",
+    "downloads": 32220,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "vidore/colqwen2-v1.0-hf",
+    "createdAt": "2025-02-11T10:48:50.000Z",
+    "downloads": 26055,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "vidore/colqwen2.5-v0.2",
+    "createdAt": "2025-01-31T13:26:42.000Z",
+    "downloads": 10843,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "Sahil-Kabir/colqwen2.5-v0.2-hf",
+    "createdAt": "2025-09-05T19:14:29.000Z",
+    "downloads": 3525,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "athrael-soju/colqwen3.5-4.5B-v3",
+    "createdAt": "2026-03-15T21:33:30.000Z",
+    "downloads": 2498,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "OpenSearch-AI/Ops-Colqwen3-4B",
+    "createdAt": "2026-01-23T16:19:51.000Z",
+    "downloads": 1510,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "tsystems/colqwen2.5-3b-multilingual-v1.0",
+    "createdAt": "2025-03-09T17:05:09.000Z",
+    "downloads": 1309,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "vidore/colqwen2-v0.1",
+    "createdAt": "2024-09-26T21:23:50.000Z",
+    "downloads": 1012,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "tsystems/colqwen2.5-3b-base",
+    "createdAt": "2025-03-09T16:13:02.000Z",
+    "downloads": 723,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "Metric-AI/ColQwen2.5-3b-multilingual-v1.0",
+    "createdAt": "2025-02-11T14:01:33.000Z",
+    "downloads": 371,
+    "gated": false,
+    "license": [
+     "mit"
+    ]
+   },
+   {
+    "id": "DataScience-UIBK/Argus-Colqwen3.5-4b-v0-bf16",
+    "createdAt": "2026-05-03T01:43:57.000Z",
+    "downloads": 334,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   }
+  ],
+  "PhysicsNeMo": [
+   {
+    "id": "rclUPC/fan-design-surrogate-physicsnemo",
+    "createdAt": "2026-07-30T14:59:08.000Z",
+    "downloads": 22,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "alexpospekhov/coreml-physicsnemo",
+    "createdAt": "2026-10-10T02:23:32.000Z",
+    "downloads": 8,
+    "gated": false,
+    "license": [
+     "apache-2.0"
+    ]
+   },
+   {
+    "id": "harshaperla/fan-design-surrogate-physicsnemo",
+    "createdAt": "2026-06-02T10:56:43.000Z",
+    "downloads": 6,
+    "gated": false,
+    "license": []
+   }
+  ],
+  "LFM3": [
+   {
+    "id": "LiquidAI/LFM3-Omni-2B-GGUF",
+    "createdAt": "2026-10-27T00:29:25.000Z",
+    "downloads": 431654,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "LiquidAI/LFM3-Audio-2B-GGUF",
+    "createdAt": "2026-10-27T16:38:08.000Z",
+    "downloads": 380744,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "LiquidAI/LFM3-1.7B-GGUF",
+    "createdAt": "2026-10-24T00:46:40.000Z",
+    "downloads": 374100,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "tracinginsights/tif1-lfm3-runs",
+    "createdAt": "2026-11-05T11:44:30.000Z",
+    "downloads": 154883,
+    "gated": false,
+    "license": []
+   },
+   {
+    "id": "LiquidAI/LFM3-VL-2B-GGUF",
+    "createdAt": "2026-10-19T20:29:48.000Z",
+    "downloads": 153246,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "AtomicChat/LFM3-1.7B-Uncensored-GGUF",
+    "createdAt": "2026-10-27T18:33:25.000Z",
+    "downloads": 141768,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "LiquidAI/LFM3-1.7B",
+    "createdAt": "2026-10-23T21:35:42.000Z",
+    "downloads": 132564,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "ggml-org/LFM3-Omni-2B-GGUF",
+    "createdAt": "2026-10-28T12:25:19.000Z",
+    "downloads": 59242,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "AJ-Gonzalez/coder-lfm3-1.7b-qwen4-max",
+    "createdAt": "2026-11-16T10:37:33.000Z",
+    "downloads": 36444,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "LiquidAI/LFM3-VL-2B",
+    "createdAt": "2026-10-19T19:51:46.000Z",
+    "downloads": 29531,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "LiquidAI/LFM3-Omni-2B",
+    "createdAt": "2026-10-21T16:58:40.000Z",
+    "downloads": 25197,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   },
+   {
+    "id": "turintech/LFM3-1.7B-Artemis-GGUF",
+    "createdAt": "2026-11-03T21:44:51.000Z",
+    "downloads": 24211,
+    "gated": false,
+    "license": [
+     "other"
+    ]
+   }
+  ]
+ }
+}

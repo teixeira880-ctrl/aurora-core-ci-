@@ -1,0 +1,3 @@
+After-evidence (run_baseline logs, audit_probe, stub_model_probe, gate_a_probe) taken at commit 77cefb2 (last code commit of gate A).
+Exceptions: perf_C_3x_before_after.json and ../extra_tests/ were taken at dad5b7e vs 1189e46 (later commits do not touch the measured direct-calc path).
+Date: 2026-12-04. Model answers in stub/gate probes are SIMULATED.

@@ -1,0 +1,40 @@
+                               ~~~~~~~~~~~~~^^
+  File "/tmp/claude-0/s/148917314181/scratchpad/intel/experimental/rc575/rc575_sandbox.py", line 20, in _load_runtime
+    binary = (RUNTIME / "python.wasm").read_bytes()
+  File "/usr/local/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/s/148917314181/scratchpad/intel/experimental/rc575/.runtime/python.wasm'
+
+======================================================================
+ERROR: test_project_identity_is_pinned_and_invalid_json_remains_uncommitted (test_rc_project.ProjectTests.test_project_identity_is_pinned_and_invalid_json_remains_uncommitted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/148917314181/scratchpad/intel/experimental/rc575/test_rc_project.py", line 51, in test_project_identity_is_pinned_and_invalid_json_remains_uncommitted
+    store.apply(0, {})
+    ~~~~~~~~~~~^^^^^^^
+  File "/tmp/claude-0/s/148917314181/scratchpad/intel/experimental/rc575/rc_project.py", line 102, in apply
+    output = self.project.run(state, action)
+  File "/tmp/claude-0/s/148917314181/scratchpad/intel/experimental/rc575/rc_project.py", line 45, in run
+    execution = run_guest(arguments + HARNESS)
+  File "/tmp/claude-0/s/148917314181/scratchpad/intel/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ~~~~~~~~~~~~~^^
+  File "/tmp/claude-0/s/148917314181/scratchpad/intel/experimental/rc575/rc575_sandbox.py", line 20, in _load_runtime
+    binary = (RUNTIME / "python.wasm").read_bytes()
+  File "/usr/local/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/s/148917314181/scratchpad/intel/experimental/rc575/.runtime/python.wasm'
+
+----------------------------------------------------------------------
+Ran 93 tests in 2.830s
+
+FAILED (errors=31)
+rc=1

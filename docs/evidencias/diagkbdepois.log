@@ -1,0 +1,16 @@
+00:03:48  AC-KB-01 K01 http=200 OK      conversa                  64983ms 
+00:04:45  AC-KB-01 K02 http=200 OK      conversa                  49812ms 
+00:05:56  AC-KB-01 K03 http=200 OK      conversa                  63452ms 
+00:06:56  AC-KB-01 K04 http=200 OK      conversa                  52532ms 
+00:07:04  AC-KB-01 K05 http=200 OK      pesquisar_norma              15ms 
+00:07:58  AC-KB-01 K06 http=200 OK      conversa                  46828ms 
+00:08:05  AC-KB-01 K07 http=200 OK      pesquisar_norma               0ms 
+00:08:12  RESUMO AC-KB-01: 7.0/7 = 100 %
+00:09:13  AC-KB-02 H01 http=200 OK      conversa                  60359ms 
+00:10:12  AC-KB-02 H02 http=200 OK      conversa                  51328ms 
+00:11:17  AC-KB-02 H03 http=200 OK      conversa                  57515ms 
+00:12:13  AC-KB-02 H04 http=200 OK      conversa                  48421ms 
+00:13:25  AC-KB-02 H05 http=200 OK      conversa                  64078ms 
+00:14:42  AC-KB-02 H06 http=200 PARCIAL conversa                  69452ms texto sem 33 dB
+00:14:48  RESUMO AC-KB-02: 5.5/6 = 92 %
+00:14:48  FIM

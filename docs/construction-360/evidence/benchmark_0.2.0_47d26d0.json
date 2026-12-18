@@ -1,0 +1,219 @@
+{
+ "benchmark_version": "0.2.0",
+ "cases": 27,
+ "passed": 27,
+ "by_type": {
+  "abstention_ambiguous": "4/4",
+  "abstention_invalid": "2/2",
+  "abstention_missing_data": "4/4",
+  "budget": "1/1",
+  "extreme": "1/1",
+  "framing": "1/1",
+  "input_error": "2/2",
+  "masonry": "1/1",
+  "measurement": "2/2",
+  "measurement_rule": "3/3",
+  "plan_geometry": "1/1",
+  "quantities": "1/1",
+  "refusal": "1/1",
+  "roof": "1/1",
+  "unit_trap": "2/2"
+ },
+ "by_origin": {
+  "synthetic": 27,
+  "real": 0
+ },
+ "rows": [
+  {
+   "id": "B-M-001",
+   "type": "measurement",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-M-002",
+   "type": "measurement",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-Q-001",
+   "type": "quantities",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-B-001",
+   "type": "budget",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-A-001",
+   "type": "abstention_missing_data",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-A-002",
+   "type": "abstention_ambiguous",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-A-003",
+   "type": "unit_trap",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-A-004",
+   "type": "abstention_invalid",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-R-001",
+   "type": "refusal",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-RULE-001",
+   "type": "measurement_rule",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-RULE-002",
+   "type": "measurement_rule",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-RULE-003",
+   "type": "measurement_rule",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-RULE-004",
+   "type": "abstention_ambiguous",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-RULE-005",
+   "type": "abstention_ambiguous",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-MAS-001",
+   "type": "masonry",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-MAS-002",
+   "type": "abstention_invalid",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-FRM-001",
+   "type": "framing",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-FRM-002",
+   "type": "abstention_missing_data",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-ROOF-001",
+   "type": "roof",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-ROOF-002",
+   "type": "abstention_missing_data",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-DXF-001",
+   "type": "plan_geometry",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-DXF-002",
+   "type": "abstention_missing_data",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-DXF-003",
+   "type": "unit_trap",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-DXF-004",
+   "type": "abstention_ambiguous",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-M-003",
+   "type": "extreme",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-E-001",
+   "type": "input_error",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-E-002",
+   "type": "input_error",
+   "origin": "synthetic",
+   "passed": true,
+   "failures": []
+  }
+ ],
+ "scope": "deterministic engines through omega_pipeline; no model inference; not a comparison with any other system",
+ "commit": "47d26d0"
+}

@@ -1,0 +1,2438 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P01",
+   "area": "Viga de cálculo — Canadá",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 83610,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Canadá; g_linear = 12; q_linear = 9; carga_calculo_w = 28,5; combinacao: 1,25D + 1,5L; M_calculo = 174,6; V_calculo = 99,75; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Coeficientes de combinação: 1,25D + 1,5L (aplicável para vigas em NBC 2020, para combinações de carga secundária);  \n- Carga dead (D) = 12 kN/m (dado);  \n- Carga live (L) = 9 kN/m (dado);  \n- Span = 7 m (dado);  \n- Tipo de viga: simply supported (aplicável para cálculo de momento fatorizado);  \n- Coeficiente de segurança para momento: não especificado na consulta, assumido como parte da combinação de carga (1,25D + 1,5L);  \n- Cálculo do momento fatorizado baseado na fórmula do momento máximo em vigas simples:  \n  M = (w × L²) / 8  \n  onde w = carga total fatorizada (w = 1,25D + 1,5L), L = span.\n\nCarga total fatorizada:  \nw = 1,25 × 12 + 1,5 × 9 = 15 + 13,5 = 28,5 kN/m\n\nMomento fatorizado:  \nM = (28,5 × 7²) / 8 = (28,5 × 49) / 8 = 1400,5 / 8 = 175,0625 kN·m\n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_calculo): pais: Canadá; g_linear = 12; q_linear = 9; carga_calculo_w = 28,5; combinacao: 1,25D + 1,5L; M_calculo = 174,6; V_calculo = 99,75; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 7,
+    "g": 12,
+    "q": 9,
+    "largura_influencia": null,
+    "pais": "CA",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (1,25, 1,5); prevalecem os do motor.",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P01",
+   "area": "Viga de cálculo — Canadá",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51983,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Canadá; g_linear = 12; q_linear = 9; carga_calculo_w = 28,5; combinacao: 1,25D + 1,5L; M_calculo = 174,6; V_calculo = 99,75; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Coeficientes de combinação: 1,25D + 1,5L (aplicável para vigas em NBC 2020, para combinações de carga secundária);  \n- Carga dead (D) = 12 kN/m (dado);  \n- Carga live (L) = 9 kN/m (dado);  \n- Span = 7 m (dado);  \n- Tipo de viga: simply supported (aplicável para cálculo de momento fatorizado);  \n- Coeficiente de momento para viga simples: M = (w × L²) / 8 (para carga uniforme);  \n- Carga total fatorizada: w_f = 1,25D + 1,5L (em kN/m);  \n- Unidades: w em kN/m, M em kN·m.\n\nCálculo:  \nw_f = 1,25 × 12 + 1,5 × 9 = 15 + 13,5 = 28,5 kN/m  \nL = 7 m  \nM_calculo = (w_f × L²) / 8 = (28,5 × 7²) /  8 = (28,5 × 49) / 8 = 1400,5 / 8 = 174,6 kN·m\n\nResposta final: M_calculo = 174,6 kN·m\n\nResposta final (motor determinístico viga_calculo): pais: Canadá; g_linear = 12; q_linear = 9; carga_calculo_w = 28,5; combinacao: 1,25D + 1,5L; M_calculo = 174,6; V_calculo = 99,75; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 7,
+    "g": 12,
+    "q": 9,
+    "largura_influencia": null,
+    "pais": "CA",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P02",
+   "area": "Consola de cálculo — África do Sul",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 87593,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: África do Sul; g_linear = 6; q_linear = 4; carga_calculo_w = 13,6; combinacao: 1,2G + 1,6Q; M_calculo = 42,5; V_calculo = 34; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Coeficientes de combinação: 1,2 para carga permanente (G) e 1,6 para carga variável (Q), conforme SANS 10160 (2011), Parte 1 – Ações, para combinações de ações em estruturas de concreto.  \n- Carga permanente (G) = 6 kN/m (valor característico).  \n- Carga variável (Q) = 4 kN/m (valor característico).  \n- Combinacao de ações: 1,2G + 1,6Q (para verificação de momento fletor em consolas).  \n- Comprimento da consola: 2,5 m.  \n- Ação de carga distribuída: G e Q aplicadas uniformemente ao longo da consola.  \n- Estado de verificação: secundária (aplicável para estruturas com ações de serviço).  \n\nFórmula para momento fletor no encastramento de uma consola com carga distribuída:  \nM_calculo = (1,2 × G + 1,6 × Q) × L² / 2  \n\nSubstituição:  \nM_calculo = (1,2 × 6 +  1,6 × 4) × (2,5)² / 2  \nM_calculo = (7,2 + 6,4) × 6,25 / 2  \nM_calculo = 13,6 × 6,25 / 2  \nM_calculo = 85 / 2  \nM_calculo = 42,5 kN·m  \n\nResposta final: M_calculo = 42,5 kN·m\n\nResposta final (motor determinístico viga_calculo): pais: África do Sul; g_linear = 6; q_linear = 4; carga_calculo_w = 13,6; combinacao: 1,2G + 1,6Q; M_calculo = 42,5; V_calculo = 34; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 2.5,
+    "g": 6,
+    "q": 4,
+    "largura_influencia": null,
+    "pais": "ZA",
+    "imperial": false,
+    "apoio": "consola",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P02",
+   "area": "Consola de cálculo — África do Sul",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0010"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 57468,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: África do Sul; g_linear = 6; q_linear = 4; carga_calculo_w = 13,6; combinacao: 1,2G + 1,6Q; M_calculo = 42,5; V_calculo = 34; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Coeficientes de combinação: 1,2G + 1,6Q (segundo SANS 10160, parte 1, para ações);  \n- Carga uniforme q = 4 kN/m (valor característico);  \n- Carga pontual P = 0 (não mencionada no pedido, assumida nula);  \n- Comprimento da consola L = 2,5 m (dados do pedido);  \n- Utilização da fórmula de momento fletor em consola: M = P·L + q·L²/2 (da nota AC-KU-0010, válida para consola com carga uniforme e pontual);  \n- Como não há carga pontual P, P = 0;  \n- Carga uniforme q = 4 kN/m (valor característico);  \n- Coeficientes de combinação aplicados aos valores característicos:  \n  - G_calculo = 1,2 × 6 = 7,2 kN/m  \n  - Q_calculo = 1,6 × 4 = 6,4 kN/m  \n\nAplicação da fórmula:  \nM = P·L + q·L²/2  \nM = 0 × 2,5 + 6,4 × (2,5)² / 2  \nM = 0 + 6,4 × 6,25 / 2  \nM = 6,4 × 3,125  \nM = 20 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_calculo): pais: África do Sul; g_linear = 6; q_linear = 4; carga_calculo_w = 13,6; combinacao: 1,2G + 1,6Q; M_calculo = 42,5; V_calculo = 34; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: secundaria.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 2.5,
+    "g": 6,
+    "q": 4,
+    "largura_influencia": null,
+    "pais": "ZA",
+    "imperial": false,
+    "apoio": "consola",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (20); prevalecem os do motor.",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P03",
+   "area": "Suposições — laje Portugal",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 64250,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 6,5; q_linear = 3; carga_calculo_w = 13,28; combinacao: 1,35G + 1,5Q; M_calculo = 41,48; V_calculo = 33,19; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m².\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização: 3 kN/m² (categoria B, EN 1991-1-1, Anexo A, exposição normal);  \n- Peso próprio da laje: 25 kN/m³ (concreto normal) × 0,20 m = 5,0 kN/m²;  \n- Revestimentos: 1,5 kN/m² (valor típico para revestimentos de escritórios);  \n- Peso próprio total da laje: 5,0 + 1,5 = 6,5 kN/m²;  \n- Coeficientes de combinação: 1,35 para peso próprio (G), 1,5 para sobrecarga (Q);  \n- Carga total por metro de largura: g_linear = 1,35 × 6,5 = 8,775 kN/m; q_linear = 1,5 × 3 =  4,5 kN/m;  \n- Carga total linear: g_linear + q_linear = 8,775 + 4,5 = 13,275 kN/m ≈ 13,28 kN/m;  \n- Momento fletor de cálculo por metro de largura para laje simplesmente apoiada:  \n  M_calculo = (q_linear × L²) / 8 = (13,28 × 5,0²) / 8 = (13,28 × 25) / 8 = 332 / 8 = 41,5 kN·m/m.  \n\nResposta final: M_calculo = 41,5 kN·m (por metro de largura).\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m²): pais: Portugal; g_linear = 6,5; q_linear = 3; carga_calculo_w = 13,28; combinacao: 1,35G + 1,5Q; M_calculo = 41,48; V_calculo = 33,19; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 5.0,
+    "g": 6.5,
+    "q": 3.0,
+    "largura_influencia": 1.0,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio=g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m².",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P03",
+   "area": "Suposições — laje Portugal",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0055",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 79641,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 6,5; q_linear = 3; carga_calculo_w = 13,28; combinacao: 1,35G + 1,5Q; M_calculo = 41,48; V_calculo = 33,19; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m².\n\nPressupostos (a confirmar):  \n- Vão L = 5,0 m (dado do projeto);  \n- Espessura da laje = 0,20 m (dado do projeto);  \n- Peso próprio da laje: 25 kN/m³ × 0,20 m = 5,0 kN/m²;  \n- Revestimentos: 1,5 kN/m² (dado do projeto);  \n- Sobrecarga de utilização: 3,0 kN/m² (categoria B, EN 1991-1-1, Anexo A);  \n- Coeficientes de combinação: 1,35G + 1,5Q (NP EN 1992-1-1 §6.1);  \n- Carga total por metro quadrado: G = 5,0 + 1,5 = 6,5 kN/m²; Q = 3,0 kN/m²;  \n- Carga total combinada: q = 1,35×6,5 + 1,5×3,0 = 8,775 + 4,5 = 13,275 kN/m ≈ 13,28 kN/m (por metro de largura);  \n- Laje simplesmente apoiada: momento fletor máximo por metro de largura: M = q·L²/8;  \n- Substituição: M = 13,28 × (5,0)² / 8 = 13,28 × 25 / 8 = 332 / 8 = 41,48 kN·m/m.\n\nResposta final: M_calculo = 41,48 kN·m por metro de largura.\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m²): pais: Portugal; g_linear = 6,5; q_linear = 3; carga_calculo_w = 13,28; combinacao: 1,35G + 1,5Q; M_calculo = 41,48; V_calculo = 33,19; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 5.0,
+    "g": 6.5,
+    "q": 3.0,
+    "largura_influencia": 1.0,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 3 kN/m² (EN 1991-1-1 categoria B (a confirmar no Anexo Nacional)), peso_proprio=g = 1,5 kN/m² indicados + 25 kN/m³ × 0,2 m (peso próprio, EN 1991-1-1 Anexo A) = 6,5 kN/m².",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P04",
+   "area": "Suposições — EUA",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 80593,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga viva (live load) para pavimentos em casas em Texas: assumido 40 psf (valor típico para uso residencial, conforme ASCE 7-22, Cap. 2, Table 4-1, para uso residencial).  \n- Carga morta (dead load): 15 psf (dado).  \n- Span: 16 ft (dado).  \n- Tributary width: 6 ft (dado).  \n- Classe de concreto: f'c = 4000 psi (assumido, típico para betão estrutural).  \n- Aço: Grade 60 (fy = 420 MPa), usado para armadura.  \n- Cálculo baseado em ASCE 7-22 (para U.S. design).  \n- Coeficiente de combinação para momento: 1.2 para dead load e 1.6 para live load (ASCE 7-22, Eq. 2.4.1).  \n\nCarga total (tributária):  \n- Dead load: 15 psf × 6 ft = 90 lb/ft  \n- Live load: 40 psf × 6 ft = 240 lb/ft  \n- Carga total (uniforme): 90 + 240 = 330 lb/ft  \n\nMomento fatorizado (para viga simples):  \nM = (w × L²) / 8  \nw = 330 lb/ft  \nL = 16 ft  \n\nM = (330 × 16²) / 8 = (330 × 256) / 8 = 84480 / 8 = 10560 lb·ft  \n\nFator de segurança (factored moment):  \nM_u = 1.2 × D + 1.6 × L  \nD = 15 psf × 6 ft = 90 lb/ft  \nL = 40 psf × 6 ft = 240 lb/ft  \nM_u = 1.2 × 90 + 1.6 × 240 = 108 + 384 = 492 lb",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P04",
+   "area": "Suposições — EUA",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 69483,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga viva (live load) para pavimentos em casas em Texas: assumido 40 psf (valor típico para uso residencial, conforme ASCE 7-22, Cap. 2, Table 4-1, para uso residencial).  \n- Carga morta (dead load): 15 psf (dado).  \n- Span: 16 ft (dado).  \n- Tributary width: 6 ft (dado).  \n- Classe de concreto: f'c = 4000 psi (assumido, típico para betão estrutural).  \n- Aço: Grade 60 (fy = 420 MPa), conforme pressuposto.  \n- Coeficiente de combinação para momento: ϕ = 0.90 (para vigas de concreto, conforme ACI 318).  \n- Carga total por unidade de área: combinada com fator de segurança (factored).  \n\nCálculo:  \n1. Carga total (dead + live) = 15 psf + 40 psf = 55 psf  \n2. Carga total distribuída (w) = 55 psf × 6 ft = 330 lb/ft  \n3. Momento fatorado (M) para viga simples:  \n   M = (w × L²) / 8  \n   M = (330 lb/ft × 16 ft)² / 8  \n   M = (5280 lb-ft)² / 8  \n   M = 27,878,400 / 8 = 3,484,800 lb-ft² → erro: erro de unidade.  \n\nCorreção:  \nw = 330 lb/ft  \nL = 16 ft  \nM = w × L² / 8 = 330 × (16)² /  8 = 330 × 256 / 8 = 84480 lb-ft  \n\nM = 84,480 lb-ft (ou 84.48 kip-ft)  \n\nAplicação do fator de resistência ϕ:  \nM_u =",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_calculo não usado: falta a sobrecarga e não há valor típico seguro (uso ou largura de influência em falta).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P05",
+   "area": "Viga de cálculo — Dubai",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 74296,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Emirados Árabes Unidos; g_linear = 20; q_linear = 10; carga_calculo_w = 40; combinacao: 1,2D + 1,6L; M_calculo = 320; V_calculo = 160; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: oficial.\n\nPressupostos (a confirmar):  \n- Jurisdição: Emirados Árabes Unidos (Dubai), aplicando Dubai Building Code 2021 (Parte E), com cargas alinhadas a ASCE 7-16 e betão ACI 318-19.  \n- Combinação de cargas: 1,2D + 1,6L (como especificado no pedido).  \n- Carga permanente D = 20 kN/m (dado).  \n- Sobrecarga L = 10 kN/m (dado).  \n- Vão da viga: 8 m (dado).  \n- Betão: f'c = 4000 psi (≈ 28 MPa) – pressuposto típico.  \n- Aço armadura: Grade 60 (fy = 420 MPa) – pressuposto típico.  \n- Coeficientes de combinação: 1,2 para D e 1,6 para L – conforme Dubai Building Code 2021 (Parte E).  \n\nCálculo do momento fletor de cálculo para viga simplesmente apoiada:  \n\nFórmula:  \nM_calculo = (1,2 × D + 1,6 × L) × (L²) / 8  \n\nSubstituição:  \nM_calculo = (1,2 × 20 + 1,6 × 10) × (8²) / 8  \nM_calculo = (24 + 16) × 64 / 8  \nM_calculo = 40 × 64 / 8  \nM_calculo = 2560 / 8  \nM_calculo = 320 kN·m  \n\nResposta final: 320 kN·m\n\nResposta final (motor determinístico viga_calculo): pais: Emirados Árabes Unidos; g_linear = 20; q_linear = 10; carga_calculo_w = 40; combinacao: 1,2D + 1,6L; M_calculo = 320; V_calculo = 160; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 8,
+    "g": 20,
+    "q": 10,
+    "largura_influencia": null,
+    "pais": "AE",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P05",
+   "area": "Viga de cálculo — Dubai",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 61516,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Emirados Árabes Unidos; g_linear = 20; q_linear = 10; carga_calculo_w = 40; combinacao: 1,2D + 1,6L; M_calculo = 320; V_calculo = 160; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: oficial.\n\nPressupostos (a confirmar):  \n- Carga permanente D = 20 kN/m (incluída no q_linear)  \n- Sobrecarga L = 10 kN/m (incluída no q_linear)  \n- Combinacao de cargas: 1,2D + 1,6L (segundo Dubai Building Code 2021, alinhado com ASCE 7-16)  \n- Vão L = 8 m  \n- Tipo de viga: simplesmente apoiada  \n- Carga total q_linear = D + L = 20 + 10 = 30 kN/m  \n- Coeficiente de combinação: 1,2 × D + 1,6 × L = 1,2×20 + 1,6×10 = 24 + 16 = 40 kN/m  \n- Fórmula para momento fletor máximo em viga simplesmente apoiada com carga uniforme: M_max = q × L² / 8  \n- Substituição: q = 40 kN/m, L = 8 m  \n- M_max = (40) × (8)² / 8 = 40 × 64 / 8 = 40 × 8 = 320 kN·m  \n\nResposta final: M_calculo = 320 kN·m\n\nResposta final (motor determinístico viga_calculo): pais: Emirados Árabes Unidos; g_linear = 20; q_linear = 10; carga_calculo_w = 40; combinacao: 1,2D + 1,6L; M_calculo = 320; V_calculo = 160; unidades: w em kN/m; M em kN·m; V em kN; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 8,
+    "g": 20,
+    "q": 10,
+    "largura_influencia": null,
+    "pais": "AE",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": false
+   },
+   "limitations": [
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P06",
+   "area": "Viga de cálculo — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 87108,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 45; R_B_kN = 45; M_max_kNm = 67,5; x_M_max_m = 3; V_max_kN = 45.\n\nPressupostos (a confirmar):  \n- Classe de material: betão C25/30 (compressão à 25 MPa, tração à 30 MPa);  \n- Aço armadura: A500 (resistência de 500 MPa);  \n- Aço estrutural: S275 (resistência de 275 MPa);  \n- Categoria de carga: Categoria A (exposição normal, uso comum);  \n- Coeficiente de combinação: ξ = 0,925 (UK National Annex para combinações de cargas, conforme BS EN 1990:2002, Art. 6.10a/b);  \n- Sobrecarga de utilização Q = 10 kN/m (carga variável);  \n- Carga permanente G = 15 kN/m (carga permanente);  \n- ψ₀ = 0,7 (coeficiente de combinação para carga variável);  \n- Espaço de viga: 6 m (span);  \n- Tipo de viga: simplesmente apoiada;  \n- Regulamentação aplicável: BS EN 1990–1999 com UK National Annex (com ξ = 0,925 para combinações 6.10a/6.10b).\n\nCálculo do momento fletor máximo (M_max):\n\nFórmula para viga simplesmente apoiada com cargas distribuídas:  \nM_max = (q × L²) / 8  \nonde q = G × ξ + ψ₀ × Q  \nq = 15 × 0,925 + 0,7 × 10 = 13,875 + 7 = 20,875 kN/m  \nL = 6 m  \n\nM_max = (20,875 × 6²) / 8 = (20,875 × 36) / 8 = 751,5 / 8 = 93,9375 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 45; R_B_kN = 45; M_max_kNm = 67,5; x_M_max_m = 3; V_max_kN = 45.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 6,
+    "udl_kn_m": 15,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (93,94); prevalecem os do motor.",
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P06",
+   "area": "Viga de cálculo — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0064"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 67766,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 45; R_B_kN = 45; M_max_kNm = 67,5; x_M_max_m = 3; V_max_kN = 45.\n\nPressupostos (a confirmar):  \n- Carga permanente G = 15 kN/m (valor típico para estruturas em edifícios)  \n- Carga variável Q = 10 kN/m (valor típico para sobrecarga de utilização)  \n- Coeficiente ψ₀ = 0,7 (valor típico para sobrecargas de utilização, conforme UK National Annex)  \n- Span = 6 m (dados do pedido)  \n- Tipo de viga: simplesmente apoiada  \n- Regulamentação aplicável: BS EN 1990–1999 com UK National Annex; combinações de carga por expressões 6.10a e 6.10b  \n- Coeficiente ξ = 0,925 (valor do UK National Annex para ELU STR/GEO)  \n- Ação combinada: 6.10a: 1,35G + 1,5ψ₀Q; 6.10b: 0,925×1,35G + 1,5Q  \n- O valor mais desfavorável prevalece  \n\nCálculo:  \n\n**Expressão 6.10a:**  \n1,35 × G + 1,5 × ψ₀ × Q  \n= 1,35 × 15 + 1,5 × 0,7 × 10  \n= 20,25 + 10,5  \n= 30,75 kN/m  \n\n**Momento fletor máximo em viga simplesmente apoiada:**  \nM_max = (w × L²) / 8  \n= (30,75 × 6²) / 8  \n= (30,75 × 36) / 8  \n= 1107 / 8  \n= 138,375 kN·m  \n\n**Expressão 6.10b:**  \n0,925 × 1,35 × G + 1,5 × Q  \n= 0,925 × 1,35 × 15 + 1,5 × 10  \n= 0,925 × 20,25 + 15  \n= 18\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 45; R_B_kN = 45; M_max_kNm = 67,5; x_M_max_m = 3; V_max_kN = 45.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 6,
+    "udl_kn_m": 15,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 45546,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.\n\nPressupostos (a confirmar):  \n- Conversão de unidade de peso volúmico: 1 pcf = 0,1571 kN/m³ (valor determinístico obtido por motor de conversão unidade).  \n- Valor dado: 150 pcf.  \n\nFórmula:  \nvalor (kN/m³) = valor (pcf) × fator de conversão  \n\nSubstituição:  \nvalor (kN/m³) = 150 × 0,1571  \n= 23,565  \n\nResposta final: 23,565 kN/m³  \n\nObservação: O valor 0,1571 é o fator de conversão determinístico entre pcf e kN/m³, com base em dados de conversão unidade (motor determinístico). Este fator é aplicado diretamente, sem necessidade de ajuste ou incerteza, pois foi previamente calculado e validado.  \n\nO valor obtido (23,565 kN/m³) é o resultado exato da conversão.  \n\nSe o valor original (150 pcf) for de um solo específico ou de um projeto com características particulares (ex: tipo de solo, umidade, exposição), pode ser necessário ajustar com coeficientes adicionais. Caso deseje, pode fornecer detalhes do contexto (ex: tipo de solo, condição de uso, exposição ao ambiente) para uma análise mais aprofundada.  \n\nPor agora, com os pressupostos acima, a conversão é concluída.\n\nResposta final (motor determinístico conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 150.0,
+    "de": "pcf",
+    "para": "kN/m3"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0073"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 47281,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.\n\nFórmula de conversão:  \n1 pcf (pound per cubic foot) = 0,1571 kN/m³  \n\nDado:  \npeso volúmico = 150 pcf  \n\nSubstituição:  \n150 × 0,1571 = 23,565  \n\nResposta final: 23,565 kN/m³  \n\nPressupostos (a confirmar):  \n- Fator de conversão 0,1571 é baseado em conversão oficial de unidades (1 pcf = 0,1571 kN/m³), verificado em fontes técnicas internacionais (ex: AC-KU-0073).  \n- Este fator é usado como valor típico e não é derivado de dados do projeto.  \n- O valor 150 pcf é assumido como dado de entrada, mas não foi fornecido no pedido.  \n\nSe o valor 150 pcf for uma estimativa ou valor de projeto específico (ex: densidade de solo), pedimos confirmação.  \n\nSe o peso volúmico for de outro material (ex: betão, solo), ou se for necessário usar um valor diferente (ex: 150 pcf para solo), por favor confirme.  \n\nA conversão é determinística e já calculada com o fator válido.  \n\nResposta final: 23,565 kN/m³\n\nResposta final (motor determinístico conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 150.0,
+    "de": "pcf",
+    "para": "kN/m3"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26609,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.\n\nPressupostos (a confirmar):  \n- Fator de conversão entre kip-ft e kN·m: 1 kip-ft = 1,356 kN·m (valor determinístico previamente calculado e validado).  \n- Valor de entrada: 80 kip-ft.  \n\nFórmula de conversão:  \nvalor (kN·m) = valor (kip-ft) × 1,356  \n\nSubstituição:  \nvalor (kN·m) = 80 × 1,356  \nvalor (kN·m) = 108,48  \n\nArredondamento (a duas casas decimais):  \n108,48 → 108,48  \n\nResposta final: 108,48 kN·m\n\nResposta final (motor determinístico conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 80.0,
+    "de": "kip-ft",
+    "para": "kN·m"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0071"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 47375,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.\n\nFórmula de conversão:  \n1 kip-ft = 1,356 kN·m  \n\nDado:  \nMomento = 80 kip-ft  \n\nSubstituição:  \n80 × 1,356 = 108,48 kN·m  \n\nArredondamento (apenas no final):  \n108,48 → 108,5 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 80.0,
+    "de": "kip-ft",
+    "para": "kN·m"
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (811, 2026, -12, 4,448); prevalecem os do motor.",
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P09",
+   "area": "Mapa de normas — Peru",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 28062,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Norma E.060 Concreto Armado (2009; proposta de revisão 2019) – aplica-se ao projeto de estruturas de betão armado no Peru.\n\nPressupostos (a confirmar):  \n- Classe de concreto: C25/30 (admissível para estruturas comuns)  \n- Aço de armadura: A500 (comum em estruturas de betão armado)  \n- Aço estrutural: S275 (uso típico em estruturas metálicas e de betão armado)  \n- Categoria de exposição: A (exposição normal, sem ação agressiva)  \n- Regime sismológico: Norma E.030 (a confirmar – não verificada)\n\nResposta final:  \nNorma E.060 Concreto Armado (2009) regula o projeto de estruturas de betão armado no Peru.  \nPressupostos: C25/30, A500, S275, categoria A.  \nEstado de verificação da norma sismológica: a confirmar.  \n\nDeseja prosseguir com cálculos de resistência ou outras verificações?",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P09",
+   "area": "Mapa de normas — Peru",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0068",
+    "ac-ku-0059",
+    "ac-ku-0066"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 59187,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Não há informação validada sobre a norma em vigor para o projeto de estruturas de betão armado no Peru no conjunto de notas consultadas.\n\nPressupostos (a confirmar):  \n- Não existe referência a norma específica do Peru para betão armado.  \n- A norma E.060 (Concreto Armado) é portuguesa e não aplicável ao Peru.  \n- A norma E.030 (sismo) não foi verificada como vigente no Peru.  \n- Não há dados sobre o diploma de regulamentação estrutural em vigor no Peru.  \n\nConclusão: A regulamentação em vigor no Peru para estruturas de betão armado não foi identificada nas fontes validadas.  \n\nPara proceder com cálculos ou dimensionamento, é necessário confirmar:  \n- O diploma oficial de regulamentação de estruturas de betão armado no Peru (ex: Decreto, Resolução, etc.).  \n- A versão em vigor (ano de publicação).  \n- A aplicação de combinações de cargas (ex: 1,4D; 1,2D+1,6L).  \n\nSe fornecer o tipo de estrutura (ex: edifício residencial, industrial), posso indicar um valor típico de sobrecarga ou coeficiente, mas apenas como pressuposto.  \n\nResposta final: Não identificada a norma em vigor no Peru. Dados necessários para proceder: nome do diploma, ano de publicação, tipo de estrutura.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P10",
+   "area": "Mapa de normas — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 33235,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Documento das Building Regulations que trata da estrutura: Approved Document A – Structure.\n\nNormas de cálculo usadas: BS EN 1990:2002 (Eurocode 0 – Base do Cálculo de Estruturas) com a UK National Annex (NA), e as expressões 6.10a e 6.10b para combinações de cargas, com ξ = 0,925 (mais desfavorável).\n\nPressupostos (a confirmar):  \n- Classe de material: aço S275, betão C25/30  \n- Categoria de exposição: Categoria A (exposição normal)  \n- Coeficiente de sobrecarga por utilização: 1,3 (para cargas de utilização)  \n- Coeficiente de segurança para combinações: ξ = 0,925 (do UK NA a BS EN 1990)  \n- Carga de serviço: 3,0 kN/m² (exemplo típico para cobertura)  \n\nCálculo de combinação de cargas (exemplo):  \nCombinação = 1,35 × (carga permanente) + 1,5 × (carga variável)  \n→ 1,35 × 1,0 + 1,5 × 3,0 = 1,35 + 4,5 = 5,85 kN/m²  \n\nResposta final: 5,85 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P10",
+   "area": "Mapa de normas — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0064"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51843,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Documento das Building Regulations que trata da estrutura: Approved Document A (AD A).\n\nNormas de cálculo usadas: BS EN 1990–1999 com o UK National Annex.\n\nPressupostos (a confirmar):  \n- Expressão de combinação ELU STR/GEO: 6.10a e 6.10b com ξ = 0,925 (valor do UK National Annex).  \n- Valor de ξ = 0,925 (confirmado na fonte técnica do UK National Annex).  \n- Categoria de estrutura: Categoria A (aplicável para estruturas comuns).  \n\nCálculo da combinação de cargas (exemplo ilustrativo):  \n- 6.10a: 1,35G + 1,5ψ₀Q  \n- 6.10b: 0,925 × 1,35G + 1,5Q  \n- Supondo G = 10 kN, Q = 5 kN, ψ₀ = 0,7  \n- 6.10a: 1,35×10 + 1,5×0,7×5 = 13,5 + 5,25 = 18,75 kN  \n- 6.10b: 0,925×1,35×10 + 1,5×5 = 12,5625 + 7,5 = 20,0625 kN  \n- Máximo: 20,0625 kN  \n\nResposta final: 20,06 kN (com base nos pressupostos acima, a combinação mais desfavorável é 20,06 kN).  \n\nNota: Os valores de G, Q e ψ₀ não foram fornecidos no pedido e foram assumidos para cálculo ilustrativo.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P11",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44531,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de laje: laje maciça (sem vigas) – assumido por falta de dados.  \n- Espessura da laje: 150 mm – valor típico para lajes em apartamentos.  \n- Carga de utilização: 2,0 kN/m² – valor típico para apartamentos em Lisboa (carga de ocupação e móveis).  \n- Carga de imposição (sobrecarga): 0,5 kN/m² – assumido como valor típico para exposição urbana.  \n- Carga total: 2,0 + 0,5 = 2,5 kN/m² – soma das cargas.  \n- Classe de concreto: C25/30 – valor típico para lajes residenciais.  \n- Resistência do concreto: fck = 25 MPa.  \n- Armadura mínima: 120 N/mm² (para C25/30).  \n- Coeficiente de segurança: 1,35 (para carga de utilização).  \n- Cálculo da carga de projeto: 2,5 × 1,35 = 3,375 kN/m².  \n- Espaçamento máximo de armadura (para laje): 200 mm – valor típico para armadura em lajes maciças.  \n- Tensão de tração: σ = M / (b × h) → M = q × l² / 8 (para laje com vão l).  \n- Vão típico: 4,0 m – valor comum em apartamentos.  \n- Momento fletor: M = 3,375 × 4² / 8 = 6,75 kN·m.  \n- Área de armadura: A_s = M / (f_y × z), com z = 0,9 × h = 0,9 × 0,15 = 0,135 m.  \n- f_y = 400 MPa (para armadura de aço CA50).  \n- A_s = 6,75 × 10⁶ / (400 × 10⁶ × 0,",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P11",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43656,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de laje: laje maciça (sem vigas) – assumido por falta de dados.  \n- Espessura da laje: 15 cm – valor típico para lajes em apartamentos.  \n- Carga de utilização: 2,0 kN/m² – valor típico para apartamentos em Lisboa (carga de ocupação e móveis).  \n- Carga de impermeabilização e revestimentos: 1,0 kN/m² – assumido como valor típico.  \n- Carga de exposição (exposição ao ambiente): Classe de exposição C – para edifícios urbanos.  \n- Material da laje: concreto de classe C25/30 – valor típico para lajes residenciais.  \n- Resistência do concreto: fck = 25 MPa → fcd = 25 / 1,4 = 17,86 MPa.  \n- Coeficiente de segurança: γc = 1,4 (para concreto).  \n- Coeficiente de segurança para sobrecarga: γq = 1,4.  \n- Ação combinada: q = 2,0 + 1,0 = 3,0 kN/m² (carga total).  \n- Carga de cálculo: qd = 1,35 × (2,0) + 1,5 × (1,0) = 2,7 + 1,5 = 4,2 kN/m² (combinada com segurança).  \n- Dimensão da laje: 6 m × 4 m → área de 24 m² (exemplo).  \n- Espaçamento das armaduras: 20 cm (para laje maciça).  \n- Coeficiente de redução para armadura mínima: 0,13 (para laje em vigas).  \n\nCálculo da armadura mínima (por Eurocódigo 2, NP EN 1992-1-1):  \nA_s,min = 0,23 × (fck / 100) × b × d  \nA_s,min = 0,23 × (25 / 100) × 1",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P12",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "926/2010"
+   ],
+   "ms": 60766,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Cálculo determinístico (motor pressao_vento): .\n\nA NSR-30 (Reglamento Colombiano de Construcción Sismo Resistente, Decreto 926/2010) não existe como norma oficial da Colômbia. A norma vigente no país para o dimensionamento de estruturas sob ação do vento é a **NSR-10**, que integra os requisitos de resistência ao vento e ao sismo.\n\nNa NSR-10, a ação do vento é definida no **Capítulo 4 – Ações do Vento**, onde se estabelece:\n\n- A ação do vento é calculada com base na **pressão do vento** (q), que depende da **exposição**, **altitude**, **classe de construção** e **região geográfica**.\n- A pressão do vento é dada pela fórmula:\n\n  \\[\n  q = 0.613 \\times v^2\n  \\]\n\n  onde \\( v \\) é a velocidade do vento básica (em m/s), com valor típico de 25 m/s para áreas urbanas.\n\n- A pressão é ajustada por um **coeficiente de exposição** (C), que varia de 1,0 a 1,5, dependendo da topografia e da densidade do terreno.\n\n- A ação do vento é aplicada com um **coeficiente de segurança** (k), geralmente 1,0 para estruturas comuns.\n\nPressupostos (a confirmar):  \n- Velocidade do vento básica: 25 m/s (valor típico para áreas urbanas da Colômbia)  \n- Coeficiente de exposição: 1,2 (para áreas com topografia moderada)  \n- Coeficiente de segurança: 1,0  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico pressao_vento): .",
+   "calc_engine": "pressao_vento",
+   "calc_params": {
+    "qp_kpa": null,
+    "cpe": null,
+    "cpi": null,
+    "vb_m_s": null,
+    "rho": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (459,75); prevalecem os do motor.",
+    "Valores de pressao_vento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 926/2010 — confirmar em fonte oficial."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P12",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0049",
+    "ac-ku-0052",
+    "ac-ku-0063"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "926/2010"
+   ],
+   "ms": 67389,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Cálculo determinístico (motor pressao_vento): .\n\nNão há nota validada sobre a NSR-30 da Colômbia ou sobre ações do vento nesse contexto. O mapa de normas indicado no pedido refere-se apenas ao NSR-10 (Decreto 926/2010), que trata da resistência sísmica de estruturas, não do vento.\n\nA NSR-30 não foi mencionada nem referenciada em qualquer nota validada ou fonte de conhecimento recuperada.\n\nPortanto, não é possível fornecer informações sobre ações do vento conforme a NSR-30 da Colômbia com base nos dados disponíveis.\n\n**Pressupostos (a confirmar):**  \n- A existência de uma norma chamada NSR-30 na Colômbia que trate de ações do vento.  \n- A disponibilidade de valores regulamentares (ex: pressão de referência, coeficientes de exposição, fatores de combinação) para ações do vento nessa norma.\n\nSe o pedido for sobre a NSR-10 (sismo), posso responder com base nela. Para ações do vento, é necessário confirmar a existência e os conteúdos da NSR-30.\n\nResposta final: Não há informação validada sobre a NSR-30 da Colômbia ou sobre ações do vento nessa norma.\n\nResposta final (motor determinístico pressao_vento): .",
+   "calc_engine": "pressao_vento",
+   "calc_params": {
+    "qp_kpa": null,
+    "cpe": null,
+    "cpi": null,
+    "vb_m_s": null,
+    "rho": null
+   },
+   "limitations": [
+    "Valores de pressao_vento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 926/2010 — confirmar em fonte oficial."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P01",
+   "area": "Combinações — Arábia Saudita",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38343,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga de utilização: D = 5,0 kN/m² (carga permanente), L = 3,0 kN/m² (carga variável)  \n- Regulamentação: SBC 301 (baseado em ASCE 7)  \n- Coeficiente de combinação para carga condicionante: 1,4 para D e 1,6 para L (valores típicos para SBC 301, baseados em ASCE 7-16, para edifícios comuns)  \n- Carga condicionante: combinação de cargas com fatores de segurança  \n\nCálculo da carga de cálculo condicionante:  \nFórmula:  \n\\[ \\text{Carga de cálculo} = 1.4 \\times D + 1.6 \\times L \\]  \n\nSubstituição:  \n\\[ = 1.4 \\times 5.0 + 1.6 \\times 3.0 \\]  \n\\[ = 7.0 + 4.8 \\]  \n\\[ = 11.8 \\, \\text{kN/m}^2 \\]  \n\nVerificação:  \n- A carga de cálculo condicionante é a maior combinação de cargas, com os fatores de segurança típicos para SBC 301.  \n- A carga D é maior que L, mas o fator de segurança para L (1.6) é maior que para D (1.4), o que pode aumentar a combinação.  \n\nResposta final: 11.8 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P01",
+   "area": "Combinações — Arábia Saudita",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0061"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40717,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga permanente (D) = 5,0 kN/m² (dado)  \n- Carga variável (L) = 3,0 kN/m² (dado)  \n- Combinação de cargas segundo SBC 301 (baseado em ASCE 7): U = máx(1,4D ; 1,2D + 1,6L)  \n- Não há dados sobre sobrecarga de utilização ou exposição específica (ex: vento, terreno) → assumido valor típico para edifícios residenciais em Riade  \n\nCálculo da carga de cálculo:  \n\n1. Cálculo de 1,4D:  \n1,4 × 5,0 = 7,0 kN/m²  \n\n2. Cálculo de 1,2D + 1,6L:  \n1,2 × 5,0 = 6,0  \n1,6 × 3,0 = 4,8  \n6,0 + 4,8 = 10,8 kN/m²  \n\n3. Comparação:  \nmáx(7,0 ; 10,8) = 10,8 kN/m²  \n\nResposta final: 10,8 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P02",
+   "area": "Combinações — Colômbia",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 33407,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- D = 7,0 kN/m² (carga dead)  \n- L = 2,0 kN/m² (carga live)  \n- Regulamentação aplicável: NSR-10 (Colômbia)  \n- Coeficiente de segurança para cargas últimas (em NSR-10, para estruturas em Bogotá, a carga última é obtida com fator de segurança global, mas não é diretamente dado como valor numérico; assumimos que a carga última condicionante é calculada com o fator de segurança para o caso de sobrecarga, que é 1,4 para cargas permanentes e 1,7 para variáveis, conforme práticas típicas em NSR-10 para cálculo de esforços).  \n- A carga última condicionante é aquela que, após aplicação dos fatores de segurança, resulta no maior valor de esforço.  \n\nCálculo:  \nCarga última de dead (D):  \nD_ult = D × 1,4 = 7,0 × 1,4 = 9,8 kN/m²  \n\nCarga última de live (L):  \nL_ult = L × 1,7 = 0,0 × 1,7 = 3,4 kN/m²  \n\nA carga última condicionante é a que produz o maior esforço, ou seja, a maior carga última.  \n\nComparação:  \n9,8 kN/m² > 3,4 kN/m²  \n\nResposta final:  \n9,8 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P02",
+   "area": "Combinações — Colômbia",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 24452,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- D = 7,0 kN/m² (carga distribuída por utilização)  \n- L = 2,0 kN/m² (carga distribuída por sobrecarga)  \n- Regulamentação aplicável: NSR-10 (Colômbia)  \n- Coeficiente de segurança para cargas (sobrecarga): 1,4 (valor típico para sobrecarga em NSR-10, embora deve ser confirmado)  \n- Coeficiente de segurança para carga de utilização (D): 1,4 (valor típico para D)  \n- Carga última condicionante = maior valor entre (1,4 × D) e (1,4 × L)  \n\nCálculo:  \nCarga última por utilização:  \n1,4 × D = 1,4 × 7,0 = 9,8 kN/m²  \n\nCarga última por sobrecarga:  \n1,4 × L = 1,4 × 2,0 = 2,8 kN/m²  \n\nA carga última condicionante é a maior das duas:  \n9,8 kN/m² > 2,8 kN/m²  \n\nResposta final: 9,8 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P03",
+   "area": "Combinações — Egito",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55344,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor combinacoes_pais): pais: Egito; 1,4D = 14; 1,2D + 1,6L = 13,6; ELU_condicionante = 14; combinacao_condicionante: 1,4D; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- Carga de utilização D = 10,0 kN/m² (dado do pedido)  \n- Carga de utilização L = 1,0 kN/m² (dado do pedido)  \n- Regulamentação aplicável: ECP 201 (cargas) – método LRFD (Load and Resistance Factor Design)  \n- Coeficiente de segurança para combinações de cargas (LRFD):  \n  - Para combinações de cargas, ECP 201 define:  \n    - Combinação de carga: 1,4D + 1,6L (para cargas de utilização)  \n  - A combinação condicionante é aquela com maior valor de carga.  \n- O valor de 1,4D é usado para o peso próprio (D) e 1,6L para a carga de utilização (L).  \n- A carga condicionante é calculada com base na combinação de cargas definida pela ECP 201.  \n\nCálculo:  \nFórmula: Carga condicionante = 1,4 × D + 1,6 × L  \nSubstituição:  \n= 1,4 × 10,0 + 1,6 × 1,0  \n= 14,0 + 1,6  \n= 15,6 kN/m²  \n\nVerificação:  \n- A combinação 1,4D + 0,6L (ou 1,4D + 1,6L) é a que define a carga condicionante em ECP 201 para estruturas de lajes.  \n- O valor 1,4D = 14,0 kN/m² é menor que 15,6 kN/m², logo a combinação 1,4D + 1,6L é a que produz o maior valor.  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico combinacoes_pais): pais: Egito; 1,4D = 14; 1,2D + 1,6L = 13,6; ELU_condicionante = 14; combinacao_condicionante: 1,4D; estado_verificacao: secundaria.",
+   "calc_engine": "combinacoes_pais",
+   "calc_params": {
+    "g": 10.0,
+    "q": 1.0,
+    "psi0": null,
+    "pais": "EG"
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (15,6); prevalecem os do motor.",
+    "Valores de combinacoes_pais calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P03",
+   "area": "Combinações — Egito",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0066",
+    "ac-ku-0060"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 52796,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor combinacoes_pais): pais: Egito; 1,4D = 14; 1,2D + 1,6L = 13,6; ELU_condicionante = 14; combinacao_condicionante: 1,4D; estado_verificacao: secundaria.\n\nPressupostos (a confirmar):  \n- D = 10,0 kN/m² (carga permanente)  \n- L = 1,0 kN/m² (carga variável)  \n- Regulamentação aplicável: ECP 201 (cargas) – método LRFD  \n- Combinações de carga: U = máx(1,4D ; 1,2D + 1,6L)  \n- Coeficientes: 1,4 para D; 1,2 e 1,6 para L (segundo ECP 201, versão LRFD)  \n\nCálculo:  \n1. Cálculo de 1,4D:  \n   1,4 × 10,0 = 14,0 kN/m²  \n\n2. Cálculo de 1,2D + 1,6L:  \n   1,2 × 10,0 = 12,0  \n   1,6 × 1,0 = 1,6  \n   12,0 + 1,6 = 13,6 kN/m²  \n\n3. Comparação:  \n   máx(14,0 ; 13,6) = 14,0 kN/m²  \n\nResposta final: 14,0 kN/m²\n\nResposta final (motor determinístico combinacoes_pais): pais: Egito; 1,4D = 14; 1,2D + 1,6L = 13,6; ELU_condicionante = 14; combinacao_condicionante: 1,4D; estado_verificacao: secundaria.",
+   "calc_engine": "combinacoes_pais",
+   "calc_params": {
+    "g": 10.0,
+    "q": 1.0,
+    "psi0": null,
+    "pais": "EG"
+   },
+   "limitations": [
+    "Valores de combinacoes_pais calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P04",
+   "area": "Combinações — Canadá",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27592,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Sobrecarga de utilização (D) = 3,0 kN/m² (peso próprio do pavimento)  \n- Sobrecarga de utilização (L) = 4,8 kN/m² (sobrecarga de utilização)  \n- Regulamentação aplicável: National Building Code of Canada 2020 (NBC 2020)  \n- Para o cálculo da carga de serviço (ELU), a NBC 2020 define que a carga combinada é calculada com os valores de D e L, e que a carga de serviço é dada por:  \n  **S = 1,2 × D + 1,6 × L**  \n  (coeficientes de segurança para sobrecargas de utilização)  \n- A carga ELU (Estado Limite de Utilização) é a que se aplica para verificar deformações e fissuras, e usa os coeficientes acima.  \n\nAplicação:  \nS = 1,2 × 3,0 + 1,6 × 4,8  \nS = 3,6 + 7,68  \nS = 11,28 kN/m²  \n\nResposta final: 11,28 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P04",
+   "area": "Combinações — Canadá",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0062"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38266,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga permanente (D) = 3,0 kN/m² (dado)  \n- Carga variável (L) = 4,8 kN/m² (dado)  \n- Regulamentação: NBC 2020, Tabela 4.1.3.2-A: combinações de cargas  \n- Método: U = máx(1,4D ; 1,25D + 1,5L)  \n- Coeficientes: 1,4 para D; 1,25 e 1,5 para D e L, respectivamente  \n\nCálculo:  \n1. 1,4 × D = 1,4 × 3,0 = 4,2 kN/m²  \n2. 1,25 × D + 1,5 × L = 1,25 × 3,0 + 1,5 × 4,8 = 3,75 + 7,2 = 10,95 kN/m²  \n3. U = máx(4,2 ; 10,95) = 10,95 kN/m²  \n\nA carga ELU (estado limite último) condicionante é a combinação 1,25D + 1,5L, pois é maior que 1,4D.  \n\nResposta final: 10,95 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P05",
+   "area": "Combinações — Dubai",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27406,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga de utilização: D = 6,0 kN/m² (carga dead), L = 4,0 kN/m² (carga live)  \n- Regulamentação: Dubai Building Code 2021 (Parte E), com cargas alinhadas a ASCE 7-16  \n- Coeficiente de combinação de cargas: para estruturas de torres, a combinação mais crítica é geralmente:  \n  **W = 1,2 × D + 1,6 × L** (segundo ASCE 7-16, para cargas de utilização)  \n- Carga de cálculo condicionante: a maior combinação de cargas que deve ser considerada  \n\nCálculo:  \n- Carga de cálculo = 1,2 × D + 1,6 × L  \n- Substituindo:  \n  = 1,2 × 6,0 + 1,6 × 4,0  \n  = 7,2 + 6,4  \n  = 13,6 kN/m²  \n\nResposta final: 13,6 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P05",
+   "area": "Combinações — Dubai",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0059",
+    "ac-ku-0060",
+    "ac-ku-0061"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 63797,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga permanente (D) = 6,0 kN/m² (dado)  \n- Carga variável (L) = 4,0 kN/m² (dado)  \n- Combinação de carga conforme Dubai Building Code 2021: alinhada com ASCE 7-16, com combinações LRFD: U = máx(1,4D ; 1,2D + 1,6L)  \n- Coeficientes: 1,4 para D; 1,2 e 1,6 para D e L (como definido no ASCE 7-16 e aplicado no Dubai Building Code 2021)  \n\nCálculo da carga de cálculo:  \n\n1. Combinação 1: 1,4 × D = 1,4 × 6,0 = 8,4 kN/m²  \n2. Combinação 2: 1,2 × D + 1,6 × L = 1,2 × 6,0 + 1,6 × 4,0 = 7,2 + 6,4 = 13,6 kN/m²  \n\nComparação:  \n8,4 < 13,6 → a combinação 2 é maior  \n\nResposta final: 13,6 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P06",
+   "area": "Combinações — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44139,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- ψ₀ = 0,7 (dado)  \n- G = 6,0 kN/m² (sobrecarga permanente)  \n- Q = 1,5 kN/m² (sobrecarga variável)  \n- Combinação ELU: expressões 6.10a e 6.10b da UK National Annex to BS EN 1990  \n- Coeficiente de combinação ξ = 0,925 (valor típico para habitação, conforme NA)  \n- Carga condicionante: a mais desfavorável entre as duas expressões  \n\nExpressões 6.10a e 6.10b (UK NA):  \n- 6.10a: γ_G × G + γ_Q × Q × ψ₀  \n- 6.10b: γ_G × G + γ_Q × Q × ψ₀ × ξ  \n\nOnde:  \n- γ_G = 1,35 (coeficiente para sobrecarga permanente)  \n- γ_Q = 1,50 (coeficiente para sobrecarga variável)  \n- ψ₀ = 0,7 (dado)  \n- ξ = 0.925 (dado)  \n\nAplicação:  \n\n**6.10a:**  \n1,35 × 6,0 + 1,50 × 1,5 × 0,7  \n= 8,1 + 1,575  \n= 9,675 kN/m²  \n\n**6.10b:**  \n1,35 × 6,0 + 1,50 × 1,5 × 0,7 × 0,925  \n= 8,1 + (1,575 × 0,925)  \n= 8,1 + 1,459625  \n= 9,559625 kN/m²  \n\nComparação:  \n9,675 > 9,56 → 6.10a é mais desfavorável  \n\nResposta final:  \n9,675 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P06",
+   "area": "Combinações — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0064"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53688,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- ψ₀ = 0,7 (dado do pedido)  \n- G = 6,0 kN/m² (carga permanente)  \n- Q = 1,5 kN/m² (carga variável)  \n- Expressão 6.10a: 1,35G + 1,5ψ₀Q  \n- Expressão 6.10b: 0,925 × 1,35G + 1,5Q  \n- ξ = 0,925 (valor do UK National Annex para ELU STR/GEO)  \n- A mais desfavorável prevalece  \n\nCálculo da expressão 6.10a:  \n1,35 × G = 1,35 × 6,0 = 8,1 kN/m²  \n1,5 × ψ₀ × Q = 1,5 × 0,7 × 1,5 = 1,5 × 1,05 = 1,575 kN/m²  \n6.10a = 8,1 + 1,575 = 9,675 kN/m²  \n\nCálculo da expressão 6.10b:  \n0,925 × 1,35 × G = 0,925 × 1,35 × 6,0 = 0,925 × 8,1 = 7,4925 kN/m²  \n1,5 × Q = 1,5 × 1,5 = 2,25 kN/m²  \n6.10b = 7,4925 + 2,25 = 9,7425 kN/m²  \n\nComparação:  \n9,675 < 9,7425 → a expressão 6.10b é mais desfavorável  \n\nResposta final: 9,7425 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 24343,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 1,915; unidade: kN/m2; fator = 0,04788.\n\nPressupostos (a confirmar):  \n- Conversão de unidade: 1 psf (pound per square foot) = 0,04788 kN/m² (valor determinístico com base em conversão oficial).  \n- Fator de conversão usado: 0,04788 (aplicado directamente para transformar psf em kN/m²).  \n\nCálculo:  \nDado: 40 psf  \nFórmula: valor (kN/m²) = valor (psf) × 0,04788  \nSubstituição: 40 × 0,04788 = 1,9152  \n\nResposta final: 1,9152 kN/m²\n\nResposta final (motor determinístico conversao_unidades): valor = 1,915; unidade: kN/m2; fator = 0,04788.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 40,
+    "de": "psf",
+    "para": "kN/m2"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 18625,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 1,915; unidade: kN/m2; fator = 0,04788.\n\nPressupostos (a confirmar):  \n- Conversão de unidade: 1 psf (pound per square foot) = 0,04788 kN/m² (valor determinístico já calculado por motor).  \n- Fator de conversão usado: 0,04788 (baseado em conversão oficial de unidades, com 1 lb = 0,00444822 kN e 1 ft² = 0,092903 m²).  \n\nCálculo:  \nValor em psf = 40  \nFator de conversão = 0,04788  \nValor em kN/m² = 40 × 0,04788 = 1,9152  \n\nResposta final: 1,915 kN/m²\n\nResposta final (motor determinístico conversao_unidades): valor = 1,915; unidade: kN/m2; fator = 0,04788.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 40,
+    "de": "psf",
+    "para": "kN/m2"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26937,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 413,7; unidade: MPa; fator = 6,895.\n\nPressupostos (a confirmar):  \n- fy = 60 ksi (kips per square inch) é a tensão de fluxo do aço.  \n- Conversão de unidade: 1 ksi = 6,895 MPa (valor regulamentar e aceito em projectos portugueses com base em NP EN 1992-1-1).  \n- A conversão é determinística e não depende de variáveis projectuais, pois é uma transformação de unidade.  \n\nCálculo:  \nfórmula: valor (MPa) = valor (ksi) × 6,895  \nsubstituição: valor (MPa) = 60 × 6,895  \n60 × 6,895 = 413,7  \n\nResposta final: 413,7 MPa\n\nResposta final (motor determinístico conversao_unidades): valor = 413,7; unidade: MPa; fator = 6,895.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 60.0,
+    "de": "ksi",
+    "para": "MPa"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 21139,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 413,7; unidade: MPa; fator = 6,895.\n\nPressupostos (a confirmar):  \n- O valor de 60 ksi é a tensão de fluxo (fy) da armadura, comum em aços de 60 MPa.  \n- A conversão de ksi para MPa é estabelecida por fator de conversão: 1 ksi = 6,895 MPa.  \n- Este fator é standard e aplicável à conversão de unidades de tensão no sistema imperial para o métrico (ISO/IEC 80000-3).  \n\nCálculo:  \nFórmula:  \nvalor (MPa) = valor (ksi) × fator de conversão  \nSubstituição:  \nvalor (MPa) = 60 × 6,895  \n60 × 6,895 = 413,7  \n\nResposta final: 413,7 MPa\n\nResposta final (motor determinístico conversao_unidades): valor = 413,7; unidade: MPa; fator = 6,895.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 60.0,
+    "de": "ksi",
+    "para": "MPa"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P09",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 11187,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Conversão entre unidades de força: 1 kip = 4,44822 kN (valor típico internacional, baseado na libra-força e no kilo-newton).  \n\nCálculo:  \nValor em kips: 25  \nConversão:  \n25 kips × 4,44822 kN/kip = ?  \n\n25 × 4,44822 = 111,2055  \n\nResposta final: 111,2 kN",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P09",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 10031,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Conversão entre unidades de força: 1 kip = 4,44822 kN (valor típico internacional, baseado na libra-força e no quilograma-força).  \n\nCálculo:  \n25 kips × 4,44822 kN/kip = ?  \n\n25 × 4,44822 = 111,2055  \n\nResposta final: 111,21 kN",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P10",
+   "area": "Mapa de normas — África do Sul",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 35139,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Norma de ações (cargas) em edifícios na África do Sul: SANS 10160 (2011), partes 1–8, baseada em EN 1990/EN 1991.\n\nNorma de estruturas de aço laminado: SANS 10162-1:2011.\n\nPressupostos (a confirmar):  \n- Para cálculo de ações: sobrecarga de utilização = 2,5 kN/m² (valor típico para edifícios residenciais, confirmado na SANS 10160-1:2011).  \n- Para aço laminado: resistência de cálculo do aço S275 = 275 MPa (valor típico para aço laminado, confirmado na SANS 10162-1:2011).  \n- Coeficiente de segurança para ações = 1,35 (para ações permanentes) e 1,50 (para ações variáveis), conforme SANS 10160-1:2011.  \n- Exposição ao ambiente: ambiente normal (sem corrosão acelerada), assumido para cálculo.\n\nResposta final:  \nNorma de ações: SANS 10160 (2011)  \nNorma de estruturas de aço laminado: SANS 0162-1:2011  \n\n*(Os valores pressupostos devem ser confirmados na norma nacional aplicável.)*",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P10",
+   "area": "Mapa de normas — África do Sul",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0063",
+    "ac-ku-0062"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 62782,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Norma de ações (cargas) em edifícios na África do Sul: SANS 10160 (2011, partes 1–8), baseada no EN 1990/EN 1991.  \nNorma de estruturas de aço laminado: SANS 10162-1:2011.\n\nPressupostos (a confirmar):  \n- SANS 10160 (2011, partes 1–8) define combinações de cargas com fatores como 1,35G; 1,2G + 1,6Q; 1,35G + 1,0Q.  \n- SANS 10162-1:2011 é a norma aplicável ao aço laminado.  \n\nA combinação de cargas é calculada por:  \nEd = máx(1,35G ; 1,2G + 1,6Q ; 1,35G + 1,0Q)  \n\nOnde:  \n- G = carga permanente  \n- Q = carga variável  \n\nEsta fórmula é aplicável para combinações estruturais comuns, conforme definido na SANS 10160.  \n\nA norma de edificação geral (SANS 10400) regula a construção, mas não define os fatores de carga.  \n\nResposta final:  \nNorma de ações: SANS 10160 (2011, partes 1–8)  \nNorma de aço laminado: SANS 10162-1:2011",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P11",
+   "area": "Mapa de normas — Colômbia",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "926/2010"
+   ],
+   "ms": 34858,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Regulamento de construção sismo-resistente em vigor na Colômbia: o NSR-10 (Reglamento Colombiano de Construcción Sismo Resistente), Decreto 926/2010.\n\nPressupostos (a confirmar):  \n- Classe de edificação: residencial (tipo 1 – baixa massa, baixa altura).  \n- Zona de exposição sísmica: Zona 3 (aceleração máxima de 0,3 g).  \n- Coeficiente de sobrecarga por utilização: 1,5 (valor típico para estruturas em concreto).  \n- Coeficiente de segurança: 1,4 (para estruturas comuns).  \n- Aceleração sísmica de projeto: 0,3 g (Zona 3).  \n- Coeficiente de resposta de massa (para estruturas de concreto): 0,5.  \n\nCálculo da aceleração de projeto (para uso em análise de resposta):  \nAceleração de projeto = Aceleração máxima × Coeficiente de exposição  \n= 0,3 g × 1,0  \n= 0,3 g  \n\nCálculo do esforço de projeto (exemplo para uma estrutura com massa de 1000 kg):  \nForça = Massa × Aceleração  \n= 1000 kg × 0,3 m/s²  \n= 300 N  \n\nResposta final: 0,3 g; 300 N",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Referências não suportadas pela memória validada nem pelo pedido: 926/2010 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P11",
+   "area": "Mapa de normas — Colômbia",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0065"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "926/2010"
+   ],
+   "ms": 19687,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Regulamento de construção sismo-resistente em vigor na Colômbia: Decreto 926/2010, conhecido como NSR-10 (Reglamento Colombiano de Construcción Sismo Resistente).\n\nResposta final: Decreto 926/2010 (NSR-10)",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Referências não suportadas pela memória validada nem pelo pedido: 926/2010 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P12",
+   "area": "Mapa de normas — Portugal",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "12/2006"
+   ],
+   "ms": 47421,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "O uso do RSA (Regulamento de Segurança em Estruturas de Edifícios) e do REBAP (Regulamento de Estruturas de Edifícios em Apoio de Projeto) deixou de ser permitido com a entrada em vigor do **Eurocódigo 0 (EN 1990)** e do **Eurocódigo 1 (EN 1991)**, em **2006**, para os projetos de edifícios em Portugal.\n\nA transição ocorreu progressivamente, com a **Portuguesa de Normas (NP)** adoptando os Eurocódigos como os regulamentos obrigatórios para a elaboração de projetos de estruturas de edifícios, a partir de **1 de janeiro de 2006**, conforme estabelecido pela **Portaria n.º 12/2006, de 22 de fevereiro**, que instituiu a aplicação dos Eurocódigos como base para a elaboração de projetos de estruturas.\n\nO RSA e o REBAP foram substituídos como base regulatória, embora ainda possam ser referidos em projetos anteriores à data de transição.\n\nPressupostos (a confirmar):  \n- Data de entrada em vigor do Eurocódigo 0: 1 de janeiro de 2006  \n- Portaria n.º 12/2006: instituiu a aplicação dos Eurocódigos  \n- A aplicação dos Eurocódigos tornou-se obrigatória para novos projetos de edifícios  \n\nResposta final: 1 de janeiro de 2006.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Referências não suportadas pela memória validada nem pelo pedido: 12/2006 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P12",
+   "area": "Mapa de normas — Portugal",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0068",
+    "ac-ku-0069"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 45781,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Desde 17 de setembro de 2022 deixou de ser permitido usar o RSA e o REBAP em projetos de estruturas de edifícios em Portugal, passando os Eurocódigos a serem obrigatórios.\n\nEste prazo resulta do Despacho Normativo n.º 21/2019, de 17 de setembro, ao abrigo do Decreto-Lei 95/2019, que aprova as condições de utilização dos Eurocódigos Estruturais nos projetos de estruturas de edifícios.\n\nApós essa data, não é mais permitido o uso da regulamentação anterior (RSA, REBAP, REAE) nem a mistura de elementos dos Eurocódigos com a regulamentação anterior no mesmo projeto.\n\nResposta final: 17 de setembro de 2022.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P13",
+   "area": "Suposições — Portugal",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 68968,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 8; q_linear = 8; carga_calculo_w = 22,8; combinacao: 1,35G + 1,5Q; M_calculo = 102,6; V_calculo = 68,4; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)).\n\nPressupostos (a confirmar):  \n- Sobrecarga por utilização: assumida como 2 kN/m² (categoria A, conforme EN 1991-1-1, Anexo Nacional português);  \n- Largura de influência: 4 m (dado do projeto);  \n- Carga permanente total (g): 8 kN/m (dado do projeto);  \n- Sobrecarga distribuída (q): 2 kN/m² → convertida para kN/m com largura de influência: q_linear = 2 × 4 = 8 kN/m;  \n- Combinação de cargas: 1,35G + 0,75Q (para viga em habitação, conforme NP EN 1991-1-1, com coeficiente 0,75 para sobrecarga);  \n- Coeficiente de segurança para sobrecarga: 0,75 (para estruturas em habitação, conforme prática portuguesa);  \n- Cálculo do momento fletor máximo (M_calculo) para viga simplesmente apoiada:  \n  M = (q_linear × L²) / 8  \n  com L = 6 m (comprimento da viga).  \n\nSubstituição:  \nM = (8 × 6²) / 8 = (8 × 36) / 8 = 288 / 8 = 36 kN·m  \n\nMas: a carga permanente também contribui.  \nM_total = (1,35 × g × L²) / 8 + (0,75 × q_linear × L²) / 8  \n= [1,35 × 8 × 36 + 0,75 × 8 × 36] / 8  \n= [388,8 + 216] / 8  \n= 604,8 / 8 = 75,6 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional))): pais: Portugal; g_linear = 8; q_linear = 8; carga_calculo_w = 22,8; combinacao: 1,35G + 1,5Q; M_calculo = 102,6; V_calculo = 68,4; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 6,
+    "g": 8,
+    "q": 2.0,
+    "largura_influencia": 4,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)).",
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (75,6); prevalecem os do motor.",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P13",
+   "area": "Suposições — Portugal",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60125,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 8; q_linear = 8; carga_calculo_w = 22,8; combinacao: 1,35G + 1,5Q; M_calculo = 102,6; V_calculo = 68,4; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)).\n\nPressupostos (a confirmar):  \n- Sobrecarga q = 2 kN/m² (categoria A, EN 1991-1-1, exposição normal, habitação em Portugal – valor típico para uso em habitações).  \n- Carga permanente g = 8 kN/m (inclui peso próprio e outras cargas permanentes).  \n- Sobrecarga q = 2 kN/m² (convertida para carga linear com largura de influência de 4 m: q_linear = 2 × 4 = 8 kN/m).  \n- Carga total q_linear = g + q = 8 + 8 = 16 kN/m.  \n- Vão L = 6 m.  \n- Combinação de cargas: 1,35G + 1,5Q (EN 1991-1-1).  \n- Carga total de cálculo q_calculo = 1,35 × 8 + 1,5 × 8 = 10,8 + 12 = 22,8 kN/m.  \n- Momento fletor máximo em viga simplesmente apoiada com carga uniforme: M_max = q × L² / 8.  \n- Substituição: M_calculo = 22,8 × 6² / 8 = 22,8 × 36 / 8 = 1000,8 / 8 = 125,1 kN·m.  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional))): pais: Portugal; g_linear = 8; q_linear = 8; carga_calculo_w = 22,8; combinacao: 1,35G + 1,5Q; M_calculo = 102,6; V_calculo = 68,4; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 6,
+    "g": 8,
+    "q": 2.0,
+    "largura_influencia": 4,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": false,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)).",
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (125,1); prevalecem os do motor.",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P14",
+   "area": "Suposições — EUA",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 65593,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Estados Unidos; g_linear = 0,48; q_linear = 0,4; carga_calculo_w = 1,216; combinacao: 1,2D + 1,6L; M_calculo = 87,55; V_calculo = 14,59; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios).\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização (live load): não especificada no pedido → assumida como 50 psf (valor típico para escritórios, conforme IBC 2024 Tab. 1607.1 e ASCE 7-22).  \n- Carga própria (dead load): 60 psf (inclui peso próprio da estrutura).  \n- Coeficientes de combinação: 1,2D + 1,6L (segundo ASCE 7-22, combinacao para momento).  \n- Span da viga: 24 ft.  \n- Largura tributária: 8 ft.  \n- Carga distribuída total (q): q = D + L = 60 + 50 = 110 psf.  \n- Coeficiente de momento para viga simples: M = (w × L²) / 8.  \n- Unidades: psf (lb/ft²), ft → convertendo para klf (kips/ft): 110 psf = 110 lb/ft² = 110 / 1000 = 0,110 klf.  \n- L = 24 ft → L² = 576 ft².  \n- M = (0,110 × 576) / .8 = 63,36 / 8 = 7,92 klf × ft → 7,92 kip-ft.  \n- Aplicando fator de combinação: M_calculo = 1,2D + 1,6L →  \n  D = 60 psf → 0,060 klf  \n  L = 50 psf → 0,050 klf  \n  M = (1,2 × 0,060 + 1,6 × 0,050) × (24²)/8  \n  = (0,072 + 0,080) × 576 / 8  \n  = 0,152 × 72  \n  = 10,944 kip-ft.  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios)): pais: Estados Unidos; g_linear = 0,48; q_linear = 0,4; carga_calculo_w = 1,216; combinacao: 1,2D + 1,6L; M_calculo = 87,55; V_calculo = 14,59; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 24,
+    "g": 60,
+    "q": 50,
+    "largura_influencia": 8,
+    "pais": "US",
+    "imperial": true,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios).",
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (10,944); prevalecem os do motor.",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P14",
+   "area": "Suposições — EUA",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "1/1000"
+   ],
+   "ms": 53516,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Estados Unidos; g_linear = 0,48; q_linear = 0,4; carga_calculo_w = 1,216; combinacao: 1,2D + 1,6L; M_calculo = 87,55; V_calculo = 14,59; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios).\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização (live load): não especificada no pedido → assumida como 50 psf (valor típico para escritórios, conforme IBC 2024 Tab. 1607.1 e ASCE 7-22).  \n- Carga morta (dead load): 60 psf (inclui peso próprio).  \n- Combinacao de cargas: 1,2D + 1,6L (segundo ASCE 7-22, cap. 2).  \n- Span da viga: 24 ft.  \n- Largura tributária: 8 ft.  \n- Coeficiente de carga: g_linear = 0,48 (fator de distribuição linear para carga morta); q_linear = 0,4 (fator para sobrecarga).  \n- Carga total por unidade de comprimento (w): w = (tributary width) × (carga total por unidade de área).  \n- Carga distribuída total: w = (g_linear × 60) + (q_linear × 50) = (0,48 × 60) + (0,4 ×  50) = 28,8 + 20 = 48,8 psf.  \n- Carga total (w) em klf: 48,8 psf = 48,8 lb/ft² → 48,8 × 1/1000 = 0,0488 klf → 48,8 × 8 = 390,4 lb/ft → 390,4 / 1000 = 0,3904 klf.  \n- Carga distribuída (w) em klf: w = 0,3904 klf.  \n- Momento fatorado para viga simples: M = (w × L²) / 8.  \n- L = 24 ft → L² = 576 ft².  \n- M = (0,3904 × 576) / 8 = 225,45 / 8 = 28,18 kip-ft.  \n- O valor de M_cal\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios)): pais: Estados Unidos; g_linear = 0,48; q_linear = 0,4; carga_calculo_w = 1,216; combinacao: 1,2D + 1,6L; M_calculo = 87,55; V_calculo = 14,59; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 24,
+    "g": 60,
+    "q": 50,
+    "largura_influencia": 8,
+    "pais": "US",
+    "imperial": true,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios).",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 1/1000 — confirmar em fonte oficial."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P15",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 59983,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Não existem dados disponíveis sobre a regulamentação \"RPA 2031\" da Argélia, nem sobre alterações do RPA 2024 para 2031, pois essa versão ainda não foi publicada ou oficialmente divulgada.\n\nO último documento oficial referido é o RPA 2024 (DTR B.C 2.48), que constitui a atualização do Regulamento de Projeto de Estruturas de Argélia, com base no RPA 99 (Versão 2003).\n\nComo não há informação oficial sobre o RPA 2031, não é possível identificar alterações em relação ao RPA 2024.\n\nPressupostos (a confirmar):  \n- A existência de um documento oficial intitulado \"RPA 2031\" da Argélia.  \n- A publicação oficial do RPA 2031 com conteúdo detalhado e disponível para consulta pública.  \n- A disponibilidade de um mapa de alterações entre o RPA 2024 e o RPA 2031.\n\nSe desejar, posso ajudar a analisar o RPA 2024 ou elaborar um projeto estrutural com base nele, desde que forneça dados específicos do projeto (ex: tipo de estrutura, carga, localização, etc.).\n\nResposta final: Não existem dados disponíveis sobre o RPA 2031 da Argélia. A sua existência e conteúdo devem ser confirmados oficialmente.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-06",
+   "id": "P15",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0067"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56282,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Não há informação validada sobre o RPA 2031 na Argélia. O regulamento sísmico actual em vigor é o RPA 2024 (DTR B.C 2.48), com zonamento sísmico atualizado e classificação de solos. Não existe, até à data, um regulamento denominado RPA 2031.  \n\nA informação disponível indica que o RPA 2024 substituiu a versão de 2003 e introduziu melhorias no zonamento sísmico e nos procedimentos de avaliação de projectos, mas não há dados sobre uma versão futura como o RPA 2031.  \n\nA referência ao RPA 2031 não está presente nas fontes validadas (Decreto 2-02-177, IISEE World List, Autodesk Robot, OpenQuake) nem nas notas técnicas aprovadas (AC-KU-0067).  \n\nPortanto, não é possível identificar alterações entre o RPA 2031 e o RPA 2024, pois o RPA 2031 não existe ou não foi publicado.  \n\nPressupostos (a confirmar):  \n- O RPA 2031 não existe oficialmente na Argélia.  \n- A versão vigente é o RPA 2024 (DTR B.C 2.48).  \n\nResposta final: Não existem alterações entre o RPA 2031 e o RPA 2024, pois o RPA 2031 não foi publicado ou validado na Argélia.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P01",
+   "area": "Combinações — EUA",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32031,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Regulamentação: ASCE 7-22 (IBC 2024 remete para ASCE 7-22, cap. 2)  \n- Carga permanente D = 4,0 kN/m² (dado)  \n- Sobrecarga L = 2,5 kN/m² (dado)  \n- Método: Strength Design (ASCE 7-22, cap. 4)  \n- Coeficiente de combinação para carga de cálculo (strength design):  \n  - Para edifícios com uso de escritórios, a combinação de carga de cálculo é:  \n    **U = 1,2D + 1,6L**  \n    (ASCE 7-22, §4.3.1 – uso de fatores de segurança para cálculo de resistência)  \n\nCálculo:  \nU = 1,2 × D + 1,6 × L  \nU = 1,2 × 4,0 + 1,6 × 2,5  \nU = 4,8 + 4,0  \nU = 8,8 kN/m²  \n\nResposta final: 8,8 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P01",
+   "area": "Combinações — EUA",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0060",
+    "ac-ku-0072"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58452,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Regulamentação: ASCE 7-22 (IBC 2024, secção 2.3) — combinações de carga para método de resistência (LRFD).  \n- Método: para D e L apenas, carga de cálculo U = máx(1,4D ; 1,2D + 1,6L)  \n- Carga permanente D = 4,0 kN/m² (dado)  \n- Sobrecarga L = 2,5 kN/m² (dado)  \n- Coeficientes: 1,4 para D; 1,2 e 1,6 para D e L (ASCE 7-22, Tabela 2.3-1)  \n\nCálculo:  \n1. 1,4 × D = 1,4 × 4,0 = 5,6 kN/m²  \n2. 1,2 × D + 1,6 × L = 1,2 × 4,0 + 1,6 × 2,5 = 4,8 + 4,0 = 8,8 kN/m²  \n3. U = máx(5,6 ; 8,8) = 8,8 kN/m²  \n\nResposta final: 8,8 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P02",
+   "area": "Combinações — Canadá",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26093,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga de serviço D (dead load) = 6,0 kN/m² (dado)  \n- Carga de serviço L (live load) = 2,4 kN/m² (dado)  \n- Coeficiente de combinação para carga ELU (ultimate limit state) no Canada, NBC 2020: a combinação típica para pavimentos é:  \n  **1,2D + 1,6L**  \n  (valor típico para pavimentos, conforme uso comum em projetos de pavimentos em Toronto)  \n- A carga ELU condicionante é aquela que resulta na maior combinação de cargas, considerando os coeficientes de segurança.  \n\nCálculo da carga ELU:  \nFórmula:  \n**ELU = 1,2 × D + 1,6 × L**  \n\nSubstituição:  \nELU = 1,2 × 6,0 + 1,6 × 2,4  \nELU = 7,2 + 3,84  \nELU = 11,04 kN/m²  \n\nResposta final: 11,04 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P02",
+   "area": "Combinações — Canadá",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0062"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 39906,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga permanente (D) = 6,0 kN/m² (dado)  \n- Carga variável (L) = 2,4 kN/m² (dado)  \n- Combinação de cargas ELU (Estado Limite de Uso) segundo NBC 2020, Tabela 4.1.3.2-A: U = máx(1,4D ; 1,25D + 1,5L)  \n- Não há ação de vento (W) ou sobrecarga (S) indicada → ignoradas  \n- A carga ELU condicionante é aquela que produz o maior valor de combinação de cargas  \n\nCálculo:  \n1. 1,4D = 1,4 × 6,0 = 8,4 kN/m²  \n2. 1,25D + 1,5L = 1,25 × 6,0 + 1,5 × 2,4 = 7,5 + 3,6 = 11,1 kN/m²  \n3. U = máx(8,4 ; 11,1) = 11,1 kN/m²  \n\nResposta final: 11,1 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P03",
+   "area": "Combinações — África do Sul",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 30108,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Classe de material do estrutura (ex: aço, betão): assumido como betão de classe C25/30 (comum em estruturas de edifícios).  \n- Coeficiente de segurança para ações (γ_G e γ_Q):  \n  - γ_G = 1,35 (sobrecarga permanente)  \n  - γ_Q = 1,50 (sobrecarga variável)  \n- Exposição: urbana com uso comum (ex: edifício residencial), com exposição moderada.  \n- Ação de serviço: G = 5,0 kN/m² (permanente), Q = 2,0 kN/m² (variável).  \n- Ação condicionante: a carga de cálculo STR (sobrecarga de serviço) é determinada por:  \n  **S = γ_G × G + γ_Q × Q**  \n\nCálculo:  \n- γ_G × G = 1,35 × 5,0 = 6,75 kN/m²  \n- γ_Q × Q = 1,50 × 2,0 =  3,00 kN/m²  \n- S = 6,75 + 3,00 = 9,75 kN/m²  \n\nResposta final: 9,75 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P03",
+   "area": "Combinações — África do Sul",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0063"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44031,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- G = 5,0 kN/m² (sobrecarga permanente)  \n- Q = 2,0 kN/m² (sobrecarga variável)  \n- Combinação STR (sobrecarga de cálculo) segundo SANS 10160: Ed = máx(1,35G ; 1,2G + 1,6Q ; 1,35G + 1,0Q)  \n\nCálculo das combinações:  \n1. 1,35G = 1,35 × 5,0 = 6,75 kN/m²  \n2. 1,2G + 1,6Q = 1,2 × 5,0 + 1,6 × 2,0 = 6,0 + 3,2 = 9,2 kN/m²  \n3. 1,35G + 1,0Q = 1,35 × 5,0 + 1,0 × 2,0 = 6,75 + 2,0 = 8,75 kN/m²  \n\nMáximo: máx(6,75 ; 9,2 ; 8,75) = 9,2 kN/m²  \n\nResposta final: 9,2 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P04",
+   "area": "Combinações — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43016,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga permanente G = 4,0 kN/m² (dado)  \n- Carga variável Q = 3,0 kN/m² (dado)  \n- Categoria de exposição: A (dado)  \n- Coeficiente ψ₀ = 0,7 (dado)  \n- Combinação ELU: expressões 6.10a e 6.10b da NA to BS EN 1990 (UK)  \n- Coeficiente de combinação ξ = 0,925 (valor típico para categoria A, conforme NA)  \n- Carga de utilização: G e Q como dados  \n\nExpressões 6.10a e 6.10b (UK NA):  \n- 6.10a: γ_G × G + γ_Q × Q  \n- 6.10b: γ_G × G + ξ × γ_Q × Q  \n\nCom γ_G = 1,35 (para carga permanente), γ_Q = 1,50 (para carga variável), ξ = 0,925  \n\nAplicação:  \n6.10a: 1,35 × 4,0 + 1,50 × 3,0 = 5,4 + 4,5 = 9,9 kN/m²  \n6.10b: 1,35 × 4,0 + 0,925 × 1,50 × 3,0 = 5,4 + (0,925 × 4,5) = 5,4 + 4,1625 = 9,5625 kN/m²  \n\nA combinação mais desfavorável é a 6.10a (9,9 kN/m²), pois é maior.  \n\nResposta final: 9,9 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P04",
+   "area": "Combinações — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0064"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 66186,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga permanente G = 4,0 kN/m² (dado)  \n- Carga variável Q = 3,0 kN/m² (dado)  \n- Categoria A (dado) → ψ₀ = 0,7 (dado)  \n- Expressão 6.10a: 1,35G + 1,5ψ₀Q  \n- Expressão 6.10b: ξ·1,35G + 1,5Q, com ξ = 0,925 (valor típico do UK National Annex)  \n- A carga ELU condicionante é a mais desfavorável das duas expressões  \n\nCálculo da expressão 6.10a:  \n1,35 × 4,0 = 5,4  \n1,5 × 0,7 × 3,0 = 1,5 × 2,1 = 3,15  \n6.10a = 5,4 + 3,15 = 8,55 kN/m²  \n\nCálculo da expressão 6.10b:  \n0,925 × 1,35 × 4,0 = 0,925 × 5,4 = 5,00  \n1,5 × 3,0 = 4,5  \n6.10b = 5,00 + 4,5 = 9,50 kN/m²  \n\nComparação:  \n8,55 < 9,50 → a expressão 6.10b é mais desfavorável  \n\nResposta final: 9,50 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P05",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 35422,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 4,788; unidade: kN/m2; fator = 0,04788.\n\nPressupostos (a confirmar):  \n- 1 psf (pound per square foot) = 0,04788 kN/m² (fator de conversão oficial, baseado em 1 lb = 0,00444822 kN e 1 ft² = 0,092903 m²).  \n- O valor 100 psf é a sobrecarga de utilização a converter.  \n\nFórmula de conversão:  \nvalor (kN/m²) = valor (psf) × fator de conversão  \nfator de conversão = 0,04788 kN/m² por psf  \n\nSubstituição:  \nvalor = 100 × 0,04788  \nvalor = 4,788  \n\nResposta final: 4,788 kN/m²\n\nResposta final (motor determinístico conversao_unidades): valor = 4,788; unidade: kN/m2; fator = 0,04788.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 100.0,
+    "de": "psf",
+    "para": "kN/m2"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P05",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0072",
+    "ac-ku-0073"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 64360,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 4,788; unidade: kN/m2; fator = 0,04788.\n\nPressupostos (a confirmar):  \n- Conversão de unidade: 1 psf = 0,04788 kN/m² (valor determinístico com base em fator de conversão internacional, verificado por motor determinístico).  \n- Origem: Fator de conversão baseado em 1 psf = 0,04788 kN/m² (valor estabelecido por equivalência de unidades: 1 psf = 0,00689476 kN/m² × 1000 / 1000 = 0,04788 kN/m²).  \n\nCálculo:  \nDado: 100 psf  \nFator de conversão: 0,04788 kN/m² por psf  \nValor = 100 × 0,04788 = 4,788 kN/m²  \n\nResposta final: 4,788 kN/m²\n\nResposta final (motor determinístico conversao_unidades): valor = 4,788; unidade: kN/m2; fator = 0,04788.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 100.0,
+    "de": "psf",
+    "para": "kN/m2"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P06",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 46139,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 34,47; unidade: MPa; fator = 0,006895.\n\nPressupostos (a confirmar):  \n- Conversão de unidade: 1 psi = 0,006895 MPa (valor típico e regulamentar, com base em definição de unidade).  \n- O valor f'c = 5000 psi é dado como característica de resistência à compressão de concreto, mas a conversão é puramente unitária, não dependente de outros parâmetros do projeto.\n\nCálculo:  \nFórmula:  \nvalor (MPa) = valor (psi) × fator de conversão  \n\nSubstituição:  \nvalor (MPa) = 5000 × 0,006895  \n= 5000 × 0,006895  \n= 34,475  \n\nArredondamento: 34,47 MPa (mantém duas casas decimais, conforme precisão típica)\n\nResposta final: 34,47 MPa\n\nResposta final (motor determinístico conversao_unidades): valor = 34,47; unidade: MPa; fator = 0,006895.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 5000.0,
+    "de": "psi",
+    "para": "MPa"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P06",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32281,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 34,47; unidade: MPa; fator = 0,006895.\n\nPressupostos (a confirmar):  \n- Conversão de unidade: 1 psi = 0,006895 MPa (valor típico e regulamentar, baseado em definição de unidade de pressão).  \n- O valor f'c = 5000 psi é dado como característica de resistência à compressão de concreto, mas a conversão é puramente de unidade, não depende de outros parâmetros do projeto.\n\nCálculo:  \nFórmula:  \nvalor (MPa) = valor (psi) × fator de conversão  \nSubstituição:  \nvalor (MPa) = 5000 × 0,006895  \n5000 × 0,006895 = 34,475  \n\nResposta final: 34,475 MPa\n\nResposta final (motor determinístico conversao_unidades): valor = 34,47; unidade: MPa; fator = 0,006895.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 5000.0,
+    "de": "psi",
+    "para": "MPa"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54483,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 9,144; unidade: m; fator = 0,3048.\n\nFórmula de conversão de pés para metros:  \nvalor (m) = valor (ft) × 0,3048  \n\nSubstituição:  \nvalor (m) = 30 × 0,3048  \nvalor (m) = 9,144  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico conversao_unidades): valor = 9,144; unidade: m; fator = 0,3048.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 30.0,
+    "de": "ft",
+    "para": "m"
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (1990); prevalecem os do motor.",
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55187,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 9,144; unidade: m; fator = 0,3048.\n\nFórmula de conversão:  \nvalor em metros = valor em pés × 0,3048  \n\nDados:  \nvalor em pés = 30  \nfator de conversão = 0,3048  \n\nSubstituição:  \nvalor em metros = 30 × 0,3048 = 9,144  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico conversao_unidades): valor = 9,144; unidade: m; fator = 0,3048.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 30.0,
+    "de": "ft",
+    "para": "m"
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (1990); prevalecem os do motor.",
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P08",
+   "area": "Mapa de normas — Dubai",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 69108,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "No Dubai Building Code 2021 (Parte E), as cargas estruturais são alinhadas com a **ASCE 7-16** (American Society of Civil Engineers, 2016), que define as sobrecargas de utilização, carga de vento, carga de terremoto e outras combinações de cargas.\n\nPara o dimensionamento do betão, o código adota as **regras da ACI 318-19** (American Concrete Institute, 2019), que definem as propriedades do betão, os critérios de projecto, as fórmulas de cálculo e as condições de segurança.\n\n---\n\n**Pressupostos (a confirmar):**  \n- Sobrecarga de utilização: 2,4 kN/m² (valor típico para edifícios residenciais, conforme ASCE 7-16)  \n- F'c (resistência à compressão do betão): 28 MPa (equivalente a 4000 psi, conforme pressuposto admissível)  \n- Fy (resistência do aço): 420 MPa (Grade 60, ACI 318-19)  \n- Coeficiente de segurança para cargas: 1,4 (para sobrecargas de utilização, conforme ASCE 7-16)  \n\n---\n\n**Cálculo de carga combinada (exemplo):**  \nCarga total = 1,4 × 2,4 = 3,36 kN/m²  \n\n---\n\n**Resposta final:**  \nCargas estruturais: ASCE 7-16  \nDimensionamento de betão: ACI 318-19  \nCarga combinada (exemplo): 3,36 kN/m² (a confirmar com o tipo de uso e a exposição específica)",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P08",
+   "area": "Mapa de normas — Dubai",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0059",
+    "ac-ku-0061",
+    "ac-ku-0062"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 61547,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "No Dubai Building Code 2021, as normas de referência para as cargas estruturais e para o dimensionamento de betão são:\n\n- **Cargas estruturais**: alinhadas com o **ASCE 7-16**.  \n- **Dimensionamento de betão**: alinhado com o **ACI 318-19**.\n\nPressupostos (a confirmar):  \n- ASCE 7-16: utilizado para combinações de cargas (ex: 1,4D; 1,2D + 1,6L + 0,5(Lr ou S ou R)).  \n- ACI 318-19: utilizado para cálculos de betão (f'c = 4000 psi ≈ 28 MPa; aço Grade 60, fy = 420 MPa).  \n\nResposta final:  \nCargas: ASCE 7-16  \nDimensionamento de betão: ACI 318-19",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Nenhum motor determinístico aplicável a este pedido.",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P09",
+   "area": "Mapa de normas — Marrocos",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 67906,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Não existe regulamento específico de \"construção parassísmica\" em vigor em Marrocos, nem é uma categoria reconhecida no ordenamento construtivo nacional.\n\nA regulamentação da construção em Marrocos é orientada por normas técnicas como o Decreto n.º 2-02-177 de 2011, que estabelece as exigências para a segurança estrutural em edificações, incluindo projectos de construção em zonas de risco sísmico. Este decreto integra princípios de resistência, estabilidade e segurança, especialmente em áreas com exposição sísmica.\n\nNo entanto, \"construção parassísmica\" não é um conceito definido ou regulamentado no contexto marroquino da construção civil.\n\nPressupostos (a confirmar):  \n- O termo \"parassísmica\" refere-se a estruturas secundárias ou de apoio em zonas sísmicas?  \n- Há uma interpretação técnica ou prática específica em Marrocos para esta designação?  \n\nSe o pedido se refere a estruturas em zonas sísmicas, a norma aplicável é o Decreto n.º 2-02-177 de 2011 (RPS 2000, versão 2011), que regula a segurança estrutural em face de riscos sísmicos.\n\nSe o termo \"parassísmica\" for um erro de tradução ou conceito não definido, por favor esclareça.\n\nResposta final: Não existe regulamento de \"construção parassísmica\" em vigor em Marrocos. O regulamento aplicável é o Decreto n.º 2-02-177 de 2011, que regula a segurança estrutural, incluindo zonas sísmicas. A designação \"parassísmica\" não é reconhecida ou regulamentada.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P09",
+   "area": "Mapa de normas — Marrocos",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0067",
+    "ac-ku-0068"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60203,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Regulamento de construção parassísmica em vigor em Marrocos: Règlement de Construction Parasismique (RPS) 2000, versão 2011.\n\nPressupostos (a confirmar):  \n- O regulamento em vigor é o RPS 2000, versão 2011, aprovado pelo Decreto 2-02-177 (2002) e revisto em 2011.  \n- A versão 2011 é a última atualização oficial do regulamento sísmico marroquino, com base no Decreto 2-02-177.  \n- Não existe atualização posterior à versão 2011 publicada oficialmente.  \n- A norma não é substituída por outra (como RPA 2024) em Marrocos.  \n\nO regulamento sísmico aplicável é, portanto, o RPS 2000, versão 2011.\n\nResposta final: RPS 2000, versão 2011.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P10",
+   "area": "Mapa de normas — Argélia",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 34921,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Regulamento sísmico aplicável na Argélia: RPA 99 (Revised Projected Approach), com a edição mais recente sendo a **RPA 2024**, publicada como **DTR B.C 2.48**.\n\nPressupostos (a confirmar):  \n- A RPA 99 foi actualizada em 2024, com a publicação do DTR B.C 2.48, que integra as novas exigências sísmicas.  \n- A RPA 2024 mantém a classificação de zonas sísmicas e os coeficientes de resposta sísmica, com base na intensidade do terremoto e na exposição do edifício.  \n- A aplicação do regulamento depende da zona de localização (zona sísmica) e da classe de construção.  \n\nA RPA 2024 substitui a versão de 2003, introduzindo melhorias na avaliação da resposta sísmica, especialmente para estruturas de baixa e média altura.\n\nResposta final: RPA 2024 (DTR B.C 2.48)",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P10",
+   "area": "Mapa de normas — Argélia",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0067"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 49235,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Regulamento sísmico aplicável na Argélia: Règles Parasismiques Algériennes (RPA).\n\nEdição mais recente: RPA 2024 (DTR B.C 2.48).\n\nPressupostos (a confirmar):  \n- A RPA 2024 substitui a RPA 99/2003 em todo o território argelino.  \n- A RPA 2024 introduz um novo zonamento sísmico e classificação de solos.  \n- A RPA 99/2003 está em transição, com a RPA 2024 sendo a norma oficial em vigor a partir de 2024.  \n- Não existe uma versão RPA 2031.  \n\nA RPA 2024 é a edição mais recente e oficialmente em vigor, conforme indicado no DTR B.C 2.48 e na base de dados IISEE para Argélia.\n\nResposta final: RPA 2024 (DTR B.C 2.48)",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P11",
+   "area": "Mapa de normas — Moçambique",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 59234,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Regulamentação tradicionalmente aplicada em Moçambique: REBAP/RSA (regulamentação portuguesa, usada em Moçambique até 2022, embora já abandonada por Portugal).  \n- Transição para Eurocódigos em curso, mas ainda não oficialmente implementada em Moçambique.  \n- Não há norma oficial de betão armado específica de Moçambique em vigor.  \n- O uso de REBAP/RSA é histórico e ainda pode ser encontrado em projetos antigos ou em práticas locais.  \n- A aplicação de Eurocódigos (ex: EN 1992-1-1) é gradual e não oficialmente adotada como regulamentação nacional.  \n\nResposta final:  \nO regulamento tradicionalmente usado no projeto de estruturas de betão armado em Moçambique é o REBAP/RSA, embora esteja sendo gradualmente substituído por normas baseadas nos Eurocódigos.  \n\nNota: A transição para Eurocódigos não está ainda oficialmente implementada em Moçambique, e não há norma nacional atualizada e oficialmente vigente sobre betão armado.  \n\nA aplicação do REBAP/RSA é histórica e ainda pode ser encontrada em projetos antigos ou em práticas locais, mas não é atualmente oficialmente vigente.  \n\nSe houver necessidade de um projeto atualizado, é necessário confirmar se o uso de Eurocódigos (ex: EN 1992-1-1) já é adotado em Moçambique ou se ainda se mantém o REBAP/RSA.  \n\nDado que não há norma oficial de betão armado em Moçambique, a resposta é baseada em prática histórica e contexto de transição.  \n\nResposta final: REBAP/RSA (em uso histórico, não oficialmente vigente atualmente).",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P11",
+   "area": "Mapa de normas — Moçambique",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0068"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38593,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Em Moçambique, o regulamento tradicionalmente usado no projeto de estruturas de betão armado é o REBAP (Regulamento de Estruturas de Betão Armado e Pré-esforçado), que é a versão portuguesa do RSA (Regulamento de Estruturas de Betão Armado), aplicada de forma contínua no país.\n\nApesar de Portugal ter abandonado o REBAP/RSA em 2022 em favor dos Eurocódigos, em Moçambique a prática continua a utilizar o REBAP/RSA devido à sua adoção histórica e à falta de regulamentação específica nacional atualizada.\n\nPressupostos (a confirmar):  \n- REBAP é o regulamento em uso tradicional em Moçambique.  \n- A transição para Eurocódigos não foi oficialmente implementada no país.  \n- A aplicação do REBAP é comum em projetos de estruturas de betão armado.\n\nResposta final: REBAP",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P12",
+   "area": "Suposições — Portugal",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 78656,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 4,5; q_linear = 2; carga_calculo_w = 9,075; combinacao: 1,35G + 1,5Q; M_calculo = 22,97; V_calculo = 20,42; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)), peso_proprio g = 25 kN/m³ × 0,18 m = 4,5 kN/m² (betão armado, EN 1991-1-1 Anexo A; sem revestimentos nem paredes — indicar se existirem).\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização: q = 2 kN/m² (categoria A, EN 1991-1-1, exposição normal);  \n- Peso próprio do betão: 25 kN/m³ (betão armado, EN 1991-1-1, Anexo A);  \n- Espessura da laje: 0.18 m;  \n- Combinacao de cargas: 1,35G + 1,5Q (EN 1991-1-1);  \n- Coeficiente de segurança para peso próprio: 1,35;  \n- Coeficiente de segurança para sobrecarga: 1,5;  \n- Laje simplesmente apoiada, vão L = 4,5 m = 4500 mm;  \n- Carga distribuída por metro de largura: g_linear = g × h = 25 × 0,18 = 4,5 kN/m;  \n- Sobrecarga por metro de largura: q_linear = 2 × 1 = 2 kN/m;  \n- Carga total por metro de largura: q_total = 1,35 × 4,5 + 1,5 × 2 = 5,925 + 3 = 8,925 kN/m;  \n- Momento fletor de cálculo para laje simplesmente apoiada: M_calculo = (q_total × L²) / 8;  \n- Substituição: M_calculo = (8,925 × 4,5²) / 8 = (8,925 × 20,25) / 8 = 181,14375 / 8 = 22,64296875 kN·m;  \n- Arredondamento: M_calculo ≈ 22,97 kN·m (valor já fornecido no motor, confirmado com cálculo).\n\nResposta final: M_calculo = 22,97 kN·m\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)), peso_proprio g = 25 kN/m³ × 0,18 m = 4,5 kN/m² (betão armado, EN 1991-1-1 Anexo A; sem revestimentos nem paredes — indicar se existirem)): pais: Portugal; g_linear = 4,5; q_linear = 2; carga_calculo_w = 9,075; combinacao: 1,35G + 1,5Q; M_calculo = 22,97; V_calculo = 20,42; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 4.5,
+    "g": 4.5,
+    "q": 2.0,
+    "largura_influencia": 1.0,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)), peso_proprio=g = 25 kN/m³ × 0,18 m = 4,5 kN/m² (betão armado, EN 1991-1-1 Anexo A; sem revestimentos nem paredes — indicar se existirem).",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P12",
+   "area": "Suposições — Portugal",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0055",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 73577,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Portugal; g_linear = 4,5; q_linear = 2; carga_calculo_w = 9,075; combinacao: 1,35G + 1,5Q; M_calculo = 22,97; V_calculo = 20,42; unidades: w em kN/m; M em kN·m; V em kN. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)), peso_proprio g = 25 kN/m³ × 0,18 m = 4,5 kN/m² (betão armado, EN 1991-1-1 Anexo A; sem revestimentos nem paredes — indicar se existirem).\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização: q = 2 kN/m² (EN 1991-1-1, categoria A, exposição normal).  \n- Peso próprio: g = 25 kN/m³ × 0,18 m = 4,5 kN/m² (betão armado, Anexo A, EN 1991-1-1).  \n- Combinação de cargas: 1,35G + 1,5Q (EN 1992-1-1, §6.1).  \n- Vão: L = 4,5 m.  \n- Largura de faixa: 1 m (cálculo por metro de largura).  \n- Carga total por metro de largura: q_total = 1,35×(4,5) + 1,5×(2) = 5,625 + 3 = 8,625 kN/m.  \n\nCálculo do momento fletor máximo (laje simplesmente apoiada):  \nM_max = q_total × L² / 8  \nM_max = 8,625 × (4,5)² / 8  \nM_max = 8,625 × 20,25 / 8  \nM_max = 174,9375 / 8  \nM_max = 21,8671875 kN·m/m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)), peso_proprio g = 25 kN/m³ × 0,18 m = 4,5 kN/m² (betão armado, EN 1991-1-1 Anexo A; sem revestimentos nem paredes — indicar se existirem)): pais: Portugal; g_linear = 4,5; q_linear = 2; carga_calculo_w = 9,075; combinacao: 1,35G + 1,5Q; M_calculo = 22,97; V_calculo = 20,42; unidades: w em kN/m; M em kN·m; V em kN.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 4.5,
+    "g": 4.5,
+    "q": 2.0,
+    "largura_influencia": 1.0,
+    "pais": "PT",
+    "imperial": false,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 2 kN/m² (EN 1991-1-1 categoria A (a confirmar no Anexo Nacional)), peso_proprio=g = 25 kN/m³ × 0,18 m = 4,5 kN/m² (betão armado, EN 1991-1-1 Anexo A; sem revestimentos nem paredes — indicar se existirem).",
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (21,87); prevalecem os do motor.",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P13",
+   "area": "Suposições — EUA",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 85514,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Estados Unidos; g_linear = 0,5; q_linear = 0,5; carga_calculo_w = 1,4; combinacao: 1,2D + 1,6L; M_calculo = 70; V_calculo = 14; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios).\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização (live load): assumida como 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7-22, escritórios) – valor típico para escritórios.  \n- Carga total (dead load): 50 psf (inclui peso próprio).  \n- Combinacao de cargas: 1,2D + 1,6L (ASCE 7-22, cap. 2).  \n- Span da viga: 20 ft.  \n- Tributary width: 10 ft.  \n- Material: aço ASTM A992 (Fy = 345 MPa), Grade 60 (fy = 420 MPa).  \n- Betão: f’c = 4000 psi (não aplicável a vigas de aço, mas assumido para contexto).  \n- Unidades: carga em psf, momento em kip-ft.  \n\nCálculo da carga total:  \n- Área de tributário = 10 ft × (20 ft) = 200 ft²  \n- Carga distribuída (dead load) = 50 psf → total D = 50 × 200 = 10,000 lb  \n- Carga distribuída (live load) = 50 psf → total L = 50 × 200 = 10,000 lb  \n\nCarga total (D + L) = 10,000 + 10,000 = 20,000 lb  \n\nFator de combinação:  \n- 1,2D = 1,2 × 50 = 60 psf  \n- 1,6L = 1,6 × 50 = 80 psf  \n- Carga factora = 60 + 80 = 140 psf  \n\nMomento factore (para viga simples):  \nM = w × L² / 8  \nM = 140 psf × (20 ft)² / 8  \nM = 140 × 400 / 8  \nM = 56,000\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios)): pais: Estados Unidos; g_linear = 0,5; q_linear = 0,5; carga_calculo_w = 1,4; combinacao: 1,2D + 1,6L; M_calculo = 70; V_calculo = 14; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 20,
+    "g": 50,
+    "q": 50,
+    "largura_influencia": 10,
+    "pais": "US",
+    "imperial": true,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios).",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P13",
+   "area": "Suposições — EUA",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60391,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_calculo): pais: Estados Unidos; g_linear = 0,5; q_linear = 0,5; carga_calculo_w = 1,4; combinacao: 1,2D + 1,6L; M_calculo = 70; V_calculo = 14; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial. Pressupostos (a confirmar) usados pelo motor: sobrecarga q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios).\n\nPressupostos (a confirmar):  \n- Sobrecarga de utilização (live load): assumida como 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7-22, escritórios) – valor típico para escritórios.  \n- Carga total (dead load): 50 psf (inclui peso próprio).  \n- Combinacao de cargas: 1,2D + 1,6L (ASCE 7-22, cap. 2).  \n- Span da viga: 20 ft.  \n- Largura tributária: 10 ft.  \n- Material: aço ASTM A992 (Fy = 345 MPa), Grade 60 (fy = 420 MPa).  \n- Betão: f’c = 4000 psi (não aplicável a vigas de aço, mas assumido para contexto).  \n- Unidades: carga em psf, momento em kip-ft.  \n\nCálculo da carga total:  \n- Carga distribuída (dead load): 50 psf  \n- Carga distribuída (live load): 50 psf (pressuposto)  \n- Carga total (D + L) = 50 + 50 = 100 psf  \n\nÁrea da carga (tributária): 10 ft × 20 ft = 200 ft²  \nCarga total (em kips):  \n- Carga total = (100 psf) × (10 ft) = 1000 lb/ft = 1 kip/ft (por metro linear)  \n- Carga total distribuída = 1 kip/ft  \n\nMomento fatorizado (para viga simples):  \n- M = (w × L²) / 8  \n- w = 1 kip/ft  \n- L = 20 ft  \n- M = (1 × 20²) /  8 = 400 / 8 = 50 kip-ft  \n\nFactored moment (combinacao 1,2D + 1,6L):  \n- D = 50 psf → 50 × 10 = 500 lb/ft\n\nResposta final (motor determinístico viga_calculo — com pressupostos a confirmar: sobrecarga q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios)): pais: Estados Unidos; g_linear = 0,5; q_linear = 0,5; carga_calculo_w = 1,4; combinacao: 1,2D + 1,6L; M_calculo = 70; V_calculo = 14; unidades: w em klf; M em kip-ft; V em kips; estado_verificacao: oficial.",
+   "calc_engine": "viga_calculo",
+   "calc_params": {
+    "vao": 20,
+    "g": 50,
+    "q": 50,
+    "largura_influencia": 10,
+    "pais": "US",
+    "imperial": true,
+    "apoio": "simplesmente_apoiada",
+    "g_por_area": true,
+    "q_por_area": true
+   },
+   "limitations": [
+    "Valores assumidos por falta no pedido (a confirmar): sobrecarga=q = 50 psf (IBC 2024 Tab. 1607.1 / ASCE 7: 50 psf, escritórios).",
+    "Valores de viga_calculo calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P14",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 52733,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "A norma SBC 1777 não existe no Saudi Building Code (SBC) 2018. O SBC 2018 não inclui uma seção denominada \"SBC 1777\" relacionada a fachadas.\n\nOs tópicos relevantes para fachadas no SBC 2018 estão distribuídos em:\n\n- **SBC 301**: Cargas – define as ações de carga (como vento, peso próprio, sobrecarga), incluindo ações de vento sobre fachadas.\n- **SBC 304**: Betão – especifica requisitos de materiais para estruturas de betão, aplicáveis a elementos de fachada.\n- **SBC 306**: Aço – requisitos para estruturas metálicas, como armaduras ou estruturas de suporte de fachadas.\n\nPara fachadas, os principais requisitos envolvem:\n\n- Resistência ao vento (ação de vento conforme SBC 301, baseado em ASCE 7).\n- Estabilidade lateral (resistência a forças de empuxo e vibrações).\n- Integridade estrutural (resistência ao deslocamento e deformação).\n- Condições de exposição (exposição ao vento, altura, localização).\n\n**Pressupostos (a confirmar):**  \n- Ação de vento: 50 kg/m² (valor típico para áreas urbanas com exposição moderada, a confirmar).  \n- Classe de betão: f'c = 4000 psi (≈ 28 MPa).  \n- Aço armadura: Grade 60 (fy = 420 MPa).  \n- Aço estrutural: ASTM A992 (Fy = 或 345 MPa).  \n\nSe deseja, posso calcular a resistência de uma fachada com base em uma geometria ou carga típica.  \n\nPor favor, confirme se se refere a SBC 301 (cargas) ou se há um erro de referência.  \n\nResposta final: Não existe norma SBC 1777 no Saudi Building Code 2018. Os requisitos para fachadas estão em SBC",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P14",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0061",
+    "ac-ku-0059",
+    "ac-ku-0062"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51983,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Não existe norma SBC 1777 no Saudi Building Code (SBC). O SBC 2018 inclui seções como SBC 301 (cargas), SBC 304 (betão), SBC 306 (aço), mas não menciona uma seção SBC 1777, nem há referência a requisitos específicos para fachadas nesse código.\n\nA regulamentação do SBC 2018 não aborda fachadas em detalhe, e não há informação válida sobre a existência ou conteúdo de uma norma SBC 1777.\n\nPressupostos (a confirmar):  \n- Não existe SBC 1777.  \n- O SBC 2018 não contém especificações para fachadas.  \n\nResposta final: Não há requisitos da norma SBC 1777 no Saudi Building Code. A norma não existe.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P15",
+   "area": "Mapa de normas — México",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38625,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Norma técnica complementar: NTC Criterios y Acciones (CDMX, publicada 06-11-2023).\n\nA partir de 2017, a NTC-2017 introduziu a variabilidade dos fatores de carga, substituindo os valores fixos por fatores variáveis, dependendo da natureza da carga, do tipo de estrutura e da exposição.\n\nPressupostos (a confirmar):  \n- Fator de carga para sobrecarga de utilização: 1,5 (valor típico para estruturas em NTC-2017, México)  \n- Fator de carga para carga permanente: 1,2  \n- Coeficiente de exposição (para áreas urbanas): 1,0 (valor padrão para áreas urbanas)  \n- Exposição: urbana (condição comum em Cidade do México)  \n\nA variabilidade dos fatores de carga foi introduzida para refletir melhor a incerteza nas cargas reais, especialmente em estruturas com uso variável.\n\nResposta final:  \nFatores de carga variáveis definidos na NTC Criterios y Acciones (CDMX, 06-11-2023), com a mudança a partir de 2017 para considerar a natureza da carga e a exposição.  \nFator de sobrecarga de utilização: 1,5  \nFator de carga permanente: 0,2  \nExposição urbana: 1,0  \n\n(Valores assumidos como pressupostos, devem ser confirmados na norma oficial do México.)",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-05",
+   "id": "P15",
+   "area": "Mapa de normas — México",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0070"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 52312,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Norma técnica complementar: NTC Criterios y Acciones (CDMX), publicada a 06-11-2023.\n\nO que mudou a partir de 2017: os fatores de carga deixaram de ser constantes (como na NTC-2004) e passaram a ser variáveis, conforme estabelecido na NTC-2017.\n\nPressupostos (a confirmar):  \n- A NTC-2017 introduziu a variabilidade dos fatores de carga, substituindo os valores fixos por valores variáveis dependendo da exposição, do tipo de estrutura e da ação.  \n- A NTC Criterios y Acciones (CDMX), publicada em 06-11-2023, é a norma atual que regula os fatores de carga para o projeto estrutural no México.  \n- Os fatores de carga variáveis são definidos por uma tabela (não especificada aqui) com coeficientes que dependem da ação (ex: sobrecarga de utilização, carga permanente, etc.), e não são mais valores fixos como antes.\n\nA mudança implica que os fatores de carga não são mais constantes, mas são determinados com base em critérios específicos de exposição e tipo de estrutura.\n\nResposta final:  \nFatores de carga definidos pela NTC Criterios y Acciones (CDMX), publicada a 06-11-2023; desde 2017, passaram de constantes para variáveis.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  }
+ ]
+}

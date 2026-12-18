@@ -1,0 +1,13 @@
+PASS primeira utilização: ecrã de definir palavra-passe 
+PASS palavras-passe diferentes recusadas 
+PASS palavra-passe definida e sessão aberta (UI) 
+PASS vista Operação carrega dados reais depois do login 
+PASS vista original (Visão geral) funciona pela sessão, sem a chave do núcleo ● Offline
+PASS vista Segurança 
+PASS alterar palavra-passe pela dashboard 
+PASS após logout volta a pedir autenticação 
+PASS palavra-passe antiga recusada na UI 
+PASS login com a nova palavra-passe 
+PASS sem erros JS []
+11/11
+rc=0

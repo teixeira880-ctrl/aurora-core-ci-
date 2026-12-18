@@ -1,0 +1,9 @@
+pytest (ops/fase0 ops/regressao deploy/porteiro ops/test_stair_engine_cp.py) em 66fee1a, 4 execuções:
+1) 1 failed, 32 passed — ops/fase0/test_exame.py::test_cifra_manifesto_e_abertura_controlada: o texto cifrado (base64 Fernet) continha por acaso a sequência b'Viga'; teste intermitente, não é fuga de texto claro
+2) 1 failed, 32 passed, 2 warnings in 2.13s
+3) 33 passed, 2 warnings in 2.11s
+4) 33 passed, 2 warnings in 2.09s
+
+Diagnóstico do teste intermitente (executor, 11/12): em 40 execuções de exame.criar, o ficheiro exame_reservado.enc tem 2 559 372 bytes, todos do alfabeto base64 url-safe (0 bytes fora dele).
+A probabilidade de "Viga" aparecer por acaso numa sequência aleatória desse tamanho é ~ L/64^4 ≈ 0,15 por execução; observado 4/40.
+Conclusão: falso positivo do teste (a verificação "texto claro ausente" deve decifrar ou procurar fora do alfabeto base64), não fuga de dados. Não alterado: código do colaborador; reportado em CHECKPOINT.md.

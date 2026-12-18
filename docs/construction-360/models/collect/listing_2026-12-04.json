@@ -1,0 +1,1442 @@
+{
+ "Qwen/Qwen3-4B-Instruct-2507": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 17200741,
+  "likes": 1058
+ },
+ "Qwen/Qwen3-14B": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 13211598,
+  "likes": 551
+ },
+ "Qwen/Qwen3-0.6B": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 12643068,
+  "likes": 1844
+ },
+ "Qwen/Qwen2.5-7B-Instruct": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 5428717,
+  "likes": 1600
+ },
+ "Qwen/Qwen3-8B": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 5363812,
+  "likes": 1550
+ },
+ "openai/gpt-oss-20b": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 5330788,
+  "likes": 5276
+ },
+ "dphn/dolphin-2.9.1-yi-1.5-34b": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 4836278,
+  "likes": 70
+ },
+ "Qwen/Qwen2.5-1.5B-Instruct": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 4277263,
+  "likes": 906
+ },
+ "Qwen/Qwen3-32B": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 4092476,
+  "likes": 762
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 3334923,
+  "likes": 762
+ },
+ "Qwen/Qwen3-4B": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 3181247,
+  "likes": 759
+ },
+ "nvidia/Qwen3.6-35B-A3B-NVFP4": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 3090883,
+  "likes": 642
+ },
+ "Qwen/Qwen3-1.7B": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 2345565,
+  "likes": 625
+ },
+ "openai/gpt-oss-120b": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 2124267,
+  "likes": 5459
+ },
+ "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1914214,
+  "likes": 1353
+ },
+ "Qwen/Qwen3-4B-Instruct-2507-FP8": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1881991,
+  "likes": 84
+ },
+ "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1837632,
+  "likes": 2089
+ },
+ "farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1799862,
+  "likes": 9
+ },
+ "Qwen/Qwen3-14B-AWQ": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1783976,
+  "likes": 77
+ },
+ "nvidia/Gemma-4-26B-A4B-NVFP4": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1754008,
+  "likes": 177
+ },
+ "Qwen/Qwen2.5-Coder-7B-Instruct": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1631591,
+  "likes": 869
+ },
+ "Qwen/Qwen3-14B-FP8": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1448466,
+  "likes": 53
+ },
+ "OsaurusAI/Diplodocus-preview-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1372176,
+  "likes": 2
+ },
+ "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1369609,
+  "likes": 965
+ },
+ "Qwen/Qwen2.5-0.5B": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1329070,
+  "likes": 487
+ },
+ "distilbert/distilgpt2": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1317695,
+  "likes": 657
+ },
+ "Qwen/Qwen2.5-Coder-14B-Instruct": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1312765,
+  "likes": 213
+ },
+ "EleutherAI/pythia-160m": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1260852,
+  "likes": 50
+ },
+ "prism-ml/Ternary-Bonsai-2-27B-gguf": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1243522,
+  "likes": 3003
+ },
+ "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1225804,
+  "likes": 1214
+ },
+ "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1145533,
+  "likes": 138
+ },
+ "Qwen/Qwen2.5-7B-Instruct-AWQ": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1125480,
+  "likes": 53
+ },
+ "HuggingFaceTB/SmolLM2-135M": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1124966,
+  "likes": 273
+ },
+ "openbmb/MiniCPM5-2B": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1043062,
+  "likes": 1396
+ },
+ "Qwen/Qwen3-30B-A3B": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1027175,
+  "likes": 975
+ },
+ "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 1019732,
+  "likes": 234
+ },
+ "peculiar-ragdoll/Sharp-Spark-X2.5-4B-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 976036,
+  "likes": 152
+ },
+ "XHToken/Spark-X2.6-4B-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 966709,
+  "likes": 325
+ },
+ "prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 962541,
+  "likes": 1197
+ },
+ "prism-ml/Ternary-Bonsai-27B-mlx-2bit": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 957998,
+  "likes": 211
+ },
+ "prism-ml/Bonsai-27B-mlx-1bit": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 951060,
+  "likes": 279
+ },
+ "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 945180,
+  "likes": 294
+ },
+ "Qwen/Qwen2.5-1.5B-Instruct-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 935441,
+  "likes": 219
+ },
+ "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 925288,
+  "likes": 3
+ },
+ "Qwen/Qwen3-4B-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 919686,
+  "likes": 227
+ },
+ "TinyLlama/TinyLlama-1.1B-Chat-v1.0": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 917585,
+  "likes": 1912
+ },
+ "Qwen/Qwen3-8B-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 880452,
+  "likes": 420
+ },
+ "mistralai/Mistral-7B-Instruct-v0.2": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 861257,
+  "likes": 3203
+ },
+ "HuggingFaceTB/SmolLM2-135M-Instruct": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 835355,
+  "likes": 474
+ },
+ "Qwen/Qwen2.5-32B-Instruct-AWQ": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 778459,
+  "likes": 103
+ },
+ "openbmb/MiniCPM5-2B-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 776836,
+  "likes": 385
+ },
+ "llamafactory/tiny-random-Llama-3": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 771957,
+  "likes": 4
+ },
+ "Qwen/Qwen3-1.7B-Base": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 741932,
+  "likes": 93
+ },
+ "OBLITERATUS/Qwen3.8-27B-OBLITERATED": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 716352,
+  "likes": 1736
+ },
+ "Qwen/Qwen3-30B-A3B-Instruct-2507": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 716047,
+  "likes": 847
+ },
+ "Qwen/Qwen2.5-32B-Instruct": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 712642,
+  "likes": 369
+ },
+ "Qwen/Qwen3-8B-Base": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 707233,
+  "likes": 147
+ },
+ "Qwen/Qwen2.5-14B-Instruct-AWQ": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 670064,
+  "likes": 39
+ },
+ "InternScience/Sage-A1.5-Q8_0-GGUF": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 659779,
+  "likes": 17
+ },
+ "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ": {
+  "license": "apache-2.0",
+  "task": "text-generation",
+  "downloads": 657207,
+  "likes": 28
+ },
+ "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 8197885,
+  "likes": 1228
+ },
+ "Qwen/Qwen3.8-27B-FP8": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 6351370,
+  "likes": 970
+ },
+ "Qwen/Qwen3.5-9B": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 5354462,
+  "likes": 2396
+ },
+ "unsloth/gemma-4-26B-A4B-it-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 5271584,
+  "likes": 1351
+ },
+ "unsloth/Inkling-2-Mini-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 5151924,
+  "likes": 1781
+ },
+ "google/gemma-4-31B-it": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 5096160,
+  "likes": 4436
+ },
+ "Qwen/Qwen3.5-2B": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 4854633,
+  "likes": 502
+ },
+ "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 4645610,
+  "likes": 2517
+ },
+ "Qwen/Qwen3.8-27B": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 4634656,
+  "likes": 20941
+ },
+ "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 4121037,
+  "likes": 1048
+ },
+ "google/gemma-4-26B-A4B-it": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 4009658,
+  "likes": 1799
+ },
+ "Qwen/Qwen3-VL-8B-Instruct": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 3831491,
+  "likes": 1230
+ },
+ "Qwen/Qwen2.5-VL-7B-Instruct": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 3632602,
+  "likes": 1739
+ },
+ "unsloth/Qwen3.6-35B-A3B-MTP-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 3301079,
+  "likes": 1071
+ },
+ "cdiamond/Qwen3.8-27B-iMatrix-NVFP4-MTP-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 3055562,
+  "likes": 40
+ },
+ "Qwen/Qwen3.5-4B": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 3014678,
+  "likes": 1284
+ },
+ "Qwen/Qwen3.6-35B-A3B": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2994542,
+  "likes": 3188
+ },
+ "Qwen/Qwen3-VL-8B-Instruct-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2954137,
+  "likes": 224
+ },
+ "unsloth/Qwen3.5-9B-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2706223,
+  "likes": 1142
+ },
+ "Qwen/Qwen3.6-35B-A3B-FP8": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2479830,
+  "likes": 416
+ },
+ "byteshape/Qwen3.8-27B-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2352260,
+  "likes": 218
+ },
+ "lmstudio-community/Qwen3.8-27B-MLX-4bit": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2343890,
+  "likes": 117
+ },
+ "vikhyatk/moondream2": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2219895,
+  "likes": 1442
+ },
+ "prism-ml/Ternary-Bonsai-2-9B-gguf": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2215004,
+  "likes": 233
+ },
+ "turintech/gemma-4-E2B-it-Artemis-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2192426,
+  "likes": 19
+ },
+ "lmstudio-community/Qwen3.8-27B-MLX-6bit": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2191408,
+  "likes": 31
+ },
+ "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2189876,
+  "likes": 157
+ },
+ "lmstudio-community/Qwen3.8-27B-MLX-8bit": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2189499,
+  "likes": 47
+ },
+ "lmstudio-community/Qwen3.8-27B-MLX-5bit": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2161854,
+  "likes": 7
+ },
+ "unsloth/gemma-4-12b-it-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2157184,
+  "likes": 988
+ },
+ "prism-ml/Ternary-Bonsai-2-2B-gguf": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2083964,
+  "likes": 64
+ },
+ "Qwen/Qwen3.6-27B": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2050140,
+  "likes": 2343
+ },
+ "unsloth/Qwen3.6-35B-A3B-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2029988,
+  "likes": 1853
+ },
+ "AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2029583,
+  "likes": 1123
+ },
+ "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 2016937,
+  "likes": 3544
+ },
+ "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1942947,
+  "likes": 1893
+ },
+ "Qwen/Qwen3.5-0.8B": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1811347,
+  "likes": 864
+ },
+ "migtissera/Tess-4.5-27B-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1722375,
+  "likes": 77
+ },
+ "turintech/gemma-4-E4B-it-Artemis-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1705012,
+  "likes": 19
+ },
+ "unsloth/Qwen3.5-4B-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1704051,
+  "likes": 619
+ },
+ "HuggingFaceTB/SmolVLM2-500M-Video-Instruct": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1591464,
+  "likes": 201
+ },
+ "peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1520126,
+  "likes": 253
+ },
+ "turintech/Qwen3.5-4B-Artemis-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1457916,
+  "likes": 12
+ },
+ "Qwen/Qwen3-VL-4B-Instruct": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1456342,
+  "likes": 536
+ },
+ "turintech/Qwen3.5-9B-Artemis-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1448052,
+  "likes": 11
+ },
+ "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1399741,
+  "likes": 4182
+ },
+ "Qwen/Qwen3.5-27B": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1378321,
+  "likes": 1089
+ },
+ "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1289041,
+  "likes": 2596
+ },
+ "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1287573,
+  "likes": 2444
+ },
+ "mlx-community/Qwen3.8-27B-4bit": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1260578,
+  "likes": 262
+ },
+ "ggml-org/Qwen3.8-27B-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1116671,
+  "likes": 160
+ },
+ "cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1112851,
+  "likes": 99
+ },
+ "Qwen/Qwen3-VL-2B-Instruct": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1054943,
+  "likes": 509
+ },
+ "DavidAU/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1028107,
+  "likes": 319
+ },
+ "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1015124,
+  "likes": 224
+ },
+ "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 1011571,
+  "likes": 644
+ },
+ "turintech/Qwen3.5-2B-Artemis-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 995191,
+  "likes": 14
+ },
+ "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 957902,
+  "likes": 578
+ },
+ "unsloth/gemma-4-E2B-it-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 950264,
+  "likes": 375
+ },
+ "Jackrong/Qwopus3.8-27B-Flash-V2-GGUF": {
+  "license": "apache-2.0",
+  "task": "image-text-to-text",
+  "downloads": 942846,
+  "likes": 79
+ },
+ "openai-community/gpt2": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 30883591,
+  "likes": 3780
+ },
+ "deepseek-ai/DeepSeek-V3.2": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 13545816,
+  "likes": 1521
+ },
+ "ornith-ai/Ornith-1.5-9B-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 4977204,
+  "likes": 1582
+ },
+ "ornith-ai/Ornith-1.5-35B-A3B-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 3758785,
+  "likes": 1075
+ },
+ "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 2696248,
+  "likes": 632
+ },
+ "peasantsmith/GLM-5.3-Flash-Maya-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 2083954,
+  "likes": 137
+ },
+ "deepseek-ai/DeepSeek-R1": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 1888902,
+  "likes": 13711
+ },
+ "ornith-ai/Ornith-1.0-9B-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 1798975,
+  "likes": 685
+ },
+ "openai-community/gpt2-large": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 1397652,
+  "likes": 367
+ },
+ "ornith-ai/Ornith-1.0-35B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 1173888,
+  "likes": 506
+ },
+ "ornith-ai/Ornith-1.5-397B-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 1150057,
+  "likes": 80
+ },
+ "unsloth/Ornith-1.5-122B-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 1120252,
+  "likes": 118
+ },
+ "ornith-ai/Ornith-1.0-35B-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 1096152,
+  "likes": 1054
+ },
+ "ornith-ai/Ornith-1.5-35B-A3B-NVFP4": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 1045479,
+  "likes": 91
+ },
+ "zai-org/GLM-4.7-Flash": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 1014305,
+  "likes": 1860
+ },
+ "zai-org/GLM-5.2": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 911647,
+  "likes": 5106
+ },
+ "deepseek-ai/DeepSeek-V4-Flash-0731": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 865580,
+  "likes": 3984
+ },
+ "ornith-ai/Ornith-1.5-122B-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 856138,
+  "likes": 92
+ },
+ "ornith-ai/Ornith-1.5-9B-NVFP4": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 847557,
+  "likes": 40
+ },
+ "deepseek-ai/DeepSeek-V4-Flash": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 826645,
+  "likes": 2344
+ },
+ "unsloth/GLM-5.3-Flash-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 782568,
+  "likes": 537
+ },
+ "ornith-ai/Ornith-1.0-9B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 737176,
+  "likes": 563
+ },
+ "ornith-ai/Ornith-1.5-9B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 639839,
+  "likes": 453
+ },
+ "rinna/japanese-gpt-neox-small": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 633694,
+  "likes": 15
+ },
+ "ornith-ai/Ornith-1.5-35B-A3B-FP8": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 595855,
+  "likes": 62
+ },
+ "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 590087,
+  "likes": 1651
+ },
+ "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 573110,
+  "likes": 1104
+ },
+ "ornith-ai/Ornith-1.5-397B-NVFP4": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 557886,
+  "likes": 47
+ },
+ "erwanf/gpt2-mini": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 549846,
+  "likes": 8
+ },
+ "ornith-ai/Ornith-1.5-122B-FP8": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 508638,
+  "likes": 34
+ },
+ "antirez/deepseek-v4-gguf": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 506619,
+  "likes": 479
+ },
+ "unsloth/Ornith-1.0-9B-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 498802,
+  "likes": 66
+ },
+ "ornith-ai/Ornith-1.5-397B-FP8": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 468187,
+  "likes": 42
+ },
+ "rapid-mlx/Ling-3.0-tiny-MLX-4bit": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 461386,
+  "likes": 10
+ },
+ "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 451530,
+  "likes": 1636
+ },
+ "ornith-ai/Ornith-1.5-35B-A3B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 400958,
+  "likes": 833
+ },
+ "prem-research/DeepSeek-V4-Flash-0731-abliterated": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 383797,
+  "likes": 11
+ },
+ "deepseek-ai/DeepSeek-V3.1": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 375474,
+  "likes": 835
+ },
+ "zai-org/GLM-4.5-Air": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 375242,
+  "likes": 648
+ },
+ "ornith-ai/Ornith-1.5-397B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 371265,
+  "likes": 133
+ },
+ "cyankiwi/Ornith-1.0-9B-AWQ-INT4": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 356604,
+  "likes": 1
+ },
+ "OBLITERATUS/Ornith-1.5-9B-OBLITERATED": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 356565,
+  "likes": 90
+ },
+ "ornith-ai/Ornith-1.5-122B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 343458,
+  "likes": 243
+ },
+ "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 319970,
+  "likes": 145
+ },
+ "microsoft/Phi-3-mini-4k-instruct": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 304180,
+  "likes": 1481
+ },
+ "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 302502,
+  "likes": 938
+ },
+ "microsoft/Phi-4-mini-instruct": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 300316,
+  "likes": 889
+ },
+ "unsloth/GLM-4.7-Flash-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 277139,
+  "likes": 750
+ },
+ "bloomer010/Ling-3.0-tiny-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 262234,
+  "likes": 122
+ },
+ "AtomicChat/Ling-3.0-flash-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 257153,
+  "likes": 68
+ },
+ "huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 252235,
+  "likes": 246
+ },
+ "deepseek-ai/DeepSeek-V4-Pro": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 241906,
+  "likes": 5636
+ },
+ "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 229850,
+  "likes": 623
+ },
+ "ornith-ai/Ornith-1.0-397B-FP8": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 221827,
+  "likes": 81
+ },
+ "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 207710,
+  "likes": 43
+ },
+ "TokenTinkerer/Cyber-Tiel-Coder-35B-A3B-MTP-TTQ-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 202659,
+  "likes": 6
+ },
+ "lmstudio-community/DeepSeek-R1-0528-Qwen3-8B-MLX-4bit": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 195323,
+  "likes": 20
+ },
+ "orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 191869,
+  "likes": 531
+ },
+ "microsoft/phi-2": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 190051,
+  "likes": 3476
+ },
+ "ornith-ai/Ornith-1.0-35B-FP8": {
+  "license": "mit",
+  "task": "text-generation",
+  "downloads": 185833,
+  "likes": 83
+ },
+ "microsoft/Florence-2-base": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 20748420,
+  "likes": 421
+ },
+ "zai-org/GLM-5.3-Flash": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 5644729,
+  "likes": 3227
+ },
+ "baidu/Unlimited-OCR": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 5007649,
+  "likes": 4942
+ },
+ "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 1965380,
+  "likes": 352
+ },
+ "deepseek-ai/DeepSeek-OCR": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 1901935,
+  "likes": 3349
+ },
+ "unsloth/DeepSeek-V4.1-Flash-1017-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 1177963,
+  "likes": 433
+ },
+ "OpenGVLab/InternVL2-1B": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 1068281,
+  "likes": 84
+ },
+ "peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-GGUF-MTP": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 1054904,
+  "likes": 426
+ },
+ "deepseek-ai/DeepSeek-V4.1-Flash": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 667337,
+  "likes": 4944
+ },
+ "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 586301,
+  "likes": 257
+ },
+ "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 549434,
+  "likes": 5300
+ },
+ "baidu/Unlimited-OCR-2": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 517882,
+  "likes": 711
+ },
+ "MBZUAI/AIN": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 471992,
+  "likes": 27
+ },
+ "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 347079,
+  "likes": 436
+ },
+ "microsoft/Phi-3.5-vision-instruct": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 274765,
+  "likes": 739
+ },
+ "Salesforce/blip2-opt-2.7b": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 253346,
+  "likes": 448
+ },
+ "microsoft/Florence-2-large": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 249617,
+  "likes": 1863
+ },
+ "OpenGVLab/InternVL2_5-4B-MPO": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 245348,
+  "likes": 18
+ },
+ "microsoft/Florence-2-base-ft": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 223154,
+  "likes": 147
+ },
+ "BoldingBuilds/GLM-5.3-Flash-Uncensored-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 196907,
+  "likes": 5
+ },
+ "dots-studio/dots.ocr": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 182411,
+  "likes": 1338
+ },
+ "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 176045,
+  "likes": 294
+ },
+ "aipib/Florence-2-VQAJP2": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 151271,
+  "likes": 1
+ },
+ "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 144456,
+  "likes": 482
+ },
+ "bartowski/LingSante-3.1-air-VL-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 135395,
+  "likes": 9
+ },
+ "florence-community/Florence-2-large": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 124886,
+  "likes": 8
+ },
+ "bartowski/Ling-3.2-air-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 122101,
+  "likes": 23
+ },
+ "bartowski/deepreinforce-ai_Ornith-1.0-397B-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 119999,
+  "likes": 26
+ },
+ "kindlingai/glm-5.3-flash-exlr8-k2-k3-k4": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 112744,
+  "likes": 5
+ },
+ "OpenGVLab/InternVL2-2B": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 110270,
+  "likes": 83
+ },
+ "nvidia/DeepSeek-V4.1-Flash-1017-NVFP4": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 83077,
+  "likes": 181
+ },
+ "zai-org/GLM-4.6V-Flash": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 74625,
+  "likes": 635
+ },
+ "dealignai/Ornith-1.5-35B-A3B-UNCENSORED-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 68081,
+  "likes": 57
+ },
+ "unsloth/GLM-4.6V-Flash-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 62911,
+  "likes": 128
+ },
+ "dots-studio/dots.mocr": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 58491,
+  "likes": 204
+ },
+ "huihui-ai/Huihui-DeepSeek-V4-Flash-Vision-Exp-abliterated-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 57980,
+  "likes": 39
+ },
+ "florence-community/Florence-2-base": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 57364,
+  "likes": 5
+ },
+ "OpenGVLab/Mini-InternVL-Chat-2B-V1-5": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 51927,
+  "likes": 74
+ },
+ "GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 49087,
+  "likes": 14
+ },
+ "bartowski/Ornith-1.5-9B-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 48201,
+  "likes": 18
+ },
+ "lmstudio-community/GLM-4.6V-Flash-MLX-4bit": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 47114,
+  "likes": 3
+ },
+ "lmstudio-community/GLM-4.6V-Flash-MLX-8bit": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 46591,
+  "likes": 1
+ },
+ "lmstudio-community/GLM-4.6V-Flash-MLX-6bit": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 46034,
+  "likes": 0
+ },
+ "zai-org/GLM-5.3-Flash-BF16": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 45526,
+  "likes": 92
+ },
+ "peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 41619,
+  "likes": 165
+ },
+ "nvidia/GLM-5.3-Flash-NVFP4": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 41505,
+  "likes": 191
+ },
+ "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 41341,
+  "likes": 709
+ },
+ "bartowski/Ornith-1.5-35B-A3B-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 40147,
+  "likes": 54
+ },
+ "pfeifferj/GLM-5.3-Flash-GSQ-RCO-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 37474,
+  "likes": 36
+ },
+ "pfeifferj/DeepSeek-V4.1-Flash-GSQ-RCO-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 35812,
+  "likes": 22
+ },
+ "Ali0044/Qalam_Net_V2": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 35653,
+  "likes": 1
+ },
+ "icecubetr/DeepSeek-V4.1-Flash-1017-dsx-2.6bit": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 35301,
+  "likes": 4
+ },
+ "bertholomus/DeepSeek-V4.1-Flash-1017-EXL3-2.5bpw": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 33669,
+  "likes": 4
+ },
+ "Jundot/GLM-5.3-Flash-oQ4e-mtp": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 33428,
+  "likes": 13
+ },
+ "AtomicChat/Ornith-1.5-35B-A3B-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 33168,
+  "likes": 71
+ },
+ "zai-org/GLM-4.1V-9B-Thinking": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 32960,
+  "likes": 791
+ },
+ "Adolphsson/DeepSeek-V4.1-Flash-1017-UNCENSORED-MTP-Maya-Q4-K-IQ4-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 32292,
+  "likes": 7
+ },
+ "microsoft/Florence-2-large-ft": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 31592,
+  "likes": 393
+ },
+ "AtomicChat/Ornith-1.5-9B-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 31542,
+  "likes": 83
+ },
+ "alesha-pro/GLM-5.3-Flash-abliterated-Maya-M-GGUF": {
+  "license": "mit",
+  "task": "image-text-to-text",
+  "downloads": 28431,
+  "likes": 16
+ }
+}

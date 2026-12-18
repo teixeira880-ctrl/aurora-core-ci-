@@ -1,0 +1,1402 @@
+{
+ "_doc": "Aurora Construction Benchmark - Phase III additions (new engines, DXF analysis, contradictory data, incomplete documents, design errors, covered specialties, complex geometry, ambiguous units, budget with two VAT rates). Multidisciplinary chaining has no dedicated case here: it is exercised by tests/test_omega_flow_v2.py. Expected values derived by hand (derivation), independently of the engine code. Synthetic only: real cases = 0; real cases enter only via contributions.py (authorisation, anonymisation, other validator). Not a comparison with any other system.",
+ "version": "0.3.0",
+ "split": "evaluation",
+ "cases": [
+  {
+   "id": "B3-EW-001",
+   "type": "earthworks",
+   "origin": "synthetic",
+   "capability": "construction.earthworks.volumes",
+   "input": {
+    "items": [
+     {
+      "id": "v",
+      "kind": "trench",
+      "use": "excavation",
+      "length": {
+       "value": "15",
+       "unit": "m"
+      },
+      "width": {
+       "value": "0.5",
+       "unit": "m"
+      },
+      "depth": {
+       "value": "1.4",
+       "unit": "m"
+      },
+      "working_space": {
+       "value": "0",
+       "unit": "m"
+      },
+      "sides": {
+       "vertical": true
+      }
+     },
+     {
+      "id": "c",
+      "kind": "pit",
+      "use": "excavation",
+      "length": {
+       "value": "4",
+       "unit": "m"
+      },
+      "width": {
+       "value": "3",
+       "unit": "m"
+      },
+      "depth": {
+       "value": "1.5",
+       "unit": "m"
+      },
+      "working_space": {
+       "value": "0",
+       "unit": "m"
+      },
+      "sides": {
+       "vertical": true
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    ],
+    "factors": {
+     "swell_pct": {
+      "value": "20",
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "items.0.volume_m3": "10.500000",
+     "items.1.volume_m3": "18.000000",
+     "totals.excavation_loose_m3": "34.200000"
+    }
+   },
+   "derivation": "vala 15 x 0,5 x 1,4 = 10,5; poço vertical 4 x 3 x 1,5 = 18; (10,5 + 18) x 1,2 = 34,2"
+  },
+  {
+   "id": "B3-EW-002",
+   "type": "earthworks",
+   "origin": "synthetic",
+   "capability": "construction.earthworks.volumes",
+   "input": {
+    "items": [
+     {
+      "id": "s",
+      "kind": "sections",
+      "use": "excavation",
+      "method": "average_end_area",
+      "sections": [
+       {
+        "chainage": "0",
+        "area_m2": "3"
+       },
+       {
+        "chainage": "20",
+        "area_m2": "5"
+       },
+       {
+        "chainage": "30",
+        "area_m2": "1"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "totals.excavation_bank_m3": "110.000000"
+    }
+   },
+   "derivation": "20 x (3+5)/2 + 10 x (5+1)/2 = 80 + 30"
+  },
+  {
+   "id": "B3-EW-003",
+   "type": "incomplete_document",
+   "origin": "synthetic",
+   "capability": "construction.earthworks.volumes",
+   "input": {
+    "items": [
+     {
+      "id": "c",
+      "kind": "pit",
+      "use": "excavation",
+      "length": {
+       "value": "4",
+       "unit": "m"
+      },
+      "width": {
+       "value": "3",
+       "unit": "m"
+      },
+      "depth": {
+       "value": "1.5",
+       "unit": "m"
+      },
+      "sides": {
+       "vertical": true
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "missing_working_space"
+   },
+   "derivation": "espaço de trabalho não declarado: nunca assumido"
+  },
+  {
+   "id": "B3-FW-001",
+   "type": "formwork",
+   "origin": "synthetic",
+   "capability": "construction.formwork.contact_area",
+   "input": {
+    "elements": [
+     {
+      "id": "L",
+      "a": {
+       "value": "5",
+       "unit": "m"
+      },
+      "b": {
+       "value": "4",
+       "unit": "m"
+      },
+      "h": {
+       "value": "0.2",
+       "unit": "m"
+      },
+      "count": 1,
+      "formed": {
+       "sides_along_a": 2,
+       "sides_along_b": 2,
+       "bottom": 1,
+       "top": 0
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "elements.0.area_m2": "23.600000",
+     "total_contact_m2": "23.600000"
+    }
+   },
+   "derivation": "fundo 5 x 4 = 20; bordos 2 x 5 x 0,2 + 2 x 4 x 0,2 = 3,6"
+  },
+  {
+   "id": "B3-FW-002",
+   "type": "incomplete_document",
+   "origin": "synthetic",
+   "capability": "construction.formwork.contact_area",
+   "input": {
+    "elements": [
+     {
+      "id": "P",
+      "a": {
+       "value": "0.3",
+       "unit": "m"
+      },
+      "b": {
+       "value": "0.3",
+       "unit": "m"
+      },
+      "h": {
+       "value": "3",
+       "unit": "m"
+      },
+      "count": 4
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "missing_formed_faces"
+   },
+   "derivation": "faces cofradas não declaradas"
+  },
+  {
+   "id": "B3-RB-001",
+   "type": "rebar",
+   "origin": "synthetic",
+   "capability": "construction.rebar.schedule",
+   "input": {
+    "waste_pct": "0",
+    "bars": [
+     {
+      "mark": "A",
+      "diameter": {
+       "value": "16",
+       "unit": "mm"
+      },
+      "count": 6,
+      "members": 1,
+      "cut_length": {
+       "value": "5.5",
+       "source": {
+        "kind": "document",
+        "reference": "bench"
+       },
+       "unit": "m"
+      }
+     }
+    ],
+    "stock": {
+     "length": {
+      "value": "12",
+      "unit": "m"
+     }
+    },
+    "mass": {
+     "per_m": {
+      "16": {
+       "value": "1.578",
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       }
+      }
+     }
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "total_mass_kg": "52.074000",
+     "marks.0.stock_bars": 3
+    }
+   },
+   "derivation": "6 x 5,5 = 33 m x 1,578 = 52,074 kg; 2 peças por varão de 12 m -> 3 varões"
+  },
+  {
+   "id": "B3-RB-002",
+   "type": "abstention_missing_data",
+   "origin": "synthetic",
+   "capability": "construction.rebar.schedule",
+   "input": {
+    "waste_pct": "0",
+    "bars": [
+     {
+      "mark": "A",
+      "diameter": {
+       "value": "16",
+       "unit": "mm"
+      },
+      "count": 6,
+      "members": 1,
+      "cut_length": {
+       "value": "5.5",
+       "source": {
+        "kind": "document",
+        "reference": "bench"
+       },
+       "unit": "m"
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "missing_fields"
+   },
+   "derivation": "sem base de massa: o contrato exige o campo mass e o pipeline abstém-se antes do motor (o motor recusaria com missing_mass_basis, ver tests/test_omega_p3_engines.py)"
+  },
+  {
+   "id": "B3-NW-001",
+   "type": "services_networks",
+   "origin": "synthetic",
+   "capability": "construction.networks.linear",
+   "input": {
+    "waste_pct": "0",
+    "systems": [
+     {
+      "id": "AQ",
+      "kind": "pipe",
+      "routes": [
+       {
+        "id": "r",
+        "unit": "m",
+        "points": [
+         [
+          0,
+          0,
+          0
+         ],
+         [
+          4,
+          0,
+          0
+         ],
+         [
+          4,
+          0,
+          3
+         ]
+        ]
+       }
+      ],
+      "stock": {
+       "length": {
+        "value": "3",
+        "unit": "m"
+       },
+       "joins_allowed": true
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "systems.0.net_length_m": "7.000000",
+     "systems.0.stock.bars": 3
+    }
+   },
+   "derivation": "4 + 3 = 7 m; 7/3 = 2,33 -> 3 varas"
+  },
+  {
+   "id": "B3-NW-002",
+   "type": "design_error",
+   "origin": "synthetic",
+   "capability": "construction.networks.linear",
+   "input": {
+    "waste_pct": "0",
+    "systems": [
+     {
+      "id": "C",
+      "kind": "cable",
+      "routes": [
+       {
+        "id": "c",
+        "segments": [
+         {
+          "value": "150",
+          "unit": "m"
+         }
+        ]
+       }
+      ],
+      "drum": {
+       "length": {
+        "value": "100",
+        "unit": "m"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "circuit_longer_than_drum"
+   },
+   "derivation": "circuito de 150 m numa bobina de 100 m"
+  },
+  {
+   "id": "B3-OP-001",
+   "type": "openings_joinery",
+   "origin": "synthetic",
+   "capability": "construction.openings.schedule",
+   "input": {
+    "items": [
+     {
+      "id": "P",
+      "kind": "door",
+      "width": {
+       "value": "0.9",
+       "unit": "m"
+      },
+      "height": {
+       "value": "2.1",
+       "unit": "m"
+      },
+      "count": 2,
+      "frame": {
+       "sides": 3
+      },
+      "source": {
+       "kind": "manufacturer_datasheet",
+       "reference": "ficha FICTÍCIA (bench)"
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "totals.frame_m": "10.200000"
+    }
+   },
+   "derivation": "(2 x 2,1 + 0,9) x 2 = 10,2 m"
+  },
+  {
+   "id": "B3-CO-001",
+   "type": "insulation_boards",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "surfaces": [
+     {
+      "id": "f",
+      "kind": "area",
+      "gross_m2": "50",
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    ],
+    "layers": [
+     {
+      "id": "iso",
+      "target": "surface:f",
+      "waste_pct": "0",
+      "product": {
+       "name": "placa isolamento",
+       "coats": 1,
+       "pack": {
+        "size": "1",
+        "unit": "u"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       },
+       "sheet": {
+        "unit": "u",
+        "width": {
+         "value": "1.2",
+         "unit": "m"
+        },
+        "length": {
+         "value": "0.6",
+         "unit": "m"
+        },
+        "side_lap": {
+         "value": "0",
+         "unit": "m"
+        },
+        "end_lap": {
+         "value": "0",
+         "unit": "m"
+        },
+        "source": {
+         "kind": "manufacturer_datasheet",
+         "reference": "ficha FICTÍCIA (bench)"
+        }
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.declared_rate.value": "0.720000",
+     "layers.0.packs": 70
+    }
+   },
+   "derivation": "placa 1,2 x 0,6 = 0,72 m²; 50/0,72 = 69,4 -> 70"
+  },
+  {
+   "id": "B3-CO-002",
+   "type": "waterproofing",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "surfaces": [
+     {
+      "id": "t",
+      "kind": "area",
+      "gross_m2": "40",
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    ],
+    "layers": [
+     {
+      "id": "mem",
+      "target": "surface:t",
+      "waste_pct": "0",
+      "product": {
+       "name": "membrana",
+       "coats": 1,
+       "pack": {
+        "size": "1",
+        "unit": "rolo"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       },
+       "sheet": {
+        "unit": "rolo",
+        "width": {
+         "value": "1",
+         "unit": "m"
+        },
+        "length": {
+         "value": "10",
+         "unit": "m"
+        },
+        "side_lap": {
+         "value": "10",
+         "unit": "cm"
+        },
+        "end_lap": {
+         "value": "15",
+         "unit": "cm"
+        },
+        "source": {
+         "kind": "manufacturer_datasheet",
+         "reference": "ficha FICTÍCIA (bench)"
+        }
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.declared_rate.value": "8.865000",
+     "layers.0.packs": 5
+    }
+   },
+   "derivation": "0,9 x 9,85 = 8,865 m²/rolo; 40/8,865 = 4,51 -> 5"
+  },
+  {
+   "id": "B3-CO-003",
+   "type": "mortars_renders",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "surfaces": [
+     {
+      "id": "r",
+      "kind": "area",
+      "gross_m2": "20",
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    ],
+    "layers": [
+     {
+      "id": "reb",
+      "target": "surface:r",
+      "waste_pct": "0",
+      "product": {
+       "name": "reboco",
+       "rate": {
+        "value": "1.5",
+        "unit": "kg/m2/mm"
+       },
+       "rate_basis": "per_m2_per_mm",
+       "thickness": {
+        "value": "15",
+        "unit": "mm"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "25",
+        "unit": "kg"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.packs": 18
+    }
+   },
+   "derivation": "20 x 1,5 x 15 = 450 kg / 25 = 18 sacos"
+  },
+  {
+   "id": "B3-DXA-001",
+   "type": "plan_analysis",
+   "origin": "synthetic",
+   "capability": "plans.dxf.analysis",
+   "input": {
+    "dxf_text": {
+     "$fixture": "plan_analysis_mm.dxf"
+    },
+    "layer_roles": {
+     "A-MURO": "wall",
+     "A-AREA": "room",
+     "A-TEXTO": "label",
+     "A-PORTA": "door",
+     "A-JANELA": "window",
+     "A-COTA": "dimension"
+    },
+    "wall_thickness": {
+     "min": {
+      "value": "50",
+      "unit": "mm"
+     },
+     "max": {
+      "value": "400",
+      "unit": "mm"
+     }
+    },
+    "snap_tolerance": {
+     "value": "1",
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "candidates.rooms.0.area_m2": "21.280000",
+     "candidates.rooms.0.label": "SALA",
+     "candidates.openings.0.width_m": "0.800000",
+     "measurement_authorized": false
+    }
+   },
+   "derivation": "SALA 3,8 x 5,6 = 21,28 m²; porta com bloco de 800 mm"
+  },
+  {
+   "id": "B3-DXA-002",
+   "type": "contradictory_data",
+   "origin": "synthetic",
+   "capability": "plans.dxf.analysis",
+   "input": {
+    "dxf_text": {
+     "$fixture": "plan_analysis_mm.dxf"
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "unit_checks.dimension_text_contradictions": [
+      "C0"
+     ]
+    }
+   },
+   "derivation": "cota com texto '3.90' sobre geometria de 3,70 m (fixture)"
+  },
+  {
+   "id": "B3-DXA-003",
+   "type": "design_error",
+   "origin": "synthetic",
+   "capability": "plans.dxf.analysis",
+   "input": {
+    "dxf_text": {
+     "$fixture": "plan_analysis_mm.dxf"
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "unit_checks.display_scale_errors": [
+      "D0"
+     ]
+    }
+   },
+   "derivation": "estilo de cota com DIMLFAC 100 num desenho em mm: mostra 10000 para 0,1 m"
+  },
+  {
+   "id": "B3-DXA-004",
+   "type": "abstention_invalid",
+   "origin": "synthetic",
+   "capability": "plans.dxf.analysis",
+   "input": {
+    "dxf_text": {
+     "$fixture": "plan_analysis_mm.dxf"
+    },
+    "layer_roles": {
+     "NAO-EXISTE": "wall"
+    }
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "invalid_layer_roles"
+   },
+   "derivation": "papel atribuído a uma camada inexistente"
+  },
+  {
+   "id": "B3-GEO-001",
+   "type": "complex_geometry",
+   "origin": "synthetic",
+   "capability": "construction.room.measurements",
+   "input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "8",
+       "0"
+      ],
+      [
+       "8",
+       "3"
+      ],
+      [
+       "5",
+       "3"
+      ],
+      [
+       "5",
+       "6"
+      ],
+      [
+       "0",
+       "6"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2.5",
+     "unit": "m"
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "quantities.floor_area_m2": "39.000000",
+     "quantities.walls_gross_m2": "70.000000"
+    }
+   },
+   "derivation": "L: 8 x 3 + 5 x 3 = 39 m²; perímetro 8+3+3+3+5+6 = 28 m x 2,5 = 70 m²"
+  },
+  {
+   "id": "B3-UNI-001",
+   "type": "ambiguous_units",
+   "origin": "synthetic",
+   "capability": "construction.room.measurements",
+   "input": {
+    "floor": {
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "380",
+       "0"
+      ],
+      [
+       "380",
+       "560"
+      ],
+      [
+       "0",
+       "560"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2.6",
+     "unit": "m"
+    }
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "unit_missing"
+   },
+   "derivation": "cotas 380 x 560 sem unidade: não se assume cm nem mm"
+  },
+  {
+   "id": "B3-UNI-002",
+   "type": "ambiguous_units",
+   "origin": "synthetic",
+   "capability": "construction.room.measurements",
+   "input": {
+    "floor": {
+     "unit": "ft",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "12",
+       "0"
+      ],
+      [
+       "12",
+       "10"
+      ],
+      [
+       "0",
+       "10"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2.6",
+     "unit": "m"
+    }
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "unit_unknown"
+   },
+   "derivation": "unidade fora do conjunto métrico aceite: recusa em vez de conversão implícita"
+  },
+  {
+   "id": "B3-CO-004",
+   "type": "ceilings",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.5",
+      "unit": "m"
+     }
+    },
+    "room_source": {
+     "kind": "document",
+     "reference": "bench"
+    },
+    "deduction_rule": "none",
+    "layers": [
+     {
+      "id": "teto",
+      "target": "ceiling",
+      "waste_pct": "0",
+      "product": {
+       "name": "teto",
+       "rate": {
+        "value": "10",
+        "unit": "m2/l"
+       },
+       "coats": 2,
+       "pack": {
+        "size": "5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.target_quantity": "20.000000",
+     "layers.0.packs": 1
+    }
+   },
+   "derivation": "teto 5 x 4 = 20 m² x 2 demãos / 10 = 4 l -> 1 lata de 5 l"
+  },
+  {
+   "id": "B3-CO-005",
+   "type": "floors",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.5",
+      "unit": "m"
+     }
+    },
+    "room_source": {
+     "kind": "document",
+     "reference": "bench"
+    },
+    "deduction_rule": "none",
+    "layers": [
+     {
+      "id": "piso",
+      "target": "floor",
+      "waste_pct": "10",
+      "product": {
+       "name": "piso",
+       "rate": {
+        "value": "1",
+        "unit": "m2/m2"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "2.2",
+        "unit": "m2"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.packs": 10
+    }
+   },
+   "derivation": "20 m² x 1,10 = 22 m² / 2,2 m² por caixa = 10"
+  },
+  {
+   "id": "B3-CO-006",
+   "type": "drywall_boards",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "surfaces": [
+     {
+      "id": "div",
+      "kind": "area",
+      "gross_m2": "31.2",
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    ],
+    "layers": [
+     {
+      "id": "gc",
+      "target": "surface:div",
+      "waste_pct": "0",
+      "product": {
+       "name": "placa gesso cartonado",
+       "coats": 1,
+       "pack": {
+        "size": "1",
+        "unit": "u"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       },
+       "sheet": {
+        "unit": "u",
+        "width": {
+         "value": "1.2",
+         "unit": "m"
+        },
+        "length": {
+         "value": "2.6",
+         "unit": "m"
+        },
+        "side_lap": {
+         "value": "0",
+         "unit": "m"
+        },
+        "end_lap": {
+         "value": "0",
+         "unit": "m"
+        },
+        "source": {
+         "kind": "manufacturer_datasheet",
+         "reference": "ficha FICTÍCIA (bench)"
+        }
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.declared_rate.value": "3.120000",
+     "layers.0.packs": 10
+    }
+   },
+   "derivation": "placa 1,2 x 2,6 = 3,12 m²; 31,2 / 3,12 = 10"
+  },
+  {
+   "id": "B3-CO-007",
+   "type": "facades",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "surfaces": [
+     {
+      "id": "fach",
+      "kind": "area",
+      "gross_m2": "120",
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    ],
+    "layers": [
+     {
+      "id": "painel",
+      "target": "surface:fach",
+      "waste_pct": "0",
+      "product": {
+       "name": "painel de fachada",
+       "coats": 1,
+       "pack": {
+        "size": "1",
+        "unit": "u"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       },
+       "sheet": {
+        "unit": "u",
+        "width": {
+         "value": "1.25",
+         "unit": "m"
+        },
+        "length": {
+         "value": "3",
+         "unit": "m"
+        },
+        "side_lap": {
+         "value": "0",
+         "unit": "m"
+        },
+        "end_lap": {
+         "value": "0",
+         "unit": "m"
+        },
+        "source": {
+         "kind": "manufacturer_datasheet",
+         "reference": "ficha FICTÍCIA (bench)"
+        }
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.packs": 32
+    }
+   },
+   "derivation": "painel 1,25 x 3 = 3,75 m²; 120 / 3,75 = 32"
+  },
+  {
+   "id": "B3-BUD-001",
+   "type": "budget",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.5",
+      "unit": "m"
+     }
+    },
+    "room_source": {
+     "kind": "document",
+     "reference": "bench"
+    },
+    "deduction_rule": "none",
+    "layers": [
+     {
+      "id": "teto",
+      "target": "ceiling",
+      "waste_pct": "0",
+      "product": {
+       "name": "teto",
+       "rate": {
+        "value": "10",
+        "unit": "m2/l"
+       },
+       "coats": 2,
+       "pack": {
+        "size": "5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       }
+      }
+     },
+     {
+      "id": "piso",
+      "target": "floor",
+      "waste_pct": "10",
+      "product": {
+       "name": "piso",
+       "rate": {
+        "value": "1",
+        "unit": "m2/m2"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "2.2",
+        "unit": "m2"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "ficha FICTÍCIA (bench)"
+       }
+      }
+     }
+    ],
+    "pricing": {
+     "currency": "EUR",
+     "lines": {
+      "teto": {
+       "unit_price": "30",
+       "vat_pct": "23"
+      },
+      "piso": {
+       "unit_price": "25.50",
+       "vat_pct": "6"
+      }
+     }
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "quote.totals.ht": "285.00",
+     "quote.totals.vat": "22.20",
+     "quote.totals.ttc": "307.20"
+    }
+   },
+   "derivation": "teto 1 x 30 = 30,00 (IVA 23 % = 6,90); piso 10 x 25,50 = 255,00 (IVA 6 % = 15,30); HT 285,00; IVA 22,20; TTC 307,20"
+  },
+  {
+   "id": "B3-EW-004",
+   "type": "fill",
+   "origin": "synthetic",
+   "capability": "construction.earthworks.volumes",
+   "input": {
+    "items": [
+     {
+      "id": "a",
+      "kind": "sections",
+      "use": "fill",
+      "method": "average_end_area",
+      "sections": [
+       {
+        "chainage": "0",
+        "area_m2": "2"
+       },
+       {
+        "chainage": "10",
+        "area_m2": "2"
+       }
+      ]
+     }
+    ],
+    "factors": {
+     "bank_per_compacted": {
+      "value": "1.1",
+      "source": {
+       "kind": "document",
+       "reference": "bench"
+      }
+     }
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "totals.fill_bank_needed_m3": "22.000000"
+    }
+   },
+   "derivation": "aterro compactado 10 x 2 = 20 m³ x 1,1 = 22 m³ em banco"
+  },
+  {
+   "id": "B3-NW-003",
+   "type": "ducts",
+   "origin": "synthetic",
+   "capability": "construction.networks.linear",
+   "input": {
+    "waste_pct": "0",
+    "systems": [
+     {
+      "id": "D",
+      "kind": "duct",
+      "routes": [
+       {
+        "id": "d",
+        "segments": [
+         {
+          "value": "12",
+          "unit": "m"
+         }
+        ]
+       }
+      ],
+      "section": {
+       "shape": "rect",
+       "width": {
+        "value": "0.5",
+        "unit": "m"
+       },
+       "height": {
+        "value": "0.25",
+        "unit": "m"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "systems.0.surface_m2": "18.000000"
+    }
+   },
+   "derivation": "perímetro 2 x (0,5 + 0,25) = 1,5 m x 12 m = 18 m²"
+  },
+  {
+   "id": "B3-OP-002",
+   "type": "glass",
+   "origin": "synthetic",
+   "capability": "construction.openings.schedule",
+   "input": {
+    "items": [
+     {
+      "id": "J",
+      "kind": "window",
+      "width": {
+       "value": "1",
+       "unit": "m"
+      },
+      "height": {
+       "value": "1.2",
+       "unit": "m"
+      },
+      "count": 2,
+      "source": {
+       "kind": "manufacturer_datasheet",
+       "reference": "ficha FICTÍCIA (bench)"
+      },
+      "glazing": {
+       "columns": 1,
+       "rows": 1,
+       "frame_deduction": {
+        "width": {
+         "value": "0.1",
+         "unit": "m"
+        },
+        "height": {
+         "value": "0.1",
+         "unit": "m"
+        },
+        "source": {
+         "kind": "manufacturer_datasheet",
+         "reference": "ficha FICTÍCIA (bench)"
+        }
+       },
+       "glass": {
+        "thickness_mm": "6",
+        "mass_per_m2_per_mm": {
+         "value": "2.5",
+         "source": {
+          "kind": "manufacturer_datasheet",
+          "reference": "ficha FICTÍCIA (bench)"
+         }
+        }
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "items.0.glazing.area_m2": "1.980000",
+     "items.0.glazing.mass_kg": "29.700000"
+    }
+   },
+   "derivation": "vidro 0,9 x 1,1 = 0,99 m² x 2 = 1,98 m²; 6 mm x 2,5 = 15 kg/m² -> 29,7 kg"
+  }
+ ]
+}

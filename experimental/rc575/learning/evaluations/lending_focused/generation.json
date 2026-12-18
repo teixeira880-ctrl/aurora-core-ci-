@@ -1,0 +1,9 @@
+{
+  "profile": "function-level contracts",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "response_format": "json",
+  "stage": "checkout",
+  "status": "rejected_by_python_parser",
+  "diagnostic": "split numeric literal in a length comparison",
+  "http_checks_run": 0
+}

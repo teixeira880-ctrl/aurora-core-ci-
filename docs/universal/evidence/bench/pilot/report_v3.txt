@@ -1,0 +1,16 @@
+arm            suite             n    acc  wilson95      unprs  err trnc   med_s    tok
+direct-fast    arc_challenge    20  0.700  [0.481,0.855]     0    0    0    1.63    4.5
+direct-fast    gsm8k            20  0.550  [0.342,0.742]     1    0    2   20.38  227.4
+direct-fast    humaneval        20  0.600  [0.387,0.781]     0    0    0   14.13  152.8
+direct-fast    mbpp             20  0.700  [0.481,0.855]     0    0    0    5.23   45.0
+direct-fast    mmlu             20  0.700  [0.481,0.855]     0    0    0    1.77    3.3
+direct-pro     arc_challenge    20  0.850  [0.640,0.948]     0    0    5    4.02   14.7
+direct-pro     gsm8k            20  0.900  [0.699,0.972]     0    0    0    21.3  154.8
+direct-pro     humaneval        19  0.895  [0.686,0.971]     0    0    0   29.57  194.3
+direct-pro     mbpp             20  0.700  [0.481,0.855]     0    0    0    5.77   36.6
+direct-pro     mmlu             20  0.650  [0.433,0.819]     0    0    9    6.57   14.6
+paired arc_challenge direct-fast vs direct-pro: n=20 only_a=1 only_b=4 McNemar p=0.3750
+paired gsm8k         direct-fast vs direct-pro: n=20 only_a=0 only_b=7 McNemar p=0.0156
+paired humaneval     direct-fast vs direct-pro: n=19 only_a=0 only_b=6 McNemar p=0.0312
+paired mbpp          direct-fast vs direct-pro: n=20 only_a=3 only_b=3 McNemar p=1.0000
+paired mmlu          direct-fast vs direct-pro: n=20 only_a=3 only_b=2 McNemar p=1.0000

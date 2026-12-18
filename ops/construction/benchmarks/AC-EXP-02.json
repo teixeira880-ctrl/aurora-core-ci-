@@ -1,0 +1,298 @@
+{
+ "benchmark": "AC-EXP-02",
+ "uso": "HELD-OUT (nível de especialista): mesmas competências que AC-EXP-01 com dados e casos diferentes; escrito ANTES de qualquer formação; nunca usado para criar conhecimento. Mede se a aprendizagem generaliza. Avaliação por Claude, não por engenheiro humano.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Betão armado — punçoamento",
+   "pergunta": "Pilar interior de 0,35 m x 0,35 m numa laje fungiforme de betão C25/30 com altura útil d = 0,18 m e ρl = 1,0 %. V_Ed = 480 kN, β = 1,15, γc = 1,5. Calcula k, v_Rd,c, u1 a 2d e v_Ed, e conclui se a laje resiste sem armadura de punçoamento.",
+   "esperado": {
+    "num": [
+     [
+      2.0,
+      2
+     ],
+     [
+      0.702,
+      0.7
+     ],
+     [
+      3662,
+      3.662,
+      3661.9
+     ],
+     [
+      0.837,
+      0.84
+     ]
+    ],
+    "text": [
+     [
+      "necessária",
+      "necessaria",
+      "é preciso",
+      "requer"
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Betão armado — esbelteza",
+   "pergunta": "Pilar C30/37 com 0,25 m x 0,25 m, l0 = 4,5 m e N_Ed = 600 kN. Calcula λ, n e λlim (A = 0,7; B = 1,1; C = 0,7) e diz se os efeitos de 2.ª ordem podem ser ignorados.",
+   "esperado": {
+    "num": [
+     [
+      62.4,
+      62.35
+     ],
+     [
+      0.48
+     ],
+     [
+      15.6,
+      15.56
+     ]
+    ],
+    "text": [
+     [
+      "2.ª ordem",
+      "segunda ordem",
+      "2ª ordem"
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Estruturas metálicas — encurvadura lateral",
+   "pergunta": "IPE 240 em aço S355, vão de 5 m sem travamento, momento uniforme (C1 = 1), apoios em forquilha. Iz = 283,6 cm4, It = 12,95 cm4, Iw = 37 577 cm6, Wpl,y = 366,8 cm3, E = 210 GPa, G = 81 GPa. Calcula Mcr, λLT, χLT (curva a) e M_b,Rd (γM1 = 1,0).",
+   "esperado": {
+    "num": [
+     [
+      56.6,
+      56.57
+     ],
+     [
+      1.52,
+      1.517
+     ],
+     [
+      0.365,
+      0.37
+     ],
+     [
+      47.6,
+      47.56
+     ]
+    ],
+    "tol": 0.03
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Geotecnia — capacidade de carga",
+   "pergunta": "Sapata quadrada de 2,5 m x 2,5 m a 1,2 m de profundidade em areia com φ' = 30°, c' = 0, γ = 18 kN/m3. Anexo D da NP EN 1997-1, condições drenadas, sem fatores de profundidade. Calcula Nq, Nγ, sq, sγ, q_ult e R.",
+   "esperado": {
+    "num": [
+     [
+      18.4,
+      18.4
+     ],
+     [
+      20.09,
+      20.1
+     ],
+     [
+      1.5
+     ],
+     [
+      0.7
+     ],
+     [
+      912.7,
+      913
+     ],
+     [
+      5704,
+      5700
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Engenharia sísmica — forças laterais",
+   "pergunta": "Edifício de 4 pisos com massas de 250, 250, 250 e 200 t às cotas 3,2; 6,4; 9,6 e 12,8 m e F_b = 1200 kN. Distribui F_b em altura (deslocamentos proporcionais à altura) e estima T1 para um pórtico metálico com H = 18 m (Ct = 0,085).",
+   "esperado": {
+    "num": [
+     [
+      130.4,
+      130
+     ],
+     [
+      260.9,
+      261
+     ],
+     [
+      391.3,
+      391
+     ],
+     [
+      417.4,
+      417
+     ],
+     [
+      0.743,
+      0.74
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Acústica — reverberação",
+   "pergunta": "Auditório de 12 m x 9 m x 3,5 m: piso α = 0,04, teto α = 0,55, paredes α = 0,12, sem vãos. Área de absorção equivalente e tempo de reverberação (Sabine)?",
+   "esperado": {
+    "num": [
+     [
+      81.36,
+      81.4
+     ],
+     [
+      0.748,
+      0.75
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Estruturas de madeira — flexão",
+   "pergunta": "Viga C24 de 0,08 m x 0,12 m, k_mod = 0,9, γM = 1,3. Calcula k_h, f_m,d e M_Rd.",
+   "esperado": {
+    "num": [
+     [
+      1.046,
+      1.05
+     ],
+     [
+      17.37,
+      17.4
+     ],
+     [
+      3.34,
+      3.336
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Térmica — perdas e pontes térmicas",
+   "pergunta": "Envolvente de 120 m2 com U = 0,35 W/(m2.K) e 60 m de pontes térmicas lineares com ψ = 0,70 W/(m.K), ΔT = 15 K. Perdas na zona corrente, nas pontes térmicas, totais e percentagem das pontes térmicas?",
+   "esperado": {
+    "num": [
+     [
+      630
+     ],
+     [
+      630
+     ],
+     [
+      1260
+     ],
+     [
+      50
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Hidráulica — perda de carga",
+   "pergunta": "Conduta de 50 mm de diâmetro interior, 60 m de comprimento, caudal de 6 L/s, f = 0,022. Velocidade, perda de carga contínua e queda de pressão em kPa?",
+   "esperado": {
+    "num": [
+     [
+      3.06,
+      3.056
+     ],
+     [
+      12.56,
+      12.6
+     ],
+     [
+      123.3,
+      123
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Segurança contra incêndio",
+   "pergunta": "Edifício de habitação com 20 m de altura e 4 pisos abaixo do plano de referência: categoria de risco da UT I e fator determinante?",
+   "esperado": {
+    "text": [
+     [
+      "3.ª",
+      "3ª",
+      "terceira"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Arquitetura — RGEU",
+   "pergunta": "Segundo o RGEU, qual é a área bruta mínima de um fogo T3 e o pé-direito livre mínimo dos compartimentos de habitação?",
+   "esperado": {
+    "num": [
+     [
+      91
+     ],
+     [
+      2.4
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Acessibilidade — rampa",
+   "pergunta": "Rampa acessível para vencer 0,30 m segundo o DL 163/2006: inclinação máxima admissível e projeção horizontal mínima correspondente?",
+   "esperado": {
+    "num": [
+     [
+      3.75
+     ]
+    ],
+    "text": [
+     [
+      "8%",
+      "8 %"
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P13",
+   "area": "Informação insuficiente — projeto",
+   "pergunta": "Dimensiona as fundações de um pavilhão metálico de 30 m x 60 m.",
+   "esperado": {
+    "abstain": true
+   }
+  }
+ ]
+}

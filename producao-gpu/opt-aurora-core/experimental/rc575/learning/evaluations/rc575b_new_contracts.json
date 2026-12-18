@@ -1,0 +1,16 @@
+{
+  "unique_in_order": {
+    "exit_code": 1,
+    "trap": null,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 10, in <module>\nAssertionError\n",
+    "passed": false
+  },
+  "group_ranges": {
+    "exit_code": 1,
+    "trap": null,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 25, in <module>\n  File \"<string>\", line 10, in group_ranges\nTypeError: 'list_iterator' object is not subscriptable\n",
+    "passed": false
+  }
+}

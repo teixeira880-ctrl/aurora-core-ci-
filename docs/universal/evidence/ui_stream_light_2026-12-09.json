@@ -1,0 +1,17 @@
+{
+ "checks": {
+  "stream_first_text_ms": 631,
+  "stream_distinct_lengths": 226,
+  "stream_progressive": true,
+  "second_answer": "47.",
+  "regenerate_shows_2_of_2": true,
+  "edited_answer": "42.",
+  "branch_switch_back": true,
+  "search_hits": 1,
+  "search_miss": 0,
+  "after_cancel_status": "geração interrompida",
+  "after_cancel_ai_messages": 1,
+  "after_cancel_marked_interrupted": 1
+ },
+ "console_errors": []
+}

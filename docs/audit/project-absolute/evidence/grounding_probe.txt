@@ -1,0 +1,8 @@
+'espessura 18 mm, area 240 m2' 18 -> grounded = True | thickness_cm=18 lido de 18 mm (erro x10)
+'laje de 240 m2 e 18 cm' 240 -> grounded = True | troca de papeis: thickness=240, area=18
+'laje de 240 m2 e 18 cm' 18 -> grounded = True | idem
+'area 1.240,5 m2' 1240.5 -> grounded = False | formato PT com separador de milhar
+'area 1.240,5 m2' 1.2405 -> grounded = False | numero fantasma derivado do mesmo texto
+'area 1.240,5 m2' 240.5 -> grounded = False | outro numero fantasma
+numbers(): [Decimal('1.240'), Decimal('2'), Decimal('5')]
+intent chat w/ numbers: chat

@@ -1,0 +1,72 @@
+{
+ "benchmark_version": "0.1.0",
+ "cases": 9,
+ "passed": 9,
+ "by_type": {
+  "abstention_ambiguous": "1/1",
+  "abstention_invalid": "1/1",
+  "abstention_missing_data": "1/1",
+  "budget": "1/1",
+  "measurement": "2/2",
+  "quantities": "1/1",
+  "refusal": "1/1",
+  "unit_trap": "1/1"
+ },
+ "rows": [
+  {
+   "id": "B-M-001",
+   "type": "measurement",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-M-002",
+   "type": "measurement",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-Q-001",
+   "type": "quantities",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-B-001",
+   "type": "budget",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-A-001",
+   "type": "abstention_missing_data",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-A-002",
+   "type": "abstention_ambiguous",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-A-003",
+   "type": "unit_trap",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-A-004",
+   "type": "abstention_invalid",
+   "passed": true,
+   "failures": []
+  },
+  {
+   "id": "B-R-001",
+   "type": "refusal",
+   "passed": true,
+   "failures": []
+  }
+ ],
+ "scope": "deterministic engines through omega_pipeline; no model inference; not a comparison with any other system"
+}

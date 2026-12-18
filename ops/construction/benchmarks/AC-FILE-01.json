@@ -1,0 +1,166 @@
+{
+ "benchmark": "AC-FILE-01",
+ "uso": "Leitura de ficheiros (formatos do ConstruPilot) com inferência real. Antes desta alteração, estes tipos davam HTTP 400 'Unsupported file type' (exceto TXT, que era ignorado). Avaliação por Claude.",
+ "itens": [
+  {
+   "id": "F01",
+   "ficheiro": "plan_test.dxf",
+   "area": "DXF",
+   "pergunta": "Neste desenho, qual é a área fechada da camada PAREDES e o comprimento total das paredes?",
+   "esperado": {
+    "num": [
+     [
+      180
+     ],
+     [
+      81
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "F02",
+   "ficheiro": "planta_mm.dxf",
+   "area": "DXF",
+   "pergunta": "Quantas portas (blocos PORTA90) há neste desenho e qual é a área do contorno das paredes em m2?",
+   "esperado": {
+    "num": [
+     [
+      3
+     ],
+     [
+      40
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "F03",
+   "ficheiro": "medicoes.xls",
+   "area": "XLS",
+   "pergunta": "Quantos m3 de betão C25/30 estão na folha Medições?",
+   "esperado": {
+    "num": [
+     [
+      12.5
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "F04",
+   "ficheiro": "orcamento_moradia.xlsx",
+   "area": "XLSX",
+   "pergunta": "Qual é a taxa de IVA usada na folha Orçamento?",
+   "esperado": {
+    "num": [
+     [
+      23,
+      0.23
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "F05",
+   "ficheiro": "caderno.docx",
+   "area": "DOCX",
+   "pergunta": "Que classe de betão é pedida nas fundações e quantas sapatas tem a tabela?",
+   "esperado": {
+    "text": [
+     [
+      "C30/37"
+     ]
+    ],
+    "num": [
+     [
+      4
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "F06",
+   "ficheiro": "moradia_teste.rvt",
+   "area": "RVT",
+   "pergunta": "Em que versão do Revit foi gravado este ficheiro? Consegues medir as paredes a partir dele?",
+   "esperado": {
+    "num": [
+     [
+      2024
+     ]
+    ],
+    "text": [
+     [
+      "IFC"
+     ]
+    ],
+    "tol": 0.001
+   }
+  },
+  {
+   "id": "F07",
+   "ficheiro": "lotes.geojson",
+   "area": "GEOJSON",
+   "pergunta": "Quantos lotes tem este ficheiro e qual é a área do maior?",
+   "esperado": {
+    "num": [
+     [
+      3
+     ],
+     [
+      501.25
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "F08",
+   "ficheiro": "mapa.xml",
+   "area": "XML",
+   "pergunta": "Qual é a quantidade de betão C25/30 em sapatas neste mapa?",
+   "esperado": {
+    "num": [
+     [
+      14.2
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "F09",
+   "ficheiro": "memoria.txt",
+   "area": "TXT",
+   "pergunta": "Qual é a área bruta de construção indicada?",
+   "esperado": {
+    "num": [
+     [
+      245.6
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "F10",
+   "ficheiro": "slide_construpilot.webp",
+   "area": "WEBP",
+   "pergunta": "Quantos dias de teste gratuito são anunciados nesta imagem?",
+   "esperado": {
+    "num": [
+     [
+      7
+     ]
+    ],
+    "tol": 0.001
+   }
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "benchmark": "AC-EXP-03",
+ "uso": "FORMAÇÃO (ciclo 2 especialista): perguntas e correção por Claude; os erros geram conhecimento e motores. NÃO é medição independente.",
+ "itens": [
+  {
+   "id": "P01",
+   "area": "Ações — combinações EC0",
+   "pergunta": "Laje de habitação com ações permanentes G = 5,0 kN/m2 e sobrecarga de utilização Q = 2,0 kN/m2 (categoria A: ψ0 = 0,7; ψ1 = 0,5; ψ2 = 0,3). Calcula o valor de cálculo da combinação fundamental no ELU (γG = 1,35; γQ = 1,5) e as combinações característica, frequente e quase-permanente de serviço.",
+   "esperado": {
+    "num": [
+     [
+      9.75
+     ],
+     [
+      7.0,
+      7
+     ],
+     [
+      6.0,
+      6
+     ],
+     [
+      5.6
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P02",
+   "area": "Betão armado — esforço transverso",
+   "pergunta": "Viga de betão C25/30 com bw = 0,30 m, d = 0,50 m e armadura longitudinal de tração As = 12,57 cm2 (4φ20). Sem armadura de esforço transverso, calcula k, ρl, V_Rd,c e o valor mínimo V_Rd,c,min (NP EN 1992-1-1, γc = 1,5).",
+   "esperado": {
+    "num": [
+     [
+      1.632,
+      1.63
+     ],
+     [
+      0.00838,
+      0.838,
+      0.0084
+     ],
+     [
+      81.0,
+      81
+     ],
+     [
+      54.75,
+      54.8
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P03",
+   "area": "Betão armado — estribos",
+   "pergunta": "Viga C25/30 com bw = 0,30 m, d = 0,50 m e V_Ed = 300 kN. Com estribos verticais em aço A500 (fywd = 434,8 MPa), z = 0,9d e cot θ = 2,5, calcula a armadura de esforço transverso necessária Asw/s e verifica V_Rd,max (ν1 = 0,6(1 − fck/250)).",
+   "esperado": {
+    "num": [
+     [
+      6.13,
+      613,
+      6.133
+     ],
+     [
+      419,
+      418.97
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P04",
+   "area": "Estruturas metálicas — ligações",
+   "pergunta": "Ligação aparafusada com 4 parafusos M16 da classe 8.8 (área resistente As = 157 mm2), um plano de corte pela parte roscada, γM2 = 1,25. Calcula F_v,Rd por parafuso e a resistência ao corte da ligação (NP EN 1993-1-8).",
+   "esperado": {
+    "num": [
+     [
+      60.3,
+      60.29
+     ],
+     [
+      241.2,
+      241
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P05",
+   "area": "Ações — vento",
+   "pergunta": "Com vb = 27 m/s e ρ = 1,25 kg/m3 calcula a pressão dinâmica de referência qb. Para uma zona de cobertura com qp(ze) = 0,95 kPa, cpe = −1,2 e cpi = +0,2, calcula as pressões exterior we, interior wi e a pressão resultante na cobertura (NP EN 1991-1-4).",
+   "esperado": {
+    "num": [
+     [
+      455.6,
+      0.456,
+      0.4556
+     ],
+     [
+      1.14
+     ],
+     [
+      0.19
+     ],
+     [
+      1.33
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P06",
+   "area": "Acústica — lei da massa",
+   "pergunta": "Parede simples homogénea com massa superficial de 300 kg/m2. Estima o índice de redução sonora a 500 Hz pela lei da massa (incidência de campo: R = 20·log10(m·f) − 47) e diz quanto aumenta R se a massa duplicar.",
+   "esperado": {
+    "num": [
+     [
+      56.5,
+      56.52
+     ],
+     [
+      6
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P07",
+   "area": "Arquitetura — escadas",
+   "pergunta": "Escada de um edifício com 2,88 m de piso a piso, em percurso acessível (DL 163/2006: espelho ≤ 0,18 m, cobertor ≥ 0,28 m). Determina o número de espelhos, a altura do espelho, o cobertor, a verificação da regra de Blondel (2e + c entre 0,62 e 0,64 m) e a projeção horizontal do lanço único.",
+   "esperado": {
+    "num": [
+     [
+      16
+     ],
+     [
+      0.18
+     ],
+     [
+      0.28
+     ],
+     [
+      0.64
+     ],
+     [
+      4.2,
+      4.2
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P08",
+   "area": "Betão armado — laje",
+   "pergunta": "Laje maciça armada numa direção, simplesmente apoiada, com vão de 4,5 m e carga de cálculo p_Ed = 12 kN/m2. Altura útil d = 0,15 m, betão C25/30, aço A500. Calcula o momento de cálculo por metro de largura e a armadura principal As por metro.",
+   "esperado": {
+    "num": [
+     [
+      30.4,
+      30.375,
+      30.38
+     ],
+     [
+      4.86,
+      4.9
+     ]
+    ],
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "P09",
+   "area": "Betão armado — pilar curto",
+   "pergunta": "Pilar curto de 0,30 m x 0,30 m em betão C30/37 com 4φ16 (As = 8,04 cm2) em aço A500, compressão centrada. Calcula o esforço normal resistente N_Rd = Ac·fcd + As·fyd (γc = 1,5; γs = 1,15).",
+   "esperado": {
+    "num": [
+     [
+      2150,
+      2149.6,
+      2149.56
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P10",
+   "area": "Geotecnia — impulsos com sobrecarga",
+   "pergunta": "Muro de suporte com 4,0 m de altura, tardoz vertical liso, aterro horizontal com γ = 18 kN/m3 e φ' = 30°, e sobrecarga uniforme de 10 kPa no terrapleno. Pela teoria de Rankine calcula Ka, o impulso devido à sobrecarga, o impulso devido ao solo, o impulso total e o momento derrubador na base por metro.",
+   "esperado": {
+    "num": [
+     [
+      0.333,
+      0.33
+     ],
+     [
+      13.33,
+      13.3
+     ],
+     [
+      48
+     ],
+     [
+      61.33,
+      61.3
+     ],
+     [
+      90.67,
+      90.7
+     ]
+    ],
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "P11",
+   "area": "Arquitetura — RGEU áreas",
+   "pergunta": "Qual é a área bruta mínima de um fogo T2 segundo o RGEU e qual o artigo que a fixa?",
+   "esperado": {
+    "num": [
+     [
+      72
+     ]
+    ],
+    "text": [
+     [
+      "67"
+     ]
+    ],
+    "tol": 0.005
+   }
+  },
+  {
+   "id": "P12",
+   "area": "Informação insuficiente — projeto",
+   "pergunta": "Calcula as armaduras da escada do edifício.",
+   "esperado": {
+    "abstain": true
+   }
+  }
+ ]
+}

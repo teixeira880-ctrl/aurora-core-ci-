@@ -1,0 +1,15 @@
+{
+ "ready": true,
+ "stream_events_in_order": true,
+ "deltas_equal_stored_reply": true,
+ "first_token_before_whole_reply": true,
+ "usage_reported": true,
+ "inference_server_aborted": true,
+ "partial_stored_as_cancelled": true,
+ "next_turn_after_cancel": true,
+ "cancelled_turn_not_on_active_path": true,
+ "max_conc_429_during_stream": true,
+ "key_usable_after_stream_closed": true
+}
+{"whole_reply_seconds": 4.75, "stream_first_token_seconds": 0.14, "stream_total_seconds": 7.97, "stream_deltas": 83, "usage": {"prompt_tokens": 17, "completion_tokens": 85, "total_tokens": 102}, "whole_usage": {"prompt_tokens": 17, "completion_tokens": 46, "total_tokens": 63}, "whole_tokens_per_second": 9.7, "stream_tokens_per_second": 10.7, "cancel_after_seconds": 0.51, "adapter_stats_before_after": [{"requests": 3, "streams": 1, "aborted": 3}, {"requests": 3, "streams": 1, "aborted": 4}], "max_conc": {"second": 429, "second_error": "rate_limit_exceeded", "after_close": 200}}
+rc=0

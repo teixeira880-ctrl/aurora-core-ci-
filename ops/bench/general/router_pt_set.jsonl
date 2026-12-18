@@ -1,0 +1,64 @@
+{"id": "pt-code-00", "label": "code", "text": "Como corrijo este erro?\nTraceback (most recent call last):\n  File \"app.py\", line 3"}
+{"id": "pt-code-01", "label": "code", "text": "Escreve uma função em Python que calcule a média de uma lista"}
+{"id": "pt-code-02", "label": "code", "text": "def soma(a, b):\n    return a - b\nporque é que isto dá o resultado errado?"}
+{"id": "pt-code-03", "label": "code", "text": "Que query SQL uso para contar as obras por cliente?"}
+{"id": "pt-code-04", "label": "code", "text": "Tenho um erro de compilação em C++: undefined reference to main"}
+{"id": "pt-code-05", "label": "code", "text": "Como faço um regex que valide um NIF português?"}
+{"id": "pt-code-06", "label": "code", "text": "O meu script em PowerShell não arranca o serviço"}
+{"id": "pt-code-07", "label": "code", "text": "Converte este JSON para CSV em JavaScript"}
+{"id": "pt-code-08", "label": "code", "text": "for i in range(10): print(i) — como faço isto ao contrário?"}
+{"id": "pt-code-09", "label": "code", "text": "Explica-me o que faz este código:\nconst x = arr.map(a => a * 2);"}
+{"id": "pt-code-10", "label": "code", "text": "Como instalo dependências com pip num ambiente virtual?"}
+{"id": "pt-code-11", "label": "code", "text": "Implementa uma classe Python para gerir orçamentos de obra"}
+{"id": "pt-code-12", "label": "code", "text": "Qual é a diferença entre let e const em JavaScript?"}
+{"id": "pt-code-13", "label": "code", "text": "Faz debug a esta função: function f(x) { return x.lenght }"}
+{"id": "pt-code-14", "label": "code", "text": "Como ligo uma API REST em Python com requests?"}
+{"id": "pt-code-15", "label": "code", "text": "Tenho um bug: o ciclo while nunca termina em Java"}
+{"id": "pt-math-00", "label": "math", "text": "Quanto é 17 x 23?"}
+{"id": "pt-math-01", "label": "math", "text": "Quantos m3 de betão preciso para uma laje de 5 m por 4 m com 0,20 m de espessura?"}
+{"id": "pt-math-02", "label": "math", "text": "Se 3 operários fazem uma parede em 6 horas, quantas horas levam 2 operários?"}
+{"id": "pt-math-03", "label": "math", "text": "Calcula 15% de 240 €"}
+{"id": "pt-math-04", "label": "math", "text": "Um terreno tem 1200 m2 e vendo 35% dele. Quantos m2 ficam?"}
+{"id": "pt-math-05", "label": "math", "text": "A Ana comprou 4 sacos de cimento a 6,5 € cada e pagou com 50 €. Quanto recebe de troco?"}
+{"id": "pt-math-06", "label": "math", "text": "Resolve a equação 2x + 7 = 19"}
+{"id": "pt-math-07", "label": "math", "text": "Qual é a média de 12, 15, 18 e 21?"}
+{"id": "pt-math-08", "label": "math", "text": "Quantos azulejos de 30x30 cm cabem numa parede de 3 m por 2,4 m?"}
+{"id": "pt-math-09", "label": "math", "text": "Um carro faz 450 km com 30 litros. Quantos litros gasta aos 100 km?"}
+{"id": "pt-math-10", "label": "math", "text": "Qual a probabilidade de sair um 6 em dois lançamentos de um dado?"}
+{"id": "pt-math-11", "label": "math", "text": "Se o IVA é 23%, qual o preço sem IVA de uma fatura de 615 €?"}
+{"id": "pt-math-12", "label": "math", "text": "Quanto tempo demoro a percorrer 120 km a 80 km/h?"}
+{"id": "pt-math-13", "label": "math", "text": "Divide 1000 € por 3 pessoas e diz quanto sobra em cêntimos"}
+{"id": "pt-math-14", "label": "math", "text": "Qual a área de um círculo com 2 m de raio?"}
+{"id": "pt-math-15", "label": "math", "text": "Quanto é 2 elevado a 10?"}
+{"id": "pt-knowledge-00", "label": "knowledge", "text": "O que é a fotossíntese?"}
+{"id": "pt-knowledge-01", "label": "knowledge", "text": "Quem foi o primeiro rei de Portugal?"}
+{"id": "pt-knowledge-02", "label": "knowledge", "text": "Explica a diferença entre betão C25/30 e C30/37"}
+{"id": "pt-knowledge-03", "label": "knowledge", "text": "Quando terminou a Segunda Guerra Mundial?"}
+{"id": "pt-knowledge-04", "label": "knowledge", "text": "O que diz o Eurocódigo 2 sobre o recobrimento mínimo?"}
+{"id": "pt-knowledge-05", "label": "knowledge", "text": "Onde fica a Serra da Estrela?"}
+{"id": "pt-knowledge-06", "label": "knowledge", "text": "Porque é que o céu é azul?"}
+{"id": "pt-knowledge-07", "label": "knowledge", "text": "O que é a classe energética de uma casa?"}
+{"id": "pt-knowledge-08", "label": "knowledge", "text": "Qual é a função de um pilar numa estrutura?"}
+{"id": "pt-knowledge-09", "label": "knowledge", "text": "Define o que é uma viga de bordadura"}
+{"id": "pt-knowledge-10", "label": "knowledge", "text": "Qual foi a capital de Portugal antes de Lisboa?"}
+{"id": "pt-knowledge-11", "label": "knowledge", "text": "Explica como funciona a pressão atmosférica"}
+{"id": "pt-knowledge-12", "label": "knowledge", "text": "Que gás é absorvido pelas plantas?\nA. Oxigénio\nB. Dióxido de carbono\nC. Azoto\nD. Hélio"}
+{"id": "pt-knowledge-13", "label": "knowledge", "text": "O que são as normas ISO 9001?"}
+{"id": "pt-knowledge-14", "label": "knowledge", "text": "Quem escreveu Os Lusíadas?"}
+{"id": "pt-knowledge-15", "label": "knowledge", "text": "O que significa o código postal 1000-001?"}
+{"id": "pt-chat-00", "label": "chat", "text": "Olá, tudo bem?"}
+{"id": "pt-chat-01", "label": "chat", "text": "Obrigado pela ajuda!"}
+{"id": "pt-chat-02", "label": "chat", "text": "Escreve um poema sobre o mar"}
+{"id": "pt-chat-03", "label": "chat", "text": "Escreve um email ao cliente a pedir desculpa pelo atraso da obra"}
+{"id": "pt-chat-04", "label": "chat", "text": "Resume este parágrafo em duas frases: a reunião correu bem e ficou decidido avançar."}
+{"id": "pt-chat-05", "label": "chat", "text": "Dá-me ideias para o nome de uma empresa de remodelações"}
+{"id": "pt-chat-06", "label": "chat", "text": "Traduz para inglês: amanhã chego às nove"}
+{"id": "pt-chat-07", "label": "chat", "text": "Conta-me uma anedota"}
+{"id": "pt-chat-08", "label": "chat", "text": "Ajuda-me a escrever a apresentação da minha empresa"}
+{"id": "pt-chat-09", "label": "chat", "text": "Vi ontem um programa de televisão sobre arquitetura, gostei muito"}
+{"id": "pt-chat-10", "label": "chat", "text": "Bom dia Aurora!"}
+{"id": "pt-chat-11", "label": "chat", "text": "Reformula esta frase para ficar mais formal: manda-me isso logo"}
+{"id": "pt-chat-12", "label": "chat", "text": "Escreve uma mensagem de parabéns para a minha colega"}
+{"id": "pt-chat-13", "label": "chat", "text": "Preciso de motivação para estudar hoje"}
+{"id": "pt-chat-14", "label": "chat", "text": "Faz uma lista de compras para um jantar de 6 pessoas"}
+{"id": "pt-chat-15", "label": "chat", "text": "A minha turma vai visitar uma obra, o que devo levar?"}

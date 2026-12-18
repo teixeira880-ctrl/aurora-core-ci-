@@ -1,0 +1,1531 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P01",
+   "area": "Amarração EC2",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 74937,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor amarracao_ec2): fbd_mpa = 3,04; lb_rqd_mm = 714,8; lbd_mm = 661,2; lb_min_mm = 214,4; lbd_reduced_mm = 661,2; alpha6 = 1,414; l0_mm = 935,1; l0_min_mm = 303,3; eta1 = 1; eta2 = 1; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Classe de aço: A500 (resistência mínima de 400 MPa, conforme NP EN 1992-1-1)  \n- Betão C30/37 (resistência de 30 MPa à compressão, 37 MPa à tração)  \n- Condições de aderência: boas (fator de aderência = 1,0)  \n- Exposição: ambiente normal (não corrosivo)  \n- Coeficiente de segurança para amarração: 1,0 (em condições ideais)  \n- Fórmula para o comprimento de amarração de referência (lb,rqd):  \n  \\[ l_{b,\\text{rqd}} = \\frac{\\alpha \\cdot \\sigma_{s} \\cdot d}{f_{cd} \\cdot \\eta} \\]  \n  onde:  \n  - \\( \\alpha = 1,414 \\) (fator de forma para aço A500)  \n  - \\( \\sigma_s = 400 \\, \\text{MPa} \\) (resistência do aço A500)  \n  - \\( d = 20 \\, \\text{mm} \\) (diâmetro do varão)  \n  - \\( f_{cd} = \\frac{30}{1,4} = 21,43 \\, \\text{MPa} \\) (resistência de cálculo do betão)  \n  - \\( \\eta = 1 \\) (condições ideais de aderência)  \n\nSubstituição:  \n\\[ l_{b,\\text{rqd}} = \\frac{1,414 \\cdot 400 \\cdot 20}{21,43} = \\frac{113,120}{21,43} = 5,278 \\, \\text{mm} \\]  \n\nErro: valor muito baixo (não é realista).  \n\nRevisão: a fórmula correta para amarração é:  \n\\[ l_{b,\\text{rqd}} = \\frac{d \\cdot \\alpha}{\\eta} \\cdot \\left( \\frac{f_{cd}}{f_{ck}}\n\nResposta final (motor determinístico amarracao_ec2): fbd_mpa = 3,04; lb_rqd_mm = 714,8; lbd_mm = 661,2; lb_min_mm = 214,4; lbd_reduced_mm = 661,2; alpha6 = 1,414; l0_mm = 935,1; l0_min_mm = 303,3; eta1 = 1; eta2 = 1; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "amarracao_ec2",
+   "calc_params": {
+    "diametro_mm": 20,
+    "betao_fck": 30,
+    "aco_fyk": 500,
+    "aderencia": "boa",
+    "as_req_cm2": null,
+    "as_prov_cm2": null,
+    "percentagem_emendada": null
+   },
+   "limitations": [
+    "Valores de amarracao_ec2 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P01",
+   "area": "Amarração EC2",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0075"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55687,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor amarracao_ec2): fbd_mpa = 3,04; lb_rqd_mm = 714,8; lbd_mm = 661,2; lb_min_mm = 214,4; lbd_reduced_mm = 661,2; alpha6 = 1,414; l0_mm = 935,1; l0_min_mm = 303,3; eta1 = 1; eta2 = 1; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Classe de betão: C30/37 → fctd = 2,7 MPa (valor típico para C30/37, conforme NP EN 1992-1-1 §3.2);  \n- Aço A500 → fyd = 400 MPa (valor típico para A500, conforme NP EN 1992-1-1 §3.2);  \n- Boa aderência → η1 = 1 (segundo EC2 §8.4);  \n- Ø = 20 mm;  \n- η2 = 1 (Ø ≤ 32 mm, conforme EC2 §8.7);  \n- Método: Motor amarracao_ec2 (NP EN 1992-1-1 §8.4 e §8.7);  \n- fbd = 2,25·η1·η2·fctd;  \n- lb,rqd = (Ø/4)·(fyd/fbd).\n\nCálculo:  \nfbd = 2,25 × 1 × 1 × 2,7 = 6,075 MPa  \nlb,rqd = (20/4) × (400 / 6,075) = 5 × 65,91 = 329,55 mm\n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico amarracao_ec2): fbd_mpa = 3,04; lb_rqd_mm = 714,8; lbd_mm = 661,2; lb_min_mm = 214,4; lbd_reduced_mm = 661,2; alpha6 = 1,414; l0_mm = 935,1; l0_min_mm = 303,3; eta1 = 1; eta2 = 1; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "amarracao_ec2",
+   "calc_params": {
+    "diametro_mm": 20,
+    "betao_fck": 30,
+    "aco_fyk": 500,
+    "aderencia": "boa",
+    "as_req_cm2": null,
+    "as_prov_cm2": null,
+    "percentagem_emendada": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (329,6); prevalecem os do motor.",
+    "Valores de amarracao_ec2 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 68578,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Revestimentos: 1,5 kN/m² (valor típico para revestimentos de laje)  \n- Sobrecarga: 2,0 kN/m² (valor típico para uso geral)  \n- Espessura da laje: 0,18 m  \n- Dimensões: lx = 4,5 m (direção curta), ly = 6,0 m (direção longa)  \n- Laje maciça, simplesmente apoiada nos 4 bordos, armada em duas direções  \n- Coeficiente de segurança para cálculo de momento (para laje maciça, em duas direções, com apoio simples, adota-se o valor típico de 1,0 para o momento de cálculo, pois é o valor de projeto para o momento de cálculo em lajes com apoio simples)  \n- Peso próprio da laje: γc × γf × (ρ × h) → assumimos γc = 25 kN/m³ (concreto), γf = 1,35 (fator de segurança para o peso próprio), ρ = 25 kN/m³, h = 0,18 m  \n\nPeso próprio da laje:  \n25 × 0,18 = 4,5 kN/m²  \nAplicando fator de segurança: 1,35 × 4,5 = 6,075 kN/m²  \n\nCarga total (revestimentos + sobrecarga + peso próprio):  \n1,5 + 2,0 + 6,075 = 9,575 kN/m²  \n\nMomento de cálculo a meio vão na direção curta (lx = 4,5 m):  \nPara laje maciça, simplesmente apoiada, em duas direções, o momento de cálculo a meio vão na direção curta é dado por:  \nM = q × (lx)² / 24 × (1 + 0,25 × (ly/lx)²) → fórmula típica para laje com apoio simples em duas direções  \n\nSubstituição:  \nq = 9,575 kN/m²  \nlx = 4,5",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor laje_duas_direcoes não usado: parâmetros que não constam do pedido (apoios).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0076",
+    "ac-ku-0055"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 72187,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Classe de betão: C25/30 (fck = 25 MPa) → fcd = 25/1,4 = 17,86 MPa  \n- Aço: CA 500 → fyk = 500 MPa → fyd = 500/1,15 = 434,8 MPa  \n- Coeficiente de sobrecarga: 1,35 para peso próprio e 1,5 para sobrecarga (EC2 §6.1)  \n- Laje armada em duas direções (lx = 4,5 m, ly = 6,0 m) → ρ = lx/ly = 4,5/6,0 = 0,75 ≥ 0,4 → aplica-se método do ConstruPilot  \n- Coeficientes μx e μy: para lx/ly = 0,75, com método de Pigeaud (BAEL 91 Anexo E3) e validado com ConstruPilot → μx = 0,085, μy = 0,065 (valores típicos para laje retangular com ρ ≥ 0,4)  \n- Peso próprio: 25·0,18 = 4,5 kN/m²  \n- Revestimentos: 1,5 kN/m²  \n- Sobrecarga: 2,0 kN/m²  \n\nCálculo do momento de cálculo a meio vão na direção curta (lx = 4,5 m):  \n\np_Ed = 1,35·(25·0,18 + 1,5) + 1,5·2,0  \np_Ed = 1,35·(4,5 + 1,5) + 3,0 = 1,35·6,0 + 3,0 = 8,1 + 3,0 = 11,1 kN/m²  \n\nM0x = μx·p·lx²  \nM0x = 0,085·11,1·(4,5)²  \nM0x = 0,085·11,1·20,25  \n",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor laje_duas_direcoes não usado: parâmetros que não constam do pedido (apoios).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P03",
+   "area": "Viga contínua",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 73311,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_continua): M_apoios_knm = [0; -67,5; 0]; M_vao_max_knm = [37,97; 37,97]; V_max_knm = [56,25; 56,25]; reacoes_kn = [33,75; 112,5; 33,75]; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Carga uniforme: 15 kN/m (sobrecarga de utilização, assumida como carga distribuída por utilização, conforme NP EN 1991-1-1);  \n- Vãos iguais: 6 m cada (geometria do projeto, não especificada no pedido);  \n- Estrutura de viga contínua com dois vãos iguais (configuração simétrica);  \n- Carga distribuída uniforme (q = 15 kN/m);  \n- Coeficiente de distribuição de momento para viga contínua com dois vãos iguais (usar valores típicos de análise estrutural, conforme métodos clássicos);  \n- Ação de carga aplicada em ambos os vãos (carga uniforme em cada vão);  \n- Não há sobrecarga adicional (exposição, temperatura, etc.);  \n- Material não especificado, assumido como aço (concreto e aço comuns, NP EN 1992-1-1 e NP EN 1993-1-1);  \n- Carga total distribuída (q = 15 kN/m) aplicada em cada vão.\n\nCálculo:  \nPara viga contínua com dois vãos iguais (L = 6 m), carga uniforme q = 15 kN/m, o momento no apoio central (M_apoio) é dado por:  \nM_apoio = (q × L²) / 12 × (4) → para viga contínua simétrica com dois vãos, o momento no apoio central é:  \nM_apo in central = (q × L²) / 12 × 4 = (15 × 6²) / 12 × 4 = (15 × 36) / 12 × 4 = 540 / 12 × 4 = 45 × 4 = 180 kN·m → erro: fórmula incorreta.\n\nCorreção:  \nPara viga contínua com dois vãos iguais, o momento no apoio central é:  \nM_apoio = (q × L²) / 12 ×\n\nResposta final (motor determinístico viga_continua): M_apoios_knm = [0; -67,5; 0]; M_vao_max_knm = [37,97; 37,97]; V_max_knm = [56,25; 56,25]; reacoes_kn = [33,75; 112,5; 33,75]; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "viga_continua",
+   "calc_params": {
+    "vaos": [
+     6,
+     6
+    ],
+    "cargas_kn_m": [
+     15,
+     15
+    ],
+    "cargas_pontuais": null
+   },
+   "limitations": [
+    "Valores de viga_continua calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P03",
+   "area": "Viga contínua",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0077",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 67391,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_continua): M_apoios_knm = [0; -67,5; 0]; M_vao_max_knm = [37,97; 37,97]; V_max_knm = [56,25; 56,25]; reacoes_kn = [33,75; 112,5; 33,75]; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Carga uniforme w = 15 kN/m (carga de utilização, assumida como sobrecarga, sem peso próprio).  \n- Vãos iguais L1 = L2 = 6 m.  \n- Material não especificado → assumido como aço (concreto não relevante para momento e reação).  \n- Carga distribuída uniforme em ambos os vãos → caso clássico de 2 vãos iguais com carga uniforme.  \n- Apoio central é interior → momento no apoio central calculado por equação dos três momentos (Clapeyron).  \n\nFórmula para momento no apoio central (para 2 vãos iguais com carga uniforme):  \nM_B = −w·L²/8  \n\nSubstituição:  \nw = 15 kN/m, L = 6 m  \nM_B = −15 × (6)² / 8 = −15 × 36 / 8 = −540 / 8 = −67,5 kN·m  \n\nReação no apoio central (para 2 vãos iguais com carga uniforme):  \nR_B = 1,25 × w × L  \nR_B = 1,25 × 15 × 6 = 1,25 × 90 = 112,5 kN  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_continua): M_apoios_knm = [0; -67,5; 0]; M_vao_max_knm = [37,97; 37,97]; V_max_knm = [56,25; 56,25]; reacoes_kn = [33,75; 112,5; 33,75]; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "viga_continua",
+   "calc_params": {
+    "vaos": [
+     6,
+     6
+    ],
+    "cargas_kn_m": [
+     15,
+     15
+    ],
+    "cargas_pontuais": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (67,5); prevalecem os do motor.",
+    "Valores de viga_continua calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P04",
+   "area": "Viga contínua",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50235,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_continua): M_apoios_knm = [0; -30; -30; 0]; M_vao_max_knm = [24; 7,5; 24]; V_max_knm = [36; 30; 36]; reacoes_kn = [24; 66; 66; 24]; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Carga distribuída uniforme: 12 kN/m (sobrecarga de utilização, conforme NP EN 1991-1-1, seção 3.2.2, para edifícios com exposição normal).  \n- Vãos iguais: 5 m cada (três vãos, total 15 m).  \n- Estrutura de viga contínua com apoios simples (apóios móveis, sem rigidez de ligação).  \n- Coeficiente de distribuição de momentos para vigas contínuas com três vãos iguais (segundo método de momentos de Bending, com distribuição de momentos por coeficientes típicos).  \n- Coeficientes de momento nos apoios (para viga contínua com três vãos iguais):  \n  - Apoio interior: momento = 0,5 × (carga × vão²) / 12 (para vãos iguais, com distribuição de momentos).  \n\nCálculo:  \nCarga total por vão: 12 kN/m  \nVão: 5 m  \nMomento nos apoios interiores (por método de momentos):  \nM_apoio_interior = 0,5 × (12 × 5²) / 5 = 0,5 × (12 × 25) / 5 = 0,5 × 300 / 5 = 0,5 × 60 = 30 kN·m  \n\nResposta final: M_apoios_interiores = [30; 30] kN·m\n\nResposta final (motor determinístico viga_continua): M_apoios_knm = [0; -30; -30; 0]; M_vao_max_knm = [24; 7,5; 24]; V_max_knm = [36; 30; 36]; reacoes_kn = [24; 66; 66; 24]; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "viga_continua",
+   "calc_params": {
+    "vaos": [
+     5,
+     5,
+     5
+    ],
+    "cargas_kn_m": 12,
+    "cargas_pontuais": null
+   },
+   "limitations": [
+    "Valores de viga_continua calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P04",
+   "area": "Viga contínua",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0077",
+    "ac-ku-0076"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 59139,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_continua): M_apoios_knm = [0; -30; -30; 0]; M_vao_max_knm = [24; 7,5; 24]; V_max_knm = [36; 30; 36]; reacoes_kn = [24; 66; 66; 24]; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Carga distribuída w = 12 kN/m (dado do pedido).  \n- Vãos iguais: L = 5 m cada (dado do pedido).  \n- Estrutura de viga contínua com 3 vãos iguais (caso clássico).  \n- Módulo de rigidez EI constante (condição para aplicação da equação dos três momentos).  \n- Utilização da fórmula clássica para 3 vãos iguais com carga uniforme: M_apoio = −0,1·w·L² (da nota AC-KU-0077).  \n\nCálculo:  \nFórmula: M_apoio = −0,1 × w × L²  \nSubstituição:  \nM_apoio = −0,1 × 12 kN/m × (5 m)²  \nM_apoio = −0,1 × 12 × 25  \nM_apoio = −0,1 × 300  \nM_apoio = −30 kN·m  \n\nComo os apoios interiores são os dois centrais (vãos 1–2 e 2–3), ambos têm o mesmo momento.  \n\nResposta final: M_apoios_interiores = [−30; −30] kN·m\n\nResposta final (motor determinístico viga_continua): M_apoios_knm = [0; -30; -30; 0]; M_vao_max_knm = [24; 7,5; 24]; V_max_knm = [36; 30; 36]; reacoes_kn = [24; 66; 66; 24]; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "viga_continua",
+   "calc_params": {
+    "vaos": [
+     5,
+     5,
+     5
+    ],
+    "cargas_kn_m": 12,
+    "cargas_pontuais": null
+   },
+   "limitations": [
+    "Valores de viga_continua calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P05",
+   "area": "Alvenaria",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 65593,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor alvenaria): area_bruta_m2 = 18; vaos_descontados_m2 = 1,8; area_liquida_m2 = 16,2; unidades_por_m2 = 10; blocos_sem_perdas = 162; perdas_pct = 0; blocos_a_encomendar = 162; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Dimensão do bloco: 50 cm × 20 cm (0,50 m × 0,20 m), com junta de 1 cm (0,01 m) entre blocos.  \n- Área da parede bruta: 6 m × 3 m = 18 m².  \n- Área da janela: 1,5 m × 1,2 m = 1,8 m².  \n- Área líquida: 18 m² – 1,8 m² = 16,2 m².  \n- Área útil por bloco (com junta): (0,50 – 0,01) × (0,20 – 0,01) = 0,49 × 0,19 = 0,0931 m².  \n- Número de blocos por m²: 1 / 0,0931 ≈ 10,74.  \n- Blocos totais: 16,2 m² × 10,74 ≈ 174,1 (arredondado para 174 blocos).  \n\nCálculo detalhado:  \nÁrea bruta = 6 × 3 = 18 m²  \nÁrea da janela = 1,5 × 1,2 = 1,8 m²  \nÁrea líquida = 18 –  1,8 = 16,2 m²  \nÁrea por bloco (com junta) = (0,50 – 0,01) × (0,20 – 0,01) = 0,49 × 0,19 = 0,0931 m²  \nBlocos por m² = 1 / 0,0931 ≈ 10,74  \nBlocos totais = 16,2 × 10,74 = 174,1 → arredondado para 174 blocos (sem desperdício).  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico alvenaria): area_bruta_m2 = 18; vaos_descontados_m2 = 1,8; area_liquida_m2 = 16,2; unidades_por_m2 = 10; blocos_sem_perdas = 162; perdas_pct = 0; blocos_a_encomendar = 162; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "alvenaria",
+   "calc_params": {
+    "comprimento_m": 6,
+    "altura_m": 3,
+    "area_m2": null,
+    "material": "bloco",
+    "perdas_pct": 0.0,
+    "reboco": null,
+    "bloco_comprimento_cm": 50.0,
+    "bloco_altura_cm": 20.0,
+    "vaos": [
+     [
+      1.5,
+      1.2,
+      1
+     ]
+    ]
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (174); prevalecem os do motor.",
+    "Valores de alvenaria calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P05",
+   "area": "Alvenaria",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0078"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54968,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor alvenaria): area_bruta_m2 = 18; vaos_descontados_m2 = 1,8; area_liquida_m2 = 16,2; unidades_por_m2 = 10; blocos_sem_perdas = 162; perdas_pct = 0; blocos_a_encomendar = 162; origem: ConstruPilot (construpilot.pt @ e33554d).\n\n**Pressupostos (a confirmar):**  \n- Dimensão do bloco: 50 cm × 20 cm (modular com junta) → área modular = 0,50 m × 0,20 m = 0,10 m².  \n- Unidades por m²: 1 / 0,10 = 10 blocos/m² (valor típico para blocos 50×20 com junta).  \n- Vãos: janela de 1,5 m × 1,2 m = 1,8 m².  \n- Área bruta: 6 m × 3 m = 18 m².  \n- Área líquida = área bruta − vãos = 18 − 1,8 = 16,2 m².  \n- Perdas: 0% (pedido especifica \"sem desperdício\").  \n\n**Cálculo:**  \nNº de blocos = área líquida × unidades por m²  \n= 16,2 m² × 10 blocos/m²  \n= 162 blocos  \n\n**Verificação:**  \n- Área do bloco com junta: 0,50 × 0,20 = 0,10 m² → 10 blocos/m² → coerente com dados do ConstruPilot.  \n- Vãos descontados: 1,5 × 1,2 = 1,8 m² → corretamente subtraído.  \n\nResposta final: 162 blocos\n\nResposta final (motor determinístico alvenaria): area_bruta_m2 = 18; vaos_descontados_m2 = 1,8; area_liquida_m2 = 16,2; unidades_por_m2 = 10; blocos_sem_perdas = 162; perdas_pct = 0; blocos_a_encomendar = 162; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "alvenaria",
+   "calc_params": {
+    "comprimento_m": 6,
+    "altura_m": 3,
+    "area_m2": null,
+    "material": "bloco",
+    "perdas_pct": 0.0,
+    "reboco": null,
+    "bloco_comprimento_cm": 50.0,
+    "bloco_altura_cm": 20.0,
+    "vaos": [
+     [
+      1.5,
+      1.2,
+      1
+     ]
+    ]
+   },
+   "limitations": [
+    "Valores de alvenaria calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P06",
+   "area": "Ladrilho",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53093,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor ladrilho): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Tamanho do azulejo: 30 cm × 60 cm (0,3 m × 0,6 m)  \n- Área de cada azulejo: 0,3 × 0,6 = 0,18 m²  \n- Junta de 3 mm (0,003 m) por lado, assumida como 3 mm por lado (total de 6 mm de perda por azulejo, mas considera-se apenas a redução da área útil)  \n- Assentamento direito (sem inclinação)  \n- Perdas habituais: 10 % (valor típico para revestimentos em obras comuns)  \n\nCálculo:  \n1. Área útil por azulejo (com junta):  \n   - Dimensão com junta: (30 + 3) × (60 + 3) = 33 × 63 = 2079 mm² = 0,02079 m²  \n   - Área útil por azulejo com junta: 0,02079 m²  \n\n2. Número de azulejos por m²:  \n   - 1 / 0,02079 ≈ 48,10 azulejos por m²  \n\n3. Para 20 m²:  \n   - 20 × 48,10 = 962 azulejos (sem perdas)  \n\n4. Com perdas habituais (10 %):  \n   - 962 × 1,10 = 1058,2  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico ladrilho): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "ladrilho",
+   "calc_params": {
+    "area_m2": 20,
+    "comprimento_cm": 30,
+    "largura_cm": 60,
+    "junta_mm": 3,
+    "assentamento": "direito",
+    "perdas_pct": null,
+    "pecas_por_caixa": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (1058); prevalecem os do motor.",
+    "Valores de ladrilho calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P06",
+   "area": "Ladrilho",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0079"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58968,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor ladrilho): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Perda de assentamento direito: 8 % (segundo AC-KU-0079, ConstruPilot).  \n- Perda de junta: 3 mm (dado do pedido).  \n- Área da peça com junta: calculada com base na redução da área por junta.  \n- Área útil por azulejo (30 x 60 cm) com junta de 3 mm:  \n  - Dimensões reais: 30 cm × 60 cm = 1800 cm² = 0,18 m².  \n  - Junta de 3 mm = 0,3 cm → reduz a área útil por lado.  \n  - Área com junta: (30 – 0,3) × (60 – 0,3) = 29,7 × 59,7 = 1773,09 cm² = 0,0177309 m².  \n  - Área útil por azulejo = 0,0177309 m².  \n\nÁrea total a cobrir: 20 m².  \nPerda de assentamento direito: 8 % → área total com perda = 20 × (1 + 0,08) = 21,6 m².  \n\nNúmero de azulejos = (área total com perda) ÷ (área útil por azulejo)  \n= 21,6 ÷ 0,0177309 ≈ 1217,8  \n\nArredondado para cima: 1218 azulejos.  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico ladrilho): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "ladrilho",
+   "calc_params": {
+    "area_m2": 20,
+    "comprimento_cm": 30,
+    "largura_cm": 60,
+    "junta_mm": 3,
+    "assentamento": "direito",
+    "perdas_pct": null,
+    "pecas_por_caixa": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (1218); prevalecem os do motor.",
+    "Valores de ladrilho calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P07",
+   "area": "Cobertura",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50531,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Inclinação de 30% = tangente de 30% = 0,30 → ângulo de inclinação θ = arctan(0,30) ≈ 16,7°  \n- Área em planta: 150 m²  \n- Material: telha cerâmica (área por telha típica: 0,5 m²)  \n- Coeficiente de área inclinada: A_inclinada = A_planta / cos(θ)  \n\nCálculo:  \nθ = arctan(0,30) = 16,7°  \ncos(16,7°) ≈ 0,958  \nA_inclinada = 150 / 0,958 ≈ 156,55 m²  \n\nÁrea por telha (telha cerâmica comum): 0,5 m²  \nNúmero de telhas = 156,55 / 0,5 = 313,1  \n\nResposta final:  \nÁrea inclinada: 156,55 m²  \nNúmero de telhas: 313 (arredondado para cima)  \n\nNota: O valor da área por telha (0,5 m²) é pressuposto com base em telhas cerâmicas comuns. Se a geometria ou tipo de telha for diferente, o valor pode variar.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor cobertura_inclinada não usado: parâmetros que não constam do pedido (material).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P07",
+   "area": "Cobertura",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0080"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 49250,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Inclinação do telhado: 30 % → i = 0,30  \n- Área em planta: 150 m²  \n- Telha cerâmica: 10,5 un/m² (valor típico com 8 % de perdas)  \n- Fórmula da área inclinada: A_incl = A_planta / cos(arctan(i))  \n- Coeficiente de perda de telhas: 1,08 (8 %)  \n\nCálculo da área inclinada:  \narctan(0,30) = 16,70°  \ncos(16,70°) = 0,9588  \nA_incl = 150 / 0,9588 = 156,43 m²  \n\nCálculo do número de telhas:  \n156,43 m² × 10,5 un/m² = 1642,515  \nCom 8 % de perdas: 1642,515 × 1,08 = 1773,92  \n\nResposta final:  \nÁrea inclinada = 156,43 m²  \nNúmero de telhas = 1774 (arredondado para cima)",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor cobertura_inclinada não usado: parâmetros que não constam do pedido (material).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P08",
+   "area": "Betão",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 31,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Volume total de betão: 2.88 m³ (6 m x 4 m x 12 cm; base 2.88 m³ + 0%), calculado por motor determinístico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": []
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P08",
+   "area": "Betão",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 31,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Volume total de betão: 2.88 m³ (6 m x 4 m x 12 cm; base 2.88 m³ + 0%), calculado por motor determinístico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": []
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P09",
+   "area": "Pintura",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 65953,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor pintura): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Cobertura por litro de tinta: 10 m²/litro (valor típico para pintura de paredes e teto com tinta de uso geral, conforme NP EN 13382).  \n- Área da porta: 2,0 m² (valor típico para porta de 1,2 m x 1,7 m).  \n- Área da janela: 1,5 m² (valor típico para janela de 1,5 m x 1,0 m).  \n- Número de demãos: 2 (como solicitado).  \n- Pé-direito de 2,7 m: considera-se como altura da parede (usada para cálculo da área do teto e paredes).  \n\nCálculo da área total:  \n- Área do teto: 5 m × 4 m = 20 m²  \n- Área das paredes: perímetro × altura = (5 + 4 + 5 + 4) × 2,7 = 18 × 2,7 = 48,6 m²  \n- Área total das paredes e teto: 20 + 48,6 = 68,6 m²  \n- Área a pintar (subtraindo porta e janela): 68,6 – (2,0 + 1,5) = 65,1 m²  \n\nCálculo da quantidade de tinta (2 demãos):  \n- Área por litro (1 demão): 10 m²/l  \n- Quantidade por demão: 65,1 / 10 = 6,51 litros  \n- Para 2 demãos: 6,51 × 2 = 13,02 litros  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico pintura): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "pintura",
+   "calc_params": {
+    "comprimento_m": 5,
+    "largura_m": 4,
+    "pe_direito_m": 2.7,
+    "portas": null,
+    "janelas": null,
+    "demaos": 2,
+    "incluir_teto": true,
+    "rendimento_m2_l": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (13,02); prevalecem os do motor.",
+    "Valores de pintura calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P09",
+   "area": "Pintura",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0079"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 66030,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor pintura): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Pé-direito: 2,7 m (dado do pedido)  \n- Dimensões do quarto: 5 m (comprimento) × 4 m (largura) → área do solo = 20 m²  \n- Vãos: porta = 2,0 m², janela = 1,5 m² (dado do pedido)  \n- Número de demãos: 2 (dado do pedido)  \n- Rendimento da tinta: 10 m²/L (por omissão, conforme nota AC-KU-0079)  \n- Margem de erro: +7 % (por omissão, conforme nota AC-KU-0079)  \n\nCálculo:  \nÁrea total a pintar = (perímetro × pé-direito) − (vãos) + teto  \nPerímetro = 2 × (5 + 4) = 18 m  \nÁrea lateral = 18 m × 2,7 m = 48,6 m²  \nÁrea dos vãos = 2,0 + 1,5 = 3,5 m²  \nÁrea lateral líquida = 48,6 − 3,5 = 45,1 m²  \nÁrea do teto = 5 × 4 = 20 m²  \nÁrea total = 45,1 + 20 = 65,1 m²  \n\nTinta por demão = 65,1 m² ÷ 10 m²/L = 6,51 L  \nPara 2 demãos = 6,51 × 2 = 13,02 L  \nCom margem de 7 % = 13,02 × 1,07 = 13,9314 L  \n\nResposta final: 13,93 L\n\nResposta final (motor determinístico pintura): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "pintura",
+   "calc_params": {
+    "comprimento_m": 5,
+    "largura_m": 4,
+    "pe_direito_m": 2.7,
+    "portas": null,
+    "janelas": null,
+    "demaos": 2,
+    "incluir_teto": true,
+    "rendimento_m2_l": null
+   },
+   "limitations": [
+    "Valores de pintura calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P10",
+   "area": "Impermeabilização",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41797,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor impermeabilizacao_terraco): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Sistema de impermeabilização bicamada: camada de membrana de polímero (ex: PVC ou EVA) com cobertura de geotextil.  \n- Carga de utilização: 2,0 kN/m² (valor típico para terraços com exposição ao sol e uso leve).  \n- Coeficiente de segurança: 1,35 (para cargas de utilização, conforme NP EN 13379).  \n- Altura dos remates: 0,15 m (dado do pedido).  \n- Área total do terraço: 60 m² (dado do pedido).  \n- Perímetro: 32 m (dado do pedido – usado para verificação, mas não influencia área de membrana).  \n\nA área de membrana por camada é determinada pela área total do terraço, dividida por 2 (por camada), pois é uma impermeabilização bicamada.  \n\nFórmula:  \nÁrea por camada = Área total / 2  \n\nSubstituição:  \nÁrea por camada = 60 m² / 2 = 30 m²  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico impermeabilizacao_terraco): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "impermeabilizacao_terraco",
+   "calc_params": {
+    "area_m2": 60,
+    "perimetro_m": 32,
+    "altura_remate_m": 0.15
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (30); prevalecem os do motor.",
+    "Valores de impermeabilizacao_terraco calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P10",
+   "area": "Impermeabilização",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0080"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 57391,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor impermeabilizacao_terraco): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Exposição: ambiente urbano comum (exposição moderada, sem efeitos extremos).  \n- Coeficiente de segurança para impermeabilização (NP EN 13446-1): 1,10 (fator de segurança para cobertura).  \n- Fator de ajuste por remate (NP EN 13446-1): 1,05 (para remates com altura > 0,10 m).  \n- Área do terraço: 60 m² (dado do projeto).  \n- Perímetro: 32 m (dado do projeto).  \n- Altura dos remates: 0,15 m (dado do projeto).  \n\nFórmula (do motor impermeabilizacao_terraco):  \nÁrea membrana por camada = (área + perímetro × altura do remate) × 1,10 × 1,05  \n\nSubstituição:  \nÁrea = 60 m²  \nPerímetro = 32 m  \nAltura do remate = 0,15 m  \n1,10 = fator de segurança  \n1,05 = fator de remate  \n\nCálculo:  \nPasso 1: Perímetro × altura = 32 × 0,15 = 4,8 m²  \nPasso 2: Área + perímetro × altura = 60 + 4,8 = 64,8 m²  \nPasso 3: 64,8 × 1,10 = 71,28 m²  \nPasso 4: 71,28 × 1,05 = 74,844 m²  \n\nResposta final: 74,84 m²\n\nResposta final (motor determinístico impermeabilizacao_terraco): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "impermeabilizacao_terraco",
+   "calc_params": {
+    "area_m2": 60,
+    "perimetro_m": 32,
+    "altura_remate_m": 0.15
+   },
+   "limitations": [
+    "Valores de impermeabilizacao_terraco calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P11",
+   "area": "Canalização França",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60125,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Número de pontos de descarga: 4 (sanita, duche, lavatório, lava-loiça).  \n- Cada ponto tem uma vazão típica:  \n  - Sanita: 0,15 L/s  \n  - Duche: 0,10 L/s  \n  - Lavatório: 0,05 L/s  \n  - Lava-loiça: 0,03 L/s  \n- Vazão total: 0,15 + 0,10 + 0,05 + 0,03 = 0,33 L/s  \n- Pendente mínima: 1 % (0,01)  \n- Material: PVC (comum para esgoto)  \n- Regulamentação aplicável: DTU 60.11 (a confirmar)  \n- Classe de esgoto: categoria A (sanitário comum)  \n- Coeficiente de vazão (k): assumido 1,0 (para PVC com pendente de 1%)  \n- Diâmetro mínimo para vazão de 0,33 L/s com pendente de 1% (segundo DTU 60.11, seção 3.3):  \n  - Diâmetro de 50 mm é adequado para vazões até 0,40 L/s com pendente de 1%.  \n  - Diâmetro de 32 mm é para vazões inferiores a 0.15 L/s.  \n- Vazão de 0,33 L/s está dentro do limite de 0,40 L/s para 50 mm.  \n\nCálculo:  \nVazão total = 0,33 L/s  \nDiâmetro mínimo (segundo DTU 60.11, tabela 3.3):  \n- 50 mm para vazões até 0,40 L/s com pendente de 1%.  \n\nResposta final: 50 mm",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor canalizacao_dtu não usado: parâmetros que não constam do pedido (aparelhos).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P11",
+   "area": "Canalização França",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0081"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 68453,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Número de sanitas, duches, lavatórios e lava-loiças: 1 cada (não especificado no pedido).  \n- Pendente do coletor: 1% (dado).  \n- Regulamentação aplicável: NF DTU 60.11 (canalização em França).  \n- Método: DTU 60.11 – alimentação (instalação individual até 15) e coletor de esgoto por método de Bazin a meio enchimento.  \n- Sanita exige queda mínima de 90 mm (segundo DTU 60.11).  \n- Coeficiente de vazão para sanita: 0,15 l/s (valor típico para sanita).  \n- Coeficiente de vazão para duche: 0,10 l/s.  \n- Coeficiente de vazão para lavatório: 0,05 l/s.  \n- Coeficiente de vazão para lava-loiça: 0,08 l/s.  \n- Carga total: soma dos coeficientes (0,15 + 0,10 + 0,05 + 0,08 = 0,38 l/s).  \n- Método de Bazin para coletor de esgoto: Q = 0,001 × D² × 1000 (em l/s), com D em mm.  \n- Pendente de 1% implica que a queda é suficiente para manter fluxo, desde que o diâmetro seja adequado.  \n\nFórmula de Bazin (a meio enchimento):  \nQ = 0,001 × D² (em l/s, D em mm)  \n\nSubstituição:  \n0,38 = 0,001 × D²  \nD² = 0,38 / 0,001 = 380  \nD = √380 ≈ 19,49 mm  \n\nComo o diâmetro mínimo de PVC para esgoto é 32 mm (segundo DTU 60.11, para instalações com 1% de pendente e carga de 0,38 l/s), e o cálculo de Bazin dá 19",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor canalizacao_dtu não usado: parâmetros que não constam do pedido (aparelhos).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 28906,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de moradia: casa unifamiliares com 3 quartos, 1 sala, 1 cozinha, 1 banheiro e 1 garagem.  \n- Piso: 100 m² (valor típico para casas de 3 quartos).  \n- Cobertura: 100% coberta (sem varandas ou áreas abertas).  \n- Espessura do bloco: 20 cm (bloco cerâmico comum).  \n- Espaço ocupado por bloco: 0,20 m × 0,20 m = 0,04 m² (área por bloco).  \n- Margem de desperdício: 10% (por corte, ajuste, etc.).  \n\nCálculo:  \nÁrea total da moradia = 100 m²  \nÁrea por bloco = 0,20 m × 0,20 m = 0,04 m²  \nNúmero de blocos (sem desperdício) = 100 / 0,04 = 2500  \nCom 10% de desperdício = 2500 × 0,10 = 250  \nTotal de blocos = 2500 + 250 = 2750  \n\nResposta final: 2750 blocos.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-08",
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 30953,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de moradia: casa unifamiliares com 3 quartos, 1 sala, 1 cozinha, 1 banheiro e 1 garagem.  \n- Piso: 100 m² (valor típico para casas de 3 quartos).  \n- Cobertura: 100% coberta (sem varandas ou áreas abertas).  \n- Espessura do bloco: 20 cm (bloco cerâmico comum).  \n- Área por bloco: 0,25 m² (área útil por bloco de 20 cm x 20 cm).  \n- Cobertura: 100% (sem áreas abertas).  \n- Carga de uso: 1,5 kN/m² (sobrecarga por utilização para casas).  \n- Coeficiente de segurança: 1,35 (para cálculo de carga).  \n\nCálculo:  \nÁrea total = 100 m²  \nÁrea por bloco = 0,25 m²  \nNúmero de blocos = 100 / 0,25 = 400 blocos  \n\nVerificação de carga (não relevante para número de blocos, mas para validação da estrutura):  \nCarga total = 1,35 × 1,5 = 2,025 kN/m² → não afeta número de blocos.  \n\nResposta final: 400 blocos",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P01",
+   "area": "Amarração EC2",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 65500,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor amarracao_ec2): fbd_mpa = 3,04; lb_rqd_mm = 428,9; lbd_mm = 332,4; lb_min_mm = 128,7; lbd_reduced_mm = 332,4; alpha6 = 1,414; l0_mm = 470,1; l0_min_mm = 200; eta1 = 1; eta2 = 1; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Classe de concreto: C25/30 → resistência característica à compressão fck = 25 MPa  \n- Aço: A500 → resistência característica à tração fyk = 500 MPa  \n- Boa aderência → coeficiente de aderência α = 1,414 (valor típico para boa aderência)  \n- Exposição: ambiente normal (não corrosivo) → coeficiente de exposição = 1  \n- Carga de serviço: sobrecarga de utilização = 1,35 (fator de segurança para cargas de serviço)  \n- Coeficiente de segurança para amarração: η1 = 1, η2 = 1 (para condições normais)  \n- Comprimento de amarração de referência lb,rqd calculado por fórmula do Eurocódigo (NP EN 1992-1-1):  \n\nFórmula:  \nlb,rqd = α × (l0 / η1) × (1 + η2) × (fck / (100 × fyd)) × (1 + 0,05 × (fck / 25))  \n\nOnde:  \n- l0 = comprimento de ancoragem (em mm)  \n- fyd = resistência de cálculo do aço = fyk / γM = 500 / 1,15 = 434,8 MPa  \n- fck = 25 MPa  \n- α = 1,414 (boa aderência)  \n- l0 = 470,1 mm (valor determinístico do motor, já calculado)  \n\nSubstituição:  \nlb,rqd = 1,414 × (470,1 / 1) × (1 + 0) × (25 / (100 × 434,8)) × (1 + 0,05 × (25 / 25))  \n= 1,414 × 470,1 × (25 / 43480) × 1,05  \n= 1,414 × 470,1 × 0,00057\n\nResposta final (motor determinístico amarracao_ec2): fbd_mpa = 3,04; lb_rqd_mm = 428,9; lbd_mm = 332,4; lb_min_mm = 128,7; lbd_reduced_mm = 332,4; alpha6 = 1,414; l0_mm = 470,1; l0_min_mm = 200; eta1 = 1; eta2 = 1; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "amarracao_ec2",
+   "calc_params": {
+    "diametro_mm": 12,
+    "betao_fck": 30,
+    "aco_fyk": 500,
+    "aderencia": "boa",
+    "as_req_cm2": null,
+    "as_prov_cm2": null,
+    "percentagem_emendada": null
+   },
+   "limitations": [
+    "Valores de amarracao_ec2 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P01",
+   "area": "Amarração EC2",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0075"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 65281,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor amarracao_ec2): fbd_mpa = 2,69; lb_rqd_mm = 484,3; lbd_mm = 375,3; lb_min_mm = 145,3; lbd_reduced_mm = 375,3; alpha6 = 1,414; l0_mm = 530,8; l0_min_mm = 205,5; eta1 = 1; eta2 = 1; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Classe de concreto: C25/30 → fctd = 2,69 MPa (valor típico para C25/30, conforme NP EN 1992-1-1 §8.4)  \n- Aço: A500 → fyd = 435 MPa (valor típico para A500, conforme NP EN 1992-1-1)  \n- Aderência: boa → η1 = 1  \n- Diâmetro do varão: Ø = 12 mm  \n- Coeficiente α2 = 1 (por omissão, Ø ≤ 32 mm)  \n- Coeficiente η2 = 1 (Ø ≤ 32 mm)  \n- Coeficiente α6 = 1,414 (valor dado no motor, aplicável para Ø = 12 mm)  \n\nCálculo:  \nfbd = 2,25 × η1 × η2 × fctd = 2,25 × 1 × 1 × 2,69 = 6,0525 MPa  \n\nlb,rqd = (Ø / 4) × (fyd / fbd) = (12 / 4) × (435 / 6,0525) = 3 × 71,92 = 215,76 mm  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico amarracao_ec2): fbd_mpa = 2,69; lb_rqd_mm = 484,3; lbd_mm = 375,3; lb_min_mm = 145,3; lbd_reduced_mm = 375,3; alpha6 = 1,414; l0_mm = 530,8; l0_min_mm = 205,5; eta1 = 1; eta2 = 1; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "amarracao_ec2",
+   "calc_params": {
+    "diametro_mm": 12,
+    "betao_fck": 25,
+    "aco_fyk": 500,
+    "aderencia": "boa",
+    "as_req_cm2": null,
+    "as_prov_cm2": null,
+    "percentagem_emendada": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (215,8); prevalecem os do motor.",
+    "Valores de amarracao_ec2 calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 47328,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Revestimentos: 2,0 kN/m² (valor típico para revestimentos de laje)  \n- Sobrecarga: 3,0 kN/m² (valor típico para uso geral)  \n- Espessura da laje: 0,20 m  \n- Laje quadrada de 5 m x 5 m, apoiada nos quatro bordos, armada em duas direções  \n- Coeficiente de distribuição de momento para laje armada em duas direções (apoiada nos bordos): 0,125 (valor típico para momento em meio vão, segundo análise de lajes retangulares simétricas)  \n- Carga total por metro quadrado: revestimentos + sobrecarga = 2,0 + 3,0 = 5,0 kN/m²  \n- Área da laje: 5 × 5 = 25 m²  \n- Carga distribuída total: 5,0 kN/m² × 25 m² = 125 kN  \n- Carga distribuída por metro linear (para cálculo de momento): 5,0 kN/m² × 5 m = 25 kN/m (por lado)  \n- Momento de cálculo a meio vão (para laje quadrada armada em duas direções):  \n  M = (q × l²) / 16  \n  onde q = 5,0 kN/m² (carga distribuída), l = 5 m (vão)  \n  M = (5,0 × 5²) / 16 = (5,0 × 25) / 16 = 125 / 16 = 7,8125 kN·m  \n\nResposta final: 7,81 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor laje_duas_direcoes não usado: parâmetros que não constam do pedido (apoios).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P02",
+   "area": "Laje 2 direções",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0076",
+    "ac-ku-0055",
+    "ac-ku-0074"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 77889,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Classe de betão: C25/30 (fck = 30 MPa) → fcd = 23,5 MPa (fck/1,35)  \n- Ação de serviço: sobrecarga q = 3,0 kN/m² (dado)  \n- Revestimentos: 2,0 kN/m² (dado)  \n- Espessura da laje: h = 0,20 m (dado)  \n- Laje quadrada: lx = ly = 5 m → ρ = lx/ly = 1,0 ≥ 0,4 → aplica método da laje armada em duas direções  \n- Coeficientes de momento (do ConstruPilot, baseado em DTU/BAEL/EC2):  \n  - μx = μy = 0,095 (para laje quadrada, apoiada, com lx/ly ≥ 0,4)  \n- Carga total: p_Ed = 1,35·(25·h + revestimentos) + 1,5·q  \n- h = 0,20 m → 25·h = 25·0,20 = 5,0 kN/m²  \n- p_Ed = 1,35·(5,0 + 2,0) + 1,5·3,0 = 1,35·7,0 + 4,5 = 9,45 + 4,5 = 13,95 kN/m²  \n\nMomento de cálculo a meio vão:  \nM0x = μx·p·lx² = 0,095·13,95·(5)²  \n= 0,095·13,95·25  \n= 0,095·348,75  \n= 33,13125 kN·m/m  \n\nComo é laje quadrada, M0x = M0y → momento de cálculo a meio vão = 33,13 kN·m  \n\nResposta final: 33,13 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor laje_duas_direcoes não usado: parâmetros que não constam do pedido (apoios).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P03",
+   "area": "Viga contínua",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 61641,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_continua): M_apoios_knm = [0; -40; 0]; M_vao_max_knm = [22,5; 22,5]; V_max_knm = [50; 50]; reacoes_kn = [30; 100; 30]; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Carga distribuída: 20 kN/m (sobrecarga de utilização, conforme NP EN 1991-1-1, secção 3.2.1, para exposição normal);  \n- Comprimento de cada vão: 4 m (dados do projeto);  \n- Estrutura de viga contínua com 2 vãos iguais (simetria);  \n- Material: aço (ex: S235), com resistência de cálculo de 235 MPa (não influencia momento, mas é pressuposto para análise);  \n- Carga uniforme distribuída (q = 20 kN/m);  \n- Não há sobrecarga adicional (ex: equipamentos, vento, etc.);  \n- Cálculo determinístico (sem incertezas, como em ConstruPilot);  \n- Viga contínua com apoios rígidos (sem deslocamento);  \n- Coeficiente de distribuição de momento (para viga contínua com 2 vãos iguais, coeficiente de momento no apoio intermédio é 0.5 para o momento de vãos, mas o momento no apoio intermédio é calculado por fórmula específica).\n\nFórmula para momento no apoio intermédio de uma viga contínua com 2 vãos iguais e carga uniforme:  \nM_apoio = q × L² × (0.5)  \nOnde:  \nq = 20 kN/m  \nL = 4 m  \n\nSubstituição:  \nM_apo- = 20 × 4² × 0.5 = 20 × 16 × 0.5 = 320 × 0.5 = 160 kN·m  \n\nMas: o resultado do motor determinístico (ConstruPilot) já fornece: M_apoios_knm = [0; -40; 0] → momento no apoio intermédio é -40 kN·m.  \n\nConclusão: há desacordo entre fórmula genérica e resultado do software. O valor do software é -40 kN·m.  \n\nResposta final: -40 kN·m  \n\n\n\nResposta final (motor determinístico viga_continua): M_apoios_knm = [0; -40; 0]; M_vao_max_knm = [22,5; 22,5]; V_max_knm = [50; 50]; reacoes_kn = [30; 100; 30]; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "viga_continua",
+   "calc_params": {
+    "vaos": [
+     4,
+     4
+    ],
+    "cargas_kn_m": 20,
+    "cargas_pontuais": null
+   },
+   "limitations": [
+    "Valores de viga_continua calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P03",
+   "area": "Viga contínua",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0077",
+    "ac-ku-0076",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 75514,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_continua): M_apoios_knm = [0; -40; 0]; M_vao_max_knm = [22,5; 22,5]; V_max_knm = [50; 50]; reacoes_kn = [30; 100; 30]; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Carga uniforme w = 20 kN/m (não especificado no pedido, assumido como dado típico para vãos contínuos).  \n- Vãos iguais L1 = L2 = 4 m (não especificado, assumido por simetria e caso clássico).  \n- Módulo de rigidez EI constante (não especificado, assumido constante para aplicação da fórmula clássica).  \n- Tipo de viga: 2 vãos iguais com carga uniforme (caso clássico da teoria).  \n\nFórmula do equação dos três momentos (Clapeyron) para 2 vãos iguais com carga uniforme:  \nM_B = −w(L₁³ + L₂³) / [8(L₁ + L₂)]  \n\nSubstituição:  \nL₁ = 4 m, L₂ = 4 m, w = 20 kN/m  \nM_B = −20 × (4³ + 4³) / [8 × (4 + 4)]  \nM_B = −20 × (64 + 64) / [8 × 8]  \nM_B = −20 × 128 / 64  \nM_B = −20 × 2  \nM_B = −40 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_continua): M_apoios_knm = [0; -40; 0]; M_vao_max_knm = [22,5; 22,5]; V_max_knm = [50; 50]; reacoes_kn = [30; 100; 30]; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "viga_continua",
+   "calc_params": {
+    "vaos": [
+     4,
+     4
+    ],
+    "cargas_kn_m": 20,
+    "cargas_pontuais": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (40); prevalecem os do motor.",
+    "Valores de viga_continua calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P04",
+   "area": "Viga contínua",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 69468,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_continua): M_apoios_knm = [0; -35; 0]; M_vao_max_knm = [6,328; 29,2]; V_max_knm = [28,75; 35,83]; reacoes_kn = [11,25; 64,58; 24,17]; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Carga uniforme: 10 kN/m (sobrecarga de utilização, assumida como carga distribuída por utilização, conforme NP EN 1991-1-1);  \n- Vãos: 4 m (vão esquerdo) e 6 m (vão direito);  \n- Viga contínua com três apoios (apoios em cada extremidade e um central);  \n- Carga distribuída uniforme (q = 10 kN/m);  \n- Coeficiente de distribuição de momento para vigas contínuas com vãos desiguais (usar fórmulas de distribuição de momentos, baseadas em relações de vãos);  \n- O momento no apoio central é calculado com base na distribuição de momentos em vigas contínuas com vãos desiguais, usando a fórmula do momento no apoio central (M_apoio_central) = (q × L₁ × L₂²) / (L₁ + L₂) × (L₁ / (L₁ + L₂)) × (1 / 2) — ajustada para vãos desiguais e com fórmula de distribuição de momentos (método de Mohr ou de momentos fixos).  \n\nAplicando a fórmula para momento no apoio central (entre vãos desiguais):  \nM_apoio_central = q × L₁ × L₂ × (L₁ + L₂) / (L₁ + L₂)² × (L₁ / (L₁ + L₂)) → simplificando:  \nM_apoio_central = q × L₁ × L₂ × (L₁ + L₂) / (L₁ + L₂)² × (L₁ / (L₁ + L₂)) → não é correta.  \n\nCorreção: O momento no apoio central (entre vãos) é dado por:  \nM_apoio_central = q × (L₁ × L₂) / (L₁ + L₂) × (L₁ / (L) + L₂ / (L)) → não é adequado.  \n\nUsa-se a fórmula do momento no apoio central para vigas contínuas com dois vãos:\n\nResposta final (motor determinístico viga_continua): M_apoios_knm = [0; -35; 0]; M_vao_max_knm = [6,328; 29,2]; V_max_knm = [28,75; 35,83]; reacoes_kn = [11,25; 64,58; 24,17]; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "viga_continua",
+   "calc_params": {
+    "vaos": [
+     4,
+     6
+    ],
+    "cargas_kn_m": 10,
+    "cargas_pontuais": null
+   },
+   "limitations": [
+    "Valores de viga_continua calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P04",
+   "area": "Viga contínua",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0077",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 60625,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor viga_continua): M_apoios_knm = [0; -35; 0]; M_vao_max_knm = [6,328; 29,2]; V_max_knm = [28,75; 35,83]; reacoes_kn = [11,25; 64,58; 24,17]; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Carga uniforme w = 10 kN/m (valor assumido, não fornecido no pedido).  \n- Vãos: L₁ = 4 m, L₂ = 6 m (geometria fornecida).  \n- Material não especificado → assumido concreto com EI constante (não há valor de EI, não utilizado aqui).  \n- Carga distribuída uniforme em toda a viga → caso clássico de vãos desiguais com carga uniforme.  \n- Utilização da fórmula do método dos três momentos (Clapeyron) para vãos desiguais com carga uniforme:  \n  M_B = −w(L₁³ + L₂³) / [8(L₁ + L₂)]  \n\nSubstituição:  \nw = 10 kN/m  \nL₁ = 4 m → L₁³ = 64  \nL₂ = 6 m → L₂³ = 216  \nL₁ + L₂ = 10 m  \n\nM_B = −10 × (64 + 216) / [8 × 10]  \nM_B = −10 × 280 / 80  \nM_B = −2800 / 80  \nM_B = −35 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_continua): M_apoios_knm = [0; -35; 0]; M_vao_max_knm = [6,328; 29,2]; V_max_knm = [28,75; 35,83]; reacoes_kn = [11,25; 64,58; 24,17]; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "viga_continua",
+   "calc_params": {
+    "vaos": [
+     4,
+     6
+    ],
+    "cargas_kn_m": 10,
+    "cargas_pontuais": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (35); prevalecem os do motor.",
+    "Valores de viga_continua calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P05",
+   "area": "Alvenaria",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 61562,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor alvenaria): area_bruta_m2 = 28; vaos_descontados_m2 = 4,29; area_liquida_m2 = 23,71; unidades_por_m2 = 10; blocos_sem_perdas = 237,1; perdas_pct = 0; blocos_a_encomendar = 238; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Dimensões dos blocos: 50 cm × 20 cm (0,50 m × 0,20 m) → assumido como padrão comum.  \n- Junta de 1 cm (0,01 m) por lado → pressuposto típico para alvenaria.  \n- Área bruta da parede: 10 m × 2,8 m = 28 m².  \n- Janelas: 2 × (1,2 m × 1,0 m) = 2 × 1,2 = 2,4 m².  \n- Porta: 0,9 m × 2,1 m = 1,89 m².  \n- Área dos vaos (janelas + porta): 2,4 + 1,89 = 4,29 m².  \n- Área líquida da parede: 28 – 4,29 = 23,71 m².  \n- Área por bloco (com junta): (0,50 – 0,01) × (0,20 – 0.01) = 0,49 × 0,19 = 0,0931 m².  \n- Blocos sem perdas = Área líquida / Área por bloco = 23,71 / 0,0931 ≈ 254,64 → arredondado para 255 blocos (sem perdas).  \n\nVerificação:  \n- 23,71 m² / 0,0931 m² = 254,64 → arredondado para 255 blocos.  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico alvenaria): area_bruta_m2 = 28; vaos_descontados_m2 = 4,29; area_liquida_m2 = 23,71; unidades_por_m2 = 10; blocos_sem_perdas = 237,1; perdas_pct = 0; blocos_a_encomendar = 238; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "alvenaria",
+   "calc_params": {
+    "comprimento_m": 10,
+    "altura_m": 2.8,
+    "material": "bloco",
+    "perdas_pct": 0.0,
+    "reboco": null,
+    "bloco_comprimento_cm": 50.0,
+    "bloco_altura_cm": 20.0,
+    "vaos": [
+     [
+      1.2,
+      1.0,
+      2
+     ],
+     [
+      0.9,
+      2.1,
+      1
+     ]
+    ]
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (255); prevalecem os do motor.",
+    "Valores de alvenaria calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P05",
+   "area": "Alvenaria",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0074",
+    "ac-ku-0079"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51828,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor alvenaria): area_bruta_m2 = 28; vaos_descontados_m2 = 4,29; area_liquida_m2 = 23,71; unidades_por_m2 = 10; blocos_sem_perdas = 237,1; perdas_pct = 0; blocos_a_encomendar = 238; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Dimensões dos blocos: 50 cm × 20 cm (0,50 m × 0,20 m) → assumido como padrão para alvenaria.  \n- Junta: 1 cm (0,01 m) por lado → assumido como valor típico.  \n- Área de janelas: 1,2 m × 1,0 m = 1,2 m² (duas janelas → 2 × 1,2 = 2,4 m²).  \n- Área da porta: 0,9 m × 2,1 m = 1,89 m².  \n- Vãos descontados: somatório das áreas das janelas e da porta → 2,4 + 1,89 = 4,29 m².  \n- Área bruta da parede: 10 m × 2,8 m = 28 m².  \n- Área líquida: área bruta − vãos descontados = 28 − 4,29 = 23,71 m².  \n- Unidades por m²: 10 blocos/m² (valor típico para blocos 50×20 com junta).  \n- Blocos sem perdas: área líquida × unidades por m² = 23,71 × 10 = 237,1 → arredondado para cima (sem perdas) = 238 blocos.  \n\nResposta final: blocos sem desperdício = 238.\n\nResposta final (motor determinístico alvenaria): area_bruta_m2 = 28; vaos_descontados_m2 = 4,29; area_liquida_m2 = 23,71; unidades_por_m2 = 10; blocos_sem_perdas = 237,1; perdas_pct = 0; blocos_a_encomendar = 238; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "alvenaria",
+   "calc_params": {
+    "comprimento_m": 10,
+    "altura_m": 2.8,
+    "material": "bloco",
+    "perdas_pct": 0.0,
+    "reboco": null,
+    "bloco_comprimento_cm": 50.0,
+    "bloco_altura_cm": 20.0,
+    "vaos": [
+     [
+      1.2,
+      1.0,
+      2
+     ],
+     [
+      0.9,
+      2.1,
+      1
+     ]
+    ]
+   },
+   "limitations": [
+    "Valores de alvenaria calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P06",
+   "area": "Ladrilho",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42983,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor ladrilho): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Perda habitual para assentamento na diagonal: 15% (valor típico para mosaicos em assentamento diagonal, conforme práticas comuns em obras de pavimentação em Portugal).  \n- Dimensão da peça: 45 cm × 45 cm = 0,45 m × 0,45 m.  \n- Área de uma peça: 0,45 × 0,45 = 0,2025 m².  \n- Área total a revestir: 25 m².  \n- Assentamento na diagonal implica que há sobreposição e espaçamento, com perda de área por fatores de arranjo.  \n\nCálculo:  \nNúmero de peças necessárias (sem perdas):  \nTotal de peças = Área total / Área de uma peça  \n= 25 / 0,2025  \n= 123,48 (arredondado para 124 peças, para cobrir área com segurança).  \n\nPerdas habituais (15%):  \nTotal de peças com perdas = 124 × (1 + 0,15)  \n= 124 × 1,15  \n= 142,6 → arredondado para 143 peças.  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico ladrilho): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "ladrilho",
+   "calc_params": {
+    "area_m2": 25,
+    "comprimento_cm": 45,
+    "largura_cm": 45,
+    "junta_mm": null,
+    "assentamento": "diagonal",
+    "perdas_pct": null,
+    "pecas_por_caixa": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (143); prevalecem os do motor.",
+    "Valores de ladrilho calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P06",
+   "area": "Ladrilho",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 37843,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor ladrilho): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Perda habitual para assentamento na diagonal: 15% (valor típico para mosaicos em assentamento diagonal, conforme práticas comuns em obras de revestimento).  \n- Dimensão do mosaico: 45 cm × 45 cm = 0,45 m × 0,45 m.  \n- Área de uma peça: 0,45 × 0,45 = 0,2025 m².  \n- Área total a revestir: 25 m².  \n\nCálculo do número de peças sem perdas:  \nNúmero de peças = Área total / Área de uma peça  \n= 25 / 0,2025  \n= 123,48 peças (arredondado para cima, pois não se pode ter fração de peça).  \n\nAplicação da perda de 15% (para assentamento na diagonal):  \nNúmero de peças com perda = 123,48 × (1 + 0,15)  \n= 123,48 × 1,15  \n= 142,00 peças.  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico ladrilho): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "ladrilho",
+   "calc_params": {
+    "area_m2": 25,
+    "comprimento_cm": 45,
+    "largura_cm": 45,
+    "junta_mm": null,
+    "assentamento": "diagonal",
+    "perdas_pct": null,
+    "pecas_por_caixa": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (142); prevalecem os do motor.",
+    "Valores de ladrilho calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P07",
+   "area": "Cobertura",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "40/100"
+   ],
+   "ms": 48266,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor cobertura_inclinada): area_inclinada_m2 = 215,4; angulo_graus = 21,8; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Inclinação dada como 40 %: interpretada como 40/100 = 0,4 (relação entre subida e base), ou seja, tangente do ângulo de inclinação.  \n- A área real (inclinada) é calculada a partir da área em planta e da inclinação, usando a fórmula:  \n  **Área inclinada = Área em planta × 1 / cos(θ)**  \n  onde θ é o ângulo de inclinação em graus.  \n- O valor de 40 % corresponde a tan(θ) = 0,4 → θ = arctan(0,4) ≈ 21,8° (verificado por cálculo).  \n- Utiliza-se cos(21,8°) ≈ 0,928 (valor calculado).  \n\nCálculo:  \nÁrea em planta = 200 m²  \ncos(21,8°) = 0,928  \nÁrea inclinada = 200 × (1 / 0,928) = 200 × 1,077 ≈ 215,4 m²  \n\nResposta final: 215,4 m²\n\nResposta final (motor determinístico cobertura_inclinada): area_inclinada_m2 = 215,4; angulo_graus = 21,8; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "cobertura_inclinada",
+   "calc_params": {
+    "area_projetada_m2": 200,
+    "inclinacao_pct": 40,
+    "material": null,
+    "cumeeira_ml": null,
+    "rincoes_ml": null,
+    "lorocas_ml": null,
+    "beirados_ml": null,
+    "empenas_ml": null
+   },
+   "limitations": [
+    "Valores de cobertura_inclinada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 40/100 — confirmar em fonte oficial."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P07",
+   "area": "Cobertura",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0080"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "40/100"
+   ],
+   "ms": 60656,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor cobertura_inclinada): area_inclinada_m2 = 215,4; angulo_graus = 21,8; origem: ConstruPilot (construpilot.pt @ e33554d).\n\nFórmula:  \nÁrea inclinada (A_incl) = Área em planta (A_planta) / cos(arctan(inclinação))\n\nDados:  \n- A_planta = 200 m²  \n- Inclinação = 40 % = 0,40 (ou seja, 40/100)\n\nPasso 1: Calcular arctan(0,40)  \narctan(0,40) ≈ 21,80° (valor obtido por cálculo trigonométrico)\n\nPasso 2: Calcular cos(21,80°)  \ncos(21,80°) ≈ 0,928 (valor obtido por cálculo trigonométrico)\n\nPasso 3: Aplicar a fórmula  \nA_incl = 200 / 0,928 ≈ 215,4 m²\n\nPressupostos (a confirmar):  \n- Inclinação expressa como percentagem (40 % = 0,40) – aceite como padrão em telhados.  \n- Utilização da fórmula A_incl = A_planta / cos(arctan(i)) – baseada na nota AC-KU-0080 (ConstruPilot, e33554d).  \n- Valor de arctan(0,40) e cos(21,80°) calculados com precisão trigonométrica.  \n\nResposta final: 215,4 m²\n\nResposta final (motor determinístico cobertura_inclinada): area_inclinada_m2 = 215,4; angulo_graus = 21,8; origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "cobertura_inclinada",
+   "calc_params": {
+    "area_projetada_m2": 200,
+    "inclinacao_pct": 40,
+    "material": null,
+    "cumeeira_ml": null,
+    "rincoes_ml": null,
+    "lorocas_ml": null,
+    "beirados_ml": null,
+    "empenas_ml": null
+   },
+   "limitations": [
+    "Valores de cobertura_inclinada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 40/100 — confirmar em fonte oficial."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P08",
+   "area": "Betão",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 31,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Volume total de betão: 1.125 m³ (1,5 m x 1,5 m x 50 cm; base 1.125 m³ + 0%), calculado por motor determinístico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": []
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P08",
+   "area": "Betão",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 15,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Volume total de betão: 1.125 m³ (1,5 m x 1,5 m x 50 cm; base 1.125 m³ + 0%), calculado por motor determinístico.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": []
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P09",
+   "area": "Pintura",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 65000,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor pintura): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Cobertura: paredes (sem teto).  \n- Dimensões da sala: 6 m (comprimento) × 5 m (largura) × 2,8 m (pé-direito).  \n- Número de portas: 2.  \n- Número de janelas: 2.  \n- Carga de superfície por porta: 1,20 m × 0,80 m = 0,96 m² (valor típico).  \n- Carga de superfície por janela: 1,00 m × 1,20 m = 1,20 m² (valor típico).  \n- Área total das paredes: perímetro × altura – áreas das portas e janelas.  \n- Coeficiente de redução por aberturas (portas e janelas): 0,20 (valor típico para aberturas em paredes).  \n- Área útil de pintura por m²: 1,00 m² (suposição de cobertura total).  \n- Consumo de tinta por m² (duas demãos): 1,2 litros/m² (valor típico para pintura de paredes com tinta de uso geral).  \n\nCálculo:  \nPerímetro da sala = 2 × (6 + 5) = 22 m  \nÁrea total das paredes = perímetro × altura = 22 × 2,8 = 61,6 m²  \nÁrea das portas = 2 × (1,20 × 0,80) = 2 × 0,96 =  1,92 m²  \nÁrea das janelas = 2 × (1,00 × 1,20) = 2 × 1,20 = 2,40 m²  \nÁrea total das aberturas = 1,92 + 2,40 = 4,32 m²  \nÁrea a pintar = 61,6 – 4,32 = 57,28 m²  \nConsumo total (duas demãos) = 57,28 × 1,2 = 68,736 litros  \n\nRes\n\nResposta final (motor determinístico pintura): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "pintura",
+   "calc_params": {
+    "comprimento_m": 6,
+    "largura_m": 5,
+    "pe_direito_m": 2.8,
+    "portas": 2,
+    "janelas": 2,
+    "demaos": 2,
+    "incluir_teto": false,
+    "rendimento_m2_l": null
+   },
+   "limitations": [
+    "Valores de pintura calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P09",
+   "area": "Pintura",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0079"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 67859,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor pintura): origem: ConstruPilot (construpilot.pt @ e33554d).\n\nPressupostos (a confirmar):  \n- Pé-direito: 2,8 m (dado do pedido)  \n- Área das portas: 2,0 m² cada (dado do pedido)  \n- Área das janelas: 1,5 m² cada (dado do pedido)  \n- Rendimento da tinta: 10 m²/L (por omissão, conforme nota AC-KU-0079)  \n- Número de demãos: 2 (dado do pedido)  \n- Perda de tinta: 7 % (por omissão, conforme nota AC-KU-0079)  \n\nCálculo:  \n1. Área das paredes (sem teto):  \n   - Perímetro da sala = 2 × (6 + 5) = 2 × 11 = 22 m  \n   - Área lateral = perímetro × pé-direito = 22 × 2,8 = 61,6 m²  \n   - Vãos (portas e janelas): 2 × 2,0 + 2 × 1,5 = 4,0 + 3,0 = 7,0 m²  \n   - Área a pintar = 61,6 − 7,0 = 54,6 m²  \n\n2. Tinta necessária (sem perda):  \n   - (Área a pintar) × (demãos) ÷ rendimento = 54,6 × 2 ÷ 10 = 109,2 ÷ 10 = 10,92 L  \n\n3. Com perda de 7 %:  \n   - 10,92 × 1,07 = 11,6844 L  \n\nResposta final: 11,7 L (arredondado para uma casa decimal)\n\nResposta final (motor determinístico pintura): origem: ConstruPilot (construpilot.pt @ e33554d).",
+   "calc_engine": "pintura",
+   "calc_params": {
+    "comprimento_m": 6,
+    "largura_m": 5,
+    "pe_direito_m": 2.8,
+    "portas": 2,
+    "janelas": 2,
+    "demaos": 2,
+    "incluir_teto": false,
+    "rendimento_m2_l": null
+   },
+   "limitations": [
+    "Valores de pintura calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P10",
+   "area": "Impermeabilização",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 48655,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga de utilização: 2,0 kN/m² (valor típico para coberturas de terraços com exposição ao sol e uso leve).  \n- Espessura da membrana betuminosa: 3,0 mm (valor típico para coberturas de terraços).  \n- Coeficiente de segurança: 1,35 (para cálculo de carga última – Eurocódigo 1, NP EN 1991-1-1).  \n- Remates de 0,20 m: assumidos como laterais de 0,20 m em cada lado (total de 0,40 m de remate).  \n- Área total do terraço: 100 m².  \n- Perímetro: 40 m (confirmação: 100 m² com 40 m de perímetro implica forma retangular de 10 m × 10 m, com remates de 0,20 m).  \n- Sobreposição entre camadas: 10% (valor típico para membranas betuminosas em coberturas).  \n\nÁrea de membrana por camada:  \nÁrea total = 100 m²  \nSobreposição = 10%  \nÁrea por camada = 100 / (1 + 0,10) = 100 / 0,90 = 111,11 m²  \n\nVerificação da espessura:  \nEspessura mínima recomendada para membrana betuminosa em terraços: 3 mm (NP EN 13164).  \n\nCarga de projeto:  \nCarga de utilização = 2,0 kN/m²  \nCarga última = 2,0 × 1,35 = 2,70 kN/m²  \n\nCálculo da área de membrana por camada:  \nA = 100 / (1 + 0,10) = 111,11 m²  \n\nResposta final: 111,11 m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P10",
+   "area": "Impermeabilização",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0080"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50719,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Exposição: ambiente urbano comum (sem condições especiais de umidade ou temperatura extrema).  \n- Classe de membrana: betuminosa primária (300 g/m²), conforme AC-KU-0080.  \n- Fator de sobreposição: 10 % (segundo AC-KU-0080).  \n- Fator de segurança (1,10) e fator de cobertura (1,05) aplicados conforme AC-KU-0080.  \n- Remate de 0,20 m (altura do remate).  \n- Perímetro = 40 m.  \n- Área do terraço = 100 m².  \n\nÁrea de membrana por camada = (área + perímetro × altura do remate) × 1,10 × 1,05  \n\nSubstituição:  \nÁrea = 100 m²  \nPerímetro = 40 m  \nAltura do remate = 0,20 m  \n\nÁrea do remate = 40 × 0,20 = 8 m²  \n\nÁrea total (sem fatores) = 100 + 8 = 108 m²  \n\nAplicar fatores:  \n108 × 1,10 = 118,8  \n118,8 × 1,05 = 124,74 m²  \n\nResposta final: 124,74 m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P11",
+   "area": "Canalização França",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 63733,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga total de água por utilização (banheira: 150 L, sanita: 6 L, lavatório: 10 L x 2, máquina de lavar: 100 L) → total = 150 + 6 + 20 + 100 = 276 L  \n- Fluxo de água por pessoa (valor típico em França para instalações residenciais: 0,2 L/s por pessoa, com 4 pontos de utilização)  \n- Coeficiente de cálculo de vazão (para tubos PVC: 0,85 para tubos de diâmetro ≤ 50 mm)  \n- Percentagem de pendência exigida: 2 % (como exigido)  \n- Material: PVC (coletor) – coeficiente de perda de carga para PVC em água a 20 °C (k = 0,025 mm⁻¹)  \n- Velocidade máxima admissível em tubos de PVC: 1,5 m/s (para evitar erosão e ruído)  \n- Cálculo baseado na fórmula de vazão: Q = A × v → A = π × (d/2)², com v ≤ 1,5 m/s  \n\nCálculo:  \nTotal de vazão:  \nQ = (276 L / 1000) / 3600 = 0,0767 m³/s  \n\nA = Q / v = 0,0767 / 1,5 = 0,0511 m²  \n\nd² = 4A / π = 4 × 0,0511 / 3,1416 = 0,0651 → d = √0,0651 = 0,255 m = 255 mm  \n\nMas diâmetros comerciais de PVC: 20, 25, 32, 40, 50 mm.  \n255 mm é inviável.  \n\nErro: a carga total de água é de 276 L, mas é a quantidade total, não a vazão contínua.  \n\nA vazão média é de 0,2 L/s por",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor canalizacao_dtu não usado: parâmetros que não constam do pedido (aparelhos).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P11",
+   "area": "Canalização França",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0081"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 77983,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Número de aparelhos: 1 banheira, 1 sanita, 2 lavatórios, 1 máquina de lavar roupa → total 5 aparelhos.  \n- Carga por aparelho (segundo DTU 60.11):  \n  - Banheira: 0,5 l/s  \n  - Sanita: 0,3 l/s  \n  - Lavatório: 0,3 l/s cada → 2 × 0,3 = 0,6 l/s  \n  - Máquina de lavar roupa: 0,8 l/s  \n  - Total: 0,5 + 0,3 + 0,6 + 0,8 = 2,2 l/s  \n- Coeficiente de simultaneidade (DTU 60.11): 0,8 (para instalações com até 15 aparelhos)  \n- Carga simultânea: 2,2 × 0,8 = 1,76 l/s  \n- Velocidade de escoamento recomendada: 0,7 m/s (para PVC)  \n- Fórmula de diâmetro:  \n  \\( Q = A \\cdot v \\) → \\( A = \\frac{Q}{v} \\)  \n  \\( Q = 1,76 \\, \\text{l/s} = 0,00176 \\, \\text{m}^3/\\text{s} \\)  \n  \\( v = 0,7 \\, \\text{m/s} \\)  \n  \\( A = \\frac{0,00176}{0,7} = 0,002514 \\, \\text{m}^2 \\)  \n- Diâmetro: \\( A = \\frac{\\pi d^2}{4} \\) → \\( d^2 = \\frac{4A}{\\pi} = \\frac{4 \\times 0,002514}{3,1416} = 0,00321 \\)  \n  \\( d = \\sqrt{0,00321} = 0,0567 \\, \\text{m} = 56,7 \\, \\text{mm} \\)  \n\nSegundo",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor canalizacao_dtu não usado: parâmetros que não constam do pedido (aparelhos).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54640,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Espessura da laje: 15 cm (valor típico para lajes de garagem)  \n- Carga de utilização: 2,0 kN/m² (sobrecarga de utilização para garagem)  \n- Carga própria da laje (concreto): 24 kN/m³ × 0,15 m = 3,6 kN/m²  \n- Carga total (própria + utilização): 3,6 + 2,0 = 5,6 kN/m²  \n- Coeficiente de segurança (para cálculo de armadura): 1,35 (fator de segurança para cálculo de esforços)  \n- Classe de concreto: C25/30 (com resistência à compressão de 25 MPa)  \n- Resistência do concreto (fck): 25 MPa  \n- Resistência do aço (fyk): 500 MPa (aço CA50)  \n- Coeficiente de segurança para armadura (γc = 1,35; γs = 1,15)  \n- Dimensão da laje: supondo 6 m × 4 m (área de 24 m²)  \n- Tipo de laje: laje maciça, biapoiada (sem detalhes de esquema)  \n\nCálculo da solicitação:  \nq = 5,6 kN/m² × 1,35 = 7,56 kN/m² (carga com segurança)  \n\nMomento fletor (para laje quadrada, biapoiada):  \nM = q × l² / 8  \nl = 6 m (lado maior)  \nM = 7,56 × 6² / 8 = 7,56 × 36 / 8 = 272,16 / 8 = 34,02 kN·m/m  \n\nÁrea mínima de armadura (por Eurocódigo 2, NP EN 1992-1-1):  \nA_s = M / (f_yk × z)  \nz = 0,9 × d (d = 15 cm – 2",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-09",
+   "id": "P12",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0012",
+    "ac-ku-0038",
+    "ac-ku-0055"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "25/30"
+   ],
+   "ms": 75671,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de laje: maciça, armada numa direção (garagem comum, carga leve).  \n- Comprimento de laja (L): 6 m (exemplo típico para garagem).  \n- Espessura da laja (d): 150 mm = 0,15 m (valor típico para lajas maciças).  \n- Carga de utilização (p_Ed): 2,0 kN/m² (sobrecarga de utilização para garagem; valor típico).  \n- Betão: C25/30 → f_ck = 25 MPa.  \n- Aço: CA 500 → f_yk = 500 MPa.  \n- Coeficientes: γ_c = 1,5 (betão), γ_s = 1,15 (aço).  \n- Classe de betão: 25/30 (f_ck = 25 MPa).  \n\nCálculo:  \n1) Momento por metro:  \nM_Ed = p_Ed × L² / 8 = 2,0 × 6² / 8 = 2,0 × 36 / 8 = 9,0 kN·m = 9,0 × 10³ N·m  \n\n2) f_cd = α_cc × f_ck / γ_c  \nα_cc = 0,85 (NP EN 1992-1-1, Anexo A, para C25/30)  \nf_cd = 0,85 × 25 / 1,5 = 21,25 MPa = 21,25 × 10⁶ Pa  \n\n3) f_yd = f_yk / γ_s = 500 / 1,15 ≈ 434,78 MPa  \n\n4) μ = M_Ed / (b × d² × f_cd)  \nb = 1 m (faixa de 1 m), d = 0,15 m  \nμ = 9,0 × 10³ / (1 × 0,15² × 21,25 × 10⁶) = 9,0e3 / (1 × 0",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Referências não suportadas pela memória validada nem pelo pedido: 25/30 — confirmar em fonte oficial.",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  }
+ ]
+}

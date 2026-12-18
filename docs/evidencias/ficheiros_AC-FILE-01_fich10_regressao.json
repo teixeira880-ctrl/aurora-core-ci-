@@ -1,0 +1,436 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F01",
+   "ficheiro": "plan_test.dxf",
+   "http": 200,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "file": {
+    "nome": "plan_test.dxf",
+    "kind": "dxf",
+    "summary": {
+     "versao": "AC1024",
+     "unidades": "m",
+     "entidades": 7,
+     "tipos": {
+      "LWPOLYLINE": 1,
+      "LINE": 2,
+      "TEXT": 3,
+      "DIMENSION": 1
+     },
+     "camadas_definidas": [
+      "0",
+      "COTAS",
+      "Defpoints",
+      "PAREDES",
+      "TEXTO"
+     ],
+     "por_camada": {
+      "0": {
+       "entidades": 1,
+       "comprimento_m": 0.0,
+       "area_fechada_m2": 0.0
+      },
+      "PAREDES": {
+       "entidades": 3,
+       "comprimento_m": 81.0,
+       "area_fechada_m2": 180.0
+      },
+      "TEXTO": {
+       "entidades": 3,
+       "comprimento_m": 0.0,
+       "area_fechada_m2": 0.0
+      }
+     },
+     "blocos_inseridos": {},
+     "cotas": [
+      {
+       "camada": "0",
+       "medida": 12.0,
+       "texto": null
+      }
+     ],
+     "textos": [
+      "Planta baixa - Área total: 180 m²",
+      "Sala 90 m²",
+      "Quartos 90 m²"
+     ],
+     "areas_fechadas_m2": [
+      180.0
+     ]
+    },
+    "pre_visualizacao": false
+   },
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "ms": 35046,
+   "answer": "A área fechada da camada PAREDES é de 180,0 m², conforme indicado no conteúdo lido.  \nO comprimento total das paredes (soma dos comprimentos das entidades da camada PAREDES) é de 81,0 m, também indicado no conteúdo lido.\n\nResposta final:  \nÁrea fechada da camada PAREDES: 180,0 m²  \nComprimento total das paredes: 81,0 m",
+   "limitations": [
+    "Ficheiro DXF lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F02",
+   "ficheiro": "planta_mm.dxf",
+   "http": 200,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "file": {
+    "nome": "planta_mm.dxf",
+    "kind": "dxf",
+    "summary": {
+     "versao": "AC1024",
+     "unidades": "mm",
+     "entidades": 9,
+     "tipos": {
+      "LWPOLYLINE": 1,
+      "LINE": 1,
+      "CIRCLE": 1,
+      "ARC": 1,
+      "MTEXT": 1,
+      "INSERT": 3,
+      "DIMENSION": 1
+     },
+     "camadas_definidas": [
+      "0",
+      "Defpoints",
+      "PAREDES",
+      "PORTAS"
+     ],
+     "por_camada": {
+      "0": {
+       "entidades": 1,
+       "comprimento_m": 0.0,
+       "area_fechada_m2": 0.0
+      },
+      "PAREDES": {
+       "entidades": 2,
+       "comprimento_m": 31.0,
+       "area_fechada_m2": 40.0
+      },
+      "PILARES": {
+       "entidades": 1,
+       "comprimento_m": 3.1416,
+       "area_fechada_m2": 0.7854
+      },
+      "PORTAS": {
+       "entidades": 4,
+       "comprimento_m": 1.4137,
+       "area_fechada_m2": 0.0
+      },
+      "TEXTO": {
+       "entidades": 1,
+       "comprimento_m": 0.0,
+       "area_fechada_m2": 0.0
+      }
+     },
+     "blocos_inseridos": {
+      "PORTA90": 3
+     },
+     "cotas": [
+      {
+       "camada": "0",
+       "medida": 8.0,
+       "texto": null
+      }
+     ],
+     "textos": [
+      "Quarto 1\nÁrea 20 m²"
+     ],
+     "areas_fechadas_m2": [
+      40.0
+     ]
+    },
+    "pre_visualizacao": false
+   },
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "ms": 35125,
+   "answer": "Número de blocos PORTA90 inseridos: 3 (dado directo no conteúdo lido).  \nÁrea do contorno das paredes (camada PAREDES): 40,0 m² (dado directo no conteúdo lido).\n\nResposta final: 3 portas (blocos PORTA90) e 40,0 m² de área do contorno das paredes.",
+   "limitations": [
+    "Os blocos inseridos são contados, mas a geometria dentro deles não entra nos comprimentos e áreas.",
+    "Ficheiro DXF lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F03",
+   "ficheiro": "medicoes.xls",
+   "http": 200,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "file": {
+    "nome": "medicoes.xls",
+    "kind": "xls",
+    "summary": {
+     "folhas": [
+      {
+       "nome": "Medições",
+       "celulas": 14
+      },
+      {
+       "nome": "Preços",
+       "celulas": 600
+      }
+     ]
+    },
+    "pre_visualizacao": false
+   },
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "ms": 37843,
+   "answer": "A folha \"Medições\" contém, na linha 2, o artigo \"Betão C25/30\" com a unidade \"m3\" e a quantidade \"12.5\".\n\nResposta final: 12.5 m3",
+   "limitations": [
+    "Ficheiro XLS lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Ficheiro grande: o modelo recebeu o cabeçalho e as linhas relacionadas com a pergunta (60 de 307 linhas).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F04",
+   "ficheiro": "orcamento_moradia.xlsx",
+   "http": 200,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "file": {
+    "nome": "orcamento_moradia.xlsx",
+    "kind": "xlsx",
+    "summary": {
+     "folhas": [
+      {
+       "nome": "Orçamento",
+       "linhas_com_dados": 92,
+       "colunas": 6
+      },
+      {
+       "nome": "Medições da estrutura",
+       "linhas_com_dados": 34,
+       "colunas": 5
+      },
+      {
+       "nome": "Lintéis e pilares",
+       "linhas_com_dados": 14,
+       "colunas": 10
+      },
+      {
+       "nome": "Eletricidade",
+       "linhas_com_dados": 16,
+       "colunas": 6
+      },
+      {
+       "nome": "Águas e esgotos",
+       "linhas_com_dados": 10,
+       "colunas": 8
+      }
+     ],
+     "formulas": 79
+    },
+    "pre_visualizacao": false
+   },
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "ms": 35687,
+   "answer": "A taxa de IVA usada na folha \"Orçamento\" é indicada na linha 4, como \"0.23\", correspondendo a 23%.\n\nResposta final: 23%",
+   "limitations": [
+    "Ficheiro XLSX lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Ficheiro grande: o modelo recebeu o cabeçalho e as linhas relacionadas com a pergunta (21 de 153 linhas).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F05",
+   "ficheiro": "caderno.docx",
+   "http": 200,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "file": {
+    "nome": "caderno.docx",
+    "kind": "docx",
+    "summary": {
+     "paragrafos": 2,
+     "tabelas": 1
+    },
+    "pre_visualizacao": false
+   },
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "ms": 16562,
+   "answer": "Classe de betão pedida nas fundações: C30/37.  \nNúmero de sapatas na tabela: 4.\n\nResposta final: C30/37; 4 sapatas.",
+   "limitations": [
+    "Ficheiro DOCX lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F06",
+   "ficheiro": "moradia_teste.rvt",
+   "http": 200,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "file": {
+    "nome": "moradia_teste.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "Revit (RVT)",
+     "versao_revit": "2024",
+     "build": "20230308_1635(x64)",
+     "caminho_ultimo_registo": "C:\\Projetos\\moradia.rvt",
+     "worksharing": "Not enabled",
+     "partes_internas": 5,
+     "pre_visualizacao": true,
+     "exemplo_partes": [
+      "BasicFileInfo",
+      "Global/ElemTable",
+      "Global/Latest",
+      "RevitPreview4.0",
+      "TransmissionData"
+     ]
+    },
+    "pre_visualizacao": true
+   },
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "ms": 530,
+   "answer": "Não consigo medir este modelo (moradia_teste.rvt, Revit 2024, indicada no ficheiro): a Autodesk não devolveu os elementos do modelo (A Autodesk já recusou este ficheiro: The file is not a Revit file or is not a supported version.; Possibly recoverable warning exit code from extractor: -536870935).\n\nPara obter paredes, pavimentos, portas, janelas, áreas e volumes, abra o ficheiro num Revit recente (2015 ou posterior) e grave-o de novo, ou exporte para IFC ou DXF e envie esse ficheiro. Não apresento valores estimados.",
+   "limitations": [
+    "A geometria, as famílias e os parâmetros do Revit estão em partes comprimidas proprietárias: não se leem sem a Autodesk. Para medir ou listar elementos, exporte o modelo para IFC (Revit: Ficheiro > Exportar > IFC) ou DWG/DXF.",
+    "Ficheiro RVT lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Autodesk APS: A Autodesk já recusou este ficheiro: The file is not a Revit file or is not a supported version.; Possibly recoverable warning exit code from extractor: -536870935"
+   ]
+  },
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F07",
+   "ficheiro": "lotes.geojson",
+   "http": 200,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "file": {
+    "nome": "lotes.geojson",
+    "kind": "json",
+    "summary": {
+     "json_valido": true,
+     "tipo": "dict",
+     "chaves": [
+      "type",
+      "features"
+     ],
+     "geojson_features": 3
+    },
+    "pre_visualizacao": false
+   },
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "ms": 25344,
+   "answer": "O ficheiro contém 3 lotes, conforme indicado no resumo estruturado (\"geojson_features\": 3).\n\nOs lotes e as suas áreas são:\n- Lote 1: 412,5 m²\n- Lote 2: 388,0 m²\n- Lote 3: 501,25 m²\n\nA área do maior lote é 501,25 m².\n\nResposta final: 3 lotes; 501,25 m².",
+   "limitations": [
+    "Ficheiro JSON lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F08",
+   "ficheiro": "mapa.xml",
+   "http": 200,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "file": {
+    "nome": "mapa.xml",
+    "kind": "xml",
+    "summary": {
+     "raiz": "mapa",
+     "elementos": 10,
+     "etiquetas_mais_frequentes": {
+      "artigo": 3,
+      "desc": 3,
+      "qtd": 3,
+      "mapa": 1
+     }
+    },
+    "pre_visualizacao": false
+   },
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "ms": 29781,
+   "answer": "Pressupostos (a confirmar):  \n- Classe de betão C25/30: assumida como válida para sapatas de fundação, conforme uso comum em estruturas de edifícios.  \n- Valor de quantidade de betão: indicado no ficheiro como \"14,2\" (unidades não especificadas).  \n- O termo \"sapatas\" refere-se a elementos estruturais de fundação, com betão C25/30 como material típico.  \n\nO valor \"14,2\" está directamente mencionado no conteúdo do ficheiro anexo «mapa.xml» como \"Betão C25/30 em sapatas\" com valor 14,2.  \n\nNão há necessidade de cálculo, pois o valor já está presente no conteúdo lido.  \n\nResposta final: 14,2 m³",
+   "limitations": [
+    "Ficheiro XML lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F09",
+   "ficheiro": "memoria.txt",
+   "http": 200,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "file": {
+    "nome": "memoria.txt",
+    "kind": "text",
+    "summary": {
+     "caracteres": 212,
+     "linhas": 7
+    },
+    "pre_visualizacao": false
+   },
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "ms": 15266,
+   "answer": "A área bruta de construção indicada no ficheiro anexo é de 245,6 m².\n\nResposta final: 245,6 m²",
+   "limitations": [
+    "Ficheiro TEXT lido pelo leitor determinístico file_readers; a explicação é do modelo.",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-FILE-01",
+   "id": "F10",
+   "ficheiro": "slide_construpilot.webp",
+   "http": 200,
+   "plan": [
+    "image"
+   ],
+   "file": {
+    "kind": "image_other",
+    "summary": {
+     "formato_original": "WEBP",
+     "largura": 1920,
+     "altura": 1080
+    }
+   },
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "ms": 56625,
+   "answer": "7",
+   "limitations": []
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# Direct dependencies from the Windows source installation, with pypdf updated for clean installs.
+fastapi==0.165.0
+httpx==0.29.0
+numpy==2.5.5
+pillow==13.0.0
+psutil==7.2.2
+pydantic==2.14.4
+pypdf==7.2.0
+rank-bm25==0.2.2
+uvicorn==0.55.0

@@ -1,0 +1,12 @@
+20:55:19  AC-FILE-01 F01 plan_test.dxf          http=200 OK       32530ms ['readfile', 'chat']
+20:55:59  AC-FILE-01 F02 planta_mm.dxf          http=200 OK       32985ms ['readfile', 'chat']
+20:56:38  AC-FILE-01 F03 medicoes.xls           http=200 OK       32405ms ['readfile', 'chat']
+20:57:15  AC-FILE-01 F04 orcamento_moradia.xlsx http=200 OK       30233ms ['readfile', 'chat']
+20:57:36  AC-FILE-01 F05 caderno.docx           http=200 OK       15125ms ['readfile', 'chat']
+20:57:43  AC-FILE-01 F06 moradia_teste.rvt      http=200 OK         483ms ['readfile', 'chat']
+20:58:18  AC-FILE-01 F07 lotes.geojson          http=200 OK       27844ms ['readfile', 'chat']
+20:58:55  AC-FILE-01 F08 mapa.xml               http=200 OK       30766ms ['readfile', 'chat']
+20:59:17  AC-FILE-01 F09 memoria.txt            http=200 OK       16000ms ['readfile', 'chat']
+21:00:21  AC-FILE-01 F10 slide_construpilot.webp http=200 OK       56891ms ['image']
+21:00:27  RESUMO AC-FILE-01: 10.0/10 = 100 %
+21:00:27  FIM

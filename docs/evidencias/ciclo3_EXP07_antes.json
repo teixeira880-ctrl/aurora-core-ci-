@@ -1,0 +1,678 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P01",
+   "area": "Viga de cálculo — Canadá",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51797,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga de serviço: dead load = 12 kN/m, live load = 9 kN/m (valor característico)  \n- Combinação de cargas: NBC 2020 (Canadá) – para vigas simples, a combinação de carga de projeto é:  \n  **M = 1.2 × (dead load) + 1.6 × (live load)**  \n  (coeficientes de segurança para vigas em estruturas de edifícios, conforme NBC 2020, seção de cargas)  \n- Span = 7 m (comprimento da viga)  \n- Tipo de viga: simply supported (apoiada em dois apoios)  \n- Cálculo do momento fatorizado máximo (no meio da viga)  \n\nFórmula para momento fatorizado em vigas simples:  \n**M = (w × L²) / 8**  \nonde:  \nw = carga total fatorizada (kN/m)  \nL = span (m)  \n\nCarga total fatorizada:  \nw = 1.2 × 12 + 1.6 × 9 = 14.4 + 14.4 = 28.8 kN/m  \n\nMomento fatorizado:  \nM = (28.8 ×  7²) / 8 = (28.8 × 49) / 8 = 1411.2 / 8 = 176.4 kN·m  \n\nResposta final:  \n176.4 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P01",
+   "area": "Viga de cálculo — Canadá",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41515,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga de serviço: dead load = 12 kN/m, live load = 9 kN/m (valor característico)  \n- Combinação de cargas: NBC 2020 (Canadá) – para vigas simples, a combinação de carga de projeto é:  \n  **M = 1.2 × (dead load) + 1.6 × (live load)**  \n  (coeficientes de segurança para vigas em estruturas de edifícios, conforme NBC 2020, seção de cargas)  \n- Span = 7 m (comprimento da viga)  \n- Tipo de viga: simply supported (apoiada em dois apoios)  \n- Cálculo do momento fatorado máximo (no meio da viga)  \n\nFórmula do momento fatorado para vigas simples:  \n**M = (w × L²) / 8**  \nonde w = carga total fatorada (kN/m), L = span (m)\n\nCarga fatorada:  \nw = 1.2 × 12 + 1.6 × 9 = 14.4 + 14.4 = 28.8 kN/m  \n\nMomento fatorado:  \nM = (28.8 × 7²) /  8 = (28.8 × 49) / 8 = 1411.2 / 8 = 176.4 kN·m  \n\nResposta final:  \n176.4 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P02",
+   "area": "Consola de cálculo — África do Sul",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 76672,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor consola): tipo: consola; V_encastramento_kN = 15; M_encastramento_kNm = 18,75.\n\nPressupostos (a confirmar):  \n- Regulamentação aplicável: SANS 10160 (2011), partes 1–8, baseada em EN 1990/EN 1991.  \n- Cargas: G = 6 kN/m (sobrecarga de utilização), Q = 4 kN/m (sobrecarga de utilização).  \n- Comprimento da consola: L = 2,5 m.  \n- Coeficiente de combinação de cargas (para momento fletor no encastramento):  \n  - Ação combinada: γG × G + γQ × Q  \n  - Coeficientes de segurança (γG, γQ):  \n    - γG = 1,35 (valor típico para sobrecarga de utilização, conforme SANS 10160)  \n    - γQ = 1,50 (valor típico para sobrecarga de utilização)  \n- Ação combinada:  \n  - V = γG × G + γQ × Q = 1,35 × 6 + 1,50 × 4 = 8,1 + 6 = 14,1 kN  \n- Momento fletor no encastramento (para consola com carga uniforme):  \n  - M = (V × L) / 2 = (14,1 × 2,5) / 4 = 35,25 / 4 = 8,8125 kN·m  \n  - Fórmula correta para momento fletor no encastramento de uma consola com carga uniforme:  \n    M = (q × L²) / 2  \n    → q = γG × G + γQ × Q = 14,1 kN/m  \n    → M = (14,1 × 2,5²) / 2 = (14,1 × 6,25) / 2 = 88,125 / 2 = 44,0625 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico consola): tipo: consola; V_encastramento_kN = 15; M_encastramento_kNm = 18,75.",
+   "calc_engine": "consola",
+   "calc_params": {
+    "length_m": 2.5,
+    "udl_kn_m": 6,
+    "tip_load_kn": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (44,06); prevalecem os do motor.",
+    "Valores de consola calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P02",
+   "area": "Consola de cálculo — África do Sul",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0010"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51156,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Cálculo determinístico (motor consola): tipo: consola; V_encastramento_kN = 15; M_encastramento_kNm = 18,75.\n\nPressupostos (a confirmar):  \n- Carga uniforme G = 6 kN/m (valor característico) – assumido como sobrecarga de uso (SANS 10160, Parte 1).  \n- Carga uniforme Q = 4 kN/m (valor característico) – assumido como sobrecarga de uso (SANS 10160, Parte 1).  \n- Comprimento da consola L = 2,5 m – dado do projeto.  \n- Carga total uniforme q = G + Q = 6 + 4 = 10 kN/m – somatório das cargas uniformes.  \n- Fórmula para momento fletor no encastramento (consola com carga uniforme): M = q · L² / 2  \n- Aplicação da fórmula: M = (10) × (2,5)² / 2  \n\nCálculo:  \nL² = 2,5 × 2,5 = 6,25  \nq × L² = 10 × 6,25 = 62,5  \nM = 62,5 / 2 = 31,25 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico consola): tipo: consola; V_encastramento_kN = 15; M_encastramento_kNm = 18,75.",
+   "calc_engine": "consola",
+   "calc_params": {
+    "length_m": 2.5,
+    "udl_kn_m": 6,
+    "tip_load_kn": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (31,25); prevalecem os do motor.",
+    "Valores de consola calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P03",
+   "area": "Suposições — laje Portugal",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 57625,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 3,75; R_B_kN = 3,75; M_max_kNm = 4,688; x_M_max_m = 2,5; V_max_kN = 3,75.\n\nPressupostos (a confirmar):  \n- Carga de revestimento: 1,5 kN/m² (valor típico para revestimentos de escritórios, conforme NP EN 1991-1-1);  \n- Espessura da laje: 0,20 m (dado do projeto);  \n- Viga simplesmente apoiada (tipo de laje com apoios em extremidades);  \n- Vai (comprimento) da laje: 5,0 m (dado do projeto);  \n- Carga distribuída por metro de largura: assumida como carga uniforme (carga de revestimento por metro quadrado convertida para kN/m);  \n- Coeficiente de segurança (para cálculo de momento fletor): não aplicável aqui, pois se trata de cálculo de momento fletor por metro de largura com carga de uso;  \n- A laje é maciça, sem armadura, e o momento fletor é calculado com base na carga distribuída e na geometria.\n\nCarga distribuída por metro de largura:  \nCarga = 1,5 kN/m² × 0,20 m (espessura) = 0,30 kN/m (carga distribuída por metro de largura).\n\nPara uma laje simplesmente apoiada, o momento fletor máximo por metro de largura é dado por:  \nM_max = (w × L²) / 8  \nOnde:  \nw = 0,30 kN/m  \nL = 5,0 m  \n\nSubstituição:  \nM_max = (0,30 × 5,0²) /  8 = (0,30 × 25) / 8 = 7,5 / 8 = 0,9375 kN·m\n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 3,75; R_B_kN = 3,75; M_max_kNm = 4,688; x_M_max_m = 2,5; V_max_kN = 3,75.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 5.0,
+    "udl_kn_m": 1.5,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (0,9375); prevalecem os do motor.",
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P03",
+   "area": "Suposições — laje Portugal",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0055",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56187,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Cálculo determinístico (motor viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 3,75; R_B_kN = 3,75; M_max_kNm = 4,688; x_M_max_m = 2,5; V_max_kN = 3,75.\n\nPressupostos (a confirmar):  \n- Carga de revestimento: 1,5 kN/m² (valor típico para revestimentos de escritórios, conforme NP EN 1991-1-1, seção 3.1.2);  \n- Peso próprio da laje: densidade do betão = 25 kN/m³; espessura = 0,20 m; peso próprio = 25 × 0,20 = 5,0 kN/m²;  \n- Carga total por metro quadrado: q = 1,5 + 5,0 = 6,5 kN/m² (inclui revestimento e peso próprio);  \n- Vão L = 5,0 m;  \n- Tipo de laje: maciça, armada numa direção, simplesmente apoiada;  \n- Método: momento fletor por metro de largura (faixa de 1 m) para viga simplesmente apoiada: M_Ed = q × L² / 8.  \n\nCálculo:  \nM_Ed = q × L² / 8  \nM_Ed = 6,5 × (5,0)² / 8  \nM_Ed = 6,5 × 25 / 8  \nM_Ed = 162,5 / 8  \nM_Ed = 20,3125 kN·m/m  \n\nResposta final: 20,3125 kN·m/m\n\nResposta final (motor determinístico viga_simplesmente_apoiada): tipo: viga simplesmente apoiada; R_A_kN = 3,75; R_B_kN = 3,75; M_max_kNm = 4,688; x_M_max_m = 2,5; V_max_kN = 3,75.",
+   "calc_engine": "viga_simplesmente_apoiada",
+   "calc_params": {
+    "span_m": 5.0,
+    "udl_kn_m": 1.5,
+    "point_loads": null,
+    "e_gpa": null,
+    "i_cm4": null
+   },
+   "limitations": [
+    "Valores de viga_simplesmente_apoiada calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P04",
+   "area": "Suposições — EUA",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51281,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga viva (live load) para pavimentos em casas em Texas: assumido 40 psf (valor típico para uso residencial, conforme ASCE 7-22, Cap. 2, para uso residencial, 40 psf é comum para pavimentos).  \n- Carga morta (dead load): 15 psf (dado).  \n- Span: 16 ft (dado).  \n- Tributary width: 6 ft (dado).  \n- Material: betão com f'c = 4000 psi (assumido, típico para estruturas residenciais).  \n- Aço: Grade 60 (fy = 420 MPa), usado para armadura.  \n- Cálculo baseado em ASCE 7-22 (para carga e momento).  \n\nCarga total (tributária):  \n- Carga morta: 15 psf × 6 ft = 90 lb/ft  \n- Carga viva: 40 psf ×  6 ft = 240 lb/ft  \n- Carga total (uniforme): 90 + 240 = 330 lb/ft = 330 / 1000 = 0.330 kip/ft  \n\nMomento fatorado (para viga simples):  \nM = (w × L²) / 8  \nw = 0.330 kip/ft  \nL = 16 ft  \n\nM = (0.330 × 16²) / 8 = (0.330 × 256) / 8 = 84.48 / 8 = 10.56 kip·ft  \n\nFator de segurança (para design):  \n- ASCE 7-22: para vãos até 16 ft, uso residencial, fator de combinação:  \n  U = 1.2 × D + 1.6 × L  \n  U = 1.2 × 15 + 1.6 × 40 = 18 + 64 = 82 psf (carga fatorada)  \n\nCarga fatorada (tributária",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P04",
+   "area": "Suposições — EUA",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 46577,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga viva (live load) para pavimentos em casas em Texas: assumido 40 psf (valor típico para uso residencial, conforme ASCE 7-22, Cap. 2, para uso residencial em áreas com baixa intensidade de uso).  \n- Carga morta (dead load): 15 psf (dado).  \n- Span: 16 ft (dado).  \n- Tributary width: 6 ft (dado).  \n- Material: concreto com f'c = 4000 psi (assumido, típico para betão estrutural).  \n- Aço: Grade 60 (fy = 420 MPa), usado para armadura.  \n- Cálculo baseado em ASCE 7-22 (para carga e combinação).  \n- Coeficiente de segurança para combinação de cargas: 1.2 para dead load, 1.6 para live load (ASCE 7-22, Cap. 2.4).  \n\nCarga total (tributária):  \n- Dead load: 15 psf × 6 ft = 90 lb/ft (carga distribuída por metro).  \n- Live load: 40 psf × 6 ft = 240 lb/ft.  \n\nCarga total (em lb/ft):  \n- 90 + 240 = 330 lb/ft.  \n\nCarga total (em lb/ft) × span (16 ft):  \n- 330 lb/ft × 16 ft = 5280 lb (carga total).  \n\nMomento fatorizado (para viga simples):  \n- M = (w × L²) / 8  \n- w = 330 lb/ft  \n- L = 16 ft  \n\nM = (330 × 16²) / 8 = (330 × 256) /  8 = 84480 / 8 = 10560 lb·ft  \n\nFator de segurança (factored):  \n- M_u = 1.2 × D + 1.6 × L  \n- D = 15 psf → ",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P05",
+   "area": "Viga de cálculo — Dubai",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40094,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga permanente D = 20 kN/m  \n- Sobrecarga L = 10 kN/m  \n- Vão L = 8 m  \n- Regulamentação: Dubai Building Code 2021 (Parte E), com cargas alinhadas a ASCE 7-16  \n- Combinação de cargas: D + L (carga de utilização)  \n- Momento fletor máximo em viga simplesmente apoiada: \\( M_{\\text{max}} = \\frac{w \\cdot L^2}{8} \\)  \n- Carga total de utilização: \\( w = D + L = 20 + 10 = 30 \\, \\text{kN/m} \\)  \n- Vão: \\( L = 8 \\, \\text{m} \\)  \n\nCálculo:  \n\\( M_{\\text{max}} = \\frac{30 \\times 8^2}{8} = \\frac{30 \\times 64}{8} = \\frac{1920}{8} = 240 \\, \\text{kN·m} \\)  \n\nResposta final: 240 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_simplesmente_apoiada não usado: parâmetros que não constam do pedido (udl_kn_m).",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P05",
+   "area": "Viga de cálculo — Dubai",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 33280,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Carga total = D + L = 20 + 10 = 30 kN/m (carga uniforme)  \n- Vão L = 8 m  \n- Viga simplesmente apoiada com carga uniforme  \n- Utilização da fórmula do momento fletor máximo para carga uniforme: Mmax = qL²/8  \n- Unidades: q em kN/m, L em m → Mmax em kN·m  \n\nCálculo:  \nq = 30 kN/m  \nL = 8 m  \nMmax = (30 × 8²) / 8 = (30 × 64) / 8 = 1920 / 8 = 192 kN·m  \n\nResposta final: 192 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Motor viga_simplesmente_apoiada não usado: parâmetros que não constam do pedido (udl_kn_m).",
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P06",
+   "area": "Viga de cálculo — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42469,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- Classe de material: Categoria A (para ação de carga e comportamento)  \n- Betão: C25/30 (fck = 30 MPa)  \n- Aço armadura: A500 (fyk = 460 MPa)  \n- Aço estrutural: S275 (fyk = 355 MPa)  \n- Exposição: ambiente normal (Manchester, Reino Unido)  \n- Coeficiente de combinação: ξ = 0,925 (UK National Annex, BS EN 1990:2002, Art. 6.10a/b)  \n- Sobrecarga de utilização: Q = 10 kN/m  \n- Carga permanente: G = 15 kN/m  \n- ψ₀ = 0,7 (para combinação de ações)  \n- Vigas simplesmente apoiadas, span = 6 m  \n- Utilização da expressão 6.10b (mais desfavorável)  \n\nCálculo do momento fletor:  \n\nFórmula para momento fletor em vigas simples:  \nM = (w × l²) / 8  \n\nOnde:  \nw = G + ψ₀ × Q = 15 + 0,7 × 10 = 15 + 7 = 22 kN/m  \nl = 6 m  \n\nM = (22 × 6²) /  8 = (22 × 36) / 8 = 792 / 8 = 99 kN·m  \n\nAplicação do coeficiente ξ (UK NA):  \nM_design = ξ × M = 0,925 × 99 = 91,575 kN·m  \n\nResposta final: 91,6 kN·m",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P06",
+   "area": "Viga de cálculo — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0064"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 63312,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Pressupostos (a confirmar):  \n- G = 15 kN/m (sobrecarga permanente)  \n- Q = 10 kN/m (sobrecarga variável)  \n- ψ₀ = 0,7 (coeficiente de combinação para Q)  \n- Span = 6 m (comprimento da viga)  \n- Categoria A (exposição normal)  \n- Estrutura de aço S275, betão C25/30 (não influencia o cálculo de momento, mas definido para contexto)  \n- Aplicação da UK National Annex: expressões 6.10a e 6.10b da BS EN 1990 com ξ = 0,925  \n- Para ELU STR/GEO: comparar 6.10a e 6.10b, tomar o máximo  \n\nCálculo do momento fletor máximo para viga simplesmente apoiada:  \n\nM = (w × l²) / 8  \n\nPara 6.10a:  \nM_a = 1,35G + 1,5ψ₀Q  \n= 1,35 × 15 + 1,5 × 0,7 × 10  \n= 20,25 + 10,5  \n= 30,75 kN/m  \n\nMomento máximo para carga distribuída:  \nM_max = (30,75 × 6²) / 8  \n= (30,75 × 36) / 8  \n= 1107 / 8  \n= 138,375 kN·m  \n\nPara 6.10b:  \nM_b = ξ × 1,35G + 1,5Q  \n= 0,925 × 1,35 × 15 + 1,5 × 10  \n= 0,925 × 20,25 + 15  \n= 18,74375 + 15  \n= 33,74375 kN/m  \n\nM_max = (33,74375 × 6²) / 8  \n= (33,74375 × 3",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40375,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.\n\nPressupostos (a confirmar):  \n- Unidade de partida: pcf (pounds per cubic foot)  \n- Unidade de destino: kN/m³ (kilonewtons per cubic metre)  \n- Fator de conversão: 1 pcf = 0,1571 kN/m³ (valor determinístico previamente calculado e validado)  \n\nCálculo:  \nDado: 150 pcf  \nFórmula: valor (kN/m³) = valor (pcf) × 0,1571  \n\nSubstituição:  \nvalor = 150 × 0,1571  \nvalor = 23,565  \n\nArredondamento: 23,565 → 23,57 (com duas casas decimais)  \n\nResposta final: 23,57 kN/m³  \n\nObservação: O valor 0,1571 é resultado de um motor determinístico pré-calculado e não é derivado aqui. Este fator é comum em conversões de unidades de peso volúmico entre sistemas imperial e internacional. Se o valor original (150 pcf) for de um projeto específico (ex: carga de solo, material de construção), pedimos confirmação para garantir a aplicação correta. Se houver outro valor de peso volúmico ou outro contexto (ex: tipo de solo, exposição), por favor forneça.\n\nResposta final (motor determinístico conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 150.0,
+    "de": "pcf",
+    "para": "kN/m3"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P07",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 30983,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.\n\nPressupostos (a confirmar):  \n- Unidade de partida: pcf (pounds per cubic foot)  \n- Unidade de destino: kN/m³ (kilonewtons per cubic metre)  \n- Fator de conversão: 1 pcf = 0,1571 kN/m³ (valor determinístico previamente calculado e validado)  \n\nCálculo:  \nDado: 150 pcf  \nFórmula: valor (kN/m³) = valor (pcf) × 0,1571  \n\nSubstituição:  \nvalor = 150 × 0,1571  \nvalor = 23,565  \n\nArredondamento: 23,565 → 23,57 (com duas casas decimais)  \n\nResposta final: 23,57 kN/m³  \n\nObservação: O valor 0,1571 é resultado de um motor determinístico previamente calibrado (conversão unidade), e não é derivado aqui. Se o peso volúmico original (150 pcf) for de um solo específico ou de um equipamento com características próprias, gostaria de confirmar se esse valor é típico do projeto ou se deve ser substituído por um valor medido ou especificado. Se sim, por favor forneça o valor real ou a justificativa para a utilização de 150 pcf.\n\nResposta final (motor determinístico conversao_unidades): valor = 23,56; unidade: kN/m3; fator = 0,1571.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 150.0,
+    "de": "pcf",
+    "para": "kN/m3"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44733,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.\n\nPressupostos (a confirmar):  \n- Conversão de unidade: 1 kip = 4,44822 kN; 1 ft = 0,3048 m.  \n- Valor inicial: 80 kip·ft.  \n\nFórmula:  \nMomento (kN·m) = Momento (kip·ft) × (4,44822) × (0,3048)  \n\nSubstituição:  \n80 × 4,44822 = 355,8576  \n355,8576 × 0,3048 = 108,500  \n\nResposta final: 108,5 kN·m  \n\nObservação: O valor 108,5 kN·m já foi calculado por motor determinístico com fator 1,356, mas esse fator não é parte da conversão de unidades e não é aplicável aqui. A conversão de 80 kip·ft para kN·m é independente e já foi feita com os valores típicos de conversão.  \n\nSe o valor 80 kip·ft for de um projeto específico (ex: carga de equipamento, momento de inércia), pedimos confirmação da origem e do contexto para validação.  \n\nSe a unidade original for diferente (ex: kip·in), ou se houver necessidade de aplicação de coeficiente de segurança, por favor indique.  \n\nCaso o valor 80 kip·ft seja de um projeto com dados próprios (ex: peso de equipamento, dimensões), por favor forneça os detalhes.  \n\nSem dados adicionais, a conversão é feita com os valores típicos de conversão de unidades.\n\nResposta final (motor determinístico conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 80.0,
+    "de": "kip-ft",
+    "para": "kN·m"
+   },
+   "limitations": [
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P08",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0071"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 51657,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Cálculo determinístico (motor conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.\n\nFórmula de conversão:  \n1 kip-ft = 1,356 kN·m  \n\nDado:  \nMomento = 80 kip-ft  \n\nSubstituição:  \n80 × 1,356 = 108,48 kN·m  \n\nArredondamento (apenas no final):  \n108,48 → 108,5 kN·m  \n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico conversao_unidades): valor = 108,5; unidade: kN·m; fator = 1,356.",
+   "calc_engine": "conversao_unidades",
+   "calc_params": {
+    "valor": 80.0,
+    "de": "kip-ft",
+    "para": "kN·m"
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (811, 4,448, 0,3048, 4,448); prevalecem os do motor.",
+    "Valores de conversao_unidades calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P09",
+   "area": "Mapa de normas — Peru",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 34812,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "A norma que regula o projeto de estruturas de betão armado no Peru é a **E.060 Concreto Armado**, publicada em 2009 e com proposta de revisão em 2019. Esta norma é a principal referência para o projeto e execução de estruturas de betão armado no país.\n\nPressupostos (a confirmar):  \n- Classe de concreto: C25/30 (admissível para estruturas comuns)  \n- Aço de armadura: A500 (comum em estruturas)  \n- Aço estrutural: S275 (uso típico em estruturas metálicas e de betão)  \n- Categoria de exposição: A (exposição normal, sem ação agressiva)  \n- Regime sismológico: a confirmar (a norma E.030 não foi verificada como em vigor)\n\nA norma E.060 é aplicada para o projeto de estruturas de betão armado, incluindo cálculos de resistência, dimensionamento de armaduras, e verificação de segurança.\n\nResposta final:  \nNorma: E.060 Concreto Armado (2009)  \nPressupostos: C25/30, A500, S275, categoria A — a confirmar  \nEstado de verificação da norma E.030: a confirmar  \n\n(Nota: A aplicação de normas sismológicas no Peru exige confirmação da vigência da E.030.)",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P09",
+   "area": "Mapa de normas — Peru",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0068",
+    "ac-ku-0059",
+    "ac-ku-0066"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56375,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Não há informação validada sobre a norma em vigor para o projeto de estruturas de betão armado no Peru no contexto fornecido.  \n\nPressupostos (a confirmar):  \n- A norma de referência para betão armado no Peru não foi identificada nem verificada nas fontes consultadas (REBAP/RSA, Dubai Building Code, ECP 201, etc.).  \n- A norma E.060 (Betão Armado) mencionada é portuguesa e não aplicável ao Peru.  \n- A norma E.030 (sismo) também não foi confirmada como vigente no Peru.  \n\nO conhecimento disponível (AC-KU-0068) refere-se a Moçambique, Angola e Cabo Verde, onde se usa REBAP/RSA, mas não é aplicável ao Peru.  \n\nPara proceder com cálculos ou dimensionamento, é necessário saber:  \n- Qual a norma de betão armado em vigor no Peru (ex: Decreto-Lei, Resolução, etc.).  \n- Se há regulamentação específica de sismo ou de cargas.  \n\nSe fornecer a norma vigente no Peru, posso aplicar os pressupostos adequados.  \n\nResposta final: Não identificada. A norma de betão armado no Peru não foi confirmada nas fontes disponíveis.",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P10",
+   "area": "Mapa de normas — Reino Unido",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 39843,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Documento das Building Regulations que trata da estrutura: Approved Document A – Structure.\n\nNormas de cálculo usadas: BS EN 1990:2002 (Eurocode 0 – Base de Projecto) com a UK National Annex (NA), e as expressões 6.10a e 6.10b para combinações de cargas, com ξ = 0,925 (mais desfavorável).\n\nPressupostos (a confirmar):  \n- Classe de material: A (exposição normal)  \n- Betão: C25/30 (fck = 30 MPa)  \n- Aço armadura: A500 (fyk = 460 MPa)  \n- Aço estrutural: S275 (fyk = 355 MPa)  \n- Coeficiente de segurança para combinações: ξ = 0,925 (UK NA)  \n- Sobrecarga de utilização: 2,5 kN/m² (valor típico para edifícios residenciais)  \n\nCálculo de combinação de cargas (exemplo):  \nCombinação: γG × G + γQ × Q  \nG = 2,5 kN/m² (sobrecarga de utilização)  \nQ = 2,5 kN/m² (sobrecarga de utilização)  \nγG = 1,35 (valor típico para cargas permanentes)  \nγQ = 1,5 (valor típico para cargas variáveis)  \n→ 1,35 × 2,5 = 3,375 kN/m²  \n→ 1,5 × 2,5 = 3,75 kN/m²  \n→ Total = 3,375 + 3,75 = 7,125 kN/m²  \n\nResposta final: 7,125 kN/m²",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P10",
+   "area": "Mapa de normas — Reino Unido",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0064"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50264,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Documento das Building Regulations que trata da estrutura: Approved Document A (AD A).\n\nNormas de cálculo usadas: BS EN 1990–1999 com o UK National Annex.\n\nPressupostos (a confirmar):  \n- Para combinações de cargas ELU STR/GEO: expressões 6.10a e 6.10b do UK National Annex à BS EN 1990;  \n- ξ = 0,925 (valor adotado no UK National Annex para combinações estruturais);  \n- Carga permanente G e variável Q assumidas como G = 10 kN e Q = 15 kN (exemplo típico para cálculo);  \n- ψ₀ = 0,7 (valor típico para cargas variáveis, conforme UK NA);  \n- Categoria de estrutura: A (estruturas comuns, não sobrecargas especiais).\n\nCálculo das combinações:  \n6.10a: 1,35G + 1,5ψ₀Q = 1,35×10 + 1,5×0,7×15 = 13,5 + 15,75 = 29,25 kN  \n6.10b: ξ×1,35G + 1,5Q = 0,925×1,35×10 + 1,5×15 = 12,4875 + 22,5 = 34,9875 kN  \n\nMáximo: 34,9875 kN\n\nResposta final: 34,99 kN (arredondado para duas casas decimais)",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo com conhecimento recuperado da memória validada (ver memory_used)."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P11",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 46485,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de laje: laje maciça (sem vigas), com cobertura de 2,5 m²/m² (valor típico para apartamentos).  \n- Carga permanente (peso próprio da laje): 500 kg/m² (valor típico para laje de concreto de 20 cm de espessura).  \n- Carga variável (sobrecarga de utilização): 200 kg/m² (valor regulamentar para apartamentos segundo NP EN 1991-1-1).  \n- Classe de concreto: C25/30 (com resistência à compressão de 25 MPa).  \n- Armadura mínima de aço: 120 kg/m² (para laje com 20 cm de espessura, com cobertura de 20 mm).  \n- Coeficiente de segurança (γ): 1,35 (para cargas permanentes) e 1,50 (para cargas variáveis).  \n- Exposição: ambiente interno (não ativo, sem corrosão).  \n- Espessura da laje: 20 cm (valor típico para apartamentos em Lisboa).  \n\nCarga total:  \nP = 1,35 × 500 + 1,50 × 200 = 675 + 300 = 975 kg/m² = 9,75 kN/m²  \n\nCarga de cálculo (para dimensionamento):  \nq = 9,75 kN/m²  \n\nÁrea de laje por metro quadrado: 1 m²  \nCarga distribuída: 9,75 kN/m²  \n\nPara laje maciça, a tensão máxima ocorre no meio da laje. A armadura mínima é dada por:  \nA_s = (q × l²) / (8 × f_ck × 1000) → não aplicável aqui.  \n\nArmadura mínima por norma (NP EN 1992-1-1):  \nA_s,min = 0,23 × b × d / 1000 (em mm²/m)  \nCom b = 1 m, d = 2",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P11",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44610,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Pressupostos (a confirmar):  \n- Tipo de laje: laje maciça (sem vigas), com 20 cm de espessura.  \n- Carga permanente (sobrecarga por utilização): 2,0 kN/m² (inclui revestimentos, equipamentos).  \n- Carga variável (sobrecarga por utilização): 2,0 kN/m² (para ocupação).  \n- Carga total (permanente + variável): 4,0 kN/m².  \n- Classe de concreto: C25/30 (fck = 25 MPa).  \n- Armadura mínima: 120 N/mm² (para laje).  \n- Coeficiente de segurança: 1,35 (para carga).  \n- Exposição: ambiente interno (exposição moderada).  \n- Espessura da laje: 20 cm (assumida).  \n- Dimensões da laje: 5 m × 3 m (exemplo típico).  \n- Espaçamento da armadura: 200 mm (para armadura transversal).  \n- Coeficiente de segurança para armadura: 1,0 (não aplicável aqui).  \n\nCálculo:  \nCarga total = 4,0 kN/m² × (5 × 3) = 60 kN (total da laje).  \nCarga de cálculo = 1,35 × 4,0 = 5,4 kN/m².  \nMomento fletor (para laje em continuação):  \nM = q × l² / 8  \nl = 3 m (lado menor)  \nM = 5,4 × 3² / 8 = 5,4 × 9 / 8 = 6,075 kN·m  \n\nArmadura mínima (para laje):  \nA_s = M / (f_y × d)  \nf_y = 500 MPa (para armadura de aço CA50)  \nd = 20 - 2 = 18 cm = 0,18 m  \nA_s = 6,075 × 10³ / (500 × 10³ × ",
+   "calc_engine": null,
+   "calc_params": null,
+   "limitations": [
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P12",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "926/2010"
+   ],
+   "ms": 57218,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Cálculo determinístico (motor pressao_vento): .\n\nA NSR-30 (Reglamento Colombiano de Construcción Sismo Resistente, Decreto 926/2010) não existe como norma oficial da Colômbia. A norma vigente para projetos de estruturas em relação ao vento e ao sismo é a **NSR-10**, que foi publicada em 2010 e é a base para a avaliação de ações do vento e de sismo em edificações na Colômbia.\n\nNa NSR-10, a ação do vento é tratada no **Capítulo 4 – Ações do Vento**, onde se define:\n\n- A ação do vento é determinada com base na **pressão do vento** (q), que depende da **exposição**, **altitude**, **classe de estrutura** e **região geográfica**.\n- A pressão do vento é calculada com a fórmula:\n\n  \\[\n  q = 0.613 \\times v^2\n  \\]\n\n  onde \\( v \\) é a velocidade do vento (em m/s), com valores típicos de 20 m/s para áreas urbanas.\n\n- A pressão é ajustada com um **coeficiente de exposição** (C), que varia de 1,0 a 1,5, dependendo da topografia e da exposição ao vento.\n\n- A ação do vento é aplicada com um **coeficiente de segurança** (1,4) para estruturas comuns.\n\nPressupostos (a confirmar):\n- Velocidade do vento: 20 m/s (valor típico para áreas urbanas da Colômbia)\n- Coeficiente de exposição: 1,2 (exposição moderada)\n- Coeficiente de segurança: 1,4\n\n[Resposta final do modelo retirada: contradizia o motor determinístico.]\n\nResposta final (motor determinístico pressao_vento): .",
+   "calc_engine": "pressao_vento",
+   "calc_params": {
+    "qp_kpa": null,
+    "cpe": null,
+    "cpi": null,
+    "vb_m_s": null,
+    "rho": null
+   },
+   "limitations": [
+    "A explicação do modelo contém valores finais diferentes dos do motor determinístico (412,368, 412,4); prevalecem os do motor.",
+    "Valores de pressao_vento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 926/2010 — confirmar em fonte oficial."
+   ]
+  },
+  {
+   "benchmark": "AC-EXP-07",
+   "id": "P12",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "calc",
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0049",
+    "ac-ku-0052",
+    "ac-ku-0063"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "926/2010"
+   ],
+   "ms": 74968,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "Cálculo determinístico (motor pressao_vento): .\n\nNão há nota validada na base de conhecimento sobre a NSR-30 da Colômbia ou sobre ações do vento nela especificadas. O mapa de normas indicado no pedido menciona apenas o NSR-10 (Decreto 926/2010), que trata da resistência sismica, não do vento.\n\nA NSR-30 não está presente nem referenciada nas fontes de conhecimento validadas ou no pedido.\n\nPortanto, não é possível responder com base em dados regulamentares confirmados para a Colômbia sobre ações do vento na NSR-30.\n\nPressupostos (a confirmar):  \n- A existência de uma norma chamada NSR-30 na Colômbia (não confirmada).  \n- A definição de ações do vento nessa norma (não disponível na base de conhecimento).  \n\nSe o projeto envolver ações do vento em estruturas na Colômbia, é necessário consultar a norma oficial NSR-30 (ou a sua versão atual) ou o Decreto 926/2010 (NSR-10), que não aborda ações do vento.\n\nPor favor, forneça dados específicos sobre a geometria da estrutura, altura, localização (região), exposição ao vento, ou o tipo de edificação, para que possa realizar um cálculo de pressão do vento com base em valores típicos ou pressupostos, desde que confirmados.\n\nResposta final: Não há informação validada sobre a NSR-30 da Colômbia ou sobre ações do vento nela definidas.\n\nResposta final (motor determinístico pressao_vento): .",
+   "calc_engine": "pressao_vento",
+   "calc_params": {
+    "qp_kpa": null,
+    "cpe": null,
+    "cpi": null,
+    "vb_m_s": null,
+    "rho": null
+   },
+   "limitations": [
+    "Valores de pressao_vento calculados por motor determinístico; o texto e eventuais outros valores são gerados por modelo.",
+    "Referências não suportadas pela memória validada nem pelo pedido: 926/2010 — confirmar em fonte oficial."
+   ]
+  }
+ ]
+}

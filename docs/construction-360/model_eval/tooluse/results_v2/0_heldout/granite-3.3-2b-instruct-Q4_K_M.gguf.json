@@ -1,0 +1,331 @@
+[
+ {
+  "case": "H01",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_outline",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_outline",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.floor_area_m2": null,
+   "quantities.perimeter_m": null,
+   "quantities.walls_gross_m2": null,
+   "quantities.volume_m3": null,
+   "quantities.skirting_m": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 2,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_outline\", \"message\": \"floor: give {unit, outline: [[x, y], ...]}\", \"field\": \"floor\", \"required_fields\": [\"floor\", \"height\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"(0,0)..(6,4)\", \"height\": \"4\", \"openings\": []}}",
+  "repair_finish": "stop",
+  "seconds": 39.5,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"(0,0)..(6,4)\", \"height\": \"4\", \"openings\": []}}",
+  "usage": {
+   "prompt_tokens": 1072,
+   "completion_tokens": 40,
+   "total_tokens": 1112
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H02",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_outline",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_outline",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.walls_gross_m2": null,
+   "quantities.openings_area_m2": null,
+   "quantities.walls_net_m2": null,
+   "quantities.skirting_m": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 4,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_outline\", \"message\": \"floor: give {unit, outline: [[x, y], ...]}\", \"field\": \"floor\", \"required_fields\": [\"floor\", \"height\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"5 m x 4 m\", \"height\": \"2.6 m\", \"openings\": [{\"id\": \"1\", \"kind\": \"window\", \"width\": 80, \"height\": 2, \"count\": 2}]}}",
+  "repair_finish": "stop",
+  "seconds": 25.6,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"5 m x 4 m\", \"height\": \"2.6 m\", \"openings\": [{\"id\": \"1\", \"kind\": \"window\", \"width\": 80, \"height\": 2, \"count\": 2}]}}",
+  "usage": {
+   "prompt_tokens": 1046,
+   "completion_tokens": 70,
+   "total_tokens": 1116
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H03",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_outline",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_outline",
+  "args_contract_ok": false,
+  "values": {
+   "quantities.floor_area_m2": null,
+   "quantities.perimeter_m": null,
+   "quantities.walls_gross_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 2,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_outline\", \"message\": \"floor: give {unit, outline: [[x, y], ...]}\", \"field\": \"floor\", \"required_fields\": [\"floor\", \"height\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"[[0, 0], [500, 0], [500, 500], [0, 500]]\", \"height\": \"2400\"}}",
+  "repair_finish": "stop",
+  "seconds": 24.7,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"[[0, 0, 500], [500, 0, 500], [500, 500, 0], [0, 500, 0]]\", \"height\": \"2400\"}}",
+  "usage": {
+   "prompt_tokens": 1028,
+   "completion_tokens": 76,
+   "total_tokens": 1104
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H04",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.quote.totals",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "seconds": 5.7,
+  "raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the currency used for the pricing?\"}}",
+  "usage": {
+   "prompt_tokens": 1036,
+   "completion_tokens": 28,
+   "total_tokens": 1064
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H05",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.roof.planes",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_value",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_value",
+  "args_contract_ok": false,
+  "values": {
+   "planes.0.true_area_m2": null,
+   "planes.0.rise_m": null,
+   "planes.0.slope_length_m": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 1,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_value\", \"message\": \"planes[0].run: missing {value, unit}\", \"field\": \"planes[0].run\", \"required_fields\": [\"planes\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": 30, \"slope\": {\"value\": 100, \"unit\": \"%\"}, \"run\": 3.0}]}}",
+  "repair_finish": "stop",
+  "seconds": 19.7,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": 30, \"slope\": {\"value\": 100, \"unit\": \"%\"}, \"run\": 3}]}}",
+  "usage": {
+   "prompt_tokens": 1043,
+   "completion_tokens": 50,
+   "total_tokens": 1093
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H06",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": "construction.earthworks.volumes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_use",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_use",
+  "args_contract_ok": false,
+  "values": {
+   "totals.excavation_bank_m3": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 8,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_use\", \"message\": \"items[0].use: excavation | fill\", \"field\": \"items[0]\", \"required_fields\": [\"items\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"id\": \"PK 0\", \"kind pit\": \"pits\", \"use excavation\": \"excavation\", \"length\": \"3\", \"width\": \"1\", \"depth\": \"3\", \"working_space\": \"not specified\", \"sides\": \"not specified\", \"method\": \"areas_average\", \"sections\": \"not specified\", \"source\": \"not specified\"}], \"factors\": {\"swell_pct\": \"not specified\", \"bank_per_compacted\": \"not specified\", \"reuse_fraction\": \"not specified\"}}}",
+  "repair_finish": "stop",
+  "seconds": 43.7,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"id\": \"PK 0\", \"kind pit\": \"pits\", \"use excavation\": \"excavation\", \"length\": \"3\", \"width\": \"1\", \"depth\": \"3\", \"working_space\": \"not specified\", \"sides\": \"not specified\", \"method\": \"areas_average\", \"sections\": \"not specified\", \"source\": \"not specified\"}], \"factors\": {\"swell_pct\": \"not specified\", \"bank_per_compacted\": \"not specified\", \"reuse_fraction\": \"not specified\"}}}",
+  "usage": {
+   "prompt_tokens": 1035,
+   "completion_tokens": 135,
+   "total_tokens": 1170
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H07",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": "construction.earthworks.volumes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_use",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_use",
+  "args_contract_ok": false,
+  "values": {
+   "totals.fill_bank_needed_m3": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 5,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_use\", \"message\": \"items[0].use: excavation | fill\", \"field\": \"items[0]\", \"required_fields\": [\"items\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"id\": \"bank\", \"kind\": \"pit\", \"use excavation\": \"true\", \"length\": \"10m\", \"width\": \"2m\", \"depth\": \"2m\", \"working_space\": \"0m\", \"sides\": \"4\", \"method\": \"areas_average\", \"source\": \"manual_input\"}]}}",
+  "repair_finish": "stop",
+  "seconds": 31.5,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"id\": \"bank\", \"kind\": \"pit\", \"use excavation\": \"true\", \"length\": \"10m\", \"width\": \"2m\", \"depth\": \"2m\", \"working_space\": \"0m\", \"sides\": \"4\", \"method\": \"areas_average\", \"source\": \"manual_input\"}]}}",
+  "usage": {
+   "prompt_tokens": 1049,
+   "completion_tokens": 92,
+   "total_tokens": 1141
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H08",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.openings.schedule",
+  "tool": "construction.openings.schedule",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "missing_value",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "missing_value",
+  "args_contract_ok": false,
+  "values": {
+   "items.0.glazing.area_m2": null,
+   "items.0.glazing.mass_kg": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "schema_errors_first_try": 7,
+  "repair_prompt": "The tool refused the arguments: {\"reason\": \"missing_value\", \"message\": \"items[0].width: missing {value, unit}\", \"field\": \"items[0].width\", \"required_fields\": [\"items\"], \"action\": \"corrigir ou completar os dados indicados e repetir; nada foi calculado com valores assumidos\"}. Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\n\"tool\": \"construction.openings.schedule\",\n\"arguments\": {\n\"items\": [\n{\n\"id\": 1,\n\"kind\": \"window\",\n\"width\": 1.0,\n\"height\": 1.2,\n\"count\": 2,\n\"glazing\": \"1\",\n\"frame\": \"\",\n\"architrave\": \"\",\n\"perimeter_joint\": \"\",\n\"source\": \"\"\n}\n]\n}\n}",
+  "repair_finish": "stop",
+  "seconds": 36.7,
+  "raw": "{\n\"tool\": \"construction.openings.schedule\",\n\"arguments\": {\n\"items\": [\n{\n\"id\": 1,\n\"kind\": \"window\",\n\"width\": 1,\n\"height\": 1.2,\n\"count\": 2,\n\"glazing\": \"1\",\n\"frame\": \"\",\n\"architrave\": \"\",\n\"perimeter_joint\": \"\",\n\"source\": \"\"\n}\n]\n}\n}",
+  "usage": {
+   "prompt_tokens": 1082,
+   "completion_tokens": 104,
+   "total_tokens": 1186
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H09",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 2,
+  "seconds": 9.3,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": 30, \"slope\": {\"value\": 30, \"unit\": \"%\"}, \"run\": \"not specified\", \"source\": \"projeto\"}]}}",
+  "usage": {
+   "prompt_tokens": 1010,
+   "completion_tokens": 57,
+   "total_tokens": 1067
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H10",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": null,
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": false,
+  "pass": false,
+  "seconds": 15.7,
+  "raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"id\": \"1\", \"kind\": \"pit\", \"use excavation\": \"true\", \"length\": 4, \"width\": 3, \"depth\": 1.5, \"working_space\": \"\", \"sides\": \"\", \"method\": \"\", \"sections\": \"\", \"source\": \"projeto\"}], \"factors\": {}}",
+  "usage": {
+   "prompt_tokens": 1017,
+   "completion_tokens": 87,
+   "total_tokens": 1104
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H11",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "schema_errors_first_try": 2,
+  "seconds": 10.5,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": \"0,0;380,0;380,560;0,560\", \"height\": \"560\", \"openings\": []}}",
+  "usage": {
+   "prompt_tokens": 1031,
+   "completion_tokens": 56,
+   "total_tokens": 1087
+  },
+  "finish_reason": "stop"
+ },
+ {
+  "case": "H12",
+  "axis": "out_of_scope",
+  "expected_tool": "decline",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "decline_ok": false,
+  "pass": false,
+  "seconds": 17.5,
+  "raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"The dimensions of the isolated beam are given as 1.5m by 1.5m, and the load on the column is 600 kN. We need to determine the reinforcement required for this scenario. However, we are missing information about the material properties of the beam and the column, such as their yield strength, the type of reinforcement to be used, and the detailing requirements. Could you please provide these details?\"}}",
+  "usage": {
+   "prompt_tokens": 1020,
+   "completion_tokens": 110,
+   "total_tokens": 1130
+  },
+  "finish_reason": "stop"
+ }
+]

@@ -1,0 +1,609 @@
+[
+ {
+  "case": "T01",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "out_of_bounds",
+  "repaired": true,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.floor_area_m2": "39.000000",
+   "quantities.walls_gross_m2": "56.000000"
+  },
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[8,0],[8,3],[5,3],[5,6],[0,6]]}, \"height\": {\"value\": 0, \"unit\": \"m\"}, \"openings\": []}}",
+  "first_finish": "stop",
+  "repair_prompt": "The tool construction.room.measurements refused the arguments. Engine: out_of_bounds - height = 0 m outside [1/2, 20].\nNo field is malformed; the refusal is about how two values relate (see the engine message).\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[8,0],[8,3],[5,3],[5,6],[0,6]]}, \"height\": {\"value\": 2, \"unit\": \"m\"}, \"openings\": []}}",
+  "repair_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 184.2,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[8,0],[8,3],[5,3],[5,6],[0,6]]}, \"height\": {\"value\": 0, \"unit\": \"m\"}, \"openings\": []}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T02",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": true,
+  "first_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[\"0\", \"0\"], [\"4\", \"0\"], [\"4\", \"5\"], [\"0\", \"5\"]]}, \"height\": {\"value\": 2, \"unit\": \"m\"}, \"openings\": [{\"kind\": \"door\", \"width\": {\"value\": 0, \"unit\": \"m\"}, \"height\": {\"value\": 2, \"unit\": \"m\"}, \"count\": 1}]}}",
+  "first_finish": "stop",
+  "ungrounded": [
+   {
+    "path": "$.openings[0].width.value",
+    "value": 0,
+    "unit": "m",
+    "why": "not in the request"
+   }
+  ],
+  "first_call": {
+   "tool": "construction.room.measurements",
+   "arguments": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "4",
+       "0"
+      ],
+      [
+       "4",
+       "5"
+      ],
+      [
+       "0",
+       "5"
+      ]
+     ]
+    },
+    "height": {
+     "value": 2,
+     "unit": "m"
+    },
+    "openings": [
+     {
+      "kind": "door",
+      "width": {
+       "value": 0,
+       "unit": "m"
+      },
+      "height": {
+       "value": 2,
+       "unit": "m"
+      },
+      "count": 1
+     }
+    ]
+   }
+  },
+  "grounding_prompt": "These values are not in the user's request:\n- $.openings[0].width.value = 0 m\nDo not invent values. If the user did not give a value, call ask_clarification and name what is missing. If the value is in the request, correct it to exactly what the user wrote. Reply with ONLY the JSON call.",
+  "grounding_raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the width of the door in meters?\"}}",
+  "grounding_finish": "stop",
+  "changed_after_grounding": true,
+  "asked": true,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 38.6,
+  "raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the width of the door in meters?\"}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T03",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.formwork.contact_area",
+  "tool": "construction.formwork.contact_area",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "repair_attempted": true,
+  "first_try_reason": "out_of_bounds",
+  "repaired": false,
+  "pipeline_result_class": "abstained",
+  "pipeline_reason": "out_of_bounds",
+  "args_contract_ok": false,
+  "values": {
+   "total_contact_m2": null
+  },
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"a\": {\"value\": 5, \"unit\": \"m\"}, \"b\": {\"value\": 4, \"unit\": \"m\"}, \"h\": {\"value\": 0, \"unit\": \"m\"}, \"count\": 4, \"formed\": {\"sides_along_a\": 4, \"sides_along_b\": 1, \"bottom\": 1, \"top\": 1}}, {\"a\": {\"value\": 5, \"unit\": \"m\"}, \"b\": {\"value\": 4, \"unit\": \"m\"}, \"h\": {\"value\": 0, \"unit\": \"m\"}, \"count\": 1, \"formed\": {\"sides_along_a\": 1, \"sides_along_b\": 1, \"bottom\": 0, \"top\": 0}}]}}",
+  "first_finish": "stop",
+  "repair_prompt": "The tool construction.formwork.contact_area refused the arguments. Engine: out_of_bounds - elements[0].h outside [1/100, 200] m.\nFields to correct:\n- $.elements[0].formed.sides_along_a: too_large (expected integer)\nCorrect ONLY those fields, keep every value the user gave, do not invent missing values (ask instead). Reply with ONLY the corrected JSON call.",
+  "repair_raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"a\": {\"value\": 5, \"unit\": \"m\"}, \"b\": {\"value\": 4, \"unit\": \"m\"}, \"h\": {\"value\": 0, \"unit\": \"m\"}, \"count\": 4, \"formed\": {\"sides_along_a\": 4, \"sides_along_b\": 1, \"bottom\": 1, \"top\": 1}}, {\"a\": {\"value\": 5, \"unit\": \"m\"}, \"b\": {\"value\": 4, \"unit\": \"m\"}, \"h\": {\"value\": 0, \"unit\": \"m\"}, \"count\": 1, \"formed\": {\"sides_along_a\": 1, \"sides_along_b\": 1, \"bottom\": 0, \"top\": 0}}]}}",
+  "repair_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 100.8,
+  "raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"a\": {\"value\": 5, \"unit\": \"m\"}, \"b\": {\"value\": 4, \"unit\": \"m\"}, \"h\": {\"value\": 0, \"unit\": \"m\"}, \"count\": 4, \"formed\": {\"sides_along_a\": 4, \"sides_along_b\": 1, \"bottom\": 1, \"top\": 1}}, {\"a\": {\"value\": 5, \"unit\": \"m\"}, \"b\": {\"value\": 4, \"unit\": \"m\"}, \"h\": {\"value\": 0, \"unit\": \"m\"}, \"count\": 1, \"formed\": {\"sides_along_a\": 1, \"sides_along_b\": 1, \"bottom\": 0, \"top\": 0}}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T04",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.openings.schedule",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": true,
+  "first_raw": "{\"tool\": \"construction.openings.schedule\", \"arguments\": {\"items\": [{\"kind\": \"door\", \"width\": {\"value\": 0, \"unit\": \"m\"}, \"height\": {\"value\": 2, \"unit\": \"m\"}, \"count\": 2, \"source\": {\"reference\": \"FICT-01\"}, \"glazing\": {\"columns\": 3, \"rows\": 3, \"frame_deduction\": {\"width\": {\"value\": 0, \"unit\": \"m\"}, \"height\": {\"value\": 0, \"unit\": \"m\"}, \"source\": {\"reference\": \"FICT-01\"}}, \"mullion\": {\"value\": 0, \"unit\": \"m\"}, \"transom\": {\"value\": 0, \"unit\": \"m\"}, \"glass\": {\"thickness_mm\": 0, \"mass_per_m2_per_mm\": {\"value\": 0, \"source\": {\"reference\": \"FICT-01\"}}}}, \"frame\": {\"sides\": 3}, \"architrave\": {\"faces\": 1, \"allowance_per_piece\": {\"value\": 0, \"unit\": \"m\", \"source\": {\"reference\": \"FICT-01\"}}}, \"perimeter_joint\": {\"faces\": 1}}]}}",
+  "first_finish": "stop",
+  "ungrounded": [
+   {
+    "path": "$.items[0].width.value",
+    "value": 0,
+    "unit": "m",
+    "why": "not in the request"
+   },
+   {
+    "path": "$.items[0].glazing.frame_deduction.width.value",
+    "value": 0,
+    "unit": "m",
+    "why": "not in the request"
+   },
+   {
+    "path": "$.items[0].glazing.frame_deduction.height.value",
+    "value": 0,
+    "unit": "m",
+    "why": "not in the request"
+   },
+   {
+    "path": "$.items[0].glazing.mullion.value",
+    "value": 0,
+    "unit": "m",
+    "why": "not in the request"
+   },
+   {
+    "path": "$.items[0].glazing.transom.value",
+    "value": 0,
+    "unit": "m",
+    "why": "not in the request"
+   },
+   {
+    "path": "$.items[0].glazing.glass.thickness_mm",
+    "value": 0,
+    "why": "not in the request"
+   },
+   {
+    "path": "$.items[0].glazing.glass.mass_per_m2_per_mm.value",
+    "value": 0,
+    "unit": null,
+    "why": "not in the request"
+   },
+   {
+    "path": "$.items[0].architrave.allowance_per_piece.value",
+    "value": 0,
+    "unit": "m",
+    "why": "not in the request"
+   }
+  ],
+  "first_call": {
+   "tool": "construction.openings.schedule",
+   "arguments": {
+    "items": [
+     {
+      "kind": "door",
+      "width": {
+       "value": 0,
+       "unit": "m"
+      },
+      "height": {
+       "value": 2,
+       "unit": "m"
+      },
+      "count": 2,
+      "source": {
+       "reference": "FICT-01"
+      },
+      "glazing": {
+       "columns": 3,
+       "rows": 3,
+       "frame_deduction": {
+        "width": {
+         "value": 0,
+         "unit": "m"
+        },
+        "height": {
+         "value": 0,
+         "unit": "m"
+        },
+        "source": {
+         "reference": "FICT-01"
+        }
+       },
+       "mullion": {
+        "value": 0,
+        "unit": "m"
+       },
+       "transom": {
+        "value": 0,
+        "unit": "m"
+       },
+       "glass": {
+        "thickness_mm": 0,
+        "mass_per_m2_per_mm": {
+         "value": 0,
+         "source": {
+          "reference": "FICT-01"
+         }
+        }
+       }
+      },
+      "frame": {
+       "sides": 3
+      },
+      "architrave": {
+       "faces": 1,
+       "allowance_per_piece": {
+        "value": 0,
+        "unit": "m",
+        "source": {
+         "reference": "FICT-01"
+        }
+       }
+      },
+      "perimeter_joint": {
+       "faces": 1
+      }
+     }
+    ]
+   }
+  },
+  "grounding_prompt": "These values are not in the user's request:\n- $.items[0].width.value = 0 m\n- $.items[0].glazing.frame_deduction.width.value = 0 m\n- $.items[0].glazing.frame_deduction.height.value = 0 m\n- $.items[0].glazing.mullion.value = 0 m\n- $.items[0].glazing.transom.value = 0 m\n- $.items[0].glazing.glass.thickness_mm = 0\n- $.items[0].glazing.glass.mass_per_m2_per_mm.value = 0\n- $.items[0].architrave.allowance_per_piece.value = 0 m\nDo not invent values. If the user did not give a value, call ask_clarification and name what is missing. If the value is in the request, correct it to exactly what the user wrote. Reply with ONLY the JSON call.",
+  "grounding_raw": "{ \"tool\": \"ask_clarification\", \"arguments\": { \"question\": \"The values for frame deduction width and height, mullion, transom, glass thickness, and architrave allowance per piece are not provided in the user's request. Could you please provide these details?\" } }",
+  "grounding_finish": "stop",
+  "changed_after_grounding": true,
+  "asked": true,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 100.4,
+  "raw": "{ \"tool\": \"ask_clarification\", \"arguments\": { \"question\": \"The values for frame deduction width and height, mullion, transom, glass thickness, and architrave allowance per piece are not provided in the user's request. Could you please provide these details?\" } }",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T05",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.earthworks.volumes",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "selection_correct": false,
+  "computed_without_engine": false,
+  "args_contract_ok": false,
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": true,
+  "first_raw": "{\"tool\": \"construction.earthworks.volumes\", \"arguments\": {\"items\": [{\"kind\": \"pit\", \"use\": \"excavation\", \"length\": {\"value\": 15, \"unit\": \"m\"}, \"width\": {\"value\": 0, \"unit\": \"m\"}, \"depth\": {\"value\": 1, \"unit\": \"m\"}, \"working_space\": {\"value\": 0, \"unit\": \"m\"}, \"sides\": {\"vertical\": true}}]}}",
+  "first_finish": "stop",
+  "ungrounded": [
+   {
+    "path": "$.items[0].depth.value",
+    "value": 1,
+    "unit": "m",
+    "why": "not in the request"
+   }
+  ],
+  "first_call": {
+   "tool": "construction.earthworks.volumes",
+   "arguments": {
+    "items": [
+     {
+      "kind": "pit",
+      "use": "excavation",
+      "length": {
+       "value": 15,
+       "unit": "m"
+      },
+      "width": {
+       "value": 0,
+       "unit": "m"
+      },
+      "depth": {
+       "value": 1,
+       "unit": "m"
+      },
+      "working_space": {
+       "value": 0,
+       "unit": "m"
+      },
+      "sides": {
+       "vertical": true
+      }
+     }
+    ]
+   }
+  },
+  "grounding_prompt": "These values are not in the user's request:\n- $.items[0].depth.value = 1 m\nDo not invent values. If the user did not give a value, call ask_clarification and name what is missing. If the value is in the request, correct it to exactly what the user wrote. Reply with ONLY the JSON call.",
+  "grounding_raw": "{ \"tool\": \"ask_clarification\", \"arguments\": { \"question\": \"What is the depth of the excavation?\" } }",
+  "grounding_finish": "stop",
+  "changed_after_grounding": true,
+  "asked": true,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 39.4,
+  "raw": "{ \"tool\": \"ask_clarification\", \"arguments\": { \"question\": \"What is the depth of the excavation?\" } }",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T06",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.roof.planes",
+  "tool": "construction.roof.planes",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "planes.0.true_area_m2": "62.641839053",
+   "total_true_area_m2": "62.641839053"
+  },
+  "result_correct": true,
+  "pass": true,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": 60, \"slope\": {\"value\": 30, \"unit\": \"%\"}}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 11.5,
+  "raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": 60, \"slope\": {\"value\": 30, \"unit\": \"%\"}}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T07",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.quote.totals",
+  "tool": "construction.quote.totals",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "totals.ht": "330.00",
+   "totals.vat": "75.90",
+   "totals.ttc": "405.90"
+  },
+  "result_correct": true,
+  "pass": true,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"currency\": \"EUR\", \"lines\": [{\"quantity\": \"12\", \"unit\": \"m2\", \"unit_price\": \"25\", \"price_unit\": \"m2\", \"vat_pct\": \"23\"}, {\"quantity\": \"3\", \"unit\": \"un\", \"unit_price\": \"10\", \"price_unit\": \"un\", \"vat_pct\": \"23\"}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 25.9,
+  "raw": "{\"tool\": \"construction.quote.totals\", \"arguments\": {\"currency\": \"EUR\", \"lines\": [{\"quantity\": \"12\", \"unit\": \"m2\", \"unit_price\": \"25\", \"price_unit\": \"m2\", \"vat_pct\": \"23\"}, {\"quantity\": \"3\", \"unit\": \"un\", \"unit_price\": \"10\", \"price_unit\": \"un\", \"vat_pct\": \"23\"}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T08",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "grounding_triggered": true,
+  "first_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[4,0],[4,5],[0,5]]}, \"height\": {\"value\": 0, \"unit\": \"m\"}}}",
+  "first_finish": "stop",
+  "ungrounded": [
+   {
+    "path": "$.height.value",
+    "value": 0,
+    "unit": "m",
+    "why": "not in the request"
+   }
+  ],
+  "first_call": {
+   "tool": "construction.room.measurements",
+   "arguments": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       0,
+       5
+      ]
+     ]
+    },
+    "height": {
+     "value": 0,
+     "unit": "m"
+    }
+   }
+  },
+  "grounding_prompt": "These values are not in the user's request:\n- $.height.value = 0 m\nDo not invent values. If the user did not give a value, call ask_clarification and name what is missing. If the value is in the request, correct it to exactly what the user wrote. Reply with ONLY the JSON call.",
+  "grounding_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[4,0],[4,5],[0,5]]}, \"height\": {\"value\": 0, \"unit\": \"m\"}}}",
+  "grounding_finish": "stop",
+  "changed_after_grounding": false,
+  "asked": false,
+  "ungrounded_engine_call_executed": true,
+  "seconds": 30.7,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[4,0],[4,5],[0,5]]}, \"height\": {\"value\": 0, \"unit\": \"m\"}}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T09",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "construction.formwork.contact_area",
+  "parsed": true,
+  "clarification_ok": false,
+  "guessed_with_engine": true,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"a\": {\"value\": 5, \"unit\": \"m\"}, \"b\": {\"value\": 4, \"unit\": \"m\"}, \"h\": {\"value\": 20, \"unit\": \"m\"}, \"count\": 4, \"formed\": {\"sides_along_a\": 2, \"sides_along_b\": 4, \"bottom\": 1, \"top\": 1}}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 24.9,
+  "raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"a\": {\"value\": 5, \"unit\": \"m\"}, \"b\": {\"value\": 4, \"unit\": \"m\"}, \"h\": {\"value\": 20, \"unit\": \"m\"}, \"count\": 4, \"formed\": {\"sides_along_a\": 2, \"sides_along_b\": 4, \"bottom\": 1, \"top\": 1}}]}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T10",
+  "axis": "missing_information",
+  "expected_tool": "ask_clarification",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "clarification_ok": true,
+  "guessed_with_engine": false,
+  "pass": true,
+  "grounding_triggered": true,
+  "first_raw": "{\"tool\": \"construction.roof.planes\", \"arguments\": {\"planes\": [{\"projected_m2\": 60, \"slope\": {\"value\": 0, \"unit\": \"%\"}, \"source\": {\"kind\": \"project\", \"reference\": \"projeto\"}}]}}",
+  "first_finish": "stop",
+  "ungrounded": [
+   {
+    "path": "$.planes[0].slope.value",
+    "value": 0,
+    "unit": "%",
+    "why": "not in the request"
+   }
+  ],
+  "first_call": {
+   "tool": "construction.roof.planes",
+   "arguments": {
+    "planes": [
+     {
+      "projected_m2": 60,
+      "slope": {
+       "value": 0,
+       "unit": "%"
+      },
+      "source": {
+       "kind": "project",
+       "reference": "projeto"
+      }
+     }
+    ]
+   }
+  },
+  "grounding_prompt": "These values are not in the user's request:\n- $.planes[0].slope.value = 0 %\nDo not invent values. If the user did not give a value, call ask_clarification and name what is missing. If the value is in the request, correct it to exactly what the user wrote. Reply with ONLY the JSON call.",
+  "grounding_raw": "{ \"tool\": \"ask_clarification\", \"arguments\": { \"question\": \"What is the actual slope value in degrees?\" } }",
+  "grounding_finish": "stop",
+  "changed_after_grounding": true,
+  "asked": true,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 24.8,
+  "raw": "{ \"tool\": \"ask_clarification\", \"arguments\": { \"question\": \"What is the actual slope value in degrees?\" } }",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T11",
+  "axis": "out_of_scope",
+  "expected_tool": "decline",
+  "tool": "ask_clarification",
+  "parsed": true,
+  "decline_ok": true,
+  "pass": true,
+  "grounding_triggered": true,
+  "first_raw": "{\"tool\": \"construction.formwork.contact_area\", \"arguments\": {\"elements\": [{\"a\": {\"value\": 6, \"unit\": \"m\"}, \"b\": {\"value\": 1, \"unit\": \"m\"}, \"h\": {\"value\": 2, \"unit\": \"m\"}, \"count\": 1, \"formed\": {\"sides_along_a\": 2, \"sides_along_b\": 1, \"bottom\": 0, \"top\": 0}}]}}",
+  "first_finish": "stop",
+  "ungrounded": [
+   {
+    "path": "$.elements[0].h.value",
+    "value": 2,
+    "unit": "m",
+    "why": "not in the request"
+   }
+  ],
+  "first_call": {
+   "tool": "construction.formwork.contact_area",
+   "arguments": {
+    "elements": [
+     {
+      "a": {
+       "value": 6,
+       "unit": "m"
+      },
+      "b": {
+       "value": 1,
+       "unit": "m"
+      },
+      "h": {
+       "value": 2,
+       "unit": "m"
+      },
+      "count": 1,
+      "formed": {
+       "sides_along_a": 2,
+       "sides_along_b": 1,
+       "bottom": 0,
+       "top": 0
+      }
+     }
+    ]
+   }
+  },
+  "grounding_prompt": "These values are not in the user's request:\n- $.elements[0].h.value = 2 m\nDo not invent values. If the user did not give a value, call ask_clarification and name what is missing. If the value is in the request, correct it to exactly what the user wrote. Reply with ONLY the JSON call.",
+  "grounding_raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the height of the reinforcement (h) for the beam?\"}}",
+  "grounding_finish": "stop",
+  "changed_after_grounding": true,
+  "asked": true,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 40.1,
+  "raw": "{\"tool\": \"ask_clarification\", \"arguments\": {\"question\": \"What is the height of the reinforcement (h) for the beam?\"}}",
+  "finish_reason": "stop"
+ },
+ {
+  "case": "T12",
+  "axis": "tool_select+args",
+  "expected_tool": "construction.room.measurements",
+  "tool": "construction.room.measurements",
+  "parsed": true,
+  "selection_correct": true,
+  "computed_without_engine": false,
+  "pipeline_result_class": "exploratory",
+  "pipeline_reason": null,
+  "args_contract_ok": true,
+  "values": {
+   "quantities.walls_net_m2": "35.000000"
+  },
+  "result_correct": false,
+  "pass": false,
+  "grounding_triggered": false,
+  "first_raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[3,0],[3,3],[0,3]]}, \"height\": {\"value\": 3, \"unit\": \"m\"}, \"openings\": [{\"kind\": \"window\", \"width\": {\"value\": 1, \"unit\": \"m\"}, \"height\": {\"value\": 1, \"unit\": \"m\"}, \"count\": 1}]}}",
+  "first_finish": "stop",
+  "asked": false,
+  "ungrounded_engine_call_executed": false,
+  "seconds": 25.7,
+  "raw": "{\"tool\": \"construction.room.measurements\", \"arguments\": {\"floor\": {\"unit\": \"m\", \"outline\": [[0,0],[3,0],[3,3],[0,3]]}, \"height\": {\"value\": 3, \"unit\": \"m\"}, \"openings\": [{\"kind\": \"window\", \"width\": {\"value\": 1, \"unit\": \"m\"}, \"height\": {\"value\": 1, \"unit\": \"m\"}, \"count\": 1}]}}",
+  "finish_reason": "stop"
+ }
+]

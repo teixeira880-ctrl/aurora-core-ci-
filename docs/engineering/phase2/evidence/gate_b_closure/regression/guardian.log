@@ -1,0 +1,17 @@
+PASS disconnect frees Guardian slot (was: stuck 60 s) (0, 1)
+PASS next request OK right after cancel 
+[('gw:1', 200), ('gw:1', 200), ('gw:1', 200), ('gw:1', 200), ('gw:1', 503), ('personal', 200)]
+PASS per-principal queue limit -> 503 GUARDIAN_BUSY for excess [('gw:1', 200), ('gw:1', 200), ('gw:1', 200), ('gw:1', 200), ('gw:1', 503), ('personal', 200)]
+PASS personal served before the last gateway request (fair) ['gw:1', 'personal', 'gw:1', 'gw:1', 'gw:1']
+PASS lease holds slot 1
+PASS request waits while lease held 
+PASS release -> queued request proceeds ('personal', 200, 3.029716885000198)
+PASS double release is a no-op 
+PASS lease expires automatically 
+PASS client leaving while queued removes it {'policy': 'fair-queue(start-time)+aging', 'max_queue': 6, 'max_queue_per_principal': 3, 'queue_wait_seconds': 30, 'aging_seconds': 20, 'waiting': {}, 'leases': 0}
+PASS /v1/core/ask 200 (no self-call) 
+PASS 401 still 401 
+PASS aging: starved old waiter (high vt) served first 
+PASS no aging: lowest virtual time first 
+14 / 14
+rc=0

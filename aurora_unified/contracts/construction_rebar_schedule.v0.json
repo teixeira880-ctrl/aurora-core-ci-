@@ -1,0 +1,48 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_p3_engines.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "construction.rebar.schedule",
+ "label": "Reinforcement quantities (length, mass, stock bars) from a SPECIFIED bar schedule; no design",
+ "implementation": "aurora_unified/rebar.py:compute",
+ "validator": "aurora_unified/rebar.py:verify",
+ "input": {
+  "required": [
+   "bars",
+   "mass",
+   "waste_pct"
+  ],
+  "properties": {
+   "bars": "[{mark, diameter, count, members, cut_length | segments + bend_deduction, laps?, source}]",
+   "mass": "{per_m: {<d mm>: {value, source}}} | {steel_density: {value, source}}",
+   "stock": "{length}?",
+   "waste_pct": "explicit"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "marks",
+   "by_diameter",
+   "total_mass_kg",
+   "evidence_basis",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "schedule given by a designer",
+  "bends/laps as declared"
+ ],
+ "family": "Aurora Engineering",
+ "node": "works.armaduras",
+ "risk_class": "measurement"
+}

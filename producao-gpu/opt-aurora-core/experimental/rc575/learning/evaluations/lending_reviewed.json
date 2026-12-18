@@ -1,0 +1,210 @@
+{
+  "passed": 15,
+  "total": 15,
+  "project": "d4f9057e40adbc776507310f6375d1d6fd2d44877e06fdd456e3b18022ebf33a",
+  "seconds": 2.046,
+  "checks": {
+    "scope_required": {
+      "observed": 401,
+      "passed": true
+    },
+    "initial_state": {
+      "observed": {
+        "revision": 0,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {}
+        }
+      },
+      "passed": true
+    },
+    "unknown_action_rejected": {
+      "observed": [
+        400,
+        {
+          "revision": 0,
+          "data": {
+            "error": "Unknown operation: bad"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "unknown_catalog_item": {
+      "observed": [
+        404,
+        {
+          "revision": 0,
+          "data": {
+            "error": "unknown item"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "blank_borrower_rejected": {
+      "observed": [
+        400,
+        {
+          "revision": 0,
+          "data": {
+            "error": "invalid checkout label"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "extra_field_rejected": {
+      "observed": [
+        400,
+        {
+          "revision": 0,
+          "data": {
+            "error": "invalid checkout fields"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "first_checkout": {
+      "observed": [
+        201,
+        {
+          "revision": 1,
+          "data": {
+            "loan": {
+              "sku": "camera",
+              "borrower": "ana"
+            }
+          }
+        }
+      ],
+      "passed": true
+    },
+    "duplicate_loan_id": {
+      "observed": [
+        409,
+        {
+          "revision": 1,
+          "data": {
+            "error": "loan already exists or item unavailable"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "capacity_enforced": {
+      "observed": [
+        409,
+        {
+          "revision": 1,
+          "data": {
+            "error": "loan already exists or item unavailable"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "stale_revision_rejected": {
+      "observed": [
+        409,
+        {
+          "revision": 1,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "unknown_loan_return": {
+      "observed": [
+        404,
+        {
+          "revision": 1,
+          "data": {
+            "error": "loan not found"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "state_survives_server_restart": {
+      "observed": {
+        "revision": 1,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {
+            "a": {
+              "borrower": "ana",
+              "sku": "camera"
+            }
+          }
+        }
+      },
+      "passed": true
+    },
+    "return_releases_capacity": {
+      "observed": [
+        200,
+        {
+          "revision": 2,
+          "data": {
+            "returned": "a"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "competing_checkouts_commit_once": {
+      "observed": [
+        [
+          201,
+          {
+            "revision": 3,
+            "data": {
+              "loan": {
+                "sku": "camera",
+                "borrower": "rui"
+              }
+            }
+          }
+        ],
+        [
+          409,
+          {
+            "revision": 3,
+            "data": {
+              "error": "stale revision"
+            }
+          }
+        ]
+      ],
+      "passed": true
+    },
+    "final_state": {
+      "observed": {
+        "revision": 3,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {
+            "x": {
+              "borrower": "rui",
+              "sku": "camera"
+            }
+          }
+        }
+      },
+      "passed": true
+    }
+  }
+}

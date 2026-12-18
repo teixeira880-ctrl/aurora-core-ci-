@@ -1,0 +1,62 @@
+commits: before 7c3a22d after 185b779 after dirty: False
+F04 gw ms before [29053.3, 29023.2, 29023.1] after [7.5, 4.0, 6.0]
+F04 core ms before [14011.8, 14016.0, 14013.0] after [1.8, 8.1, 2.5]
+idle seq p50/p95 before {'n': 50, 'p50': 0.0028, 'p95': 0.0034, 'p99': 0.0054, 'max': 0.0054} after {'n': 50, 'p50': 0.0027, 'p95': 0.0044, 'p99': 0.0079, 'max': 0.0079}
+calc 1 BEFORE n=1801 err=0.000 p50=0.0027 p95=0.0032 p99=0.0035 ok/s=360.17 wrong=0 cpu%mean=101.8 rssMB=178.0 layers=['200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 1 AFTER  n=1790 err=0.000 p50=0.0027 p95=0.0031 p99=0.0037 ok/s=357.92 wrong=0 cpu%mean=101.3 rssMB=193.0 layers=['200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 5 BEFORE n=2212 err=0.000 p50=0.011 p95=0.0151 p99=0.0168 ok/s=441.8 wrong=0 cpu%mean=134.6 rssMB=181.1 layers=['200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 5 AFTER  n=2202 err=0.000 p50=0.0111 p95=0.013 p99=0.0149 ok/s=439.56 wrong=0 cpu%mean=129.3 rssMB=195.4 layers=['200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 10 BEFORE n=2332 err=0.349 p50=0.029 p95=0.0365 p99=0.044 ok/s=302.69 wrong=0 cpu%mean=121.6 rssMB=184.2 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 10 AFTER  n=1967 err=0.000 p50=0.0221 p95=0.0388 p99=0.0556 ok/s=392.19 wrong=0 cpu%mean=130.4 rssMB=198.0 layers=['200||'] exec={'/v1/compute/concrete-volume': 2}
+calc 25 BEFORE n=3157 err=0.912 p50=0.1708 p95=0.1953 p99=0.2118 ok/s=55.18 wrong=0 cpu%mean=101.5 rssMB=186.8 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 25 AFTER  n=1793 err=0.000 p50=0.0665 p95=0.0926 p99=0.0993 ok/s=355.64 wrong=0 cpu%mean=123.8 rssMB=199.8 layers=['200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 50 BEFORE n=2977 err=0.962 p50=0.4239 p95=0.5045 p99=0.5224 ok/s=22.04 wrong=0 cpu%mean=103.8 rssMB=189.9 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 50 AFTER  n=1594 err=0.000 p50=0.1551 p95=0.1957 p99=0.2061 ok/s=313.55 wrong=0 cpu%mean=121.0 rssMB=201.7 layers=['200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 100 BEFORE n=2672 err=0.981 p50=1.0473 p95=1.1198 p99=1.1375 ok/s=10.11 wrong=0 cpu%mean=98.5 rssMB=193.1 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/compute/concrete-volume': 1}
+calc 100 AFTER  n=2793 err=0.898 p50=1.3799 p95=1.7255 p99=1.7786 ok/s=55.01 wrong=0 cpu%mean=101.5 rssMB=203.4 layers=['200||', '503|server_overloaded|gateway-lane:calc'] exec={'/v1/compute/concrete-volume': 1}
+chat 1 BEFORE n=10 err=0.000 p50=2.0174 p95=2.0231 p99=2.0231 ok/s=0.5 wrong=None cpu%mean=1.3 rssMB=199.7 layers=['200||'] exec={'/v1/chat/completions': 1}
+chat 1 AFTER  n=10 err=0.000 p50=2.0164 p95=2.019 p99=2.019 ok/s=0.5 wrong=None cpu%mean=1.2 rssMB=210.0 layers=['200||'] exec={'/v1/chat/completions': 1}
+chat 5 BEFORE n=14 err=0.000 p50=10.0515 p95=10.0676 p99=10.0676 ok/s=0.5 wrong=None cpu%mean=1.3 rssMB=202.5 layers=['200||'] exec={'/v1/chat/completions': 1}
+chat 5 AFTER  n=14 err=0.000 p50=10.0469 p95=10.0589 p99=10.0589 ok/s=0.5 wrong=None cpu%mean=1.2 rssMB=212.8 layers=['200||'] exec={'/v1/chat/completions': 1}
+chat 10 BEFORE n=97 err=0.825 p50=16.0812 p95=16.0857 p99=16.0857 ok/s=0.5 wrong=None cpu%mean=2.4 rssMB=204.8 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/chat/completions': 1}
+chat 10 AFTER  n=97 err=0.825 p50=16.0795 p95=16.1106 p99=16.1106 ok/s=0.5 wrong=None cpu%mean=2.2 rssMB=215.1 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/chat/completions': 1}
+chat 25 BEFORE n=697 err=0.976 p50=16.0751 p95=16.0783 p99=16.0783 ok/s=0.5 wrong=None cpu%mean=7.3 rssMB=204.9 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/chat/completions': 1}
+chat 25 AFTER  n=697 err=0.976 p50=16.0746 p95=16.0843 p99=16.0843 ok/s=0.5 wrong=None cpu%mean=6.2 rssMB=215.1 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/chat/completions': 1}
+chat 50 BEFORE n=1697 err=0.990 p50=16.0785 p95=16.1248 p99=16.1248 ok/s=0.5 wrong=None cpu%mean=14.0 rssMB=205.6 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/chat/completions': 1}
+chat 50 AFTER  n=1697 err=0.990 p50=16.0772 p95=16.1021 p99=16.1021 ok/s=0.5 wrong=None cpu%mean=13.2 rssMB=215.2 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/chat/completions': 1}
+chat 100 BEFORE n=3660 err=0.995 p50=16.0786 p95=16.1241 p99=16.1241 ok/s=0.5 wrong=None cpu%mean=30.8 rssMB=207.2 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/chat/completions': 1}
+chat 100 AFTER  n=3631 err=0.995 p50=16.0757 p95=16.0932 p99=16.0932 ok/s=0.5 wrong=None cpu%mean=28.8 rssMB=215.3 layers=['503|server_overloaded|gateway-lane:heavy', '200||'] exec={'/v1/chat/completions': 1}
+mixed 1 BEFORE probes n=202 err=0.649 p50=1.6666 p95=1.9799 p99=2.0218 wrong=0 | chats ok=10 ok/s=0.49 | sim max_inflight=1
+mixed 1 AFTER  probes n=201 err=0.000 p50=0.0086 p95=0.0103 p99=0.0198 wrong=0 | chats ok=10 ok/s=0.5 | sim max_inflight=1
+mixed 5 BEFORE probes n=260 err=0.942 p50=6.0342 p95=10.0628 p99=10.0628 wrong=0 | chats ok=13 ok/s=0.5 | sim max_inflight=1
+mixed 5 AFTER  probes n=280 err=0.000 p50=0.0084 p95=0.0095 p99=0.0139 wrong=0 | chats ok=14 ok/s=0.5 | sim max_inflight=1
+mixed 10 BEFORE probes n=300 err=0.967 p50=8.0386 p95=14.0057 p99=14.0057 wrong=0 | chats ok=15 ok/s=0.5 | sim max_inflight=1
+mixed 10 AFTER  probes n=340 err=0.000 p50=0.008 p95=0.0092 p99=0.0123 wrong=0 | chats ok=17 ok/s=0.5 | sim max_inflight=1
+mixed 25 BEFORE probes n=341 err=0.977 p50=7.9887 p95=14.0255 p99=14.0255 wrong=0 | chats ok=17 ok/s=0.5 | sim max_inflight=1
+mixed 25 AFTER  probes n=341 err=0.000 p50=0.0082 p95=0.0099 p99=0.0141 wrong=0 | chats ok=17 ok/s=0.5 | sim max_inflight=1
+mixed 50 BEFORE probes n=341 err=0.977 p50=7.9772 p95=14.0246 p99=14.0246 wrong=0 | chats ok=17 ok/s=0.5 | sim max_inflight=1
+mixed 50 AFTER  probes n=341 err=0.000 p50=0.0091 p95=0.0135 p99=0.0592 wrong=0 | chats ok=17 ok/s=0.5 | sim max_inflight=1
+mixed 100 BEFORE probes n=340 err=0.976 p50=7.9899 p95=14.0213 p99=14.0213 wrong=0 | chats ok=17 ok/s=0.5 | sim max_inflight=1
+mixed 100 AFTER  probes n=341 err=0.000 p50=0.0093 p95=0.0249 p99=0.0999 wrong=0 | chats ok=17 ok/s=0.5 | sim max_inflight=1
+cancel BEFORE {'core_cancelled_delta': 1, 'core_active_after': 0, 'calc_after_cancel': {'status': 200, 'ms': 10.6, 'wrong': False}, 'chat_after_cancel': {'status': 200, 's': 2.02}}
+cancel AFTER  {'core_cancelled_delta': 1, 'core_active_after': 0, 'calc_after_cancel': {'status': 200, 'ms': 10.7, 'wrong': False}, 'chat_after_cancel': {'status': 200, 's': 2.02}}
+hung BEFORE calc err 1.0 p95 None chats [503, 200] recovery None ready 503 None
+hung AFTER  calc err 0.0 p95 0.0116 chats [{'status': 503, 'code': 'server_overloaded', 'seconds_to_answer': 30.02}, {'status': 200, 'code': None, 'seconds_to_answer': 41.03}] recovery {'chat_status': 200, 'chat_s': 2.02, 'core_inference_active': 0, 'core_inference_waiting': 0} ready 503 {'calculations': True, 'inference': False}
+down BEFORE chat {'status': 502, 'code': 'bad_gateway', 's': 0.011} calcs err 0.0 p95 0.0036 ready 503 None
+down AFTER  chat {'status': 502, 'code': 'bad_gateway', 's': 0.018} calcs err 0.0 p95 0.0075 ready 503 {'calculations': True, 'inference': False}
+worker BEFORE {'table_direct': {'status': 503, 's': 0.004}, 'pdf_read_direct': {'status': 503, 's': 0.001}, 'memory_via_gateway': {'status': 200, 's': 13.703, 'code': None, 'layer': None}, 'admin_keys_core': {'status': 200, 's': 0.004}, 'vision_job': {'status': 200, 's': 15.23, 'code': None}}
+worker AFTER  {'table_direct': {'status': 200, 's': 0.071}, 'pdf_read_direct': {'status': 200, 's': 0.185}, 'memory_via_gateway': {'status': 200, 's': 0.006, 'code': None, 'layer': None}, 'admin_keys_core': {'status': 200, 's': 0.043}, 'vision_job': {'status': 200, 's': 15.26, 'code': None}}
+tasks BEFORE {'slow_chat_tasks_submitted': [202, 202, 202, 202], 'calc_task_submit': 429, 'calc_task_submit_code': 'rate_limit_exceeded', 'calc_task_final': None, 'calc_task_result_matches_inputs': None}
+tasks AFTER  {'slow_chat_tasks_submitted': [202, 202, 202, 202], 'calc_task_submit': 202, 'calc_task_submit_code': None, 'calc_task_final': {'status': 'completed', 'seconds': 0.059}, 'calc_task_result_matches_inputs': True}
+calc backoff 64 after-slice1 n=4406 err=0.000 p95=0.1708 p99=0.1981 ok/s=436.18 ['200||']
+calc backoff 64 AFTER-final n=4144 err=0.000 p95=0.1763 p99=0.1941 ok/s=410.09 ['200||']
+calc backoff 100 after-slice1 n=3999 err=0.172 p95=0.2451 p99=0.2951 ok/s=315.25 ['200||', '503|server_overloaded|gateway-lane:calc']
+calc backoff 100 AFTER-final n=3935 err=0.173 p95=0.2456 p99=0.2568 ok/s=309.51 ['200||', '503|server_overloaded|gateway-lane:calc']
+reverse calc_load n=5484 err=0.905 {'503|server_overloaded|gateway-lane:calc': 4963, '200||': 521} {'n': 521, 'p50': 1.3256, 'p95': 1.8227, 'p99': 2.0473, 'max': 2.4702}
+reverse chat n=2 err=0.000 {'200||': 2} {'n': 2, 'p50': 10.152, 'p95': 10.152, 'p99': 10.152, 'max': 10.152}
+reverse ready n=26 err=0.000 {'200||': 26} {'n': 26, 'p50': 0.1702, 'p95': 0.2593, 'p99': 1.0346, 'max': 1.0346}
+reverse admin n=50 err=0.000 {'200||': 50} {'n': 50, 'p50': 0.0052, 'p95': 0.0087, 'p99': 0.0115, 'max': 0.0115}
+reverse leak_calc_without_scope n=67 err=1.000 {'403|permission_denied|': 67} {'n': 0, 'p50': None, 'p95': None, 'p99': None, 'max': None}
+reverse leak_chat_without_scope n=67 err=1.000 {'403|permission_denied|': 67} {'n': 0, 'p50': None, 'p95': None, 'p99': None, 'max': None}
+reverse leaks_200 0
+free_text_hung AFTER {'status': 503, 'code': 'server_overloaded', 'seconds': 20.01, 'run_status': None, 'deterministic': None} | at slice1: {'status': 503, 'code': 'server_overloaded', 'seconds': 20.01, 'run_status': None, 'deterministic': None}

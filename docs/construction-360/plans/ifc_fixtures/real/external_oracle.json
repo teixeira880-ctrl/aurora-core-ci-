@@ -1,0 +1,2536 @@
+{
+ "method": "ifcopenshell.geom (world coords, metres) + ifcopenshell.util.shape",
+ "ifcopenshell": "0.9.0.post1",
+ "files": {
+  "Clinic_Architectural.ifc": {
+   "sha256": "2ac970ce065ecac4e0c9e5f453a257169e90d0067f419b7e33533a64ef837880",
+   "spaces": {
+    "0ztdC3L1HAzhbhMHypqbH5": {
+     "name": "1AC1",
+     "footprint_area_m2": 136.796226808,
+     "footprint_perimeter_m": 75.248228864,
+     "volume_m3": 625.158756513,
+     "z_extent_m": 4.57
+    },
+    "0ztdC3L1HAzhbhMHypqcY9": {
+     "name": "1DC1",
+     "footprint_area_m2": 178.216970806,
+     "footprint_perimeter_m": 80.118992556,
+     "volume_m3": 814.451556585,
+     "z_extent_m": 4.57
+    },
+    "0_IXpwL5b29BZ7C0XgKBsS": {
+     "name": "2R02",
+     "footprint_area_m2": 578.741499705,
+     "footprint_perimeter_m": 194.084,
+     "volume_m3": 2314.965998819,
+     "z_extent_m": 4.0
+    },
+    "0ztdC3L1HAzhbhMHypqcQh": {
+     "name": "1EC1",
+     "footprint_area_m2": 50.950835,
+     "footprint_perimeter_m": 63.576,
+     "volume_m3": 142.662338,
+     "z_extent_m": 2.8
+    },
+    "0_IXpwL5b29BZ7C0XgKBd3": {
+     "name": "3R01",
+     "footprint_area_m2": 1564.335873001,
+     "footprint_perimeter_m": 278.45437824,
+     "volume_m3": 6257.343492005,
+     "z_extent_m": 4.0
+    },
+    "0ClPCUC7jCQRnj1dhupHXo": {
+     "name": "2D05",
+     "footprint_area_m2": 226.04322,
+     "footprint_perimeter_m": 67.938,
+     "volume_m3": 632.921016,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNr0": {
+     "name": "2AC3",
+     "footprint_area_m2": 25.706927243,
+     "footprint_perimeter_m": 34.075999707,
+     "volume_m3": 71.979396281,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcOk": {
+     "name": "1BC2",
+     "footprint_area_m2": 27.31731525,
+     "footprint_perimeter_m": 35.71195,
+     "volume_m3": 76.4884827,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXA": {
+     "name": "2D18",
+     "footprint_area_m2": 82.089156,
+     "footprint_perimeter_m": 45.076,
+     "volume_m3": 229.8496368,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcqu": {
+     "name": "1CC1",
+     "footprint_area_m2": 40.23448,
+     "footprint_perimeter_m": 49.212,
+     "volume_m3": 112.656544,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqdhw": {
+     "name": "1A16",
+     "footprint_area_m2": 65.22472,
+     "footprint_perimeter_m": 41.95,
+     "volume_m3": 182.629216,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcaZ": {
+     "name": "1DC3",
+     "footprint_area_m2": 29.654766036,
+     "footprint_perimeter_m": 38.301999116,
+     "volume_m3": 83.033344901,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc04": {
+     "name": "1C18",
+     "footprint_area_m2": 55.37747,
+     "footprint_perimeter_m": 42.03,
+     "volume_m3": 155.056916,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcV7": {
+     "name": "1B04",
+     "footprint_area_m2": 51.1950656,
+     "footprint_perimeter_m": 36.09595,
+     "volume_m3": 143.34618368,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcOe": {
+     "name": "1BC4",
+     "footprint_area_m2": 41.721485263,
+     "footprint_perimeter_m": 44.5528,
+     "volume_m3": 116.820158736,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRn": {
+     "name": "2BC3",
+     "footprint_area_m2": 24.923046112,
+     "footprint_perimeter_m": 32.422877421,
+     "volume_m3": 69.784529112,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRt": {
+     "name": "2BC5",
+     "footprint_area_m2": 20.941674,
+     "footprint_perimeter_m": 28.7188,
+     "volume_m3": 58.6366872,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7Y": {
+     "name": "1E24",
+     "footprint_area_m2": 115.119991169,
+     "footprint_perimeter_m": 47.2508,
+     "volume_m3": 322.335975272,
+     "z_extent_m": 2.8
+    },
+    "1KgZQG_2r6VuMR28$3QMLM": {
+     "name": "2AC1",
+     "footprint_area_m2": 38.863011005,
+     "footprint_perimeter_m": 31.454067428,
+     "volume_m3": 181.878891504,
+     "z_extent_m": 4.68
+    },
+    "0ztdC3L1HAzhbhMHypqcqk": {
+     "name": "1CC3",
+     "footprint_area_m2": 10.608154,
+     "footprint_perimeter_m": 16.172,
+     "volume_m3": 29.7028312,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAu": {
+     "name": "1D16",
+     "footprint_area_m2": 65.26142,
+     "footprint_perimeter_m": 35.952,
+     "volume_m3": 182.731976,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc1b": {
+     "name": "1DC7",
+     "footprint_area_m2": 29.824944752,
+     "footprint_perimeter_m": 38.125291557,
+     "volume_m3": 83.509845305,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRy": {
+     "name": "2BC2",
+     "footprint_area_m2": 27.591316131,
+     "footprint_perimeter_m": 31.846877421,
+     "volume_m3": 77.255685166,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7A": {
+     "name": "1E16",
+     "footprint_area_m2": 46.7310228,
+     "footprint_perimeter_m": 30.138,
+     "volume_m3": 130.84686384,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHe": {
+     "name": "2A11",
+     "footprint_area_m2": 31.757663904,
+     "footprint_perimeter_m": 28.555274229,
+     "volume_m3": 88.921458932,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHdk": {
+     "name": "2CC3",
+     "footprint_area_m2": 16.08426,
+     "footprint_perimeter_m": 22.232,
+     "volume_m3": 45.035928,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqchj": {
+     "name": "1AC5",
+     "footprint_area_m2": 19.219196,
+     "footprint_perimeter_m": 32.522,
+     "volume_m3": 53.8137488,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMO2": {
+     "name": "2DC2",
+     "footprint_area_m2": 28.375885044,
+     "footprint_perimeter_m": 36.486434564,
+     "volume_m3": 79.452478123,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqchZ": {
+     "name": "1AC3",
+     "footprint_area_m2": 15.008346815,
+     "footprint_perimeter_m": 20.997998614,
+     "volume_m3": 42.023371081,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9V": {
+     "name": "1D25",
+     "footprint_area_m2": 65.19988,
+     "footprint_perimeter_m": 35.918,
+     "volume_m3": 182.559664,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc1c": {
+     "name": "1DC6",
+     "footprint_area_m2": 13.885884,
+     "footprint_perimeter_m": 19.6608,
+     "volume_m3": 38.8804752,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHcN": {
+     "name": "2CC2",
+     "footprint_area_m2": 12.42003,
+     "footprint_perimeter_m": 18.004,
+     "volume_m3": 34.776084,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsC": {
+     "name": "2C17",
+     "footprint_area_m2": 28.585671985,
+     "footprint_perimeter_m": 24.644,
+     "volume_m3": 80.039881559,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNGP": {
+     "name": "2AC4",
+     "footprint_area_m2": 13.410938152,
+     "footprint_perimeter_m": 19.164,
+     "volume_m3": 37.550626827,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRO": {
+     "name": "2B3",
+     "footprint_area_m2": 22.583463613,
+     "footprint_perimeter_m": 28.304575799,
+     "volume_m3": 63.233698117,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsk": {
+     "name": "2C07",
+     "footprint_area_m2": 16.46312982,
+     "footprint_perimeter_m": 26.4808,
+     "volume_m3": 46.096763497,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcak": {
+     "name": "1DC4",
+     "footprint_area_m2": 14.1001505,
+     "footprint_perimeter_m": 20.043,
+     "volume_m3": 39.4804214,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHdj": {
+     "name": "2CC1",
+     "footprint_area_m2": 17.418189661,
+     "footprint_perimeter_m": 23.79215165,
+     "volume_m3": 48.770931049,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQD": {
+     "name": "2AC1-A",
+     "footprint_area_m2": 65.484313715,
+     "footprint_perimeter_m": 37.461885091,
+     "volume_m3": 183.356078403,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0h": {
+     "name": "1E06",
+     "footprint_area_m2": 35.87712,
+     "footprint_perimeter_m": 24.412,
+     "volume_m3": 100.455936,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHdZ": {
+     "name": "2CC4",
+     "footprint_area_m2": 10.0491,
+     "footprint_perimeter_m": 14.44,
+     "volume_m3": 28.13748,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQE": {
+     "name": "2AC1-B",
+     "footprint_area_m2": 74.362662341,
+     "footprint_perimeter_m": 35.803957651,
+     "volume_m3": 348.017259758,
+     "z_extent_m": 4.68
+    },
+    "0ClPCUC7jCQRnj1dhupHsZ": {
+     "name": "2C08",
+     "footprint_area_m2": 14.27168583,
+     "footprint_perimeter_m": 21.364,
+     "volume_m3": 39.960720324,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcZa": {
+     "name": "1A02",
+     "footprint_area_m2": 26.657831125,
+     "footprint_perimeter_m": 25.85,
+     "volume_m3": 74.641927149,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcB0": {
+     "name": "1C07",
+     "footprint_area_m2": 16.30298113,
+     "footprint_perimeter_m": 20.20711378,
+     "volume_m3": 45.648347165,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcVI": {
+     "name": "1B01",
+     "footprint_area_m2": 8.8082864,
+     "footprint_perimeter_m": 12.292,
+     "volume_m3": 24.66320192,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcVw": {
+     "name": "1B13",
+     "footprint_area_m2": 21.460374042,
+     "footprint_perimeter_m": 21.604049141,
+     "volume_m3": 60.089047319,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHso": {
+     "name": "2C03",
+     "footprint_area_m2": 31.936889657,
+     "footprint_perimeter_m": 28.517274229,
+     "volume_m3": 89.423291039,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXn": {
+     "name": "2D04",
+     "footprint_area_m2": 19.441171058,
+     "footprint_perimeter_m": 20.067519388,
+     "volume_m3": 54.435278961,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRo": {
+     "name": "2BC4",
+     "footprint_area_m2": 11.546946,
+     "footprint_perimeter_m": 16.9252,
+     "volume_m3": 32.3314488,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9M": {
+     "name": "1D22",
+     "footprint_area_m2": 22.550960413,
+     "footprint_perimeter_m": 20.196000271,
+     "volume_m3": 63.142689155,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcha": {
+     "name": "1AC2",
+     "footprint_area_m2": 19.098467126,
+     "footprint_perimeter_m": 23.984001386,
+     "volume_m3": 53.475707954,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0q": {
+     "name": "1CS3",
+     "footprint_area_m2": 12.754743436,
+     "footprint_perimeter_m": 18.37600099,
+     "volume_m3": 35.71328162,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNr3": {
+     "name": "2AC2",
+     "footprint_area_m2": 13.925854838,
+     "footprint_perimeter_m": 20.636,
+     "volume_m3": 38.992393546,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNGA": {
+     "name": "2A01",
+     "footprint_area_m2": 24.925605589,
+     "footprint_perimeter_m": 21.158877421,
+     "volume_m3": 69.79169565,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMDV": {
+     "name": "3D01",
+     "footprint_area_m2": 59.915021397,
+     "footprint_perimeter_m": 33.674049822,
+     "volume_m3": 203.71107275,
+     "z_extent_m": 3.4
+    },
+    "0ClPCUC7jCQRnj1dhupMDM": {
+     "name": "3AC1",
+     "footprint_area_m2": 95.475270794,
+     "footprint_perimeter_m": 39.825800616,
+     "volume_m3": 324.615920699,
+     "z_extent_m": 3.4
+    },
+    "1gvYwVnFXA491$ELl$CPOU": {
+     "name": "2CC5",
+     "footprint_area_m2": 7.417722,
+     "footprint_perimeter_m": 12.26,
+     "volume_m3": 29.670888,
+     "z_extent_m": 4.0
+    },
+    "0ClPCUC7jCQRnj1dhupMOD": {
+     "name": "2DC1",
+     "footprint_area_m2": 20.1438,
+     "footprint_perimeter_m": 26.98,
+     "volume_m3": 56.40264,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNI6": {
+     "name": "2A14",
+     "footprint_area_m2": 31.498414968,
+     "footprint_perimeter_m": 24.293274229,
+     "volume_m3": 88.195561911,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc8k": {
+     "name": "1D40",
+     "footprint_area_m2": 15.39988,
+     "footprint_perimeter_m": 18.752,
+     "volume_m3": 43.119664,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcYS": {
+     "name": "1A10",
+     "footprint_area_m2": 9.519166011,
+     "footprint_perimeter_m": 13.954,
+     "volume_m3": 26.653664832,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsV": {
+     "name": "2C12",
+     "footprint_area_m2": 13.256738,
+     "footprint_perimeter_m": 17.668,
+     "volume_m3": 37.1188664,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcBA": {
+     "name": "1C09",
+     "footprint_area_m2": 13.771828712,
+     "footprint_perimeter_m": 15.687998221,
+     "volume_m3": 38.561120393,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7F": {
+     "name": "1E15",
+     "footprint_area_m2": 27.1572756,
+     "footprint_perimeter_m": 23.298,
+     "volume_m3": 76.04037168,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7p": {
+     "name": "1E19",
+     "footprint_area_m2": 8.888087942,
+     "footprint_perimeter_m": 12.19,
+     "volume_m3": 24.886646237,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7d": {
+     "name": "1E23",
+     "footprint_area_m2": 8.054825871,
+     "footprint_perimeter_m": 12.507201463,
+     "volume_m3": 22.55351244,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcPS": {
+     "name": "1EC4",
+     "footprint_area_m2": 8.463390043,
+     "footprint_perimeter_m": 13.024000246,
+     "volume_m3": 23.69749212,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXa": {
+     "name": "2D11",
+     "footprint_area_m2": 14.48541168,
+     "footprint_perimeter_m": 15.312877421,
+     "volume_m3": 40.559152703,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQQ": {
+     "name": "2B25",
+     "footprint_area_m2": 6.7255,
+     "footprint_perimeter_m": 12.644,
+     "volume_m3": 18.8314,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcVr": {
+     "name": "1B10",
+     "footprint_area_m2": 9.406536,
+     "footprint_perimeter_m": 13.01,
+     "volume_m3": 26.3383008,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHI": {
+     "name": "2A13",
+     "footprint_area_m2": 6.885029095,
+     "footprint_perimeter_m": 11.358000293,
+     "volume_m3": 19.278081466,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHL": {
+     "name": "2A12",
+     "footprint_area_m2": 10.342814017,
+     "footprint_perimeter_m": 13.844913421,
+     "volume_m3": 28.959879247,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqchk": {
+     "name": "1AC4",
+     "footprint_area_m2": 8.799656433,
+     "footprint_perimeter_m": 13.711998614,
+     "volume_m3": 24.639038011,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHs7": {
+     "name": "2C22",
+     "footprint_area_m2": 10.324072529,
+     "footprint_perimeter_m": 13.445274229,
+     "volume_m3": 28.907403081,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAO": {
+     "name": "1D11",
+     "footprint_area_m2": 11.874652,
+     "footprint_perimeter_m": 14.248,
+     "volume_m3": 33.2490256,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHw": {
+     "name": "2A05",
+     "footprint_area_m2": 10.503619358,
+     "footprint_perimeter_m": 13.345122579,
+     "volume_m3": 29.410134202,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcYN": {
+     "name": "1A07",
+     "footprint_area_m2": 7.969378,
+     "footprint_perimeter_m": 11.782,
+     "volume_m3": 22.3142584,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcaa": {
+     "name": "1DC2",
+     "footprint_area_m2": 5.9337,
+     "footprint_perimeter_m": 10.36,
+     "volume_m3": 16.61436,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc1W": {
+     "name": "1DC8",
+     "footprint_area_m2": 5.878835248,
+     "footprint_perimeter_m": 10.296877079,
+     "volume_m3": 16.460738695,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcOd": {
+     "name": "1BC1",
+     "footprint_area_m2": 5.0958,
+     "footprint_perimeter_m": 9.38,
+     "volume_m3": 14.26824,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcTs": {
+     "name": "1B19",
+     "footprint_area_m2": 28.232690316,
+     "footprint_perimeter_m": 27.86080942,
+     "volume_m3": 79.051532885,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXZ": {
+     "name": "2D10",
+     "footprint_area_m2": 15.66376,
+     "footprint_perimeter_m": 16.378,
+     "volume_m3": 43.858528,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXK": {
+     "name": "2D16",
+     "footprint_area_m2": 8.967280013,
+     "footprint_perimeter_m": 12.550877421,
+     "volume_m3": 25.108384037,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRk": {
+     "name": "2B01",
+     "footprint_area_m2": 8.597788478,
+     "footprint_perimeter_m": 12.222,
+     "volume_m3": 24.073807737,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMR0": {
+     "name": "2B11",
+     "footprint_area_m2": 9.524945901,
+     "footprint_perimeter_m": 12.53605,
+     "volume_m3": 26.669848522,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQt": {
+     "name": "2B18",
+     "footprint_area_m2": 8.660007676,
+     "footprint_perimeter_m": 13.004877421,
+     "volume_m3": 24.248021494,
+     "z_extent_m": 2.8
+    },
+    "0_IXpwL5b29BZ7C0XgKBsG": {
+     "name": "2R01",
+     "footprint_area_m2": 50.907749,
+     "footprint_perimeter_m": 29.172,
+     "volume_m3": 203.630996,
+     "z_extent_m": 4.0
+    },
+    "0ztdC3L1HAzhbhMHypqc7Q": {
+     "name": "1E11",
+     "footprint_area_m2": 13.65974,
+     "footprint_perimeter_m": 14.784,
+     "volume_m3": 38.247272,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAK": {
+     "name": "1D07",
+     "footprint_area_m2": 11.741482019,
+     "footprint_perimeter_m": 13.936,
+     "volume_m3": 32.876149653,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9s": {
+     "name": "1D32",
+     "footprint_area_m2": 11.874652,
+     "footprint_perimeter_m": 14.248,
+     "volume_m3": 33.2490256,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAY": {
+     "name": "1D18",
+     "footprint_area_m2": 7.3873646,
+     "footprint_perimeter_m": 12.3368,
+     "volume_m3": 20.68462088,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcVT": {
+     "name": "1B02",
+     "footprint_area_m2": 4.903969,
+     "footprint_perimeter_m": 9.57795,
+     "volume_m3": 13.7311132,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcYF": {
+     "name": "1A15",
+     "footprint_area_m2": 5.868032,
+     "footprint_perimeter_m": 9.696,
+     "volume_m3": 16.4304896,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcqZ": {
+     "name": "1CC2",
+     "footprint_area_m2": 7.569486,
+     "footprint_perimeter_m": 12.2732,
+     "volume_m3": 21.1945608,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcBK": {
+     "name": "1C02",
+     "footprint_area_m2": 8.818636,
+     "footprint_perimeter_m": 12.124,
+     "volume_m3": 24.6921808,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcB9": {
+     "name": "1C10",
+     "footprint_area_m2": 16.981387794,
+     "footprint_perimeter_m": 20.407770773,
+     "volume_m3": 47.547885822,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAh": {
+     "name": "1D21",
+     "footprint_area_m2": 17.922534,
+     "footprint_perimeter_m": 17.522,
+     "volume_m3": 50.1830952,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9L": {
+     "name": "1D23",
+     "footprint_area_m2": 17.917926,
+     "footprint_perimeter_m": 17.522,
+     "volume_m3": 50.1701928,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7L": {
+     "name": "1E08",
+     "footprint_area_m2": 9.10116,
+     "footprint_perimeter_m": 12.492,
+     "volume_m3": 25.483248,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7q": {
+     "name": "1E18",
+     "footprint_area_m2": 14.363332,
+     "footprint_perimeter_m": 15.376,
+     "volume_m3": 40.2173296,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7i": {
+     "name": "1E26",
+     "footprint_area_m2": 18.345618,
+     "footprint_perimeter_m": 18.218,
+     "volume_m3": 51.3677304,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc6V": {
+     "name": "1E33",
+     "footprint_area_m2": 12.455744,
+     "footprint_perimeter_m": 14.532,
+     "volume_m3": 34.8760832,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcOj": {
+     "name": "1BC3",
+     "footprint_area_m2": 12.42490275,
+     "footprint_perimeter_m": 17.95205,
+     "volume_m3": 34.7897277,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcVO": {
+     "name": "1B03",
+     "footprint_area_m2": 8.906972,
+     "footprint_perimeter_m": 12.236,
+     "volume_m3": 24.9395216,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsM": {
+     "name": "2C15",
+     "footprint_area_m2": 8.823256,
+     "footprint_perimeter_m": 12.064,
+     "volume_m3": 24.7051168,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHX0": {
+     "name": "2D20",
+     "footprint_area_m2": 29.355352473,
+     "footprint_perimeter_m": 21.822374844,
+     "volume_m3": 82.194986924,
+     "z_extent_m": 2.8
+    },
+    "1gvYwVnFXA491$ELl$CPR0": {
+     "name": "2D21",
+     "footprint_area_m2": 26.442536211,
+     "footprint_perimeter_m": 20.908502577,
+     "volume_m3": 105.770144846,
+     "z_extent_m": 4.0
+    },
+    "0ztdC3L1HAzhbhMHypqcBb": {
+     "name": "1D02",
+     "footprint_area_m2": 10.72076,
+     "footprint_perimeter_m": 13.332,
+     "volume_m3": 30.018128,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcBg": {
+     "name": "1D05",
+     "footprint_area_m2": 13.431326088,
+     "footprint_perimeter_m": 14.678460338,
+     "volume_m3": 37.607713048,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc8a": {
+     "name": "1D38",
+     "footprint_area_m2": 22.19852,
+     "footprint_perimeter_m": 19.164,
+     "volume_m3": 62.155856,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9B": {
+     "name": "1D31",
+     "footprint_area_m2": 10.218563701,
+     "footprint_perimeter_m": 13.188,
+     "volume_m3": 28.611978364,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsB": {
+     "name": "2C16",
+     "footprint_area_m2": 10.137843995,
+     "footprint_perimeter_m": 13.236,
+     "volume_m3": 28.385963186,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsL": {
+     "name": "2C14",
+     "footprint_area_m2": 11.04397,
+     "footprint_perimeter_m": 13.482,
+     "volume_m3": 30.923116,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcY6": {
+     "name": "1A12",
+     "footprint_area_m2": 9.146935978,
+     "footprint_perimeter_m": 12.644,
+     "volume_m3": 25.611420738,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcYH": {
+     "name": "1A09",
+     "footprint_area_m2": 9.817789575,
+     "footprint_perimeter_m": 12.71,
+     "volume_m3": 27.48981081,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXT": {
+     "name": "2D13",
+     "footprint_area_m2": 4.183106411,
+     "footprint_perimeter_m": 8.516,
+     "volume_m3": 11.712697951,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcB6": {
+     "name": "1C05",
+     "footprint_area_m2": 10.1044896,
+     "footprint_perimeter_m": 13.756,
+     "volume_m3": 28.29257088,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcBF": {
+     "name": "1C08",
+     "footprint_area_m2": 9.098656,
+     "footprint_perimeter_m": 12.856,
+     "volume_m3": 25.4762368,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcBw": {
+     "name": "1D01",
+     "footprint_area_m2": 1.662334829,
+     "footprint_perimeter_m": 5.696903701,
+     "volume_m3": 4.654537521,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcA7": {
+     "name": "1D12",
+     "footprint_area_m2": 9.427521701,
+     "footprint_perimeter_m": 12.676903701,
+     "volume_m3": 26.397060762,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAX": {
+     "name": "1D19",
+     "footprint_area_m2": 5.115816,
+     "footprint_perimeter_m": 9.25,
+     "volume_m3": 14.3242848,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9P": {
+     "name": "1D27",
+     "footprint_area_m2": 9.958312,
+     "footprint_perimeter_m": 12.916,
+     "volume_m3": 27.8832736,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9r": {
+     "name": "1D33",
+     "footprint_area_m2": 11.882572,
+     "footprint_perimeter_m": 13.936,
+     "volume_m3": 33.2712016,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc8Z": {
+     "name": "1D39",
+     "footprint_area_m2": 1.661435527,
+     "footprint_perimeter_m": 5.695999498,
+     "volume_m3": 4.652019476,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0Q": {
+     "name": "1C16",
+     "footprint_area_m2": 9.036384,
+     "footprint_perimeter_m": 12.816,
+     "volume_m3": 25.3018752,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7_": {
+     "name": "1E20",
+     "footprint_area_m2": 7.87702632,
+     "footprint_perimeter_m": 11.953201463,
+     "volume_m3": 22.055673695,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7X": {
+     "name": "1E25",
+     "footprint_area_m2": 10.5608804,
+     "footprint_perimeter_m": 13.5028,
+     "volume_m3": 29.57046512,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc6L": {
+     "name": "1E29",
+     "footprint_area_m2": 9.949552,
+     "footprint_perimeter_m": 13.136,
+     "volume_m3": 27.8587456,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcTB": {
+     "name": "1B17",
+     "footprint_area_m2": 23.036679792,
+     "footprint_perimeter_m": 19.624050859,
+     "volume_m3": 64.502703419,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHp": {
+     "name": "2A02",
+     "footprint_area_m2": 10.023352,
+     "footprint_perimeter_m": 13.462,
+     "volume_m3": 28.0653856,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXy": {
+     "name": "2D03",
+     "footprint_area_m2": 8.723713418,
+     "footprint_perimeter_m": 12.397519388,
+     "volume_m3": 24.426397571,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHZb": {
+     "name": "2D04A",
+     "footprint_area_m2": 32.080511399,
+     "footprint_perimeter_m": 23.417519388,
+     "volume_m3": 89.825431916,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMO7": {
+     "name": "2BC1",
+     "footprint_area_m2": 12.150570121,
+     "footprint_perimeter_m": 15.44,
+     "volume_m3": 34.021596338,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRe": {
+     "name": "2BC6",
+     "footprint_area_m2": 7.968411354,
+     "footprint_perimeter_m": 12.809922579,
+     "volume_m3": 22.311551791,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRF": {
+     "name": "2B10",
+     "footprint_area_m2": 14.181456,
+     "footprint_perimeter_m": 16.164,
+     "volume_m3": 39.7080768,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMR6": {
+     "name": "2B13",
+     "footprint_area_m2": 8.904336466,
+     "footprint_perimeter_m": 12.516030691,
+     "volume_m3": 24.932142104,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQx": {
+     "name": "2B14",
+     "footprint_area_m2": 9.75661885,
+     "footprint_perimeter_m": 13.108,
+     "volume_m3": 27.31853278,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQK": {
+     "name": "2CS3",
+     "footprint_area_m2": 14.204471046,
+     "footprint_perimeter_m": 16.871996451,
+     "volume_m3": 39.77251893,
+     "z_extent_m": 2.8
+    },
+    "0_IXpwL5b29BZ7C0XgKBd4": {
+     "name": "3R02",
+     "footprint_area_m2": 14.821418987,
+     "footprint_perimeter_m": 32.41980798,
+     "volume_m3": 77.071378734,
+     "z_extent_m": 5.2
+    },
+    "0_IXpwL5b29BZ7C0XgKBdO": {
+     "name": "3R04",
+     "footprint_area_m2": 14.813814237,
+     "footprint_perimeter_m": 32.41880798,
+     "volume_m3": 77.031834034,
+     "z_extent_m": 5.2
+    },
+    "0ztdC3L1HAzhbhMHypqcBf": {
+     "name": "1D06",
+     "footprint_area_m2": 8.315512,
+     "footprint_perimeter_m": 12.116,
+     "volume_m3": 23.2834336,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcA2": {
+     "name": "1D13",
+     "footprint_area_m2": 11.946412,
+     "footprint_perimeter_m": 13.936,
+     "volume_m3": 33.4499536,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9w": {
+     "name": "1D36",
+     "footprint_area_m2": 11.853436,
+     "footprint_perimeter_m": 13.936,
+     "volume_m3": 33.1896208,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHst": {
+     "name": "2C04",
+     "footprint_area_m2": 10.322813883,
+     "footprint_perimeter_m": 13.221122579,
+     "volume_m3": 28.903878873,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsn": {
+     "name": "2C02",
+     "footprint_area_m2": 10.981238398,
+     "footprint_perimeter_m": 13.345122579,
+     "volume_m3": 30.747467515,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHk": {
+     "name": "2A09",
+     "footprint_area_m2": 10.453985405,
+     "footprint_perimeter_m": 13.277122579,
+     "volume_m3": 29.271159135,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHX": {
+     "name": "2A08",
+     "footprint_area_m2": 10.804620396,
+     "footprint_perimeter_m": 13.345122579,
+     "volume_m3": 30.25293711,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHd": {
+     "name": "2A06",
+     "footprint_area_m2": 11.061127057,
+     "footprint_perimeter_m": 13.393122579,
+     "volume_m3": 30.971155758,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHny": {
+     "name": "2C23",
+     "footprint_area_m2": 7.66403357,
+     "footprint_perimeter_m": 12.610706724,
+     "volume_m3": 21.459293997,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcZz": {
+     "name": "1A01",
+     "footprint_area_m2": 19.016928,
+     "footprint_perimeter_m": 18.7,
+     "volume_m3": 53.2473984,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcZZ": {
+     "name": "1A03",
+     "footprint_area_m2": 8.158517,
+     "footprint_perimeter_m": 11.496,
+     "volume_m3": 22.8438476,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcZj": {
+     "name": "1A05",
+     "footprint_area_m2": 8.297676,
+     "footprint_perimeter_m": 11.696,
+     "volume_m3": 23.2334928,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcZe": {
+     "name": "1A06",
+     "footprint_area_m2": 9.3277025,
+     "footprint_perimeter_m": 12.316,
+     "volume_m3": 26.117567,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcqj": {
+     "name": "1C01",
+     "footprint_area_m2": 11.6366,
+     "footprint_perimeter_m": 13.65,
+     "volume_m3": 32.58248,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcBR": {
+     "name": "1C04",
+     "footprint_area_m2": 9.190686,
+     "footprint_perimeter_m": 12.29,
+     "volume_m3": 25.7339208,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAC": {
+     "name": "1D15",
+     "footprint_area_m2": 4.577276382,
+     "footprint_perimeter_m": 8.700903701,
+     "volume_m3": 12.81637387,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAi": {
+     "name": "1D20",
+     "footprint_area_m2": 10.95444,
+     "footprint_perimeter_m": 13.244,
+     "volume_m3": 30.672432,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc93": {
+     "name": "1D30",
+     "footprint_area_m2": 8.495052,
+     "footprint_perimeter_m": 12.176,
+     "volume_m3": 23.7861456,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0L": {
+     "name": "1C13",
+     "footprint_area_m2": 11.06492,
+     "footprint_perimeter_m": 13.698,
+     "volume_m3": 30.981776,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcPH": {
+     "name": "1EC3",
+     "footprint_area_m2": 8.0541,
+     "footprint_perimeter_m": 12.84,
+     "volume_m3": 22.55148,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcVs": {
+     "name": "1B09",
+     "footprint_area_m2": 4.12526675,
+     "footprint_perimeter_m": 8.15205,
+     "volume_m3": 11.5507469,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcTW": {
+     "name": "1BS2",
+     "footprint_area_m2": 14.830021124,
+     "footprint_perimeter_m": 17.522000281,
+     "volume_m3": 41.524059148,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHm": {
+     "name": "2A03",
+     "footprint_area_m2": 14.77873,
+     "footprint_perimeter_m": 15.458,
+     "volume_m3": 41.380444,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHse": {
+     "name": "2C05",
+     "footprint_area_m2": 3.237088,
+     "footprint_perimeter_m": 7.768,
+     "volume_m3": 9.0638464,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsG": {
+     "name": "2C13",
+     "footprint_area_m2": 4.988792,
+     "footprint_perimeter_m": 9.756,
+     "volume_m3": 13.9686176,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXt": {
+     "name": "2D06",
+     "footprint_area_m2": 11.1552,
+     "footprint_perimeter_m": 13.524,
+     "volume_m3": 31.23456,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXk": {
+     "name": "2D09",
+     "footprint_area_m2": 13.31522,
+     "footprint_perimeter_m": 14.806,
+     "volume_m3": 37.282616,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXU": {
+     "name": "2D14",
+     "footprint_area_m2": 12.714985399,
+     "footprint_perimeter_m": 14.838780949,
+     "volume_m3": 35.601959116,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXJ": {
+     "name": "2D15",
+     "footprint_area_m2": 9.925400952,
+     "footprint_perimeter_m": 12.948973892,
+     "volume_m3": 27.791122666,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQe": {
+     "name": "2B19",
+     "footprint_area_m2": 8.140704,
+     "footprint_perimeter_m": 11.608,
+     "volume_m3": 22.7939712,
+     "z_extent_m": 2.8
+    },
+    "0_IXpwL5b29BZ7C0XgKBf4": {
+     "name": "3R03",
+     "footprint_area_m2": 58.013835701,
+     "footprint_perimeter_m": 30.925999907,
+     "volume_m3": 376.328719689,
+     "z_extent_m": 6.486878779
+    },
+    "0ztdC3L1HAzhbhMHypqc6G": {
+     "name": "1E30",
+     "footprint_area_m2": 6.206734284,
+     "footprint_perimeter_m": 10.583201463,
+     "volume_m3": 17.378855996,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsP": {
+     "name": "2C10",
+     "footprint_area_m2": 10.249896,
+     "footprint_perimeter_m": 12.996,
+     "volume_m3": 28.6997088,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAT": {
+     "name": "1D10",
+     "footprint_area_m2": 11.883862485,
+     "footprint_perimeter_m": 13.936903701,
+     "volume_m3": 33.274814959,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsa": {
+     "name": "2C09",
+     "footprint_area_m2": 10.459815096,
+     "footprint_perimeter_m": 13.221122579,
+     "volume_m3": 29.287482268,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHa": {
+     "name": "2A07",
+     "footprint_area_m2": 10.985429598,
+     "footprint_perimeter_m": 13.345122579,
+     "volume_m3": 30.759202875,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc1g": {
+     "name": "1C12",
+     "footprint_area_m2": 5.458698,
+     "footprint_perimeter_m": 9.418,
+     "volume_m3": 15.2843544,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcY5": {
+     "name": "1A13",
+     "footprint_area_m2": 3.93738554,
+     "footprint_perimeter_m": 7.988001386,
+     "volume_m3": 11.024679513,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcVm": {
+     "name": "1B11",
+     "footprint_area_m2": 4.410432,
+     "footprint_perimeter_m": 8.456,
+     "volume_m3": 12.3492096,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHnn": {
+     "name": "2C24",
+     "footprint_area_m2": 8.496256046,
+     "footprint_perimeter_m": 11.664170697,
+     "volume_m3": 23.789516927,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQZ": {
+     "name": "2B22",
+     "footprint_area_m2": 4.440349511,
+     "footprint_perimeter_m": 8.574877421,
+     "volume_m3": 12.43297863,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc8e": {
+     "name": "1DC5",
+     "footprint_area_m2": 6.073236,
+     "footprint_perimeter_m": 10.5232,
+     "volume_m3": 17.0050608,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0P": {
+     "name": "1C17",
+     "footprint_area_m2": 8.99885,
+     "footprint_perimeter_m": 12.052,
+     "volume_m3": 25.19678,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc03": {
+     "name": "1C19",
+     "footprint_area_m2": 10.400642,
+     "footprint_perimeter_m": 13.016,
+     "volume_m3": 29.1217976,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0D": {
+     "name": "1C11",
+     "footprint_area_m2": 0.539759753,
+     "footprint_perimeter_m": 4.083999714,
+     "volume_m3": 1.511327308,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0$": {
+     "name": "1E01",
+     "footprint_area_m2": 8.966112,
+     "footprint_perimeter_m": 11.996,
+     "volume_m3": 25.1051136,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0Y": {
+     "name": "1E03",
+     "footprint_area_m2": 3.468192,
+     "footprint_perimeter_m": 8.156,
+     "volume_m3": 9.7109376,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0i": {
+     "name": "1E05",
+     "footprint_area_m2": 9.1712,
+     "footprint_perimeter_m": 12.132,
+     "volume_m3": 25.67936,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7M": {
+     "name": "1E07",
+     "footprint_area_m2": 10.799832,
+     "footprint_perimeter_m": 13.156,
+     "volume_m3": 30.2395296,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc74": {
+     "name": "1E14",
+     "footprint_area_m2": 21.141224,
+     "footprint_perimeter_m": 19.428,
+     "volume_m3": 59.1954272,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc79": {
+     "name": "1E17",
+     "footprint_area_m2": 8.6565728,
+     "footprint_perimeter_m": 11.942,
+     "volume_m3": 24.23840384,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc6M": {
+     "name": "1E28",
+     "footprint_area_m2": 8.62789,
+     "footprint_perimeter_m": 11.832,
+     "volume_m3": 24.158092,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcVC": {
+     "name": "1B07",
+     "footprint_area_m2": 3.897104,
+     "footprint_perimeter_m": 8.208,
+     "volume_m3": 10.9118912,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcT2": {
+     "name": "1B14",
+     "footprint_area_m2": 3.427624,
+     "footprint_perimeter_m": 7.97,
+     "volume_m3": 9.5973472,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcT_": {
+     "name": "1B21",
+     "footprint_area_m2": 9.010952,
+     "footprint_perimeter_m": 12.516,
+     "volume_m3": 25.2306656,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcTv": {
+     "name": "1B23",
+     "footprint_area_m2": 9.087384931,
+     "footprint_perimeter_m": 12.584061382,
+     "volume_m3": 25.444677808,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqdeT": {
+     "name": "1AS1",
+     "footprint_area_m2": 13.57654,
+     "footprint_perimeter_m": 15.398,
+     "volume_m3": 38.014312,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHh": {
+     "name": "2A10",
+     "footprint_area_m2": 7.304909076,
+     "footprint_perimeter_m": 10.898876034,
+     "volume_m3": 20.453745412,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHV": {
+     "name": "2A12-A",
+     "footprint_area_m2": 1.995578054,
+     "footprint_perimeter_m": 5.629795109,
+     "volume_m3": 5.587618552,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsQ": {
+     "name": "2C11",
+     "footprint_area_m2": 4.572256,
+     "footprint_perimeter_m": 9.064,
+     "volume_m3": 12.8023168,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXj": {
+     "name": "2D08",
+     "footprint_area_m2": 8.283076,
+     "footprint_perimeter_m": 11.786,
+     "volume_m3": 23.1926128,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXP": {
+     "name": "2D12",
+     "footprint_area_m2": 2.326923795,
+     "footprint_perimeter_m": 6.374877421,
+     "volume_m3": 6.515386625,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHX9": {
+     "name": "2D17",
+     "footprint_area_m2": 8.697743537,
+     "footprint_perimeter_m": 12.118877421,
+     "volume_m3": 24.353681903,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXF": {
+     "name": "2D19",
+     "footprint_area_m2": 9.96646744,
+     "footprint_perimeter_m": 12.888877421,
+     "volume_m3": 27.906108833,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMR9": {
+     "name": "2B8",
+     "footprint_area_m2": 11.735796,
+     "footprint_perimeter_m": 14.344,
+     "volume_m3": 32.8602288,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMR5": {
+     "name": "2B12",
+     "footprint_area_m2": 9.132201534,
+     "footprint_perimeter_m": 12.623969309,
+     "volume_m3": 25.570164296,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQk": {
+     "name": "2B21",
+     "footprint_area_m2": 8.438141521,
+     "footprint_perimeter_m": 12.106,
+     "volume_m3": 23.626796258,
+     "z_extent_m": 2.8
+    },
+    "1NvbzFDrT8ePCfWUZHOCVS": {
+     "name": "1F01",
+     "footprint_area_m2": 78.916839849,
+     "footprint_perimeter_m": 35.552476205,
+     "volume_m3": 439.566797957,
+     "z_extent_m": 5.57
+    },
+    "0ztdC3L1HAzhbhMHypqdiM": {
+     "name": "E1",
+     "footprint_area_m2": 3.9060882,
+     "footprint_perimeter_m": 8.0434,
+     "volume_m3": 36.13131585,
+     "z_extent_m": 9.25
+    },
+    "0ClPCUC7jCQRnj1dhupMQo": {
+     "name": "2B17",
+     "footprint_area_m2": 8.257392,
+     "footprint_perimeter_m": 11.676,
+     "volume_m3": 23.1206976,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAJ": {
+     "name": "1D08",
+     "footprint_area_m2": 11.947788337,
+     "footprint_perimeter_m": 13.936903701,
+     "volume_m3": 33.453807343,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAU": {
+     "name": "1D09",
+     "footprint_area_m2": 11.946412,
+     "footprint_perimeter_m": 13.936,
+     "volume_m3": 33.4499536,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc94": {
+     "name": "1D28",
+     "footprint_area_m2": 11.813064,
+     "footprint_perimeter_m": 13.868,
+     "volume_m3": 33.0765792,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9m": {
+     "name": "1D34",
+     "footprint_area_m2": 11.946412,
+     "footprint_perimeter_m": 13.936,
+     "volume_m3": 33.4499536,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9$": {
+     "name": "1D35",
+     "footprint_area_m2": 11.946412985,
+     "footprint_perimeter_m": 13.936000502,
+     "volume_m3": 33.449956359,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7V": {
+     "name": "1E10",
+     "footprint_area_m2": 4.448202,
+     "footprint_perimeter_m": 8.666,
+     "volume_m3": 12.4549656,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7P": {
+     "name": "1E12",
+     "footprint_area_m2": 4.651448,
+     "footprint_perimeter_m": 8.742,
+     "volume_m3": 13.0240544,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRU": {
+     "name": "2B5",
+     "footprint_area_m2": 4.130912,
+     "footprint_perimeter_m": 8.436,
+     "volume_m3": 11.5665536,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcZk": {
+     "name": "1A04",
+     "footprint_area_m2": 8.590244,
+     "footprint_perimeter_m": 11.73,
+     "volume_m3": 24.0526832,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcYI": {
+     "name": "1A08",
+     "footprint_area_m2": 9.510704,
+     "footprint_perimeter_m": 12.42,
+     "volume_m3": 26.6299712,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcB5": {
+     "name": "1C06",
+     "footprint_area_m2": 4.6539024,
+     "footprint_perimeter_m": 8.7368,
+     "volume_m3": 13.03092672,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcAd": {
+     "name": "1D17",
+     "footprint_area_m2": 1.67125868,
+     "footprint_perimeter_m": 5.2848,
+     "volume_m3": 4.679524304,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9G": {
+     "name": "1D24",
+     "footprint_area_m2": 10.95444,
+     "footprint_perimeter_m": 13.244,
+     "volume_m3": 30.672432,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0G": {
+     "name": "1C14",
+     "footprint_area_m2": 7.311094,
+     "footprint_perimeter_m": 10.87,
+     "volume_m3": 20.4710632,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7h": {
+     "name": "1E27",
+     "footprint_area_m2": 8.551708,
+     "footprint_perimeter_m": 11.698,
+     "volume_m3": 23.9447824,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcPI": {
+     "name": "1EC2",
+     "footprint_area_m2": 7.27263,
+     "footprint_perimeter_m": 11.926,
+     "volume_m3": 20.363364,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcV$": {
+     "name": "1B12",
+     "footprint_area_m2": 3.302158225,
+     "footprint_perimeter_m": 7.87805,
+     "volume_m3": 9.24604303,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcT1": {
+     "name": "1B15",
+     "footprint_area_m2": 5.253263016,
+     "footprint_perimeter_m": 9.167999141,
+     "volume_m3": 14.709136445,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcTC": {
+     "name": "1B16",
+     "footprint_area_m2": 3.427623616,
+     "footprint_perimeter_m": 7.969999719,
+     "volume_m3": 9.597346125,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNG6": {
+     "name": "2AC5",
+     "footprint_area_m2": 8.38071,
+     "footprint_perimeter_m": 13.222,
+     "volume_m3": 23.465988,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNHz": {
+     "name": "2A04",
+     "footprint_area_m2": 14.932054,
+     "footprint_perimeter_m": 15.53,
+     "volume_m3": 41.8097512,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHs1": {
+     "name": "2C18",
+     "footprint_area_m2": 9.076656,
+     "footprint_perimeter_m": 12.064,
+     "volume_m3": 25.4146368,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHs2": {
+     "name": "2C19",
+     "footprint_area_m2": 19.802112,
+     "footprint_perimeter_m": 19.696,
+     "volume_m3": 55.4459136,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXe": {
+     "name": "2D07",
+     "footprint_area_m2": 8.495886,
+     "footprint_perimeter_m": 11.674,
+     "volume_m3": 23.7884808,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRK": {
+     "name": "2B7",
+     "footprint_area_m2": 9.236736,
+     "footprint_perimeter_m": 12.224,
+     "volume_m3": 25.8628608,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQy": {
+     "name": "2B15",
+     "footprint_area_m2": 8.37408,
+     "footprint_perimeter_m": 11.744,
+     "volume_m3": 23.447424,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQn": {
+     "name": "2B16",
+     "footprint_area_m2": 8.541769616,
+     "footprint_perimeter_m": 11.717999719,
+     "volume_m3": 23.916954925,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQa": {
+     "name": "2B23",
+     "footprint_area_m2": 9.9134105,
+     "footprint_perimeter_m": 12.657,
+     "volume_m3": 27.7575494,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQP": {
+     "name": "2B24",
+     "footprint_area_m2": 8.8244835,
+     "footprint_perimeter_m": 12.031,
+     "volume_m3": 24.7085538,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQV": {
+     "name": "2BS2",
+     "footprint_area_m2": 14.392353336,
+     "footprint_perimeter_m": 16.836000613,
+     "volume_m3": 40.29858934,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0X": {
+     "name": "1E04",
+     "footprint_area_m2": 8.976312,
+     "footprint_perimeter_m": 11.996,
+     "volume_m3": 25.1336736,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsj": {
+     "name": "2C06",
+     "footprint_area_m2": 10.924508398,
+     "footprint_perimeter_m": 13.221122579,
+     "volume_m3": 30.588623515,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcA1": {
+     "name": "1D14",
+     "footprint_area_m2": 4.184712,
+     "footprint_perimeter_m": 8.196,
+     "volume_m3": 11.7171936,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcV2": {
+     "name": "1B05",
+     "footprint_area_m2": 4.21724,
+     "footprint_perimeter_m": 8.292,
+     "volume_m3": 11.808272,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7G": {
+     "name": "1E09",
+     "footprint_area_m2": 4.448202,
+     "footprint_perimeter_m": 8.666,
+     "volume_m3": 12.4549656,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9Q": {
+     "name": "1D26",
+     "footprint_area_m2": 4.411232,
+     "footprint_perimeter_m": 8.616,
+     "volume_m3": 12.3514496,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRJ": {
+     "name": "2B6",
+     "footprint_area_m2": 5.012672,
+     "footprint_perimeter_m": 9.096,
+     "volume_m3": 14.0354816,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcYR": {
+     "name": "1A11",
+     "footprint_area_m2": 1.678622,
+     "footprint_perimeter_m": 5.526,
+     "volume_m3": 4.7001416,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcY0": {
+     "name": "1A14",
+     "footprint_area_m2": 6.74816,
+     "footprint_perimeter_m": 10.392,
+     "volume_m3": 18.894848,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcBJ": {
+     "name": "1C03",
+     "footprint_area_m2": 3.546816,
+     "footprint_perimeter_m": 8.384,
+     "volume_m3": 9.9310848,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0V": {
+     "name": "1C15",
+     "footprint_area_m2": 14.577996,
+     "footprint_perimeter_m": 15.344,
+     "volume_m3": 40.8183888,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc0d": {
+     "name": "1E02",
+     "footprint_area_m2": 5.086272,
+     "footprint_perimeter_m": 9.256,
+     "volume_m3": 14.2415616,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7z": {
+     "name": "1E21",
+     "footprint_area_m2": 4.8273352,
+     "footprint_perimeter_m": 9.4192,
+     "volume_m3": 13.51653856,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc7u": {
+     "name": "1E22",
+     "footprint_area_m2": 5.641926343,
+     "footprint_perimeter_m": 9.928001463,
+     "volume_m3": 15.79739376,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcV1": {
+     "name": "1B06",
+     "footprint_area_m2": 9.3511146,
+     "footprint_perimeter_m": 12.47795,
+     "volume_m3": 26.18312088,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcVB": {
+     "name": "1B08",
+     "footprint_area_m2": 8.936512,
+     "footprint_perimeter_m": 12.256,
+     "volume_m3": 25.0222336,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqdl$": {
+     "name": "1E15-A",
+     "footprint_area_m2": 1.6575762,
+     "footprint_perimeter_m": 6.6616,
+     "volume_m3": 4.64121336,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHsu": {
+     "name": "2C01",
+     "footprint_area_m2": 8.11544,
+     "footprint_perimeter_m": 11.532,
+     "volume_m3": 22.723232,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHc2": {
+     "name": "2D01",
+     "footprint_area_m2": 8.250142,
+     "footprint_perimeter_m": 11.926,
+     "volume_m3": 23.1003976,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupHXx": {
+     "name": "2D02",
+     "footprint_area_m2": 9.22564,
+     "footprint_perimeter_m": 12.442,
+     "volume_m3": 25.831792,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRd": {
+     "name": "2B2",
+     "footprint_area_m2": 1.8928,
+     "footprint_perimeter_m": 5.512,
+     "volume_m3": 5.29984,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRT": {
+     "name": "2B4",
+     "footprint_area_m2": 9.169216,
+     "footprint_perimeter_m": 12.184,
+     "volume_m3": 25.6738048,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMRA": {
+     "name": "2B9",
+     "footprint_area_m2": 9.169216,
+     "footprint_perimeter_m": 12.184,
+     "volume_m3": 25.6738048,
+     "z_extent_m": 2.8
+    },
+    "0ClPCUC7jCQRnj1dhupMQj": {
+     "name": "2B20",
+     "footprint_area_m2": 2.82657667,
+     "footprint_perimeter_m": 7.107122579,
+     "volume_m3": 7.914414677,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcBl": {
+     "name": "1D04",
+     "footprint_area_m2": 4.58078,
+     "footprint_perimeter_m": 8.592,
+     "volume_m3": 12.826184,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqcBW": {
+     "name": "1D03",
+     "footprint_area_m2": 2.08844,
+     "footprint_perimeter_m": 6.012,
+     "volume_m3": 5.847632,
+     "z_extent_m": 2.8
+    },
+    "0ztdC3L1HAzhbhMHypqc9v": {
+     "name": "1D37",
+     "footprint_area_m2": 2.088439519,
+     "footprint_perimeter_m": 6.011999498,
+     "volume_m3": 5.847630652,
+     "z_extent_m": 2.8
+    },
+    "0uLn6BSvvEB8kgChiujNG3": {
+     "name": "2AS1",
+     "footprint_area_m2": 13.643993924,
+     "footprint_perimeter_m": 15.533123966,
+     "volume_m3": 38.203182988,
+     "z_extent_m": 2.8
+    }
+   },
+   "source": "https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC 2.3.0.1 (IFC 2x3)/Medical-Dental Clinic/",
+   "exporter": "Autodesk Revit 2011, IFC2X3",
+   "licence": "CC BY 4.0 (termos de contribuição do repositório de origem)",
+   "reader_baseline_summary": {
+    "spaces": 269,
+    "read": 264,
+    "abstained": 5,
+    "abstained_by_reason": {
+     "profile_with_voids": 2,
+     "unsupported_profile": 3
+    },
+    "flagged": 0
+   }
+  },
+  "Duplex_M_20111024_ROOMS_AND_SPACES.ifc": {
+   "sha256": "3cd577ecff9daf91632789a408070251a431b198de7be47f64e01c7fda1be92b",
+   "spaces": {
+    "3WIha3hdX8G8EHDzIXbHUr": {
+     "name": "A203",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "3WIha3hdX8G8EHDzIXbHUw": {
+     "name": "B202",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "3WIha3hdX8G8EHDzIXbHU$": {
+     "name": "A201",
+     "footprint_area_m2": 0.0,
+     "footprint_perimeter_m": 38.0388,
+     "volume_m3": 128.64656661,
+     "z_extent_m": 2.6
+    },
+    "3WIha3hdX8G8EHDzIXbHUy": {
+     "name": "A202",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "3WIha3hdX8G8EHDzIXbHU1": {
+     "name": "B203",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "3WIha3hdX8G8EHDzIXbHU6": {
+     "name": "B201",
+     "footprint_area_m2": 0.0,
+     "footprint_perimeter_m": 38.0388,
+     "volume_m3": 73.59081127,
+     "z_extent_m": 2.6
+    },
+    "3WIha3hdX8G8EHDzIXbHUB": {
+     "name": "B204",
+     "footprint_area_m2": 4.754957996,
+     "footprint_perimeter_m": 9.288102357,
+     "volume_m3": 12.301076336,
+     "z_extent_m": 2.587
+    },
+    "3WIha3hdX8G8EHDzIXbHUC": {
+     "name": "B205",
+     "footprint_area_m2": 1.395906004,
+     "footprint_perimeter_m": 4.879897643,
+     "volume_m3": 3.611208832,
+     "z_extent_m": 2.587
+    },
+    "3WIha3hdX8G8EHDzIXbHUH": {
+     "name": "A204",
+     "footprint_area_m2": 4.731434426,
+     "footprint_perimeter_m": 9.25723153,
+     "volume_m3": 12.240220859,
+     "z_extent_m": 2.587
+    },
+    "3WIha3hdX8G8EHDzIXbHUQ": {
+     "name": "A205",
+     "footprint_area_m2": 1.419429574,
+     "footprint_perimeter_m": 4.91076847,
+     "volume_m3": 3.672064309,
+     "z_extent_m": 2.587
+    },
+    "3WIha3hdX8G8EHDzIXbHUS": {
+     "name": "A101",
+     "footprint_area_m2": 0.0,
+     "footprint_perimeter_m": 61.9648,
+     "volume_m3": 219.064785179,
+     "z_extent_m": 3.981
+    },
+    "3WIha3hdX8G8EHDzIXbHPX": {
+     "name": "A102",
+     "footprint_area_m2": 27.660089,
+     "footprint_perimeter_m": 21.132,
+     "volume_m3": 71.390689709,
+     "z_extent_m": 2.581
+    },
+    "3WIha3hdX8G8EHDzIXbHPc": {
+     "name": "A103",
+     "footprint_area_m2": 12.95407,
+     "footprint_perimeter_m": 16.078,
+     "volume_m3": 33.51217909,
+     "z_extent_m": 2.587
+    },
+    "3WIha3hdX8G8EHDzIXbHPh": {
+     "name": "B101",
+     "footprint_area_m2": 0.0,
+     "footprint_perimeter_m": 54.9748,
+     "volume_m3": 71.533190527,
+     "z_extent_m": 3.981
+    },
+    "3WIha3hdX8G8EHDzIXbHPe": {
+     "name": "B102",
+     "footprint_area_m2": 27.660089,
+     "footprint_perimeter_m": 21.132,
+     "volume_m3": 71.390689709,
+     "z_extent_m": 2.581
+    },
+    "3WIha3hdX8G8EHDzIXbHPj": {
+     "name": "B103",
+     "footprint_area_m2": 12.95407,
+     "footprint_perimeter_m": 16.078,
+     "volume_m3": 33.51217909,
+     "z_extent_m": 2.587
+    },
+    "3WIha3hdX8G8EHDzIXbHPo": {
+     "name": "B104",
+     "footprint_area_m2": 3.160976,
+     "footprint_perimeter_m": 7.254,
+     "volume_m3": 8.212367072,
+     "z_extent_m": 2.782
+    },
+    "3Dv6MBGFzBvOlsdVJAgcO_": {
+     "name": "B101",
+     "footprint_area_m2": 19.395342,
+     "footprint_perimeter_m": 22.982,
+     "volume_m3": 48.704246139,
+     "z_extent_m": 2.511131082
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOz": {
+     "name": "B102",
+     "footprint_area_m2": 27.660089,
+     "footprint_perimeter_m": 21.132,
+     "volume_m3": 69.458109215,
+     "z_extent_m": 2.511131082
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOu": {
+     "name": "B103",
+     "footprint_area_m2": 12.95407,
+     "footprint_perimeter_m": 16.078,
+     "volume_m3": 32.607092233,
+     "z_extent_m": 2.517131082
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOd": {
+     "name": "B104",
+     "footprint_area_m2": 3.160976,
+     "footprint_perimeter_m": 7.254,
+     "volume_m3": 7.956590939,
+     "z_extent_m": 2.517131082
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOY": {
+     "name": "A101",
+     "footprint_area_m2": 19.395342,
+     "footprint_perimeter_m": 22.982,
+     "volume_m3": 48.704246139,
+     "z_extent_m": 2.511131082
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOX": {
+     "name": "A103",
+     "footprint_area_m2": 12.95407,
+     "footprint_perimeter_m": 16.078,
+     "volume_m3": 32.607092233,
+     "z_extent_m": 2.517131082
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOi": {
+     "name": "A102",
+     "footprint_area_m2": 27.660089,
+     "footprint_perimeter_m": 21.132,
+     "volume_m3": 69.458109215,
+     "z_extent_m": 2.511131082
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOh": {
+     "name": "A104",
+     "footprint_area_m2": 3.160976,
+     "footprint_perimeter_m": 7.254,
+     "volume_m3": 7.956590939,
+     "z_extent_m": 2.517131082
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOR": {
+     "name": "B203",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "3Dv6MBGFzBvOlsdVJAgcO6": {
+     "name": "A202",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "3Dv6MBGFzBvOlsdVJAgcO5": {
+     "name": "B201",
+     "footprint_area_m2": 0.0,
+     "footprint_perimeter_m": 38.0388,
+     "volume_m3": 73.59081127,
+     "z_extent_m": 2.6
+    },
+    "3Dv6MBGFzBvOlsdVJAgcO1": {
+     "name": "B204",
+     "footprint_area_m2": 4.754957996,
+     "footprint_perimeter_m": 9.288102357,
+     "volume_m3": 12.301076336,
+     "z_extent_m": 2.587
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOC": {
+     "name": "B205",
+     "footprint_area_m2": 1.395906004,
+     "footprint_perimeter_m": 4.879897643,
+     "volume_m3": 3.611208832,
+     "z_extent_m": 2.587
+    },
+    "3Dv6MBGFzBvOlsdVJAgcOB": {
+     "name": "A204",
+     "footprint_area_m2": 4.731434426,
+     "footprint_perimeter_m": 9.25723153,
+     "volume_m3": 12.240220859,
+     "z_extent_m": 2.587
+    },
+    "3Dv6MBGFzBvOlsdVJAgcPs": {
+     "name": "A205",
+     "footprint_area_m2": 1.419429574,
+     "footprint_perimeter_m": 4.91076847,
+     "volume_m3": 3.672064309,
+     "z_extent_m": 2.587
+    },
+    "3Dv6MBGFzBvOlsdVJAgcPr": {
+     "name": "A201",
+     "footprint_area_m2": 0.0,
+     "footprint_perimeter_m": 38.0388,
+     "volume_m3": 128.64656661,
+     "z_extent_m": 2.6
+    },
+    "3Dv6MBGFzBvOlsdVJAgcPn": {
+     "name": "A203",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "3Dv6MBGFzBvOlsdVJAgcPy": {
+     "name": "B202",
+     "footprint_area_m2": 22.043232,
+     "footprint_perimeter_m": 19.914,
+     "volume_m3": 56.893581792,
+     "z_extent_m": 2.581
+    },
+    "2Ldho2lIH4Jf52LfCoPRQk": {
+     "name": "A/B",
+     "footprint_area_m2": 135.151156,
+     "footprint_perimeter_m": 49.864,
+     "volume_m3": 478.840545708,
+     "z_extent_m": 3.543
+    },
+    "3RswiwzSr3KwrHMX5NIr5O": {
+     "name": "A/B",
+     "footprint_area_m2": 135.151156,
+     "footprint_perimeter_m": 49.864,
+     "volume_m3": 478.840545708,
+     "z_extent_m": 3.543
+    }
+   },
+   "source": "https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC 2.3.0.1 (IFC 2x3)/Duplex Apartment/",
+   "exporter": "Autodesk Revit 2011, IFC2X3",
+   "licence": "CC BY 4.0 (termos de contribuição do repositório de origem)",
+   "reader_baseline_summary": {
+    "spaces": 37,
+    "read": 30,
+    "abstained": 7,
+    "abstained_by_reason": {
+     "non_vertical_placement": 1,
+     "unsupported_item": 6
+    },
+    "flagged": 0
+   }
+  },
+  "gym.ifc": {
+   "sha256": "2c12c00c675e43fb872af8bec583c29e887e75a40c614d8585abcc2baf7590ed",
+   "spaces": {
+    "02WVcH6YnB2xoHeO0uUzsi": {
+     "name": "3",
+     "footprint_area_m2": 1.2626,
+     "footprint_perimeter_m": 4.5,
+     "volume_m3": 4.29284,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzsb": {
+     "name": "4",
+     "footprint_area_m2": 1.19295,
+     "footprint_perimeter_m": 4.39,
+     "volume_m3": 4.05603,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzs$": {
+     "name": "5",
+     "footprint_area_m2": 1.60265,
+     "footprint_perimeter_m": 5.07,
+     "volume_m3": 5.44901,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzsn": {
+     "name": "6",
+     "footprint_area_m2": 4.5008,
+     "footprint_perimeter_m": 8.52,
+     "volume_m3": 15.30272,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzsB": {
+     "name": "7",
+     "footprint_area_m2": 2.23184,
+     "footprint_perimeter_m": 6.564,
+     "volume_m3": 7.588256,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzsC": {
+     "name": "8",
+     "footprint_area_m2": 9.744,
+     "footprint_perimeter_m": 13.04,
+     "volume_m3": 33.1296,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzs6": {
+     "name": "9",
+     "footprint_area_m2": 2.667,
+     "footprint_perimeter_m": 6.74,
+     "volume_m3": 9.0678,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzsO": {
+     "name": "10",
+     "footprint_area_m2": 3.759,
+     "footprint_perimeter_m": 7.78,
+     "volume_m3": 12.7806,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzsL": {
+     "name": "11",
+     "footprint_area_m2": 36.394875,
+     "footprint_perimeter_m": 25.48,
+     "volume_m3": 123.742575,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUznZ": {
+     "name": "12",
+     "footprint_area_m2": 19.39355,
+     "footprint_perimeter_m": 17.67,
+     "volume_m3": 65.93807,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUznb": {
+     "name": "13",
+     "footprint_area_m2": 16.05615,
+     "footprint_perimeter_m": 16.03,
+     "volume_m3": 54.59091,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUznB": {
+     "name": "14",
+     "footprint_area_m2": 42.53886,
+     "footprint_perimeter_m": 43.43,
+     "volume_m3": 144.632124,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUznU": {
+     "name": "15",
+     "footprint_area_m2": 266.413275,
+     "footprint_perimeter_m": 68.43,
+     "volume_m3": 905.805135,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUznG": {
+     "name": "16",
+     "footprint_area_m2": 3.05485,
+     "footprint_perimeter_m": 7.85,
+     "volume_m3": 10.38649,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzml": {
+     "name": "17",
+     "footprint_area_m2": 36.712,
+     "footprint_perimeter_m": 26.34,
+     "volume_m3": 124.8208,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzmv": {
+     "name": "18",
+     "footprint_area_m2": 39.294075,
+     "footprint_perimeter_m": 27.29,
+     "volume_m3": 133.599855,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzmo": {
+     "name": "6",
+     "footprint_area_m2": 1.11815,
+     "footprint_perimeter_m": 4.23,
+     "volume_m3": 3.80171,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzmB": {
+     "name": "7",
+     "footprint_area_m2": 0.8676,
+     "footprint_perimeter_m": 3.85,
+     "volume_m3": 2.94984,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzmD": {
+     "name": "8",
+     "footprint_area_m2": 1.60265,
+     "footprint_perimeter_m": 5.07,
+     "volume_m3": 5.44901,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzm7": {
+     "name": "9",
+     "footprint_area_m2": 3.95275,
+     "footprint_perimeter_m": 7.955,
+     "volume_m3": 13.43935,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzmP": {
+     "name": "10",
+     "footprint_area_m2": 1.9721,
+     "footprint_perimeter_m": 6.024,
+     "volume_m3": 6.70514,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzmI": {
+     "name": "11",
+     "footprint_area_m2": 8.0565,
+     "footprint_perimeter_m": 11.96,
+     "volume_m3": 27.3921,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzmK": {
+     "name": "12",
+     "footprint_area_m2": 2.667,
+     "footprint_perimeter_m": 6.74,
+     "volume_m3": 9.0678,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzpk": {
+     "name": "13",
+     "footprint_area_m2": 3.192,
+     "footprint_perimeter_m": 7.24,
+     "volume_m3": 10.8528,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzpx": {
+     "name": "14",
+     "footprint_area_m2": 33.7169,
+     "footprint_perimeter_m": 24.87,
+     "volume_m3": 114.63746,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzpn": {
+     "name": "15",
+     "footprint_area_m2": 19.39355,
+     "footprint_perimeter_m": 17.67,
+     "volume_m3": 65.93807,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzpB": {
+     "name": "16",
+     "footprint_area_m2": 16.0325,
+     "footprint_perimeter_m": 16.03,
+     "volume_m3": 54.5105,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzpP": {
+     "name": "17",
+     "footprint_area_m2": 40.0012,
+     "footprint_perimeter_m": 42.69,
+     "volume_m3": 136.00408,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzoi": {
+     "name": "18",
+     "footprint_area_m2": 252.0,
+     "footprint_perimeter_m": 66.0,
+     "volume_m3": 856.8,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzoc": {
+     "name": "19",
+     "footprint_area_m2": 2.77665,
+     "footprint_perimeter_m": 7.33,
+     "volume_m3": 9.44061,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzoz": {
+     "name": "20",
+     "footprint_area_m2": 34.1037,
+     "footprint_perimeter_m": 24.61,
+     "volume_m3": 115.95258,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzoF": {
+     "name": "21",
+     "footprint_area_m2": 35.56573,
+     "footprint_perimeter_m": 26.404,
+     "volume_m3": 120.923482,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzo7": {
+     "name": "4",
+     "footprint_area_m2": 1.11815,
+     "footprint_perimeter_m": 4.23,
+     "volume_m3": 3.80171,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzoO": {
+     "name": "5",
+     "footprint_area_m2": 0.8676,
+     "footprint_perimeter_m": 3.85,
+     "volume_m3": 2.94984,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzoI": {
+     "name": "6",
+     "footprint_area_m2": 1.60265,
+     "footprint_perimeter_m": 5.07,
+     "volume_m3": 5.44901,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUzoK": {
+     "name": "7",
+     "footprint_area_m2": 3.977,
+     "footprint_perimeter_m": 7.98,
+     "volume_m3": 13.5218,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyDk": {
+     "name": "8",
+     "footprint_area_m2": 1.960075,
+     "footprint_perimeter_m": 5.999,
+     "volume_m3": 6.664255,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyDd": {
+     "name": "9",
+     "footprint_area_m2": 8.0565,
+     "footprint_perimeter_m": 11.96,
+     "volume_m3": 27.3921,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyDv": {
+     "name": "10",
+     "footprint_area_m2": 2.667,
+     "footprint_perimeter_m": 6.74,
+     "volume_m3": 9.0678,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyDp": {
+     "name": "11",
+     "footprint_area_m2": 3.192,
+     "footprint_perimeter_m": 7.24,
+     "volume_m3": 10.8528,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyD8": {
+     "name": "12",
+     "footprint_area_m2": 33.7169,
+     "footprint_perimeter_m": 24.87,
+     "volume_m3": 114.63746,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyD6": {
+     "name": "13",
+     "footprint_area_m2": 19.39355,
+     "footprint_perimeter_m": 17.67,
+     "volume_m3": 65.93807,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyDO": {
+     "name": "14",
+     "footprint_area_m2": 16.0325,
+     "footprint_perimeter_m": 16.03,
+     "volume_m3": 54.5105,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyCk": {
+     "name": "15",
+     "footprint_area_m2": 40.1472,
+     "footprint_perimeter_m": 42.836,
+     "volume_m3": 136.50048,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyCn": {
+     "name": "16",
+     "footprint_area_m2": 252.53269825,
+     "footprint_perimeter_m": 66.54291383,
+     "volume_m3": 858.61117405,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyCB": {
+     "name": "17",
+     "footprint_area_m2": 2.77665,
+     "footprint_perimeter_m": 7.33,
+     "volume_m3": 9.44061,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyC2": {
+     "name": "18",
+     "footprint_area_m2": 34.311829898,
+     "footprint_perimeter_m": 24.711527064,
+     "volume_m3": 116.660221653,
+     "z_extent_m": 3.4
+    },
+    "02WVcH6YnB2xoHeO0uUyCS": {
+     "name": "19",
+     "footprint_area_m2": 35.56573,
+     "footprint_perimeter_m": 26.404,
+     "volume_m3": 120.923482,
+     "z_extent_m": 3.4
+    }
+   },
+   "source": "https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC 4.0.2.1 (IFC 4)/Example project location/ (ficheiro 'example project location.ifc', guardado localmente como gym.ifc)",
+   "exporter": "Autodesk Revit 2020, IFC4 Reference View",
+   "licence": "CC BY 4.0 (termos de contribuição do repositório de origem)",
+   "reader_baseline_summary": {
+    "spaces": 48,
+    "read": 48,
+    "abstained": 0,
+    "abstained_by_reason": {},
+    "flagged": 48
+   }
+  }
+ },
+ "note": "Valores 'spaces' = núcleo geométrico do IfcOpenShell (oráculo independente). 'reader_baseline_summary' = resultado do leitor em 2026-12-05, guardado como linha de base de regressão, NÃO como oráculo. Ficheiros não incluídos no repositório (tamanho)."
+}

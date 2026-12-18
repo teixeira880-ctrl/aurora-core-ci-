@@ -1,0 +1,113 @@
+{
+  "engine_version": "tesseract v5.4.0.20240606",
+  "passed": 3,
+  "total": 3,
+  "results": {
+    "label": {
+      "expected": [
+        "BATCH",
+        "K7M4"
+      ],
+      "observation": {
+        "status": "observed",
+        "engine": "tesseract",
+        "source_sha256": "781742d7f9a5f45643f0525688b69a9c8e297e7d82c1e15c3559663b570b826c",
+        "visual_input_sha256": "e304c3a2b22e918bd52a64a0a40aa9d187569c78acae2c5edc648e8e8cece077",
+        "input_size": [
+          395,
+          95
+        ],
+        "crop": [
+          90,
+          125,
+          485,
+          220
+        ],
+        "words": [
+          {
+            "text": "BATCH",
+            "box": [
+              23,
+              35,
+              174,
+              70
+            ],
+            "confidence": 92.233543
+          },
+          {
+            "text": "K7M4",
+            "box": [
+              192,
+              36,
+              314,
+              69
+            ],
+            "confidence": 90.635628
+          }
+        ]
+      },
+      "passed": true
+    },
+    "table_row": {
+      "expected": [
+        "Iris",
+        "27"
+      ],
+      "observation": {
+        "status": "observed",
+        "engine": "tesseract",
+        "source_sha256": "3048520854b66556b8c664904e1abce63bf351df2e7d5d689e0778a447f1b4a4",
+        "visual_input_sha256": "213479564c045745daf466fcb8f6d17a19952de486cfd75bf616a455e8ad2618",
+        "input_size": [
+          432,
+          51
+        ],
+        "crop": [
+          98,
+          249,
+          530,
+          300
+        ],
+        "words": [
+          {
+            "text": "Iris",
+            "box": [
+              15,
+              13,
+              50,
+              33
+            ],
+            "confidence": 78.78653
+          },
+          {
+            "text": "27",
+            "box": [
+              289,
+              13,
+              320,
+              33
+            ],
+            "confidence": 96.804764
+          }
+        ]
+      },
+      "passed": true
+    },
+    "blank": {
+      "expected": [],
+      "observation": {
+        "status": "abstained",
+        "engine": "tesseract",
+        "source_sha256": "84ce955c57c4ea3f30903908785321964ceaa1432c37fe98af0241f09487bd94",
+        "visual_input_sha256": "84ce955c57c4ea3f30903908785321964ceaa1432c37fe98af0241f09487bd94",
+        "input_size": [
+          640,
+          380
+        ],
+        "crop": null,
+        "words": []
+      },
+      "passed": true
+    }
+  }
+}

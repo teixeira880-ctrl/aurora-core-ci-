@@ -1,0 +1,10 @@
+from corrigir import campo_certo as c
+assert c("Betão C25/30", "betão  c25/30")
+assert c("parede, laje, pilar", ["pilar", "laje", "parede"])
+assert c(["a", "b"], "b,a")
+assert not c("parede, laje", ["parede"])
+assert c(100, 100.4) and not c(100, 101)
+assert c(True, True) and not c(True, 1.0) and not c(False, "false x")
+assert not c(12.5, "abc")
+assert c("Sala", " sala ")
+print("OK")

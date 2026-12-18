@@ -1,0 +1,75 @@
+{
+ "note": "Only measured values. Runtime: llama-cpp-python 0.3.38 dev adapter, CPU (4 vCPU, 15 GB), container; NOT the Acer, NOT GPU. Single runs: no variance estimate; model warm/cold state not controlled except where stated.",
+ "runs": [
+  {
+   "id": "e2e-conversations-2026-12-08",
+   "evidence": "evidence/e2e_conversations_real_2026-12-08.json",
+   "label": "real weights, CPU, container, non-production runtime",
+   "turns": [
+    {
+     "model": "aurora-fast (granite-3.3-2b-instruct Q4_K_M)",
+     "seconds_end_to_end": 2.78,
+     "prompt_tokens": 39,
+     "completion_tokens": 6
+    },
+    {
+     "model": "aurora-fast",
+     "seconds_end_to_end": 0.62,
+     "prompt_tokens": 61,
+     "completion_tokens": 4,
+     "check": "recalled 47 from the previous turn"
+    },
+    {
+     "model": "aurora-fast",
+     "seconds_end_to_end": 0.61,
+     "prompt_tokens": 61,
+     "completion_tokens": 5,
+     "check": "6x7 -> 42 (edited branch)"
+    },
+    {
+     "model": "aurora-pro (Qwen3-4B Q4_K_M hybrid, /no_think; production uses the 2507 instruct build)",
+     "seconds_end_to_end": 6.23,
+     "prompt_tokens": 17,
+     "completion_tokens": 43
+    },
+    {
+     "mode": "engineering (model extracts parameters, deterministic concrete-volume engine computes)",
+     "seconds_end_to_end": 4.82,
+     "model_input_tokens": 96,
+     "model_output_tokens": 31,
+     "result": "46.224 m3"
+    },
+    {
+     "model": "aurora-pro",
+     "seconds_end_to_end": 1.19,
+     "prompt_tokens": 75,
+     "completion_tokens": 7,
+     "check": "next turn right after a cancelled generation"
+    }
+   ],
+   "note": "Run on the code committed in 32a7678, minus the later WAL checkpoint on delete (not on these paths). prompt_tokens are estimated by the dev adapter."
+  },
+  {
+   "id": "adapter-cold-load-2026-12-08",
+   "model": "granite-3.3-2b-instruct Q4_K_M",
+   "first_request_seconds_including_load": 47.7,
+   "generation_seconds": 1.27
+  },
+  {
+   "id": "e2e-stream-2026-12-09",
+   "evidence": "evidence/e2e_stream_real_2026-12-09.json",
+   "runtime": "real weights (granite-3.3-2b Q4_K_M), CPU, container, dev adapter llama-cpp-python: non-production runtime",
+   "classification": "VERIFIED_REAL on a dev runtime (not Ollama, not the Acer)",
+   "results": {
+    "time_to_first_token_s": 0.13,
+    "whole_reply_s": 3.57,
+    "streamed_total_s": 6.13,
+    "whole_tokens_per_second": 12.9,
+    "stream_tokens_per_second": 13.9,
+    "cancel_aborts_generation": true,
+    "max_conc_1_429_during_stream": true
+   },
+   "notes": "Single run, n=1 per measure. Throughput is equal (13.9 vs 12.9 tokens/s). The streamed total is longer only because that call produced a longer answer to the same question (85 vs 46 completion tokens)."
+  }
+ ]
+}

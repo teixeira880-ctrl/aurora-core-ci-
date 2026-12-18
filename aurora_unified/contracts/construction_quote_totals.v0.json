@@ -1,0 +1,182 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_construction_math.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "construction.quote.totals",
+ "label": "Quote totals: exact line HT, VAT per rate, TTC = HT + VAT",
+ "implementation": "aurora_unified/construction_math.py:quote",
+ "validator": "aurora_unified/construction_math.py:verify_quote",
+ "input": {
+  "required": [
+   "lines",
+   "currency"
+  ],
+  "properties": {
+   "lines": "[{id, quantity, unit, unit_price, price_unit (= unit), vat_pct percent}]",
+   "currency": "ISO 4217"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "lines",
+   "vat_by_rate",
+   "totals",
+   "rounding",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "no discounts/deposits/retention",
+  "price origin is the caller's"
+ ],
+ "family": "Aurora Budget",
+ "node": "measurement_economics.impostos",
+ "risk_class": "measurement",
+ "input_schema": {
+  "type": "object",
+  "required": [
+   "currency",
+   "lines"
+  ],
+  "$defs": {
+   "dec": {
+    "type": [
+     "string",
+     "integer"
+    ],
+    "pattern": "^[0-9]{1,9}(\\.[0-9]{1,6})?$",
+    "minimum": 0,
+    "description": "exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)"
+   },
+   "length": {
+    "type": "object",
+    "required": [
+     "value",
+     "unit"
+    ],
+    "properties": {
+     "value": {
+      "$ref": "#/$defs/dec"
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "length unit: mm, cm, dm, m or km"
+     }
+    },
+    "description": "a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}"
+   },
+   "count": {
+    "type": [
+     "integer",
+     "string"
+    ],
+    "pattern": "^[0-9]{1,6}$",
+    "minimum": 1,
+    "maximum": 1000,
+    "description": "whole number of identical items, 1..1000 (never 0)"
+   },
+   "source": {
+    "anyOf": [
+     {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string",
+        "description": "plan | document | site_measurement | user_measurement | manufacturer_datasheet | professional | user_estimate | model"
+       },
+       "reference": {
+        "type": "string",
+        "description": "where the value comes from (drawing, document, datasheet reference)"
+       }
+      },
+      "description": "where the values come from; omit it if the user gave no source"
+     },
+     {
+      "type": "string",
+      "minLength": 1,
+      "description": "plain text is accepted, but the values are then classed 'unverified'; prefer {kind, reference}"
+     }
+    ]
+   }
+  },
+  "properties": {
+   "currency": {
+    "type": "string",
+    "pattern": "^[A-Z]{3}$",
+    "description": "ISO 4217 code, e.g. EUR"
+   },
+   "lines": {
+    "type": "array",
+    "minItems": 1,
+    "maxItems": 2000,
+    "items": {
+     "type": "object",
+     "required": [
+      "quantity",
+      "unit",
+      "unit_price",
+      "price_unit",
+      "vat_pct"
+     ],
+     "properties": {
+      "id": {
+       "type": [
+        "string",
+        "integer"
+       ],
+       "description": "your label for this item"
+      },
+      "quantity": {
+       "type": [
+        "string",
+        "integer"
+       ],
+       "pattern": "^[0-9]{1,9}(\\.[0-9]{1,6})?$",
+       "minimum": 0,
+       "description": "exact decimal string, at most 6 decimals"
+      },
+      "unit": {
+       "type": "string",
+       "pattern": "^\\s*[A-Za-z0-9²³/]{1,12}\\s*$",
+       "description": "unit of the quantity, e.g. m2, ml, un"
+      },
+      "unit_price": {
+       "type": [
+        "string",
+        "integer"
+       ],
+       "pattern": "^[0-9]{1,9}(\\.[0-9]{1,4})?$",
+       "minimum": 0,
+       "description": "exact decimal string, at most 4 decimals"
+      },
+      "price_unit": {
+       "type": "string",
+       "pattern": "^\\s*[A-Za-z0-9²³/]{1,12}\\s*$",
+       "description": "unit the price refers to; must equal unit"
+      },
+      "vat_pct": {
+       "type": [
+        "string",
+        "integer"
+       ],
+       "pattern": "^[0-9]{1,9}(\\.[0-9]{1,2})?$",
+       "minimum": 0,
+       "description": "VAT rate in percent, e.g. \"23\" (not 0.23)"
+      }
+     }
+    }
+   }
+  }
+ }
+}

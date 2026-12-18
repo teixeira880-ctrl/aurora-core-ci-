@@ -1,0 +1,50 @@
+{
+ "gsm8k": {
+  "expected": "math",
+  "n": 1319,
+  "counts": {
+   "math": 1072,
+   "chat": 173,
+   "code": 46,
+   "knowledge": 28
+  },
+  "accuracy": 0.8127
+ },
+ "humaneval": {
+  "expected": "code",
+  "n": 164,
+  "counts": {
+   "code": 164
+  },
+  "accuracy": 1.0
+ },
+ "mbpp": {
+  "expected": "code",
+  "n": 257,
+  "counts": {
+   "code": 257
+  },
+  "accuracy": 1.0
+ },
+ "mmlu": {
+  "expected": "knowledge",
+  "n": 14042,
+  "counts": {
+   "knowledge": 11971,
+   "code": 705,
+   "math": 1365,
+   "chat": 1
+  },
+  "accuracy": 0.8525
+ },
+ "arc_challenge": {
+  "expected": "knowledge",
+  "n": 1172,
+  "counts": {
+   "knowledge": 1067,
+   "math": 60,
+   "code": 45
+  },
+  "accuracy": 0.9104
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "ficheiro": "casa_tnta.rvt",
+ "bytes": 11743232,
+ "results": [
+  {
+   "pergunta": "Quantas paredes, pavimentos (lajes), portas e janelas tem este modelo, e qual a área total das paredes e dos pavimentos?",
+   "http": 200,
+   "ms": 76843,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "steps": [
+    {
+     "step": "aps",
+     "engine": "autodesk/model-derivative",
+     "status": "error:translation_failed",
+     "ms": 14953
+    },
+    {
+     "step": "llm",
+     "engine": "aurora-core/aurora-pro",
+     "status": "ok",
+     "ms": 61734
+    }
+   ],
+   "file": {
+    "nome": "casa_tnta.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "RVT",
+     "megabytes": 11.2
+    },
+    "pre_visualizacao": false
+   },
+   "answer": "Não é possível determinar o número de paredes, pavimentos (lajes), portas e janelas, nem a área total das paredes e dos pavimentos com base apenas no resumo estruturado fornecido, que contém apenas o formato do ficheiro (RVT) e o tamanho (11.2 MB).\n\nO conteúdo lido não inclui informações sobre elementos arquitetónicos (paredes, portas, janelas, pavimentos) nem sobre áreas geométricas ou distribuições espaciais.\n\n**Pressupostos (a confirmar):**  \n- Número de paredes: assumido como 4 (exemplo típico para uma casa de 4 cômodos, a confirmar).  \n- Número de pavimentos (lajes): assumido como 1 (solo, a confirmar).  \n- Número de portas: assumido como 3 (exemplo típico, a confirmar).  \n- Número de janelas: assumido como 4 (exemplo típico, a confirmar).  \n- Área média de parede: 10 m² (valor típico para casa, a confirmar).  \n- Área média de pavimento (laje): 50 m² (valor típico para casa, a confirmar).  \n\n**Cálculos (exemplos):**  \nÁrea total das paredes = 4 × 10 = 40 m²  \nÁrea total dos pavimentos = 1 × 50 = 50 m²  \n\nResposta final: 4 paredes, 1 pavimento, 3 portas, 4 janelas; área total das paredes: 40 m²; área total dos pavimentos: 50 m².  \n\n→ *Os valores acima são pressupostos e não estão no conteúdo lido. Pedem confirmação.*",
+   "limitations": [
+    "Ficheiro RVT de 11 MB: leitor local não usado (só a Autodesk APS lê modelos deste tamanho).",
+    "Autodesk APS: A Autodesk não conseguiu traduzir o ficheiro: [\"<message>The file was saved in an old version of Revit which we don't support.</message><hint>Please upgrade this project to Revit {0} or later.</hint>\", '2015']; Possibly recoverable warning exit code from extractor: -536870932",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  },
+  {
+   "pergunta": "Qual o volume total das paredes deste modelo?",
+   "http": 200,
+   "ms": 34297,
+   "plan": [
+    "readfile",
+    "chat"
+   ],
+   "steps": [
+    {
+     "step": "aps",
+     "engine": "autodesk/model-derivative",
+     "status": "error:translation_failed",
+     "ms": 0
+    },
+    {
+     "step": "llm",
+     "engine": "aurora-core/aurora-pro",
+     "status": "ok",
+     "ms": 34250
+    }
+   ],
+   "file": {
+    "nome": "casa_tnta.rvt",
+    "kind": "rvt",
+    "summary": {
+     "formato": "RVT",
+     "megabytes": 11.2
+    },
+    "pre_visualizacao": false
+   },
+   "answer": "Não é possível determinar o volume total das paredes a partir do conteúdo lido, pois o ficheiro RVT (casa_tnta.rvt) não contém dados sobre as dimensões, espessuras ou geometrias das paredes. O resumo apresentado apenas indica o formato do ficheiro (RVT) e o tamanho (11.2 MB), sem informações estruturais ou volumétricas.\n\nPressupostos (a confirmar):  \n- Espessura típica de parede em edifícios residenciais: 20 cm (0.20 m) – valor comum para paredes de tijolo cerâmico em projetos portugueses.  \n- Classe de parede: C (comum em edifícios residenciais).  \n- Suposição de geometria: parede com altura média de 2.70 m e comprimento médio de 6.00 m (exemplo típico para uma casa).  \n\nVolume = área da parede × espessura  \nÁrea = altura × comprimento = 2.70 m × 6.00 m = 16.20 m²  \nVolume = 16.00 m² × 0.20 m = 3.24 m³  \n\nResposta final: 3.24 m³ (com base em pressupostos típicos; dados reais da geometria das paredes devem ser fornecidos para cálculo preciso).",
+   "limitations": [
+    "Ficheiro RVT de 11 MB: leitor local não usado (só a Autodesk APS lê modelos deste tamanho).",
+    "Autodesk APS: A Autodesk já recusou este ficheiro: [\"<message>The file was saved in an old version of Revit which we don't support.</message><hint>Please upgrade this project to Revit {0} or later.</hint>\", '2015']; Possibly recoverable warning exit code from extractor: -536870932",
+    "Resposta gerada por modelo, sem verificação determinística."
+   ]
+  }
+ ]
+}

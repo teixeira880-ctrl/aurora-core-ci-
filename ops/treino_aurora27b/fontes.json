@@ -1,0 +1,7 @@
+{
+  "_nota": "Fontes de treino da Aurora-27B. Cada fonte declara origem e licença. Textos escritos por modelos comerciais são excluídos automaticamente.",
+  "fontes": [
+    {"caminho": "../construction/knowledge_v9.jsonl", "tipo": "conhecimento", "origem": "unidades de conhecimento (origem por unidade)", "licenca": "interna"},
+    {"caminho": "dados_proprios/conversas_equipa.jsonl", "tipo": "chat", "origem": "equipa ConstruPilot (escrito por pessoas)", "licenca": "interna"}
+  ]
+}

@@ -1,0 +1,316 @@
+{
+ "pairs": [
+  {
+   "theme": "dark",
+   "fg": "au-ink",
+   "bg": "au-bg",
+   "ratio": 17.59,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-ink",
+   "bg": "au-surface",
+   "ratio": 16.56,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-ink",
+   "bg": "au-surface-2",
+   "ratio": 15.24,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-ink",
+   "bg": "au-surface-3",
+   "ratio": 13.72,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-ink-2",
+   "bg": "au-bg",
+   "ratio": 11.0,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-ink-2",
+   "bg": "au-surface",
+   "ratio": 10.35,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-ink-2",
+   "bg": "au-surface-2",
+   "ratio": 9.53,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-mute",
+   "bg": "au-bg",
+   "ratio": 6.52,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-mute",
+   "bg": "au-surface",
+   "ratio": 6.13,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-mute",
+   "bg": "au-surface-2",
+   "ratio": 5.64,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-accent",
+   "bg": "au-bg",
+   "ratio": 8.8,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-accent",
+   "bg": "au-surface",
+   "ratio": 8.28,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-accent",
+   "bg": "au-surface-2",
+   "ratio": 7.62,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-primary-ink",
+   "bg": "au-primary",
+   "ratio": 4.81,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-primary-ink",
+   "bg": "au-primary-hover",
+   "ratio": 5.9,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-ok",
+   "bg": "au-surface",
+   "ratio": 10.09,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-warn",
+   "bg": "au-surface",
+   "ratio": 10.65,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-bad",
+   "bg": "au-surface",
+   "ratio": 8.24,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-ok",
+   "bg": "au-bg",
+   "ratio": 10.72,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-warn",
+   "bg": "au-bg",
+   "ratio": 11.32,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "au-bad",
+   "bg": "au-bg",
+   "ratio": 8.75,
+   "aa": true
+  },
+  {
+   "theme": "dark",
+   "fg": "#ffffff",
+   "bg": "au-bad-bg",
+   "ratio": 5.1,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-ink",
+   "bg": "au-bg",
+   "ratio": 17.68,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-ink",
+   "bg": "au-surface",
+   "ratio": 18.93,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-ink",
+   "bg": "au-surface-2",
+   "ratio": 16.91,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-ink",
+   "bg": "au-surface-3",
+   "ratio": 15.74,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-ink-2",
+   "bg": "au-bg",
+   "ratio": 9.7,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-ink-2",
+   "bg": "au-surface",
+   "ratio": 10.39,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-ink-2",
+   "bg": "au-surface-2",
+   "ratio": 9.28,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-mute",
+   "bg": "au-bg",
+   "ratio": 5.54,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-mute",
+   "bg": "au-surface",
+   "ratio": 5.93,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-mute",
+   "bg": "au-surface-2",
+   "ratio": 5.3,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-accent",
+   "bg": "au-bg",
+   "ratio": 6.57,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-accent",
+   "bg": "au-surface",
+   "ratio": 7.03,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-accent",
+   "bg": "au-surface-2",
+   "ratio": 6.28,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-primary-ink",
+   "bg": "au-primary",
+   "ratio": 5.59,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-primary-ink",
+   "bg": "au-primary-hover",
+   "ratio": 6.93,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-ok",
+   "bg": "au-surface",
+   "ratio": 5.38,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-warn",
+   "bg": "au-surface",
+   "ratio": 5.93,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-bad",
+   "bg": "au-surface",
+   "ratio": 6.27,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-ok",
+   "bg": "au-bg",
+   "ratio": 5.02,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-warn",
+   "bg": "au-bg",
+   "ratio": 5.54,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "au-bad",
+   "bg": "au-bg",
+   "ratio": 5.86,
+   "aa": true
+  },
+  {
+   "theme": "light",
+   "fg": "#ffffff",
+   "bg": "au-bad-bg",
+   "ratio": 5.1,
+   "aa": true
+  }
+ ],
+ "ok": true,
+ "copies": {
+  "apps/aurora-universal/web/ds/aurora-ds.css": true
+ }
+}

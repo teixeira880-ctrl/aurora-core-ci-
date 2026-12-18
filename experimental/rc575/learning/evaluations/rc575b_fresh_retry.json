@@ -1,0 +1,50 @@
+{
+  "merge_intervals": {
+    "attempts": [
+      {
+        "model": null,
+        "source": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n\n    intervals = sorted(intervals)\n    merged = [intervals[0]]\n\n    for current in intervals[1:]:\n        last_merged = merged[-1]\n        if current[0] <= last_merged[1]:\n            merged[-1] = (last_merged[0], max(last_merged[1], current[1]))\n        else:\n            merged.append(current)\n\n    return merged\n",
+        "failures": [
+          {
+            "requirement": "empty iterator has no intervals; test after consuming or peeking, since an iterator can be truthy",
+            "issue": "IndexError"
+          },
+          {
+            "requirement": "list-pair inputs produce tuple-pair outputs",
+            "issue": "incorrect result type, value, ordering or input mutation"
+          }
+        ]
+      },
+      {
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "source": "def merge_intervals(intervals):\n    # Handle empty input\n    if not intervals:\n        return []\n\n    # Convert to list and sort by start point\n    sorted_intervals = sorted(intervals)\n    merged = [sorted_intervals[0]]\n\n    for current in sorted_intervals[1:]:\n        last_merged = merged[-1]\n        if current[0] <= last_merged[1]:\n            merged[-1] = (last_merged[0], max(last_merged[1], current[1]))\n        else:\n            merged.append(current)\n\n    return merged\n",
+        "failures": [
+          {
+            "requirement": "empty iterator has no intervals; test after consuming or peeking, since an iterator can be truthy",
+            "issue": "IndexError"
+          },
+          {
+            "requirement": "list-pair inputs produce tuple-pair outputs",
+            "issue": "incorrect result type, value, ordering or input mutation"
+          }
+        ]
+      },
+      {
+        "model": "qwen2.5:7b",
+        "source": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n\n    # Sort intervals based on the start value\n    intervals.sort(key=lambda x: x[0])\n\n    merged = [intervals[0]]\n    for current in intervals[1:]:\n        last_merged = merged[-1]\n        if current[0] <= last_merged[1]:\n            # Merge intervals\n            merged[-1] = (last_merged[0], max(last_merged[1], current[1]))\n        else:\n            merged.append(current)\n\n    return merged\n",
+        "failures": [
+          {
+            "requirement": "empty iterator has no intervals; test after consuming or peeking, since an iterator can be truthy",
+            "issue": "AttributeError"
+          },
+          {
+            "requirement": "list-pair inputs produce tuple-pair outputs",
+            "issue": "AttributeError"
+          }
+        ]
+      }
+    ],
+    "acceptance_failures": null,
+    "passed": false
+  }
+}

@@ -1,0 +1,161 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_p2_engines.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "construction.roof.planes",
+ "label": "Roof planes: true area, rise and slope length from projected area and declared slope (% or deg)",
+ "implementation": "aurora_unified/roof.py:compute",
+ "validator": "aurora_unified/roof.py:verify",
+ "input": {
+  "required": [
+   "planes"
+  ],
+  "properties": {
+   "planes": "[{id, projected_m2, slope {value, unit % | deg}, run?, source}]"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "planes",
+   "total_true_area_m2",
+   "evidence_basis",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "plane surfaces only",
+  "overhangs, ridges and laps not added"
+ ],
+ "family": "Aurora Measure",
+ "node": "works.coberturas",
+ "risk_class": "measurement",
+ "input_schema": {
+  "type": "object",
+  "required": [
+   "planes"
+  ],
+  "$defs": {
+   "dec": {
+    "type": [
+     "string",
+     "integer"
+    ],
+    "pattern": "^[0-9]{1,9}(\\.[0-9]{1,6})?$",
+    "minimum": 0,
+    "description": "exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)"
+   },
+   "length": {
+    "type": "object",
+    "required": [
+     "value",
+     "unit"
+    ],
+    "properties": {
+     "value": {
+      "$ref": "#/$defs/dec"
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "length unit: mm, cm, dm, m or km"
+     }
+    },
+    "description": "a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}"
+   },
+   "count": {
+    "type": [
+     "integer",
+     "string"
+    ],
+    "pattern": "^[0-9]{1,6}$",
+    "minimum": 1,
+    "maximum": 1000,
+    "description": "whole number of identical items, 1..1000 (never 0)"
+   },
+   "source": {
+    "anyOf": [
+     {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string",
+        "description": "plan | document | site_measurement | user_measurement | manufacturer_datasheet | professional | user_estimate | model"
+       },
+       "reference": {
+        "type": "string",
+        "description": "where the value comes from (drawing, document, datasheet reference)"
+       }
+      },
+      "description": "where the values come from; omit it if the user gave no source"
+     },
+     {
+      "type": "string",
+      "minLength": 1,
+      "description": "plain text is accepted, but the values are then classed 'unverified'; prefer {kind, reference}"
+     }
+    ]
+   }
+  },
+  "properties": {
+   "planes": {
+    "type": "array",
+    "minItems": 1,
+    "maxItems": 100,
+    "items": {
+     "type": "object",
+     "required": [
+      "projected_m2",
+      "slope"
+     ],
+     "properties": {
+      "id": {
+       "type": [
+        "string",
+        "integer"
+       ],
+       "description": "your label for this item"
+      },
+      "projected_m2": {
+       "$ref": "#/$defs/dec"
+      },
+      "source": {
+       "$ref": "#/$defs/source"
+      },
+      "run": {
+       "$ref": "#/$defs/length"
+      },
+      "slope": {
+       "type": "object",
+       "required": [
+        "value",
+        "unit"
+       ],
+       "properties": {
+        "value": {
+         "$ref": "#/$defs/dec"
+        },
+        "unit": {
+         "enum": [
+          "%",
+          "deg"
+         ]
+        }
+       },
+       "description": "roof slope; there is no default slope"
+      }
+     }
+    }
+   }
+  }
+ }
+}

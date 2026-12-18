@@ -1,0 +1,299 @@
+{
+ "benchmark": "AC-BTP-03",
+ "descricao": "Assistente BTP, conversa com várias mensagens (completar um pedido depois de pedir_precisao) e formulações difíceis (sem acentos, abreviaturas, francês, ponto decimal). Desenvolvimento.",
+ "itens": [
+  {
+   "id": "M01",
+   "turnos": [
+    "Quanto custa remodelar um apartamento?",
+    "São 85 m², em Lisboa"
+   ],
+   "esperado": {
+    "tool": "estimar_custo",
+    "args": {
+     "tipo_projecto": {
+      "eq": "renovation"
+     },
+     "surface_m2": {
+      "num": 85
+     },
+     "regiao_pt": {
+      "contains": "lisboa"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .]*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "M02",
+   "turnos": [
+    "Preciso de uma escada para o primeiro andar",
+    "3 metros"
+   ],
+   "esperado": {
+    "tool": "pedir_precisao",
+    "args": {
+     "campo": {
+      "eq": "espaco_horizontal_m"
+     }
+    }
+   }
+  },
+  {
+   "id": "M03",
+   "turnos": [
+    "Preciso de uma escada para o primeiro andar",
+    "2,80 m",
+    "tenho 5 m"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 2.8
+     },
+     "espaco_horizontal_m": {
+      "num": 5
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "M04",
+   "turnos": [
+    "Faz-me um orçamento de pintura de 80 m² a 9 €/m²",
+    "Cliente: Pedro Santos"
+   ],
+   "esperado": {
+    "tool": "pedir_precisao",
+    "args": {
+     "campo": {
+      "eq": "titulo"
+     }
+    }
+   }
+  },
+  {
+   "id": "M05",
+   "turnos": [
+    "Faz-me um orçamento de pintura de 80 m² a 9 €/m²",
+    "Cliente: Pedro Santos",
+    "Pintura interior Almada"
+   ],
+   "esperado": {
+    "tool": "criar_orcamento",
+    "confirm": true,
+    "args": {
+     "cliente_nome": {
+      "contains": "pedro santos"
+     },
+     "titulo": {
+      "contains": "pintura interior almada"
+     },
+     "items": {
+      "pairs": [
+       [
+        80,
+        9
+       ]
+      ]
+     }
+    },
+    "text": [
+     [
+      "885,60",
+      "885.60"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M06",
+   "turnos": [
+    "Adiciona 5 sacos de cimento ao último orçamento",
+    "é o orc_5566aabbccdd"
+   ],
+   "esperado": {
+    "tool": "pedir_precisao",
+    "args": {
+     "campo": {
+      "eq": "preco_unit_eur"
+     }
+    }
+   }
+  },
+  {
+   "id": "M07",
+   "turnos": [
+    "Exporta o excel do orçamento",
+    "orc_1234abcd5678"
+   ],
+   "esperado": {
+    "tool": "exportar_excel",
+    "confirm": true,
+    "args": {
+     "orcamento_id": {
+      "eq": "orc_1234abcd5678"
+     }
+    }
+   }
+  },
+  {
+   "id": "M08",
+   "turnos": [
+    "Quanto custa remodelar um apartamento?",
+    "Afinal quero abrir o estimador"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "estimador"
+     }
+    }
+   }
+  },
+  {
+   "id": "P01",
+   "turnos": [
+    "abre os orcamentos pf"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "orcamento"
+     }
+    }
+   }
+  },
+  {
+   "id": "P02",
+   "turnos": [
+    "qto custa o m3 de betao c25/30 no porto?"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "contains": "betao"
+     },
+     "regiao_pt": {
+      "contains": "porto"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "P03",
+   "turnos": [
+    "Je voudrais ouvrir le module devis"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "orcamento"
+     }
+    },
+    "pt": true
+   }
+  },
+  {
+   "id": "P04",
+   "turnos": [
+    "estimativa moradia T3 nova 140m2 aveiro gama media"
+   ],
+   "esperado": {
+    "tool": "estimar_custo",
+    "args": {
+     "tipo_projecto": {
+      "eq": "maison_neuve"
+     },
+     "surface_m2": {
+      "num": 140
+     },
+     "regiao_pt": {
+      "contains": "aveiro"
+     },
+     "acabamento": {
+      "eq": "standard"
+     }
+    }
+   }
+  },
+  {
+   "id": "P05",
+   "turnos": [
+    "Põe no orçamento orc_ab12cd34ef56 mais 15 ml de tubo PVC 110 a 7,80 €/ml"
+   ],
+   "esperado": {
+    "tool": "adicionar_item_orcamento",
+    "confirm": true,
+    "args": {
+     "orcamento_id": {
+      "eq": "orc_ab12cd34ef56"
+     },
+     "qtd": {
+      "num": 15
+     },
+     "preco_unit_eur": {
+      "num": 7.8
+     }
+    }
+   }
+  },
+  {
+   "id": "P06",
+   "turnos": [
+    "Qual a área de um terreno de 20 por 30 metros?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "text": [
+     [
+      "600"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "P07",
+   "turnos": [
+    "Calcula escada 2.95m de altura, vão de 4,2m"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 2.95
+     },
+     "espaco_horizontal_m": {
+      "num": 4.2
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "P08",
+   "turnos": [
+    "Mostra-me a norma do RGEU sobre áreas mínimas dos quartos"
+   ],
+   "esperado": {
+    "tool": "pesquisar_norma",
+    "args": {
+     "tipo": {
+      "eq": "RGEU"
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"_aviso": "EXEMPLO FICTÍCIO: o texto é ilustrativo e não constitui conhecimento validado.",
+ "id": "exemplo-patologia-1", "type": "pathology", "date": "2026-12-04", "basis": "individual_experience",
+ "contributor": {"name": "Contribuidor Exemplo", "role": "técnico de obra (fictício)"},
+ "scope": {"specialty": "revestimentos", "country": "PT"},
+ "body": {"domain": "inspection_quality", "concept": "Exemplo de patologia (fictício)",
+          "description": "Descrição ilustrativa do formato: sintoma observado, causa provável segundo a experiência do contribuidor, verificação sugerida.",
+          "conditions": ["exemplo"], "limitations": ["observado em poucas obras"]}}

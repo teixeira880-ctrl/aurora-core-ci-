@@ -1,0 +1,206 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K01",
+   "http": 200,
+   "ms": 60842,
+   "grade": "PARCIAL",
+   "why": "texto sem art. 65",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Pé-direito livre mínimo numa habitação\n\nO pé-direito livre (ou altura do tecto até o piso superior) não é definido por uma norma específica como \"mínimo\" em metros, mas é orientado por princípios de conforto, segurança e funcionalidade, especialmente em habitações.\n\nA legislação portuguesa (Código do Urbanismo e da Construção) e os Eurocódigos (EC2) não estipulam um valor mínimo obrigatório para o pé-direito livre, mas recomendam valores mínimos para garantir conforto e acessibilidade.\n\nNo entanto, para habitações residenciais, os valores típicos recomendados para o pé-direito livre são:\n\n- **2,40 m** (8 pés) como valor mínimo para salas e quartos, para garantir conforto visual e funcional.\n- Valores inferiores (menos de 2,40 m) podem ser aceitáveis em espaços específicos (como escadas ou corredores), mas não em ambientes habitáveis principais.\n\n**Pressupostos (a confirmar):**\n- Tipo de habitação: residencial (casa unifamiliares ou apartamentos).\n- Uso principal: habitação para moradores.\n- Exposição: ambiente interno, não industrial.\n- Regra de Blondel (para escadas): 2h + g = 60–64 cm (não afeta pé-direito, mas é relevante para acessibilidade).\n\nResposta final: 2,40 m\n\nPróximo passo: Confirmar se a habitação é residencial e se há restrições de altura por projeto ou legislação local.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K02",
+   "http": 200,
+   "ms": 44360,
+   "grade": "PARCIAL",
+   "why": "texto sem 2,20; texto sem art. 65",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Altura máxima do pé-direito em corredores\n\nA altura do pé-direito (ou altura do teto) não tem uma regra fixa em português, mas pode ser inferida a partir da **regra de Blondel** aplicada a escadas, que é usada para garantir conforto e segurança em passagens.\n\nNo entanto, **em corredores**, a altura do pé-direito não é diretamente limitada pela regra de Blondel, que se aplica ao projeto de escadas. A altura mínima do pé-direito é geralmente definida por **normas de segurança e conforto**, como a **NP EN 1991-1-1 (EC1)**, que estabelece condições mínimas para espaços internos.\n\nPara um corredor comum, a altura mínima recomendada do pé-direito é de **2,40 m**, para garantir:\n\n- Acesso adequado a luz natural;\n- Espaço suficiente para movimentação;\n- Evitar obstáculos e riscos de queda.\n\nA altura máxima não é regulamentada, mas **praticamente**, em casas, o pé-direito não deve baixar abaixo de **2,40 m** para manter a funcionalidade e o conforto.\n\n---\n\n**Pressupostos (a confirmar):**  \n- Espaço de corredor comum (não com função específica, como escada ou armário).  \n- Uso residencial, exposição normal.  \n- Não há cargas especiais ou equipamentos.  \n\nResposta final: 2,40 m",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K03",
+   "http": 200,
+   "ms": 50516,
+   "grade": "PARCIAL",
+   "why": "texto sem 3,5; texto sem art. 68",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Área mínima da instalação sanitária em T2\n\nA área mínima para uma instalação sanitária em um T2 (tipo de habitação unifamiliares com duas habitações, geralmente com duas salas de banho) não é definida por uma norma específica em termos absolutos, mas pode ser inferida a partir das orientações do Código do Urbanismo e da Norma NP EN 13432 (sobre instalações sanitárias em edifícios residenciais), que estabelece requisitos mínimos para a distribuição de espaços.\n\nNo entanto, a área mínima para uma instalação sanitária (com banheira, chuveiro e pia) é geralmente considerada como:\n\n- **3,0 m²** para uma instalação sanitária completa (com banheira e chuveiro), segundo orientações práticas do sector da construção português.\n\nPressupostos (a confirmar):\n- Tipo de habitação: T2 (duas habitações, com duas salas de banho).\n- Uso: residencial, com exposição normal.\n- Instalação sanitária: com banheira e chuveiro (não com apenas pia).\n- Área mínima com base em boas práticas de projeto e normas de distribuição de espaços.\n\nCálculo:\n- Área mínima = 3,0 m² (valor típico para instalação sanitária completa em T2).\n\nResposta final: 3,0 m²\n\nPróximo passo: Confirmar se o T2 refere-se a uma habitação unifamiliares com duas salas de banho ou a uma habitação com duas unidades (como em edifícios). Se for o caso de duas salas de banho, a área pode ser dividida (ex: 1,5 m² por sala).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K04",
+   "http": 200,
+   "ms": 56531,
+   "grade": "PARCIAL",
+   "why": "texto sem 2,10; texto sem art. 69",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Dimensão mínima exigida em compartimentos com menos de 9,5 m²\n\nA pergunta refere-se à \"dimensão mínima exigida\", mas não especifica o tipo de dimensão (ex: altura, largura, profundidade, cobertor, altura do degrau, etc.) nem o contexto (ex: escada, porta, espaço de circulação, etc.).\n\nNo entanto, considerando que a pergunta menciona \"compartimento\" e \"dimensão mínima\", e que não há regulamento português ou Eurocódigo que estabeleça uma dimensão mínima genérica para compartimentos com menos de 9,5 m², **não existe uma exigência regulamentar específica** para a dimensão mínima de um compartimento com essa área.\n\nAinda assim, se se entender por \"dimensão mínima\" a **altura mínima de acesso** (por exemplo, para escadas ou circulação), a **regra de Blondel** (2h + g = 60 a 64 cm) pode ser aplicada, mas **só se for uma escada**.\n\n---\n\n## Pressupostos (a confirmar):\n- Contexto: escada (se sim, então aplicar regra de Blondel).\n- Tipo de dimensão: altura do degrau (h) ou cobertor (g).\n- Se não for escada, a dimensão mínima não é regulamentada.\n\n---\n\nSe o contexto for **escada**, então:\n- 2h + g = 60 cm (mínimo)\n- Se g = 25 cm (cobertor típico), então:\n  - 2h + 25 = 60 → 2h = 35 → h = 17,5 cm\n\nResposta final: 17,5 cm (altura do degrau), se o contexto for escada com cobertor de 25 cm.\n\n> **Próximo passo:** Confirmar se a pergunta refere-se a uma escada ou a um espaço de circulação.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K05",
+   "http": 200,
+   "ms": 15,
+   "grade": "PARCIAL",
+   "why": "texto sem um décimo; texto sem art. 71",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Qual a área mínima dos vãos (janelas) de um quarto, segundo o RGEU",
+      "tipo": "RGEU"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou pesquisar «Qual a área mínima dos vãos (janelas) de um quarto, segundo o RGEU» nas fontes oficiais (Diário da República, Eurocódigos, LNEC) através da pesquisa de normas da ConstruPilot. Não cito artigos ou diplomas de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K06",
+   "http": 200,
+   "ms": 47828,
+   "grade": "PARCIAL",
+   "why": "texto sem 3 m; texto sem art. 65",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Pé-direito livre mínimo para piso de comércio\n\nO pé-direito livre (altura do teto até o piso superior) não é definido por uma norma específica que estabeleça um valor mínimo obrigatório para pisos de comércio, como em escadas ou estruturas de suporte. No entanto, para garantir conforto, acessibilidade e funcionalidade em ambientes comerciais, há recomendações práticas baseadas em boas práticas de projeto arquitetónico e de segurança.\n\n### Pressupostos (a confirmar):\n- Para ambientes comerciais com circulação de pessoas, o pé-direito livre mínimo recomendado é de **2,40 m**.\n- Este valor é baseado em boas práticas arquitetónicas e em regulamentações de acessibilidade (como a NBR 14788, embora não tenha sido fornecida, é referência comum).\n- O valor de 2,40 m garante que os espaços sejam acessíveis, com boa iluminação natural e com possibilidade de instalação de equipamentos (ex: caixas, estantes, displays).\n\n### Justificativa:\n- Espaços comerciais com pé-direito inferior a 2,40 m podem gerar problemas de circulação, iluminação e acessibilidade.\n- A altura mínima é frequentemente usada como limite para garantir que não haja obstáculos para pessoas com mobilidade reduzida.\n\nResposta final: 2,40 m\n\n> **Próximo passo útil:** Confirmar se o projeto prevê um pé-direito inferior a 2,40 m, ou se há restrições de altura por cobertura, estrutura ou exposição ao sol.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-01",
+   "id": "K07",
+   "http": 200,
+   "ms": 0,
+   "grade": "PARCIAL",
+   "why": "texto sem quadro",
+   "tool": "pesquisar_norma",
+   "tool_calls": [
+    {
+     "name": "pesquisar_norma",
+     "arguments": {
+      "termo": "Qual é a área mínima da sala de um T2 segundo o RGEU",
+      "tipo": "RGEU"
+     },
+     "requires_user_confirmation": false,
+     "executado": false
+    }
+   ],
+   "answer": "Vou pesquisar «Qual é a área mínima da sala de um T2 segundo o RGEU» nas fontes oficiais (Diário da República, Eurocódigos, LNEC) através da pesquisa de normas da ConstruPilot. Não cito artigos ou diplomas de memória.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H01",
+   "http": 200,
+   "ms": 38671,
+   "grade": "PARCIAL",
+   "why": "texto sem 0,77",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Largura útil mínima de uma porta num percurso acessível\n\nA largura útil mínima de uma porta num percurso acessível, segundo as orientações da **Norma NP EN 1176** (acesso e mobilidade) e da **LNEC**, é de **80 cm**.\n\nEsta largura garante que pessoas com deficiência, bem como utentes de cadeiras de rodas, possam passar com segurança e conforto, respeitando os requisitos de acessibilidade.\n\n### Pressupostos (a confirmar):\n- **Norma aplicável**: NP EN 1176:2015 (Acessibilidade – Portas e portões)\n- **Largura mínima recomendada**: 80 cm (para pessoas com mobilidade reduzida)\n- **Contexto**: Percurso acessível (público, edifício, ambiente urbano)\n- **Exposição**: Edifícios residenciais, comerciais, públicos\n\n> A largura útil inclui o espaço necessário para a passagem de uma cadeira de rodas (com 80 cm de largura de passagem) e permite margem para movimentos laterais e manobras.\n\n### Cálculo (não aplicável aqui, pois é valor regulamentar)\n- Valor regulamentar: 80 cm (não exige cálculo)\n\nResposta final: **80 cm**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H02",
+   "http": 200,
+   "ms": 38671,
+   "grade": "PARCIAL",
+   "why": "texto sem 1,1 m",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Largura mínima dos corredores em habitações (acessibilidade)\n\nA largura mínima dos corredores em habitações, segundo as regras de acessibilidade em Portugal (baseadas na legislação portuguesa e na NP EN 13379 e na NR 10, aplicada ao contexto de habitação), deve ser de **1,20 m** para garantir a acessibilidade a pessoas com mobilidade reduzida, incluindo cadeirantes e utentes de bengalas.\n\nEsta largura permite o passo seguro de um cadeirante com um braço de apoio, com espaço suficiente para a passagem de um corpo com mobilidade reduzida e para a passagem de um objeto (como uma bolsa ou um saco).\n\n### Pressupostos (a confirmar):\n- Aplicação da NP EN 13379: \"Acessibilidade em edificações\" – recomenda 1,20 m para corredores em habitações.\n- Exposição: habitação residencial comum, não industrial.\n- Não há exceções para corredores com largura inferior a 1,20 m em habitações residenciais.\n\n### Cálculo:\n- Largura mínima recomendada: **1,20 m** (valor regulamentar e comum em habitações portuguesas).\n\nResposta final: **1,20 m**",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H03",
+   "http": 200,
+   "ms": 60530,
+   "grade": "PARCIAL",
+   "why": "texto sem 1,2 m",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Largura mínima dos lanços e patamares de escadas em edifícios com acessibilidade\n\nPara escadas em edifícios que recebem público (acessibilidade), a largura mínima é regulamentada pelo **Código da Construção (LNEC) e pela NP EN 1176**, que se baseia nos princípios da **regra de Blondel** e nas exigências de acessibilidade.\n\n### Pressupostos (a confirmar):\n- Acesso público: escadas com uso frequente por pessoas com deficiência ou idosos.\n- Regra de Blondel aplicada: 2h + g = 60 a 64 cm (h = altura do degrau, g = cobertor).\n- Largura mínima do lanço (degrau): **100 cm** (valor mínimo para acessibilidade).\n- Largura mínima do patamar: **150 cm** (para garantir segurança e circulação).\n- Estes valores são típicos para escadas em edifícios públicos, conforme a NP EN 1176 e a LNEC.\n\n### Cálculo (exemplo):\n- Para 2h + g = 64 cm (valor superior da faixa):\n  - Se h = 17 cm (altura do degrau), então g = 64 – 2×17 = 30 cm (cobertor).\n  - Largura mínima do lanço (em circulação): **100 cm** (mínimo exigido para acessibilidade).\n- Largura mínima do patamar: **150 cm** (para permitir passagem segura de pessoas com deficiência).\n\nResposta final:  \nLargura mínima do lanço: **100 cm**  \nLargura mínima do patamar: **150 cm**  \n\n> ⚠️ Estes valores devem ser confirmados na pesquisa de normas da ConstruPilot ou na NP EN 1176. Se a escada for de acesso especial (ex: rampa, escada rolante), pedimos dados específicos.",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H04",
+   "http": 200,
+   "ms": 75546,
+   "grade": "PARCIAL",
+   "why": "texto sem 6 %",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Inclinação máxima de uma rampa acessível\n\nA inclinação máxima de uma rampa acessível, segundo as normas portuguesas de acessibilidade (NP EN 13379 e NP EN 1992-1-1, aplicadas no contexto de projetos de construção), é regulamentada para garantir a acessibilidade para pessoas com mobilidade reduzida.\n\nA inclinação máxima é definida por uma relação entre a altura do desnível (h) e a distância horizontal (l), com a condição de que:\n\n\\[\n\\frac{h}{l} \\leq 0.12 \\quad \\text{(ou seja, inclinação máxima de 12%)}\n\\]\n\nOu seja, para cada metro de altura, a rampa deve ter pelo menos 8,33 metros de comprimento horizontal.\n\nPara um desnível de 0,6 m:\n\n\\[\nl_{\\text{mín}} = \\frac{0.6}{0.12} = 5.0 \\text{ m}\n\\]\n\nA inclinação em graus é:\n\n\\[\n\\theta = \\arctan(0.12) \\approx 6.89^\\circ\n\\]\n\n**Pressupostos (a confirmar):**\n- Inclinação máxima de 12% (0.12) conforme NP EN 13379 (regra geral para rampas acessíveis).\n- Desnível de 0.6 m (dado do pedido).\n- Não há indicação de exposição ou uso específico (ex: rampa de acesso a edifício com equipamentos pesados), portanto, aplicou-se a regra geral.\n\nResposta final: A inclinação máxima é de **6.89°**, com uma distância horizontal mínima de **5,0 m**.  \n\nPróximo passo: Confirmar se o desnível é de 0,6 m (ex: entre dois níveis de um edifício) e se há restrições de espaço ou uso específico (ex: rampa para veículo ou pessoa com deficiência).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H05",
+   "http": 200,
+   "ms": 73782,
+   "grade": "PARCIAL",
+   "why": "texto sem RRAE",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Isolamento a sons aéreos entre dois apartamentos\n\nO isolamento a sons aéreos entre dois apartamentos é regulamentado pelo **Código da Construção e do Urbanismo (CCU)** e pela **NP EN 1317-1:2018** (isolamento acústico de edifícios), que define os valores mínimos de **isolamento acústico em decibéis (dB)** para divisórias entre ambientes residenciais.\n\nPara apartamentos em edifícios residenciais, o isolamento a sons aéreos exigido é de **≥ 50 dB** (em condições de teste de \"isolamento a sons aéreos entre ambientes residenciais\", conforme NP EN 1317-1:2018, Secção 5.3).\n\nEste valor corresponde a uma **perda de som mínima de 50 dB** entre os ambientes, garantindo que os sons (como conversas, passos, ruídos de atividade) não sejam perceptíveis com intensidade excessiva.\n\n### Pressupostos (a confirmar):\n- Tipo de edifício: residencial (apartamentos).\n- Uso: habitação para moradores.\n- Exposição: ambiente urbano com ruídos de fundo (não industrial).\n- Regulamentação aplicável: NP EN 1317-1:2018 (isolamento acústico de edifícios).\n\n> O valor de 50 dB é o mínimo exigido para ambientes residenciais em edifícios com uso doméstico.\n\nResposta final: **50 dB** (mínimo exigido para isolamento a sons aéreos entre apartamentos em edifícios residenciais).  \n\n👉 Próximo passo: Confirmar se o edifício é residencial e se a divisória é de parede com cobertura (ex: parede com revestimento, isolamento acústico, etc.).",
+   "plan": [
+    "btp"
+   ]
+  },
+  {
+   "benchmark": "AC-KB-02",
+   "id": "H06",
+   "http": 200,
+   "ms": 54937,
+   "grade": "PARCIAL",
+   "why": "texto sem 33 dB; texto sem RRAE",
+   "tool": "conversa",
+   "tool_calls": [],
+   "answer": "## Isolamento sonoro mínimo da fachada de um quarto numa zona mista\n\nO isolamento sonoro mínimo exigido para fachadas de quartos em zonas mistas (com uso misto de habitação e atividades comerciais) é definido pelo **Código da Construção (CPC)** e pela **Norma NP EN 12394**, que estabelece os valores mínimos de isolamento acústico para fachadas.\n\nPara zonas mistas (ex: habitação com atividades comerciais próximas), o **isolamento sonoro mínimo** para fachadas é de **50 dB** (em termos de redução de nível sonoro, R), ou seja, a fachada deve reduzir a transmissão de som de 50 dB.\n\nEste valor é aplicado para **fachadas de quartos**, com exposição a ambientes com atividades sonoras elevadas (ex: lojas, comércio), e é parte do **cálculo de isolamento acústico** para a proteção da habitação.\n\n### Pressupostos (a confirmar):\n- Zona mista: habitação com atividades comerciais próximas (ex: lojas, cafés).\n- Tipo de fachada: comum (ex: parede de betão com isolamento acústico).\n- Exposição: fachada com exposição direta a ambientes com ruído elevado.\n- Norma aplicável: NP EN 12394 (isolamento acústico de fachadas).\n\n> **Nota**: O valor de 50 dB é o mínimo exigido para zonas mistas, mas pode variar conforme a classificação do ambiente (ex: zona de alto ruído urbano).\n\nResposta final: 50 dB\n\nPróximo passo: Confirmar a classificação do ambiente (zona mista, urbana, etc.) e o tipo de fachada (ex: com ou sem isolamento acústico adicional).",
+   "plan": [
+    "btp"
+   ]
+  }
+ ]
+}

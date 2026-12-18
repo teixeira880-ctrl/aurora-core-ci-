@@ -1,0 +1,14 @@
+ERROR: test_large_images_are_reduced_below_the_guardian_cap (test_p2_s11_vision.VisionBodyBudget.test_large_images_are_reduced_below_the_guardian_cap)
+AttributeError: module 'core_client' has no attribute 'call_sync'
+ERROR: test_anthropic_image_goes_through_the_core (test_p2_s11_vision.VisionInChat.test_anthropic_image_goes_through_the_core)
+AttributeError: module 'core_client' has no attribute 'call_sync'
+ERROR: test_openai_image_goes_through_the_core_as_aurora_vision (test_p2_s11_vision.VisionInChat.test_openai_image_goes_through_the_core_as_aurora_vision)
+AttributeError: module 'core_client' has no attribute 'call_sync'
+ERROR: test_refusals_happen_before_any_model_call (test_p2_s11_vision.VisionInChat.test_refusals_happen_before_any_model_call)
+AttributeError: module 'core_client' has no attribute 'call_sync'
+ERROR: test_text_chat_is_unchanged (test_p2_s11_vision.VisionInChat.test_text_chat_is_unchanged)
+AttributeError: module 'core_client' has no attribute 'call_sync'
+FAIL: test_no_direct_ollama_in_gateway (test_p2_s11_vision.NoDirectModelServerCalls.test_no_direct_ollama_in_gateway)
+AssertionError: Lists differ: ['extras.py:16', 'extras.py:87', 'visao_chat.py:137'] != []
+Ran 6 tests in 6.967s
+FAILED (failures=1, errors=5)

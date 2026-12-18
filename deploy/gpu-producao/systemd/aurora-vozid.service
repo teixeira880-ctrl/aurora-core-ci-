@@ -1,0 +1,9 @@
+[Unit]
+Description=Aurora - reconhecimento da voz do dono (local)
+After=network.target
+[Service]
+Environment=HOME=/root
+ExecStart=/opt/aurora-vozid/venv/bin/python /opt/aurora-vozid/vozid.py
+Restart=always
+[Install]
+WantedBy=multi-user.target

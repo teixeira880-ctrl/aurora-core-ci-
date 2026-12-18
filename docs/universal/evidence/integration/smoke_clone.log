@@ -1,0 +1,20 @@
+{
+  "services": {
+    "worker": 200,
+    "gateway": 200,
+    "dashboard": 200,
+    "core": 200
+  },
+  "probes": {
+    "dashboard_html": 200,
+    "gateway_models_without_key": 401,
+    "gateway_models_with_ephemeral_key": 200,
+    "gateway_admin_route": 404,
+    "worker_run_without_token": 401,
+    "calculation_with_scope": 200,
+    "calculation_without_scope": 403
+  },
+  "concrete_volume_m3": "46.224",
+  "model_inference": false
+}
+rc=0

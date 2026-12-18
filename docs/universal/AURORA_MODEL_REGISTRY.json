@@ -1,0 +1,11 @@
+{
+ "note": "Models actually used by tests on this branch. Weights live outside the repository. Licence evidence as read from the HF repository (see docs/construction-360/LICENCE_DECISIONS.md on PR #2 for the full table). Production on the Acer is served by Ollama and was not inspected in this session.",
+ "models": [
+  {"alias": "aurora-fast", "production_tag": "granite3.3:2b", "test_file": "granite-3.3-2b-instruct-Q4_K_M.gguf", "source": "ibm-granite/granite-3.3-2b-instruct-GGUF", "revision": "7cdf86cc",
+   "sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852", "licence": "Apache-2.0 (model card only; no LICENSE file in the repo)", "origin": "external, weights available", "status": "used in tests"},
+  {"alias": "aurora-pro", "production_tag": "qwen3:4b-instruct-2507-q4_K_M", "test_file": "Qwen3-4B-Q4_K_M.gguf", "source": "Qwen/Qwen3-4B-GGUF", "revision": "bc640142",
+   "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5", "licence": "Apache-2.0 (LICENSE file read)", "origin": "external, weights available",
+   "status": "used in tests; NOT the same build as production (hybrid Qwen3-4B vs 2507 instruct)"}
+ ],
+ "aurora_own_models": []
+}

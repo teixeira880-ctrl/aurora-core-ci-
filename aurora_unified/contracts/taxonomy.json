@@ -1,0 +1,1186 @@
+{
+ "_doc": "Construction 360 taxonomy: structure only. Families come from aua_defs.FAMILIES; risk_class from aua_defs.RISK_CLASSES (default for the node; a capability contract may only RAISE it, never lower). 'added_by_executor' marks nodes beyond the owner's list. Nodes carry no knowledge: knowledge lives in the knowledge system with sources.",
+ "version": "0.1.0",
+ "domains": [
+  {
+   "id": "terrain",
+   "label": "A. Terrenos e preparação",
+   "family": "Aurora Terrain",
+   "risk_class": "technical_calculation",
+   "added_by_executor": false,
+   "note": null,
+   "nodes": [
+    {
+     "id": "terrain.topografia",
+     "label": "Topografia"
+    },
+    {
+     "id": "terrain.geodesia",
+     "label": "Geodesia"
+    },
+    {
+     "id": "terrain.geotecnia",
+     "label": "Geotecnia"
+    },
+    {
+     "id": "terrain.mecanica_dos_solos",
+     "label": "Mecânica dos solos"
+    },
+    {
+     "id": "terrain.estudos_geologicos",
+     "label": "Estudos geológicos"
+    },
+    {
+     "id": "terrain.levantamentos",
+     "label": "Levantamentos"
+    },
+    {
+     "id": "terrain.implantacao",
+     "label": "Implantação"
+    },
+    {
+     "id": "terrain.escavacao",
+     "label": "Escavação"
+    },
+    {
+     "id": "terrain.aterros",
+     "label": "Aterros"
+    },
+    {
+     "id": "terrain.contencao_de_terras",
+     "label": "Contenção de terras"
+    },
+    {
+     "id": "terrain.estabilizacao_de_solos",
+     "label": "Estabilização de solos"
+    },
+    {
+     "id": "terrain.drenagem",
+     "label": "Drenagem"
+    },
+    {
+     "id": "terrain.movimentacao_de_terras",
+     "label": "Movimentação de terras"
+    },
+    {
+     "id": "terrain.demolicoes",
+     "label": "Demolições"
+    }
+   ]
+  },
+  {
+   "id": "architecture",
+   "label": "B. Arquitetura",
+   "family": "Aurora Architecture",
+   "risk_class": "measurement",
+   "added_by_executor": false,
+   "note": null,
+   "nodes": [
+    {
+     "id": "architecture.estudos_previos",
+     "label": "Estudos prévios"
+    },
+    {
+     "id": "architecture.projeto_de_arquitetura",
+     "label": "Projeto de arquitetura"
+    },
+    {
+     "id": "architecture.desenho_tecnico",
+     "label": "Desenho técnico"
+    },
+    {
+     "id": "architecture.plantas",
+     "label": "Plantas"
+    },
+    {
+     "id": "architecture.cortes",
+     "label": "Cortes"
+    },
+    {
+     "id": "architecture.alcados",
+     "label": "Alçados"
+    },
+    {
+     "id": "architecture.pormenores_construtivos",
+     "label": "Pormenores construtivos"
+    },
+    {
+     "id": "architecture.organizacao_espacial",
+     "label": "Organização espacial"
+    },
+    {
+     "id": "architecture.acessibilidades",
+     "label": "Acessibilidades"
+    },
+    {
+     "id": "architecture.ergonomia",
+     "label": "Ergonomia"
+    },
+    {
+     "id": "architecture.arquitetura_de_interiores",
+     "label": "Arquitetura de interiores"
+    },
+    {
+     "id": "architecture.paisagismo",
+     "label": "Paisagismo"
+    },
+    {
+     "id": "architecture.urbanismo",
+     "label": "Urbanismo"
+    },
+    {
+     "id": "architecture.reabilitacao",
+     "label": "Reabilitação"
+    }
+   ]
+  },
+  {
+   "id": "structures",
+   "label": "C. Engenharia estrutural",
+   "family": "Aurora Structures",
+   "risk_class": "professional_design",
+   "added_by_executor": false,
+   "note": "Dimensionamento profissional exige metodologia validada e revisão por engenheiro habilitado.",
+   "nodes": [
+    {
+     "id": "structures.betao_armado",
+     "label": "Betão armado"
+    },
+    {
+     "id": "structures.betao_pre_esforcado",
+     "label": "Betão pré-esforçado"
+    },
+    {
+     "id": "structures.estruturas_metalicas",
+     "label": "Estruturas metálicas"
+    },
+    {
+     "id": "structures.estruturas_de_madeira",
+     "label": "Estruturas de madeira"
+    },
+    {
+     "id": "structures.alvenaria_estrutural",
+     "label": "Alvenaria estrutural"
+    },
+    {
+     "id": "structures.fundacoes_superficiais",
+     "label": "Fundações superficiais"
+    },
+    {
+     "id": "structures.fundacoes_profundas",
+     "label": "Fundações profundas"
+    },
+    {
+     "id": "structures.pilares",
+     "label": "Pilares"
+    },
+    {
+     "id": "structures.vigas",
+     "label": "Vigas"
+    },
+    {
+     "id": "structures.lajes",
+     "label": "Lajes"
+    },
+    {
+     "id": "structures.muros_de_contencao",
+     "label": "Muros de contenção"
+    },
+    {
+     "id": "structures.ligacoes",
+     "label": "Ligações"
+    },
+    {
+     "id": "structures.estabilidade",
+     "label": "Estabilidade"
+    },
+    {
+     "id": "structures.durabilidade",
+     "label": "Durabilidade"
+    },
+    {
+     "id": "structures.analise_sismica",
+     "label": "Análise sísmica"
+    },
+    {
+     "id": "structures.acoes_e_combinacoes_de_cargas",
+     "label": "Ações e combinações de cargas"
+    }
+   ]
+  },
+  {
+   "id": "building_services",
+   "label": "D. Especialidades técnicas",
+   "family": "Aurora Electrical",
+   "risk_class": "technical_calculation",
+   "added_by_executor": false,
+   "note": "Famílias por especialidade: Electrical (eletricidade, telecom, domótica, automação, iluminação), Hydraulic (águas, gás), Climate (AVAC, ventilação, climatização, térmica, acústica), Safety (incêndio).",
+   "nodes": [
+    {
+     "id": "building_services.eletricidade",
+     "label": "Eletricidade"
+    },
+    {
+     "id": "building_services.telecomunicacoes",
+     "label": "Telecomunicações"
+    },
+    {
+     "id": "building_services.domotica",
+     "label": "Domótica"
+    },
+    {
+     "id": "building_services.automacao",
+     "label": "Automação"
+    },
+    {
+     "id": "building_services.iluminacao",
+     "label": "Iluminação"
+    },
+    {
+     "id": "building_services.abastecimento_de_agua",
+     "label": "Abastecimento de água"
+    },
+    {
+     "id": "building_services.aguas_residuais",
+     "label": "Águas residuais"
+    },
+    {
+     "id": "building_services.aguas_pluviais",
+     "label": "Águas pluviais"
+    },
+    {
+     "id": "building_services.gas",
+     "label": "Gás"
+    },
+    {
+     "id": "building_services.avac",
+     "label": "AVAC"
+    },
+    {
+     "id": "building_services.ventilacao",
+     "label": "Ventilação"
+    },
+    {
+     "id": "building_services.climatizacao",
+     "label": "Climatização"
+    },
+    {
+     "id": "building_services.acustica",
+     "label": "Acústica"
+    },
+    {
+     "id": "building_services.comportamento_termico",
+     "label": "Comportamento térmico"
+    },
+    {
+     "id": "building_services.seguranca_contra_incendios",
+     "label": "Segurança contra incêndios"
+    },
+    {
+     "id": "building_services.energias_renovaveis",
+     "label": "Energias renováveis"
+    },
+    {
+     "id": "building_services.equipamentos_eletromecanicos",
+     "label": "Equipamentos eletromecânicos"
+    },
+    {
+     "id": "building_services.elevadores",
+     "label": "Elevadores"
+    }
+   ]
+  },
+  {
+   "id": "works",
+   "label": "E. Trabalhos de construção",
+   "family": "Aurora Measure",
+   "risk_class": "measurement",
+   "added_by_executor": false,
+   "note": null,
+   "nodes": [
+    {
+     "id": "works.cofragens",
+     "label": "Cofragens"
+    },
+    {
+     "id": "works.armaduras",
+     "label": "Armaduras"
+    },
+    {
+     "id": "works.betonagem",
+     "label": "Betonagem"
+    },
+    {
+     "id": "works.alvenarias",
+     "label": "Alvenarias"
+    },
+    {
+     "id": "works.rebocos",
+     "label": "Rebocos"
+    },
+    {
+     "id": "works.argamassas",
+     "label": "Argamassas"
+    },
+    {
+     "id": "works.betonilhas",
+     "label": "Betonilhas"
+    },
+    {
+     "id": "works.divisorias",
+     "label": "Divisórias"
+    },
+    {
+     "id": "works.gesso_cartonado",
+     "label": "Gesso cartonado"
+    },
+    {
+     "id": "works.tetos_falsos",
+     "label": "Tetos falsos"
+    },
+    {
+     "id": "works.isolamentos",
+     "label": "Isolamentos"
+    },
+    {
+     "id": "works.impermeabilizacoes",
+     "label": "Impermeabilizações"
+    },
+    {
+     "id": "works.fachadas",
+     "label": "Fachadas"
+    },
+    {
+     "id": "works.coberturas",
+     "label": "Coberturas"
+    },
+    {
+     "id": "works.pavimentos",
+     "label": "Pavimentos"
+    },
+    {
+     "id": "works.revestimentos_ceramicos",
+     "label": "Revestimentos cerâmicos"
+    },
+    {
+     "id": "works.pedra_natural",
+     "label": "Pedra natural"
+    },
+    {
+     "id": "works.madeira",
+     "label": "Madeira"
+    },
+    {
+     "id": "works.carpintaria",
+     "label": "Carpintaria"
+    },
+    {
+     "id": "works.serralharia",
+     "label": "Serralharia"
+    },
+    {
+     "id": "works.caixilharias",
+     "label": "Caixilharias"
+    },
+    {
+     "id": "works.vidros",
+     "label": "Vidros"
+    },
+    {
+     "id": "works.pintura",
+     "label": "Pintura"
+    },
+    {
+     "id": "works.acabamentos",
+     "label": "Acabamentos"
+    },
+    {
+     "id": "works.arranjos_exteriores",
+     "label": "Arranjos exteriores"
+    }
+   ]
+  },
+  {
+   "id": "materials",
+   "label": "F. Materiais e produtos",
+   "family": "Aurora Materials",
+   "risk_class": "estimate",
+   "added_by_executor": false,
+   "note": "Nunca inventar propriedades: só dados de fabricante com fonte.",
+   "nodes": [
+    {
+     "id": "materials.propriedades_fisicas",
+     "label": "Propriedades físicas"
+    },
+    {
+     "id": "materials.propriedades_mecanicas",
+     "label": "Propriedades mecânicas"
+    },
+    {
+     "id": "materials.propriedades_termicas",
+     "label": "Propriedades térmicas"
+    },
+    {
+     "id": "materials.comportamento_acustico",
+     "label": "Comportamento acústico"
+    },
+    {
+     "id": "materials.comportamento_perante_fogo",
+     "label": "Comportamento perante fogo"
+    },
+    {
+     "id": "materials.densidade",
+     "label": "Densidade"
+    },
+    {
+     "id": "materials.dimensoes",
+     "label": "Dimensões"
+    },
+    {
+     "id": "materials.rendimentos",
+     "label": "Rendimentos"
+    },
+    {
+     "id": "materials.durabilidade",
+     "label": "Durabilidade"
+    },
+    {
+     "id": "materials.compatibilidades",
+     "label": "Compatibilidades"
+    },
+    {
+     "id": "materials.condicoes_de_armazenamento",
+     "label": "Condições de armazenamento"
+    },
+    {
+     "id": "materials.aplicacao",
+     "label": "Aplicação"
+    },
+    {
+     "id": "materials.manutencao",
+     "label": "Manutenção"
+    },
+    {
+     "id": "materials.limitacoes",
+     "label": "Limitações"
+    },
+    {
+     "id": "materials.documentacao_de_fabricante",
+     "label": "Documentação de fabricante"
+    },
+    {
+     "id": "materials.certificacoes_declaradas",
+     "label": "Certificações declaradas"
+    }
+   ]
+  },
+  {
+   "id": "measurement_economics",
+   "label": "G. Medições e economia",
+   "family": "Aurora Budget",
+   "risk_class": "measurement",
+   "added_by_executor": false,
+   "note": null,
+   "nodes": [
+    {
+     "id": "measurement_economics.medicoes_lineares",
+     "label": "Medições lineares"
+    },
+    {
+     "id": "measurement_economics.perimetros",
+     "label": "Perímetros"
+    },
+    {
+     "id": "measurement_economics.areas",
+     "label": "Áreas"
+    },
+    {
+     "id": "measurement_economics.volumes",
+     "label": "Volumes"
+    },
+    {
+     "id": "measurement_economics.pesos",
+     "label": "Pesos"
+    },
+    {
+     "id": "measurement_economics.quantidades",
+     "label": "Quantidades"
+    },
+    {
+     "id": "measurement_economics.deducoes",
+     "label": "Deduções"
+    },
+    {
+     "id": "measurement_economics.desperdicios",
+     "label": "Desperdícios"
+    },
+    {
+     "id": "measurement_economics.mapas_de_quantidades",
+     "label": "Mapas de quantidades"
+    },
+    {
+     "id": "measurement_economics.precos_unitarios",
+     "label": "Preços unitários"
+    },
+    {
+     "id": "measurement_economics.composicoes_de_precos",
+     "label": "Composições de preços"
+    },
+    {
+     "id": "measurement_economics.mao_de_obra",
+     "label": "Mão de obra"
+    },
+    {
+     "id": "measurement_economics.equipamentos",
+     "label": "Equipamentos"
+    },
+    {
+     "id": "measurement_economics.transportes",
+     "label": "Transportes"
+    },
+    {
+     "id": "measurement_economics.subempreitadas",
+     "label": "Subempreitadas"
+    },
+    {
+     "id": "measurement_economics.custos_indiretos",
+     "label": "Custos indiretos"
+    },
+    {
+     "id": "measurement_economics.margens",
+     "label": "Margens"
+    },
+    {
+     "id": "measurement_economics.impostos",
+     "label": "Impostos"
+    },
+    {
+     "id": "measurement_economics.rentabilidade",
+     "label": "Rentabilidade"
+    },
+    {
+     "id": "measurement_economics.revisoes_de_precos",
+     "label": "Revisões de preços"
+    },
+    {
+     "id": "measurement_economics.trabalhos_adicionais",
+     "label": "Trabalhos adicionais"
+    },
+    {
+     "id": "measurement_economics.trabalhos_a_menos",
+     "label": "Trabalhos a menos"
+    }
+   ]
+  },
+  {
+   "id": "site_management",
+   "label": "H. Gestão de obra",
+   "family": "Aurora Planning",
+   "risk_class": "estimate",
+   "added_by_executor": false,
+   "note": null,
+   "nodes": [
+    {
+     "id": "site_management.planeamento",
+     "label": "Planeamento"
+    },
+    {
+     "id": "site_management.caminho_critico",
+     "label": "Caminho crítico"
+    },
+    {
+     "id": "site_management.cronogramas",
+     "label": "Cronogramas"
+    },
+    {
+     "id": "site_management.recursos",
+     "label": "Recursos"
+    },
+    {
+     "id": "site_management.equipas",
+     "label": "Equipas"
+    },
+    {
+     "id": "site_management.equipamentos",
+     "label": "Equipamentos"
+    },
+    {
+     "id": "site_management.produtividade",
+     "label": "Produtividade"
+    },
+    {
+     "id": "site_management.logistica",
+     "label": "Logística"
+    },
+    {
+     "id": "site_management.compras",
+     "label": "Compras"
+    },
+    {
+     "id": "site_management.fornecedores",
+     "label": "Fornecedores"
+    },
+    {
+     "id": "site_management.stocks",
+     "label": "Stocks"
+    },
+    {
+     "id": "site_management.autos_de_medicao",
+     "label": "Autos de medição"
+    },
+    {
+     "id": "site_management.acompanhamento_financeiro",
+     "label": "Acompanhamento financeiro"
+    },
+    {
+     "id": "site_management.alteracoes",
+     "label": "Alterações"
+    },
+    {
+     "id": "site_management.ocorrencias",
+     "label": "Ocorrências"
+    },
+    {
+     "id": "site_management.nao_conformidades",
+     "label": "Não conformidades"
+    },
+    {
+     "id": "site_management.relatorios",
+     "label": "Relatórios"
+    },
+    {
+     "id": "site_management.gestao_documental",
+     "label": "Gestão documental"
+    },
+    {
+     "id": "site_management.gestao_de_contratos",
+     "label": "Gestão de contratos"
+    }
+   ]
+  },
+  {
+   "id": "inspection_quality",
+   "label": "I. Fiscalização e qualidade",
+   "family": "Aurora Inspector",
+   "risk_class": "regulatory_check",
+   "added_by_executor": false,
+   "note": "Diagnóstico de patologia estrutural é safety_critical.",
+   "nodes": [
+    {
+     "id": "inspection_quality.inspecoes",
+     "label": "Inspeções"
+    },
+    {
+     "id": "inspection_quality.checklists",
+     "label": "Checklists"
+    },
+    {
+     "id": "inspection_quality.ensaios",
+     "label": "Ensaios"
+    },
+    {
+     "id": "inspection_quality.controlo_de_materiais",
+     "label": "Controlo de materiais"
+    },
+    {
+     "id": "inspection_quality.controlo_de_execucao",
+     "label": "Controlo de execução"
+    },
+    {
+     "id": "inspection_quality.detecao_de_incompatibilidades",
+     "label": "Deteção de incompatibilidades"
+    },
+    {
+     "id": "inspection_quality.fissuras",
+     "label": "Fissuras"
+    },
+    {
+     "id": "inspection_quality.humidades",
+     "label": "Humidades"
+    },
+    {
+     "id": "inspection_quality.infiltracoes",
+     "label": "Infiltrações"
+    },
+    {
+     "id": "inspection_quality.corrosao",
+     "label": "Corrosão"
+    },
+    {
+     "id": "inspection_quality.eflorescencias",
+     "label": "Eflorescências"
+    },
+    {
+     "id": "inspection_quality.deformacoes",
+     "label": "Deformações"
+    },
+    {
+     "id": "inspection_quality.descolamento_de_revestimentos",
+     "label": "Descolamento de revestimentos"
+    },
+    {
+     "id": "inspection_quality.patologias_estruturais",
+     "label": "Patologias estruturais"
+    },
+    {
+     "id": "inspection_quality.patologias_termicas",
+     "label": "Patologias térmicas"
+    },
+    {
+     "id": "inspection_quality.patologias_acusticas",
+     "label": "Patologias acústicas"
+    },
+    {
+     "id": "inspection_quality.reparacoes",
+     "label": "Reparações"
+    },
+    {
+     "id": "inspection_quality.manutencao_preventiva",
+     "label": "Manutenção preventiva"
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "label": "J. Legislação e regulamentação",
+   "family": "Aurora Compliance",
+   "risk_class": "regulatory_check",
+   "added_by_executor": false,
+   "note": "Cada entrada: jurisdição, fonte, versão, validade, aplicabilidade. Sem artigos inventados; respeitar direitos de autor das normas (só metadados).",
+   "nodes": [
+    {
+     "id": "regulation.portugal",
+     "label": "Portugal"
+    },
+    {
+     "id": "regulation.franca",
+     "label": "França"
+    },
+    {
+     "id": "regulation.uniao_europeia",
+     "label": "União Europeia"
+    },
+    {
+     "id": "regulation.licenciamento_urbanistico",
+     "label": "Licenciamento urbanístico"
+    },
+    {
+     "id": "regulation.regulamentos_municipais",
+     "label": "Regulamentos municipais"
+    },
+    {
+     "id": "regulation.contratacao_publica",
+     "label": "Contratação pública"
+    },
+    {
+     "id": "regulation.seguranca",
+     "label": "Segurança"
+    },
+    {
+     "id": "regulation.acessibilidades",
+     "label": "Acessibilidades"
+    },
+    {
+     "id": "regulation.eficiencia_energetica",
+     "label": "Eficiência energética"
+    },
+    {
+     "id": "regulation.requisitos_ambientais",
+     "label": "Requisitos ambientais"
+    },
+    {
+     "id": "regulation.eurocodigos",
+     "label": "Eurocódigos"
+    },
+    {
+     "id": "regulation.anexos_nacionais",
+     "label": "Anexos nacionais"
+    },
+    {
+     "id": "regulation.normas_tecnicas",
+     "label": "Normas técnicas"
+    },
+    {
+     "id": "regulation.dtu_franceses",
+     "label": "DTU franceses"
+    },
+    {
+     "id": "regulation.obrigacoes_contratuais",
+     "label": "Obrigações contratuais"
+    },
+    {
+     "id": "regulation.garantias",
+     "label": "Garantias"
+    },
+    {
+     "id": "regulation.responsabilidades_profissionais",
+     "label": "Responsabilidades profissionais"
+    }
+   ]
+  },
+  {
+   "id": "lifecycle",
+   "label": "K. Pós-venda e ciclo de vida",
+   "family": "Aurora SAV",
+   "risk_class": "general_information",
+   "added_by_executor": false,
+   "note": null,
+   "nodes": [
+    {
+     "id": "lifecycle.entrega_de_obra",
+     "label": "Entrega de obra"
+    },
+    {
+     "id": "lifecycle.dossier_final",
+     "label": "Dossier final"
+    },
+    {
+     "id": "lifecycle.telas_finais",
+     "label": "Telas finais"
+    },
+    {
+     "id": "lifecycle.manuais",
+     "label": "Manuais"
+    },
+    {
+     "id": "lifecycle.garantias",
+     "label": "Garantias"
+    },
+    {
+     "id": "lifecycle.reservas",
+     "label": "Reservas"
+    },
+    {
+     "id": "lifecycle.gpa",
+     "label": "GPA"
+    },
+    {
+     "id": "lifecycle.bon_fonctionnement",
+     "label": "Bon fonctionnement"
+    },
+    {
+     "id": "lifecycle.quitus",
+     "label": "Quitus"
+    },
+    {
+     "id": "lifecycle.manutencao",
+     "label": "Manutenção"
+    },
+    {
+     "id": "lifecycle.gestao_de_equipamentos",
+     "label": "Gestão de equipamentos"
+    },
+    {
+     "id": "lifecycle.intervencoes",
+     "label": "Intervenções"
+    },
+    {
+     "id": "lifecycle.reabilitacao",
+     "label": "Reabilitação"
+    },
+    {
+     "id": "lifecycle.desconstrucao",
+     "label": "Desconstrução"
+    },
+    {
+     "id": "lifecycle.reutilizacao",
+     "label": "Reutilização"
+    },
+    {
+     "id": "lifecycle.reciclagem",
+     "label": "Reciclagem"
+    },
+    {
+     "id": "lifecycle.gestao_de_residuos",
+     "label": "Gestão de resíduos"
+    }
+   ]
+  },
+  {
+   "id": "digital",
+   "label": "L. Construção digital",
+   "family": "Aurora BIM",
+   "risk_class": "measurement",
+   "added_by_executor": false,
+   "note": "Inventário IFC/DWG nunca é medição verificada.",
+   "nodes": [
+    {
+     "id": "digital.bim",
+     "label": "BIM"
+    },
+    {
+     "id": "digital.ifc",
+     "label": "IFC"
+    },
+    {
+     "id": "digital.cad",
+     "label": "CAD"
+    },
+    {
+     "id": "digital.dwg",
+     "label": "DWG"
+    },
+    {
+     "id": "digital.dxf",
+     "label": "DXF"
+    },
+    {
+     "id": "digital.pdf_vetorial",
+     "label": "PDF vetorial"
+    },
+    {
+     "id": "digital.digitalizacao",
+     "label": "Digitalização"
+    },
+    {
+     "id": "digital.ocr",
+     "label": "OCR"
+    },
+    {
+     "id": "digital.visao_computacional",
+     "label": "Visão computacional"
+    },
+    {
+     "id": "digital.nuvens_de_pontos",
+     "label": "Nuvens de pontos"
+    },
+    {
+     "id": "digital.fotogrametria",
+     "label": "Fotogrametria"
+    },
+    {
+     "id": "digital.geometria_2d",
+     "label": "Geometria 2D"
+    },
+    {
+     "id": "digital.geometria_3d",
+     "label": "Geometria 3D"
+    },
+    {
+     "id": "digital.compatibilizacao_de_especialidades",
+     "label": "Compatibilização de especialidades"
+    },
+    {
+     "id": "digital.gemeos_digitais",
+     "label": "Gémeos digitais"
+    },
+    {
+     "id": "digital.visualizacao_arquitetonica",
+     "label": "Visualização arquitetónica"
+    },
+    {
+     "id": "digital.tours_virtuais",
+     "label": "Tours virtuais"
+    },
+    {
+     "id": "digital.simulacao",
+     "label": "Simulação"
+    },
+    {
+     "id": "digital.realidade_aumentada",
+     "label": "Realidade aumentada"
+    },
+    {
+     "id": "digital.automacao",
+     "label": "Automação"
+    }
+   ]
+  },
+  {
+   "id": "site_safety",
+   "label": "M. Segurança e saúde em obra",
+   "family": "Aurora Safety",
+   "risk_class": "safety_critical",
+   "added_by_executor": true,
+   "note": "Adicionado pelo executor (não estava na lista do proprietário).",
+   "nodes": [
+    {
+     "id": "site_safety.plano_de_seguranca_e_saude",
+     "label": "Plano de segurança e saúde"
+    },
+    {
+     "id": "site_safety.avaliacao_de_riscos",
+     "label": "Avaliação de riscos"
+    },
+    {
+     "id": "site_safety.trabalhos_em_altura",
+     "label": "Trabalhos em altura"
+    },
+    {
+     "id": "site_safety.escavacoes_e_entivacao",
+     "label": "Escavações e entivação"
+    },
+    {
+     "id": "site_safety.andaimes",
+     "label": "Andaimes"
+    },
+    {
+     "id": "site_safety.protecoes_coletivas",
+     "label": "Proteções coletivas"
+    },
+    {
+     "id": "site_safety.equipamentos_de_protecao_individual",
+     "label": "Equipamentos de proteção individual"
+    },
+    {
+     "id": "site_safety.coordenacao_de_seguranca",
+     "label": "Coordenação de segurança"
+    }
+   ]
+  },
+  {
+   "id": "sustainability",
+   "label": "N. Sustentabilidade e ambiente",
+   "family": "Aurora Sustainability",
+   "risk_class": "estimate",
+   "added_by_executor": true,
+   "note": "Adicionado pelo executor.",
+   "nodes": [
+    {
+     "id": "sustainability.carbono_incorporado",
+     "label": "Carbono incorporado"
+    },
+    {
+     "id": "sustainability.analise_de_ciclo_de_vida",
+     "label": "Análise de ciclo de vida"
+    },
+    {
+     "id": "sustainability.declaracoes_ambientais_de_produto",
+     "label": "Declarações ambientais de produto"
+    },
+    {
+     "id": "sustainability.certificacao_ambiental_de_edificios",
+     "label": "Certificação ambiental de edifícios"
+    },
+    {
+     "id": "sustainability.economia_circular",
+     "label": "Economia circular"
+    },
+    {
+     "id": "sustainability.consumos_de_obra",
+     "label": "Consumos de obra"
+    }
+   ]
+  },
+  {
+   "id": "supply",
+   "label": "O. Aprovisionamento",
+   "family": "Aurora Supply",
+   "risk_class": "general_information",
+   "added_by_executor": true,
+   "note": "Adicionado pelo executor.",
+   "nodes": [
+    {
+     "id": "supply.encomendas",
+     "label": "Encomendas"
+    },
+    {
+     "id": "supply.prazos_de_entrega",
+     "label": "Prazos de entrega"
+    },
+    {
+     "id": "supply.conditionamentos",
+     "label": "Embalagens e unidades de venda"
+    },
+    {
+     "id": "supply.equivalencias_de_produtos",
+     "label": "Equivalências de produtos"
+    },
+    {
+     "id": "supply.rastreabilidade_de_lotes",
+     "label": "Rastreabilidade de lotes"
+    }
+   ]
+  },
+  {
+   "id": "reality_capture",
+   "label": "P. Captura da realidade",
+   "family": "Aurora Reality",
+   "risk_class": "measurement",
+   "added_by_executor": true,
+   "note": "Adicionado pelo executor; sobrepõe-se a L. Nenhum código existe.",
+   "nodes": [
+    {
+     "id": "reality_capture.nuvens_de_pontos",
+     "label": "Nuvens de pontos"
+    },
+    {
+     "id": "reality_capture.fotogrametria",
+     "label": "Fotogrametria"
+    },
+    {
+     "id": "reality_capture.digitalizacao_3d",
+     "label": "Digitalização 3D"
+    },
+    {
+     "id": "reality_capture.comparacao_projeto_obra",
+     "label": "Comparação projeto-obra"
+    },
+    {
+     "id": "reality_capture.ortofotos",
+     "label": "Ortofotos"
+    }
+   ]
+  },
+  {
+   "id": "knowledge",
+   "label": "Q. Conhecimento técnico",
+   "family": "Aurora Knowledge",
+   "risk_class": "general_information",
+   "added_by_executor": true,
+   "note": "Adicionado pelo executor.",
+   "nodes": [
+    {
+     "id": "knowledge.pesquisa_documental",
+     "label": "Pesquisa documental"
+    },
+    {
+     "id": "knowledge.glossario_multilingue",
+     "label": "Glossário multilingue"
+    },
+    {
+     "id": "knowledge.fichas_tecnicas",
+     "label": "Fichas técnicas"
+    },
+    {
+     "id": "knowledge.casos_praticos",
+     "label": "Casos práticos"
+    },
+    {
+     "id": "knowledge.experiencia_profissional",
+     "label": "Experiência profissional"
+    }
+   ]
+  },
+  {
+   "id": "site_operations",
+   "label": "R. Operações de estaleiro",
+   "family": "Aurora Site",
+   "risk_class": "estimate",
+   "added_by_executor": true,
+   "note": "Adicionado pelo executor.",
+   "nodes": [
+    {
+     "id": "site_operations.montagem_de_estaleiro",
+     "label": "Montagem de estaleiro"
+    },
+    {
+     "id": "site_operations.gruas_e_meios_de_elevacao",
+     "label": "Gruas e meios de elevação"
+    },
+    {
+     "id": "site_operations.acessos",
+     "label": "Acessos"
+    },
+    {
+     "id": "site_operations.armazenamento_em_obra",
+     "label": "Armazenamento em obra"
+    },
+    {
+     "id": "site_operations.diario_de_obra",
+     "label": "Diário de obra"
+    }
+   ]
+  }
+ ]
+}

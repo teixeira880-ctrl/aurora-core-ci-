@@ -1,0 +1,54 @@
+03:48:36  AC-LANG-01 L01 http=200 PARCIAL conversa                  63952ms proibido /r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale/
+03:49:44  AC-LANG-01 L02 http=200 PARCIAL conversa                  60828ms proibido /kg/m[³3]/; proibido /r[ée]ponse finale|resposta final|respuesta final|final answ
+03:50:24  AC-LANG-01 L03 http=200 PARCIAL conversa                  32436ms proibido /r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale/
+03:51:27  AC-LANG-01 L04 http=200 OK      conversa                  55281ms 
+03:52:07  AC-LANG-01 L05 http=200 OK      conversa                  32875ms 
+03:52:34  AC-LANG-01 L06 http=200 OK      conversa                  19000ms 
+03:53:11  AC-LANG-01 L07 http=200 OK      conversa                  30061ms 
+03:54:03  AC-LANG-01 L08 http=200 PARCIAL conversa                  44327ms proibido /r[ée]ponse finale|resposta final|respuesta final|final answer|risposta finale/
+03:54:10  RESUMO AC-LANG-01: 6.0/8 = 75 %
+03:55:04  AC-LANG-02 V01 http=200 OK      conversa                  52921ms 
+03:55:59  AC-LANG-02 V02 http=200 OK      conversa                  47484ms 
+03:56:57  AC-LANG-02 V03 http=200 OK      conversa                  50734ms 
+03:58:01  AC-LANG-02 V04 http=200 PARCIAL conversa                  56797ms texto sem ruido
+03:59:04  AC-LANG-02 V05 http=200 OK      conversa                  55500ms 
+03:59:11  RESUMO AC-LANG-02: 4.5/5 = 90 %
+03:59:14  AC-LANG-03 G01 http=200 PARCIAL conversa                   2297ms texto sem sim; língua es (esperada pt)
+03:59:25  AC-LANG-03 G02 http=200 PARCIAL conversa                   3265ms língua it (esperada pt)
+03:59:35  AC-LANG-03 G03 http=200 OK      conversa                   2359ms 
+03:59:43  AC-LANG-03 G04 http=200 OK      conversa                    906ms 
+04:00:22  AC-LANG-03 G05 http=200 PARCIAL conversa                  31656ms texto sem presupuesto; proibido /resposta final|r[ée]ponse finale|respuesta final|final an
+04:00:29  RESUMO AC-LANG-03: 3.5/5 = 70 %
+04:01:49    tentativa 1 falhou: HTTP 504 {"error":{"message":"Inference timeout","type":"timeout","param":null,"code":"timeout"}}; espera 10s
+04:02:27  AC-KB-03 N01 http=200 OK      conversa                  27093ms 
+04:03:51  AC-KB-03 N02 http=200 OK      conversa                  76655ms 
+04:05:04  AC-KB-03 N03 http=200 OK      conversa                  65297ms 
+04:06:04  AC-KB-03 N04 http=200 PARCIAL conversa                  52593ms texto sem 60 dB; texto sem RRAE; conclusão sem 60 dB
+04:07:10  AC-KB-03 N05 http=200 PARCIAL conversa                  58250ms texto sem SCIE
+04:08:23  AC-KB-03 N06 http=200 OK      conversa                  65890ms 
+04:09:07  AC-KB-03 N07 http=200 PARCIAL conversa                  36155ms texto sem 0,4 m; conclusão sem 0,4 m
+04:09:13  RESUMO AC-KB-03: 5.5/7 = 79 %
+04:09:44  AC-KB-ES-01 E01 http=200 OK      conversa                  29343ms 
+04:10:58  AC-KB-ES-01 E02 http=200 PARCIAL conversa                  67077ms conclusão sem 12 %
+10:23:00    tentativa 1 falhou: timed out; espera 10s
+10:23:56  AC-KB-ES-01 E03 http=200 OK      conversa                  44828ms 
+10:25:14  AC-KB-ES-01 E04 http=200 OK      conversa                  69985ms 
+10:25:20  RESUMO AC-KB-ES-01: 3.5/4 = 88 %
+10:26:18  AC-KB-ES-02 E05 http=200 OK      conversa                  58453ms 
+10:27:20  AC-KB-ES-02 E06 http=200 PARCIAL conversa                  55155ms texto sem 20 cm; conclusão sem 20 cm
+10:27:54  AC-KB-ES-02 E07 http=200 OK      conversa                  26421ms 
+10:28:36  AC-KB-ES-02 E08 http=200 OK      conversa                  34328ms 
+10:28:43  RESUMO AC-KB-ES-02: 3.5/4 = 88 %
+10:30:03  AC-KB-FR-01 F01 http=200 OK      conversa                  79358ms 
+10:31:20  AC-KB-FR-01 F02 http=200 OK      conversa                  68906ms 
+10:32:42  AC-KB-FR-01 F03 http=200 OK      conversa                  75360ms 
+10:34:09    tentativa 1 falhou: HTTP 504 {"error":{"message":"Inference timeout","type":"timeout","param":null,"code":"timeout"}}; espera 10s
+10:34:58  AC-KB-FR-01 F04 http=200 OK      conversa                  37764ms 
+10:35:04  RESUMO AC-KB-FR-01: 4.0/4 = 100 %
+10:36:08  AC-KB-FR-02 F05 http=200 OK      conversa                  62327ms 
+10:37:34  AC-KB-FR-02 F06 http=200 PARCIAL conversa                  79312ms texto sem 3,30; conclusão sem 3,30
+10:39:01  AC-KB-FR-02 F07 http=200 OK      conversa                  78735ms 
+10:40:27    tentativa 1 falhou: HTTP 504 {"error":{"message":"Inference timeout","type":"timeout","param":null,"code":"timeout"}}; espera 10s
+10:41:22  AC-KB-FR-02 F08 http=200 PARCIAL conversa                  44078ms texto sem 0,80; conclusão sem 0,80
+10:41:29  RESUMO AC-KB-FR-02: 3.0/4 = 75 %
+10:41:29  FIM

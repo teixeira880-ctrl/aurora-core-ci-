@@ -1,0 +1,95 @@
+PASS admin sem sessão -> 401 
+PASS login sem Origin -> 403 
+PASS login com Origin externo -> 403 
+PASS login com chave errada -> 401 
+PASS login com chave de cliente -> 401 
+PASS login administrativo 
+PASS cookie HttpOnly + SameSite=Strict + Path=/admin 
+PASS pedido de leitura autenticado 200 
+PASS via proxy/túnel (cf-connecting-ip) -> 403 
+PASS via proxy/túnel (x-forwarded-for) -> 403 
+PASS via proxy/túnel (cf-ray) -> 403 
+PASS Host externo -> 403 
+PASS POST sem CSRF -> 403 
+PASS POST com CSRF errado -> 403 
+PASS POST com Origin externo -> 403 
+PASS criar chave: 200 + prefixo chavedatuaaurora_ chavedatuaaurora_sssvi
+PASS entropia >= 256 bits (>=43 chars base64url) 65
+PASS aviso de exibição única + configuração com a chave 
+PASS keys.json: só hash + metadados (chave completa ausente) 
+PASS listagem/detalhe sem chave nem hash 
+PASS integração posterior usa marcador 
+PASS autenticação com chave nova 
+PASS prefixo desconhecido -> 401 
+PASS chat com chave nova + tokens medidos 
+PASS chave antiga cpk_ continua a autenticar 
+PASS cpk_ listada, sem hash, marcada ConstruPilot 
+PASS edição: remover 'chat' -> efeito imediato 
+PASS edição: repor 'chat' -> 200 
+PASS modelo não autorizado -> 403 model_not_allowed 
+PASS edição de nome/cliente/descrição 
+PASS motor não autorizado (concrete) -> 403 engine_not_allowed 
+PASS sem restrição de motores -> cálculo 200 
+PASS suspensa: 403 key_suspended imediato (sem reinício) 
+PASS estado 'suspended' na listagem 
+PASS editar chave suspensa permitido 
+PASS reativada: 200 
+PASS revogar sem confirmação -> 400 
+PASS rotação com transição: nova chave + antiga válida 
+PASS nova chave herda configuração 
+PASS antiga fica com validade (transição) e ligação rotated_to 
+PASS rotação imediata: antiga 401 
+PASS revogar com confirmação -> 200 e 401 imediato 
+PASS revogada não reativa 
+PASS revogada não editável 
+PASS revogada não rotável 
+PASS histórico de eventos 
+PASS expiração: válida antes 
+PASS expiração: 401 após a data 
+PASS data de expiração no passado rejeitada 
+PASS limite pedidos/min [200, 200, 429]
+PASS limite pedidos/dia [200, 200, 429]
+PASS limite tokens/dia (após consumo) daily_token_limit_exceeded
+PASS limite tokens/mês monthly_token_limit_exceeded
+PASS limite de concorrência [200, 200, 429, 429]
+PASS tenant: upload na partição t1 {"id":"file-ab8e3f82268d27684b4d0752","object":"file","bytes":8,"created_at":179
+PASS tenant: outra partição -> 404 
+PASS tenant: outra chave -> 404 
+PASS tenant: mesma chave/partição lê 
+PASS tenant sem delegação -> 400 
+PASS monitorização: tarefas em execução da chave 2
+PASS cancelar tarefas da chave (canal de controlo) {'cancelled': 2}
+PASS tarefa cancelada efetivamente cancelled
+PASS pedido em curso terminou com 409 request_cancelled 409
+PASS cancelar não afeta outras chaves 
+PASS cancelar exige confirmação 
+PASS gateway+chave normal: /admin/api/keys não acessível (404) 
+PASS gateway+chave normal: /admin/api/login não acessível (404) 
+PASS gateway+chave normal: /admin não acessível (404) 
+PASS gateway+chave normal: / não acessível (404) 
+PASS gateway+chave normal: /v1/system não acessível (404) 
+PASS gateway+chave normal: /v1/engines não acessível (404) 
+PASS gateway+chave normal: /v1/guardian/status não acessível (404) 
+PASS gateway sem chave: /admin/api/keys -> 401 
+PASS core: chave de cliente nunca abre /admin 
+PASS endpoint /overview 200 {"official_version":"0.9.0-rc0.1","core":{"up":true,"version
+PASS endpoint /resources 200 {"cpu_pct":0.0,"cpu_cores":4,"ram":{"used_gb":0.82,"total_gb
+PASS endpoint /models 200 {"installed":[{"name":"granite3.3:2b","size_mb":0,"family":n
+PASS endpoint /engines 200 {"gateway":{"object":"aurora.capabilities","gateway_version"
+PASS endpoint /guardian 200 {"guardian":{"version":"0.9.0-guardian-fair","active":0,"max
+PASS endpoint /tunnel 200 {"running":false,"processes":[],"external_url":null,"warning
+PASS endpoint /benchmarks 200 {"items":[]}
+PASS endpoint /usage 200 {"history":[{"day":"2026-11-21","requests":0,"tokens_in":0,"
+PASS endpoint /requests 200 {"now":1796354312.4613574,"items":[{"t":1796354312.409,"key"
+PASS endpoint /meta 200 {"scopes":["chat","calc","embeddings","files","documents","v
+PASS overview: gateway vivo, versão, aplica limites 
+PASS tunnel: sem cloudflared não inventa endereço 
+PASS uso por cliente com tokens reais {'client': 'Cliente A2', 'keys': 3, 'requests': 26, 'tokens_in': 35, 'tokens_out': 21, 'errors': 0, 'rejected': 14, 'today_tokens': 56, 'last_used': 1
+PASS pedidos em tempo real (sem conteúdo) 
+PASS pedidos rejeitados identificados 
+PASS laboratório: chat real via gateway 
+PASS laboratório: cálculo determinístico {'object': 'aurora.calculation', 'operation': 'concrete_volume', 'result': {'eng
+PASS laboratório: endpoint fora da lista -> 400 
+PASS logs/uso/auditoria: sem chaves completas 
+PASS logs/uso: sem prompts (SLOWFOREVER/ola) 
+RESULT 94/94 OK

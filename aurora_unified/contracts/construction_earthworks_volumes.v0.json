@@ -1,0 +1,311 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_p3_engines.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "construction.earthworks.volumes",
+ "label": "Earthworks volumes: pits, trenches, cross-sections (bank), loose and fill requirement only with declared factors",
+ "implementation": "aurora_unified/earthworks.py:compute",
+ "validator": "aurora_unified/earthworks.py:verify",
+ "input": {
+  "required": [
+   "items"
+  ],
+  "properties": {
+   "items": "[{id, kind pit|trench|sections, use excavation|fill, length,width,depth,working_space,sides | method,sections, source}]",
+   "factors": "{swell_pct?, bank_per_compacted?, reuse_fraction?} each {value, source}"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "items",
+   "totals",
+   "not_computed",
+   "evidence_basis",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "plane sides or declared cross-sections only",
+  "no slope stability or geotechnical check"
+ ],
+ "family": "Aurora Terrain",
+ "node": "terrain.movimentacao_de_terras",
+ "risk_class": "technical_calculation",
+ "input_schema": {
+  "type": "object",
+  "required": [
+   "items"
+  ],
+  "$defs": {
+   "dec": {
+    "type": [
+     "string",
+     "integer"
+    ],
+    "pattern": "^[0-9]{1,9}(\\.[0-9]{1,6})?$",
+    "minimum": 0,
+    "description": "exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)"
+   },
+   "length": {
+    "type": "object",
+    "required": [
+     "value",
+     "unit"
+    ],
+    "properties": {
+     "value": {
+      "$ref": "#/$defs/dec"
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "length unit: mm, cm, dm, m or km"
+     }
+    },
+    "description": "a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}"
+   },
+   "count": {
+    "type": [
+     "integer",
+     "string"
+    ],
+    "pattern": "^[0-9]{1,6}$",
+    "minimum": 1,
+    "maximum": 1000,
+    "description": "whole number of identical items, 1..1000 (never 0)"
+   },
+   "source": {
+    "anyOf": [
+     {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string",
+        "description": "plan | document | site_measurement | user_measurement | manufacturer_datasheet | professional | user_estimate | model"
+       },
+       "reference": {
+        "type": "string",
+        "description": "where the value comes from (drawing, document, datasheet reference)"
+       }
+      },
+      "description": "where the values come from; omit it if the user gave no source"
+     },
+     {
+      "type": "string",
+      "minLength": 1,
+      "description": "plain text is accepted, but the values are then classed 'unverified'; prefer {kind, reference}"
+     }
+    ]
+   }
+  },
+  "properties": {
+   "items": {
+    "type": "array",
+    "minItems": 1,
+    "items": {
+     "oneOf": [
+      {
+       "type": "object",
+       "required": [
+        "kind",
+        "use",
+        "length",
+        "width",
+        "depth",
+        "working_space",
+        "sides"
+       ],
+       "properties": {
+        "id": {
+         "type": [
+          "string",
+          "integer"
+         ],
+         "description": "your label for this item"
+        },
+        "kind": {
+         "enum": [
+          "pit",
+          "trench"
+         ]
+        },
+        "use": {
+         "enum": [
+          "excavation",
+          "fill"
+         ]
+        },
+        "source": {
+         "$ref": "#/$defs/source"
+        },
+        "length": {
+         "$ref": "#/$defs/length"
+        },
+        "width": {
+         "$ref": "#/$defs/length"
+        },
+        "depth": {
+         "$ref": "#/$defs/length"
+        },
+        "working_space": {
+         "$ref": "#/$defs/length",
+         "description": "extra working width on each side; {\"value\": \"0\", \"unit\": \"m\"} if none"
+        },
+        "sides": {
+         "anyOf": [
+          {
+           "type": "object",
+           "required": [
+            "vertical"
+           ],
+           "properties": {
+            "vertical": {
+             "const": true
+            }
+           }
+          },
+          {
+           "type": "object",
+           "required": [
+            "slope_h_per_v"
+           ],
+           "properties": {
+            "slope_h_per_v": {
+             "type": "object",
+             "required": [
+              "value"
+             ],
+             "properties": {
+              "value": {
+               "$ref": "#/$defs/dec"
+              },
+              "source": {
+               "$ref": "#/$defs/source"
+              }
+             }
+            }
+           }
+          }
+         ],
+         "description": "{\"vertical\": true} or {\"slope_h_per_v\": {value, source}}"
+        }
+       }
+      },
+      {
+       "type": "object",
+       "required": [
+        "kind",
+        "use",
+        "method",
+        "sections"
+       ],
+       "properties": {
+        "id": {
+         "type": [
+          "string",
+          "integer"
+         ],
+         "description": "your label for this item"
+        },
+        "kind": {
+         "const": "sections"
+        },
+        "use": {
+         "enum": [
+          "excavation",
+          "fill"
+         ]
+        },
+        "source": {
+         "$ref": "#/$defs/source"
+        },
+        "method": {
+         "enum": [
+          "average_end_area",
+          "prismoidal"
+         ]
+        },
+        "sections": {
+         "type": "array",
+         "minItems": 2,
+         "items": {
+          "type": "object",
+          "required": [
+           "chainage",
+           "area_m2"
+          ],
+          "properties": {
+           "chainage": {
+            "$ref": "#/$defs/dec"
+           },
+           "area_m2": {
+            "$ref": "#/$defs/dec"
+           }
+          }
+         }
+        }
+       }
+      }
+     ]
+    }
+   },
+   "factors": {
+    "type": "object",
+    "properties": {
+     "swell_pct": {
+      "type": "object",
+      "required": [
+       "value"
+      ],
+      "properties": {
+       "value": {
+        "$ref": "#/$defs/dec"
+       },
+       "source": {
+        "$ref": "#/$defs/source"
+       }
+      }
+     },
+     "bank_per_compacted": {
+      "type": "object",
+      "required": [
+       "value"
+      ],
+      "properties": {
+       "value": {
+        "$ref": "#/$defs/dec"
+       },
+       "source": {
+        "$ref": "#/$defs/source"
+       }
+      }
+     },
+     "reuse_fraction": {
+      "type": "object",
+      "required": [
+       "value"
+      ],
+      "properties": {
+       "value": {
+        "$ref": "#/$defs/dec"
+       },
+       "source": {
+        "$ref": "#/$defs/source"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

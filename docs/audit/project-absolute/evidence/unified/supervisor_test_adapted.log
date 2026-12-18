@@ -1,0 +1,64 @@
+PASS supervisor arranca sozinho (sem motores) e responde 
+PASS dashboard original servida pelo supervisor com TUDO desligado 834319
+PASS controlo exige sessão (401 sem login) 
+PASS /local/action sem token -> 403 
+PASS estado inicial: 5 componentes OFFLINE {'ollama': 'OFFLINE', 'worker': 'OFFLINE', 'core': 'OFFLINE', 'gateway': 'OFFLINE', 'tunnel': 'OFFLINE'}
+PASS ação desconhecida -> 400 (sem comandos arbitrários) 
+PASS Iniciar Aurora -> 200 {"ok":true,"result":{"ollama":{"started":true,"pid":1154},"worker":{"started":true,"pid":1156},"core":{"started":true,"pid":1158,"degraded":"Core ativo; o servidor de mod
+FAIL ollama/worker/core/gateway ONLINE (saúde funcional) {'ollama': 'ONLINE', 'worker': 'ONLINE', 'core': 'DEGRADED', 'gateway': 'ONLINE', 'tunnel': 'OFFLINE'}
+PASS gateway real responde 
+PASS credenciais internas existem no cofre e NÃO em ficheiros de dados/logs ['core_key', 'local_token', 'worker_token']
+PASS segundo Iniciar não duplica processos (mesmos PIDs) 
+PASS parar gateway isolado 
+PASS conflito de porta detetado e recusado (409) sem tocar no intruso {"detail":"Porta 18001 ocupada por python (pid 1134). Não foi tocado."}
+PASS depois de libertar a porta arranca {"ok":true,"result":{"started":true,"pid":1170}}
+PASS parar Aurora exige confirmação (409 sem confirm) 
+PASS manutenção: gateway devolve 503 maintenance a pedidos de clientes {"error":{"message":"teste","type":"overloaded_error","param":null,"code":"maintenance"}}
+PASS manutenção: /health continua 200 e estado MAINTENANCE 
+PASS manutenção desligada: volta a 401 normal 401
+FAIL watchdog recupera o núcleo morto sozinho {'id': 'core', 'label': 'Aurora Core (+ Guardian)', 'state': 'DEGRADED', 'detail': 'Core ativo; o servidor de modelos (Ollama) não respondeu ao Core', 'error': '', 'desir
+PASS histórico regista auto_recover 
+PASS disjuntor: após reinícios repetidos pára a recuperação (sem ciclo infinito) {'id': 'core', 'label': 'Aurora Core (+ Guardian)', 'state': 'ERROR', 'detail': 'Core ativo; o servidor de modelos (Ollama) não respondeu ao Core', 'error': '2 reinícios 
+FAIL «Recuperar» + arrancar repõe o núcleo 
+PASS matar o supervisor NÃO pára a Aurora (independência) 
+FAIL novo supervisor adota os processos existentes sem os reiniciar (mesmos PIDs) {'ollama': (1154, 'ONLINE'), 'worker': (1156, 'ONLINE'), 'core': (1267, 'DEGRADED'), 'gateway': (1170, 'ONLINE'), 'tunnel': (None, 'OFFLINE')}
+FAIL modo servidor: túnel arranca (cloudflared simulado) após verificações {"detail":"O endereço http://fake-test-aurora.trycloudflare.com não confirmou a autenticação ao fim de 150 s (ConnectError). O DNS do endereço temporário pode demorar ou 
+FAIL Acesso externo: URL e estado reportados {'running': True, 'mode': 'quick', 'external_url': 'http://fake-test-aurora.trycloudflare.com', 'ready': {'status': 200, 'readyConnections': 1}, 'uptime_s': 152, 'target'
+PASS pré-verificações todas OK []
+PASS não arranca segundo túnel (adoção/duplicado recusado) {"detail":"O endereço http://fake-test-aurora.trycloudflare.com não confirmou a autenticação ao fim de 150 s (ConnectErr
+PASS desligar túnel pelo dashboard 
+PASS exposição bloqueada com gateway desligado {"detail":"O Gateway da Aurora não está ligado (estado: OFFLINE): sem ele não há nada para expor. Clique em «Iniciar Aurora» e depois em «Ativar acesso externo»."}
+PASS backup criado 
+PASS integridade verificada (sha256) {'ok': True, 'files': 5, 'corrupt': [], 'protected': 'none'}
+PASS restauro recusado com a Aurora a correr {"detail":"pare a Aurora antes de restaurar (core e gateway têm de estar desligados)"}
+PASS exportação de configuração sem segredos ['exported', 'config', 'channel']
+PASS logs ocultam chaves/tokens 
+PASS log de nome inválido -> 404 (sem path traversal) 
+PASS diagnóstico corre e devolve relatório ollama     ONLINE       ok · 1 modelo(s) · 3 ms 
+worker     ONLINE       ok 
+core       DEGRADED     Core ativo; o servidor de modelos (Ollama) não re
+PASS job arbitrário recusado 
+PASS Desligar Aurora: core/gateway/worker OFFLINE e portas livres {"ok":true,"result":{"drain":{"drained":true,"waited_s":1},"gateway":{"stopped":true},"core":{"stopped":true},"worker":{"stopped":true},"ollama":{"stopped":true}}}
+PASS Ollama pára com a Aurora por defeito (dedicado), supervisor e dashboard vivos 
+PASS com stop_with_aurora desligado o Ollama é mantido 
+FAIL Reiniciar Aurora devolve tudo ONLINE {"ok":true,"result":{"stop":{"gateway":{"already_stopped":true},"core":{"already_stopped":true},"worker":{"already_stopped":true},"ollama":{"skipped":"Ollama mantido (con
+PASS com stop_with_aurora o Ollama também termina e liberta modelos 
+PASS encerramento completo: supervisor termina 
+FAIL modo AUTOMÁTICO: Aurora sobe sozinha com o supervisor 
+PASS modo AUTOMÁTICO: túnel NÃO arranca (só em modo servidor) 
+PASS modo MANUAL: só supervisor+dashboard sobem 
+PASS canal local da bandeja: token existe e sem ele é recusado 
+PASS /local/action com token devolve estado {"components":[{"id":"ollama","label":"Ollama","state":"OFFLINE"},{"id":"worker","label":"Worker RC5
+PASS /local/action com token errado -> 403 
+PASS /local/action via proxy -> 403 
+PASS ação com Origin externa recusada 
+
+44/52 aprovados
+^^^^^^^
+  File "/tmp/claude-0/s/148917314181/scratchpad/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/tmp/claude-0/s/148917314181/scratchpad/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 111] Connection refused

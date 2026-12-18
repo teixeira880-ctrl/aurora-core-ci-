@@ -1,0 +1,14 @@
+[Unit]
+Description=Aurora worker
+After=network-online.target ollama.service
+Wants=network-online.target
+[Service]
+WorkingDirectory=/opt/aurora/core
+EnvironmentFile=/etc/aurora/aurora.env
+ExecStart=/opt/aurora/venv/bin/python -B aurora_unified/worker.py
+Restart=always
+RestartSec=3
+StandardOutput=append:/var/log/aurora/worker.out
+StandardError=append:/var/log/aurora/worker.out
+[Install]
+WantedBy=multi-user.target

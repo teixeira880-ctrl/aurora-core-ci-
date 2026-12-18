@@ -1,0 +1,129 @@
+{
+ "benchmark": "AC-KB-FR-02",
+ "modo": null,
+ "descricao": "França (HELD-OUT, escrito antes de qualquer medição): arrêté du 24 décembre 2015, art. 3, 11, 15 e 6.",
+ "itens": [
+  {
+   "id": "F05",
+   "turnos": [
+    "Quelle largeur de passage utile minimale pour la porte d'entrée d'un logement ?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "0,83",
+      "0.83",
+      "83 cm"
+     ],
+     [
+      "article",
+      "arrêté",
+      "arrete"
+     ]
+    ],
+    "final": [
+     "0,83",
+     "0.83",
+     "83 cm"
+    ],
+    "lang": "fr"
+   }
+  },
+  {
+   "id": "F06",
+   "turnos": [
+    "Quelle est la largeur minimale d'une place de stationnement adaptée ?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "3,30",
+      "3.30",
+      "3,3 m"
+     ],
+     [
+      "article",
+      "arrêté",
+      "arrete"
+     ]
+    ],
+    "final": [
+     "3,30",
+     "3.30",
+     "3,3 m"
+    ],
+    "lang": "fr"
+   }
+  },
+  {
+   "id": "F07",
+   "turnos": [
+    "Quelles dimensions minimales pour la zone de douche accessible d'un logement ?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "1,20",
+      "1.20"
+     ],
+     [
+      "article",
+      "arrêté",
+      "arrete"
+     ],
+     [
+      "0,90",
+      "0.90"
+     ]
+    ],
+    "final": [
+     "1,20",
+     "1.20"
+    ],
+    "lang": "fr"
+   }
+  },
+  {
+   "id": "F08",
+   "turnos": [
+    "À quelle hauteur doit se situer la main courante de l'escalier des parties communes ?"
+   ],
+   "esperado": {
+    "tool": [
+     "conversa",
+     "pesquisar_norma"
+    ],
+    "text": [
+     [
+      "0,80",
+      "0.80",
+      "80 cm"
+     ],
+     [
+      "article",
+      "arrêté",
+      "arrete"
+     ]
+    ],
+    "final": [
+     "0,80",
+     "0.80",
+     "80 cm"
+    ],
+    "lang": "fr"
+   }
+  }
+ ]
+}

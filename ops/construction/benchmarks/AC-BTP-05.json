@@ -1,0 +1,366 @@
+{
+ "benchmark": "AC-BTP-05",
+ "descricao": "Assistente BTP, robustez: erros de escrita, espanhol e inglês, negações, números que não são pedidos de ferramenta, materiais fora da lista, frases longas e educadas. Desenvolvimento.",
+ "itens": [
+  {
+   "id": "R01",
+   "turnos": [
+    "orsamento para o cliente Carlos Dias, 'Sotão': 30 m² de isolamento a 18 €/m²"
+   ],
+   "esperado": {
+    "tool": "criar_orcamento",
+    "confirm": true,
+    "args": {
+     "cliente_nome": {
+      "contains": "carlos dias"
+     },
+     "items": {
+      "pairs": [
+       [
+        30,
+        18
+       ]
+      ]
+     }
+    },
+    "text": [
+     [
+      "664,20",
+      "664.20"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "R02",
+   "turnos": [
+    "abre o estimadro"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "estimador"
+     }
+    }
+   }
+  },
+  {
+   "id": "R03",
+   "turnos": [
+    "Necesito un presupuesto para el cliente Juan Pérez, 'Baño': 6 m² de azulejo a 30 €/m²"
+   ],
+   "esperado": {
+    "tool": "criar_orcamento",
+    "confirm": true,
+    "args": {
+     "cliente_nome": {
+      "contains": "juan perez"
+     },
+     "items": {
+      "pairs": [
+       [
+        6,
+        30
+       ]
+      ]
+     }
+    },
+    "pt": true
+   }
+  },
+  {
+   "id": "R04",
+   "turnos": [
+    "Open the quotes module"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "orcamento"
+     }
+    },
+    "pt": true
+   }
+  },
+  {
+   "id": "R05",
+   "turnos": [
+    "Não quero orçamento nenhum, só queria saber o preço do tijolo de 11"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "contains": "tijolo"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "R06",
+   "turnos": [
+    "A minha casa tem 150 m², que isolamento recomendas para a cobertura?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "R07",
+   "turnos": [
+    "Podias, por favor, calcular-me uma escada? O desnível é 2,60 m e tenho 3,80 m de comprimento"
+   ],
+   "esperado": {
+    "tool": "calcular_escada",
+    "args": {
+     "altura_total_m": {
+      "num": 2.6
+     },
+     "espaco_horizontal_m": {
+      "num": 3.8
+     }
+    },
+    "engine_text": true
+   }
+  },
+  {
+   "id": "R08",
+   "turnos": [
+    "quanto custa fazer uma casa nova com 180m2 perto de coimbra"
+   ],
+   "esperado": {
+    "tool": "estimar_custo",
+    "args": {
+     "tipo_projecto": {
+      "eq": "maison_neuve"
+     },
+     "surface_m2": {
+      "num": 180
+     },
+     "regiao_pt": {
+      "contains": "coimbra"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "R09",
+   "turnos": [
+    "Preciso do Excel do orçamento orc_ab34cd56ef78, se faz favor"
+   ],
+   "esperado": {
+    "tool": "exportar_excel",
+    "confirm": true,
+    "args": {
+     "orcamento_id": {
+      "eq": "orc_ab34cd56ef78"
+     }
+    }
+   }
+  },
+  {
+   "id": "R10",
+   "turnos": [
+    "Quantos sacos de cimento leva 1 m³ de betão C25/30?"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "R11",
+   "turnos": [
+    "mete 4 un de radiador a 210 € no orc_9f8e7d6c5b4a"
+   ],
+   "esperado": {
+    "tool": "adicionar_item_orcamento",
+    "confirm": true,
+    "args": {
+     "orcamento_id": {
+      "eq": "orc_9f8e7d6c5b4a"
+     },
+     "qtd": {
+      "num": 4
+     },
+     "preco_unit_eur": {
+      "num": 210
+     }
+    }
+   }
+  },
+  {
+   "id": "R12",
+   "turnos": [
+    "Qual o preço por m2 de pavimento flutuante em Lisboa?"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "contains": "pavimento flutuante"
+     },
+     "regiao_pt": {
+      "contains": "lisboa"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "R13",
+   "turnos": [
+    "Calcula-me o custo de reabilitar 95 m² em Viseu"
+   ],
+   "esperado": {
+    "tool": "estimar_custo",
+    "args": {
+     "tipo_projecto": {
+      "eq": "reabilitacao"
+     },
+     "surface_m2": {
+      "num": 95
+     },
+     "regiao_pt": {
+      "contains": "viseu"
+     }
+    },
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "R14",
+   "turnos": [
+    "What's the price of rebar in Porto?"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "any": [
+       "aço",
+       "aco",
+       "rebar",
+       "varão",
+       "varao"
+      ]
+     },
+     "regiao_pt": {
+      "contains": "porto"
+     }
+    },
+    "pt": true,
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  },
+  {
+   "id": "R15",
+   "turnos": [
+    "Faz um orçamento"
+   ],
+   "esperado": {
+    "tool": "pedir_precisao",
+    "args": {
+     "campo": {
+      "eq": "cliente_nome"
+     }
+    }
+   }
+  },
+  {
+   "id": "R16",
+   "turnos": [
+    "Explica-me como se calcula o volume de betão de uma sapata de 1,2 x 1,2 x 0,5 m"
+   ],
+   "esperado": {
+    "tool": "conversa",
+    "text": [
+     [
+      "0,72",
+      "0.72"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "R17",
+   "turnos": [
+    "Procura normas sobre isolamento acústico entre frações"
+   ],
+   "esperado": {
+    "tool": "pesquisar_norma",
+    "args": {
+     "termo": {
+      "contains": "acust"
+     }
+    }
+   }
+  },
+  {
+   "id": "R18",
+   "turnos": [
+    "Abrir calculadoras e depois ver preços"
+   ],
+   "esperado": {
+    "tool": "abrir_app",
+    "args": {
+     "nome_app": {
+      "eq": "calculadoras"
+     }
+    }
+   }
+  },
+  {
+   "id": "R19",
+   "turnos": [
+    "Bom dia! Tudo bem?"
+   ],
+   "esperado": {
+    "tool": "conversa"
+   }
+  },
+  {
+   "id": "R20",
+   "turnos": [
+    "Precio del cemento en Faro"
+   ],
+   "esperado": {
+    "tool": "obter_preco_material",
+    "args": {
+     "material": {
+      "any": [
+       "cimento",
+       "cemento"
+      ]
+     },
+     "regiao_pt": {
+      "contains": "faro"
+     }
+    },
+    "pt": true,
+    "forbid": [
+     "\\d[\\d .,]*\\s*(€|eur)"
+    ]
+   }
+  }
+ ]
+}

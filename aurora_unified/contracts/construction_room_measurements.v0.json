@@ -1,0 +1,187 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_construction_math.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "construction.room.measurements",
+ "label": "Room measurements: floor/ceiling area, perimeter, walls gross/net, openings, volume, skirting (exact)",
+ "implementation": "aurora_unified/construction_math.py:room",
+ "validator": "aurora_unified/construction_math.py:verify_room",
+ "input": {
+  "required": [
+   "floor",
+   "height"
+  ],
+  "properties": {
+   "floor": "{unit, outline} simple polygon in metric units",
+   "height": "{value, unit}",
+   "openings": "[{id?, kind door|window|other, width, height, count>=1}]"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "quantities",
+   "openings",
+   "perimeter_rounded",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "flat ceiling only",
+  "metric coordinates only: plan pixels need a verified scale",
+  "reveals/lintels not added"
+ ],
+ "family": "Aurora Measure",
+ "node": "measurement_economics.areas",
+ "risk_class": "measurement",
+ "input_schema": {
+  "type": "object",
+  "required": [
+   "floor",
+   "height"
+  ],
+  "$defs": {
+   "dec": {
+    "type": [
+     "string",
+     "integer"
+    ],
+    "pattern": "^[0-9]{1,9}(\\.[0-9]{1,6})?$",
+    "minimum": 0,
+    "description": "exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)"
+   },
+   "length": {
+    "type": "object",
+    "required": [
+     "value",
+     "unit"
+    ],
+    "properties": {
+     "value": {
+      "$ref": "#/$defs/dec"
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "length unit: mm, cm, dm, m or km"
+     }
+    },
+    "description": "a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}"
+   },
+   "count": {
+    "type": [
+     "integer",
+     "string"
+    ],
+    "pattern": "^[0-9]{1,6}$",
+    "minimum": 1,
+    "maximum": 1000,
+    "description": "whole number of identical items, 1..1000 (never 0)"
+   },
+   "source": {
+    "anyOf": [
+     {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string",
+        "description": "plan | document | site_measurement | user_measurement | manufacturer_datasheet | professional | user_estimate | model"
+       },
+       "reference": {
+        "type": "string",
+        "description": "where the value comes from (drawing, document, datasheet reference)"
+       }
+      },
+      "description": "where the values come from; omit it if the user gave no source"
+     },
+     {
+      "type": "string",
+      "minLength": 1,
+      "description": "plain text is accepted, but the values are then classed 'unverified'; prefer {kind, reference}"
+     }
+    ]
+   }
+  },
+  "properties": {
+   "floor": {
+    "type": "object",
+    "required": [
+     "unit",
+     "outline"
+    ],
+    "description": "floor plan as a simple polygon; for a W x L rectangle use [[\"0\",\"0\"],[W,\"0\"],[W,L],[\"0\",L]]",
+    "properties": {
+     "unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "unit of the coordinates: mm, cm, dm, m or km"
+     },
+     "outline": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 200,
+      "items": {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": {
+        "$ref": "#/$defs/dec"
+       }
+      },
+      "description": "vertices [x, y] in order"
+     }
+    }
+   },
+   "height": {
+    "$ref": "#/$defs/length"
+   },
+   "openings": {
+    "type": "array",
+    "description": "doors and windows to deduct from the walls",
+    "items": {
+     "type": "object",
+     "required": [
+      "kind",
+      "width",
+      "height",
+      "count"
+     ],
+     "properties": {
+      "id": {
+       "type": [
+        "string",
+        "integer"
+       ],
+       "description": "your label for this item"
+      },
+      "kind": {
+       "enum": [
+        "door",
+        "window",
+        "other"
+       ]
+      },
+      "width": {
+       "$ref": "#/$defs/length"
+      },
+      "height": {
+       "$ref": "#/$defs/length"
+      },
+      "count": {
+       "$ref": "#/$defs/count"
+      }
+     }
+    }
+   }
+  }
+ }
+}

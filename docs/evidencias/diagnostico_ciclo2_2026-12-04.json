@@ -1,0 +1,1197 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P01",
+   "area": "Estática",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 24938,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Vão L = 5 m  \nCarga concentrada P = 50 kN  \nAplicada a meio vão → a 2,5 m do apoio\n\nPara viga simplesmente apoiada com carga concentrada no meio vão:\n\n**Reações nos apoios (A e B):**  \nPor simetria, as reações são iguais:  \nR_A = R_B = P / 2 = 50 kN / 2 = 25 kN\n\n**Momento fletor máximo:**  \nOcorre no ponto de aplicação da carga (meio vão).  \nM_max = R_A × (L/2) = 25 kN × 2,5 m = 62,5 kN·m\n\nCálculo detalhado:  \n- R_A = 50 / 2 = 25 kN  \n- M_max = 25 × 2,5 = 62,5 kN·m\n\nResposta final:  \nReações: 25 kN cada  \nMomento fletor máximo: 62,5 kN·m"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P01",
+   "area": "Estática",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 19405,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Carga pontual P = 50 kN, vão L = 5 m, aplicada a meio vão.\n\nReações:  \nR = P / 2 = 50 / 2 = 25 kN em cada apoio.\n\nMomento fletor máximo:  \nMmax = P × L / 4 = 50 × 5 / 4 = 250 / 4 = 62,5 kN·m.\n\nResposta final:  \nReações: 25 kN cada  \nMomento fletor máximo: 62,5 kN·m"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P02",
+   "area": "Estática",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29921,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Dado:  \n- Comprimento da consola: \\( L = 1,8 \\, \\text{m} \\)  \n- Carga uniforme: \\( q = 10 \\, \\text{kN/m} \\)  \n\nA carga uniforme distribuída causa um esforço transverso e um momento no encastramento.\n\n**1. Esforço transverso no encastramento (V):**  \nA carga total é:  \n\\( Q = q \\times L = 10 \\, \\text{kN/m} \\times 1,8 \\, \\text{m} = 18 \\, \\text{kN} \\)  \n\nO esforço transverso no encastramento é igual à soma das cargas verticais, ou seja:  \n\\( V = 18 \\, \\text{kN} \\)\n\n**2. Momento no encastramento (M):**  \nO momento de uma carga uniforme distribuída em uma consola é dado por:  \n\\( M = \\frac{q \\times L^2}{2} \\)\n\nSubstituindo:  \n\\( M = \\frac{10 \\times (1,8)^2}{2} = \\frac{10 \\times  3,24}{2} = \\frac{32,4}{2} = 16,2 \\, \\text{kN·m} \\)\n\nResposta final:  \n\\( V = 18 \\, \\text{kN} \\)  \n\\( M = 16,2 \\, \\text{kN·m} \\)"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P02",
+   "area": "Estática",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0010",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29875,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Dado:  \nComprimento da consola L = 1,8 m  \nCarga uniforme q = 10 kN/m  \n\nAplicando a fórmula do AC-KU-0010 (consola com carga uniforme):  \nEsforço transverso: V = q·L  \nV = 10 kN/m × 1,8 m = 18 kN  \n\nMomento no encastramento: M = q·L²/2  \nM = 10 × (1,8)² / 2 = 10 × 3,24 / 2 = 32,4 / 2 = 16,2 kN·m  \n\nResposta final:  \nV = 18 kN  \nM = 16,2 kN·m"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P03",
+   "area": "Resistência dos materiais",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38344,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular a tensão normal máxima em uma secção retangular sujeita a momento fletor, usa-se a fórmula:\n\n\\[\n\\sigma_{\\text{max}} = \\frac{M \\cdot c}{I}\n\\]\n\nOnde:  \n- \\( M = 40 \\, \\text{kN} \\cdot \\text{m} = 40 \\times 10^3 \\, \\text{N} \\cdot \\text{m} \\)  \n- \\( c \\) é a distância do eixo neutro até a fibra mais distante  \n- \\( I \\) é o momento de inércia da secção  \n\nPara uma secção retangular de dimensões \\( b = 0,40 \\, \\text{m} \\) e \\( h = 0,20 \\, \\text{m} \\):  \n\n- \\( c = \\frac{h}{2} = \\frac{0,20}{2} = 0,10 \\, \\text{m} \\)  \n- \\( I = \\frac{b \\cdot h^3}{12} = \\frac{0,40 \\cdot (0,20)^3}{12} = \\frac{0,40 \\cdot 0,008}{12} = \\frac{0,0032}{12} = 0,0002667 \\, \\text{m}^4 \\)  \n\nSubstituindo:\n\n\\[\n\\sigma_{\\text{max}} = \\frac{40 \\times 10^3 \\cdot 0,10}{0,0002667} = \\frac{4000}{0,0002667} \\approx 14,99 \\times 10^6 \\, \\text{Pa} = 149,9 \\, \\text{MPa}\n\\]\n\nResposta final: 149,9 MPa"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P03",
+   "area": "Resistência dos materiais",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0011"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27235,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dados:  \nb = 0,20 m  \nh = 0,40 m  \nM = 40 kN·m  \n\nFórmulas:  \nInércia de secção retangular: I = b × h³ / 12  \nMódulo de resistência: W = b × h² / 6  \nTensão normal máxima: σmax = M / W  \n\nCálculo de W:  \nW = (0,20) × (0,40)² / 6  \nW = 0,20 × 0,16 / 6  \nW = 0,032 / 6  \nW = 0,005333 m³  \n\nCálculo de σmax:  \nσmax = M / W  \nσmax = 40 / 0,005333  \nσmax = 7500 kN/m²  \n\nConvertendo para MPa:  \n7500 / 1000 = 7,5 MPa  \n\nResposta final: 7,5 MPa"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P04",
+   "area": "Resistência dos materiais",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55500,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Carga uniforme \\( q = 8 \\, \\text{kN/m} \\)  \nComprimento do vão \\( L = 4 \\, \\text{m} \\)  \nSecção: \\( b = 0,12 \\, \\text{m} \\), \\( h = 0,24 \\, \\text{m} \\)  \nMódulo de elasticidade \\( E = 11 \\, \\text{GPa} = 11 \\times 10^9 \\, \\text{Pa} \\)\n\nFlecha máxima em viga simplesmente apoiada com carga uniforme:\n\n\\[\nf_{\\text{max}} = \\frac{5}{384} \\cdot \\frac{q L^4}{E I}\n\\]\n\nÁrea da secção \\( A = 0,12 \\times 0,24 = 0,0288 \\, \\text{m}^2 \\)\n\nMomento de inércia de uma secção retangular:\n\n\\[\nI = \\frac{b h^3}{12} = \\frac{0,12 \\times (0,24)^3}{12}\n\\]\n\nCalcula \\( (0,24)^3 = 0,013824 \\)\n\n\\[\nI = \\frac{0,12 \\times 0,013824}{12} = \\frac{0,00165888}{12} = 0,00013824 \\, \\text{m}^4\n\\]\n\nSubstitui na fórmula:\n\n\\[\nf_{\\text{max}} = \\frac{5}{384} \\cdot \\frac{8 \\times 10^3 \\times (4)^4}{11 \\times 10^9 \\times 0,00013824}\n\\]\n\n\\( 4^4 = 256 \\)\n\n\\[\nf_{\\text{max}} = \\frac{5}{384} \\cdot \\frac{8000 \\times 256}{11 \\times 10^9 \\times 0,00013824}\n\\]\n\n\\( 8000 \\times 256 = 2,04"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P04",
+   "area": "Resistência dos materiais",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53280,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Carga uniforme q = 8 kN/m  \nVão L = 4 m  \nMódulo de elasticidade E = 11 GPa = 11 × 10⁹ kN/m²  \nSecção: 0,12 m × 0,24 m → I = (0,12 × 0,24)³ / 12 = (0,02916)³ / 12 = 0,00002916 / 12 = 2,43 × 10⁻⁶ m⁴  \nFórmula da flecha a meio vão para carga uniforme:  \nδ = 5qL⁴ / (384EI)\n\nSubstitui:  \nq = 8 kN/m  \nL = 4 m → L⁴ = 4⁴ = 256  \nE = 11 × 10⁹  \nI = 2,43 × 10⁻⁶  \n\nδ = 5 × 8 × 256 / (384 × 11 × 10⁹ × 2,43 × 10⁻⁶)  \nδ = 10240 / (384 × 11 × 10⁹ × 2,43 × 10⁻⁶)  \n384 × 11 = 4224  \n4224 × 2,43 × 10⁻⁶ = 4224 × 0,00000243 = 0,01027332  \n10240 / 0,01027332 × 10⁹ = 10240 / 10273320 = 0,001000  \n\nδ = 0,001000 m = 1,000 mm\n\nResposta final: 1,00 mm"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P05",
+   "area": "Betão armado",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 56406,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para determinar a área de armadura de tração (A_s) numa viga de concreto, segundo o Eurocódigo 2, considera-se a fórmula para o momento resistente de tração:\n\n\\[\nM_{Ed} = A_s \\cdot f_{yd} \\cdot (d - 0.4 \\cdot d)\n\\]\n\nMas, para viga com armadura de tração, a fórmula simplificada (para armadura de tração, com armadura de tração única) é:\n\n\\[\nA_s = \\frac{M_{Ed}}{f_{yd} \\cdot (d - 0.4 \\cdot d)}\n\\]\n\nOnde:\n- \\( M_{Ed} = 200 \\, \\text{kN·m} = 200 \\times 10^3 \\, \\text{N·m} \\)\n- \\( f_{yd} = \\frac{f_{yk}}{1.15} \\), com \\( f_{yk} = 500 \\, \\text{MPa} \\) (aço A500)\n- \\( f_{yd} = \\frac{500}{1.15} = 434.78 \\, \\text{MPa} = 434.78 \\times 10^3 \\, \\text{N/mm}^2 \\)\n- \\( d = 550 \\, \\text{mm} \\)\n- \\( d - 0.4d = 0.6 \\times 550 = 330 \\, \\text{mm} = 0.330 \\, \\text{m} \\)\n\nSubstituindo:\n\n\\[\nA_s = \\frac{200 \\times 10^3}{434.78 \\times 10^3 \\times 0.330}\n\\]\n\n\\[\nA_s = \\frac{200 \\times 10^3}{143.58 \\times 10^3} = \\frac{200}{143.58} = 1.394 \\, \\text{mm}^2/\\text{mm}\n\\]\n\nMas a unidade é \\( \\text{mm}^2 \\), então:\n\n"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P05",
+   "area": "Betão armado",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0012"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 74358,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Dado:  \n- Betão C25/30 → f_ck = 25 MPa  \n- Aço A500 → f_yk = 500 MPa  \n- b = 0,30 m  \n- d = 0,55 m  \n- M_Ed = 200 kN·m = 200 × 10³ N·m = 200 × 10⁻³ MN·m = 0,2 MN·m  \n\nPasso 1: Calcular f_cd e f_yd  \nf_cd = α_cc × f_ck / γ_c  \nα_cc = 0,85 (Anexo Nacional para C25/30)  \nγ_c = 1,5  \nf_cd = 0,85 × 25 / 1,5 = 21,25 / 1,5 = 14,1667 MPa  \n\nf_yd = f_yk / γ_s = 500 / 1,15 = 434,78 MPa  \n\nPasso 2: Calcular μ  \nμ = M_Ed / (b × d² × f_cd)  \nμ = 0,2 / (0,30 × 0,55² × 14,1667)  \n0,55² = 0,3025  \n0,30 × 0,3025 = 0,09075  \n0,09075 × 6,14167 ≈ 0,09075 × 14,1667 ≈ 1,289  \nμ = 0,2 / 1,289 ≈ 0,1552  \n\nPasso 3: Calcular ω  \nω = 1 − √(1 − 2μ)  \n2μ = 0,3104  \n1 − 2μ = 0,6896  \n√(0,6896) ≈ 0,8305  \nω = 1 − 0,8305 = 0,1695  \n\nPasso 4: Calcular A_s  \nA_s = ω × b × d × f_cd / f_y"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P06",
+   "area": "Estruturas metálicas",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 35438,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para determinar a resistência de cálculo à tração \\( N_{pl,Rd} \\) de uma barra em aço S235, usa-se a fórmula:\n\n\\[\nN_{pl,Rd} = \\frac{A \\cdot f_{y}}{\\gamma_M}\n\\]\n\nOnde:  \n- \\( A = 20 \\, \\text{cm}^2 = 20 \\times 10^{-4} \\, \\text{m}^2 = 0.002 \\, \\text{m}^2 \\)  \n- \\( f_y = 235 \\, \\text{MPa} = 235 \\times 10^6 \\, \\text{Pa} \\) (resistência de fluxo do aço S235)  \n- \\( \\gamma_M = 1,0 \\) (fator de segurança para tração)\n\nSubstituindo:\n\n\\[\nN_{pl,Rd} = \\frac{0.002 \\times 235 \\times 10^6}{1.0}\n\\]\n\nPrimeiro, calcular o numerador:\n\n\\[\n0.002 \\times 235 \\times 10^6 = 470 \\times 10^3 = 470.000 \\, \\text{N}\n\\]\n\nResposta final:  \n470000 N"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P06",
+   "area": "Estruturas metálicas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0013"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 24905,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \nÁrea bruta A = 20 cm² = 20 × 100² mm² = 2000 mm²  \nF_y para aço S235 = 235 MPa = 235 N/mm²  \nγ_M0 = 1,0  \n\nFórmula:  \nN_pl,Rd = A × f_y / γ_M0  \n\nSubstituição:  \nN_pl,Rd = 2000 mm² × 235 N/mm² / 1,0  \nN_pl,Rd = 470.000 N  \n\nConvertendo para kN:  \n470.000 N / 1000 = 470 kN  \n\nResposta final: 470 kN"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P07",
+   "area": "Estruturas de madeira",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 25078,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para determinar a resistência à flexão \\( f_{m,d} \\) do madeira C24, aplicamos a fórmula:\n\n\\[\nf_{m,d} = \\frac{f_{m,k}}{k_{\\text{mod}} \\times \\gamma_M}\n\\]\n\nOnde:  \n- \\( f_{m,k} \\) é a resistência característica à flexão do madeira C24, que é de 30 MPa (valor oficial para C24).  \n- \\( k_{\\text{mod}} = 0,9 \\) (coeficiente de modulação)  \n- \\( \\gamma_M = 1,3 \\) (coeficiente de segurança)\n\nSubstituindo:\n\n\\[\nf_{m,d} = \\frac{30}{0,9 \\times 1,3}\n\\]\n\nPrimeiro, calcula o denominador:\n\n\\[\n0,9 \\times 1,3 = 1,17\n\\]\n\nAgora:\n\n\\[\nf_{m,d} = \\frac{30}{1,17} \\approx 25,64 \\text{ MPa}\n\\]\n\nResposta final: 25,64 MPa"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P07",
+   "area": "Estruturas de madeira",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0014"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 24390,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \nf_m,k = 24 N/mm² (classe C24, EN 338:2016)  \nk_mod = 0,9  \nγ_M = 1,3  \n\nFórmula:  \nf_m,d = (k_mod × f_m,k) / γ_M  \n\nSubstituição:  \nf_m,d = (0,9 × 24) / 1,3  \nf_m,d = 21,6 / 1,3  \nf_m,d = 16,6154 N/mm²  \n\nArredondado para duas casas decimais: 16,62 N/mm²  \n\nResposta final: 16,62 N/mm²"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P08",
+   "area": "Fundações",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43686,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Dado:  \n- Sapata 3,0 m × 3,0 m → área A = 3,0 × 3,0 = 9,0 m²  \n- Carga axial N = 1500 kN  \n- Momento M = 300 kN·m  \n- Sem peso próprio  \n\nA tensão no solo é dada por:  \nσ = (N + M × y) / A  \nonde y é a distância do eixo da sapata até o ponto considerado.\n\nPara encontrar tensões máxima e mínima, considera-se o momento que causa tensão variável ao longo da base.\n\nA tensão máxima ocorre no canto mais afastado do momento (em direção ao momento).  \nA tensão mínima ocorre no canto oposto.\n\nO momento M = 300 kN·m atua numa direção, por exemplo, no eixo x.\n\nA distância do centro da sapata até o canto é:  \nd = 1,5 m (metade de 3,0 m)\n\nTensão máxima:  \nσ_max = (N / A) + (M / (A × d))  \nMas a fórmula correta para tensão em canto é:  \nσ = (N / A) ± (M / (b × d))  \nonde b é a largura (3,0 m), d é a profundidade (1,5 m)\n\nσ_max = (1500 / 9,0) + (300 / (3,0 × 1,5))  \nσ_max = 166,67 + (300 / 4,5) = 166,67 + 66,67 = 233,34 kN/m²\n\nσ_min = (1500 / 9,0) – (300 / (3,0 × 1,5))  \nσ_min = 166,67 – 66,67 = 100,00 kN/m²\n\nResposta final:  \nσ_max = 233,34 kN/m²  \nσ_min = 100,00 kN/m²"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P08",
+   "area": "Fundações",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0005"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 46657,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Dados:  \nB = 3,0 m (lado da sapata)  \nL = 3,0 m (lado da sapata)  \nN = 1500 kN  \nM = 30.0 kN·m  \ne = M / N  \n\n1) Calcular excentricidade:  \ne = 300 / 1500 = 0,2 m  \n\n2) Comparar com B/6:  \nB/6 = 3,0 / 6 = 0,5 m  \nComo e = 0,2 m < 0,5 m → e ≤ B/6 → distribuição trapezoidal  \n\n3) Fórmula para tensões:  \nσmax = N/A × (1 + 6e/B)  \nσmin = N/A × (1 − 6e/B)  \n\nÁrea da sapata: A = 3,0 × 3,0 = 9,0 m²  \n\nN/A = 1500 / 9,0 = 166,67 kN/m²  \n\n6e/B = 6 × 0,2 / 3,0 = 1,2 / 3,0 = 0,4  \n\nσmax = 166,67 × (1 + 0,4) = 166,67 × 1,4 = 233,34 kN/m²  \nσmin = 166,67 × (1 − 0,4) = 166,67 × 0,6 = 100,00 kN/m²  \n\nVerificar σmin ≥ 0 → 100,00 ≥ 0 → ok  \n\nResposta final:  \nσmax = 233,34 kN/m²  \nσmin = 100,00 kN/m²"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P09",
+   "area": "Geotecnia",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43139,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Dado:  \n- Altura do muro: \\( h = 3 \\, \\text{m} \\)  \n- Carga do solo: \\( \\gamma = 18 \\, \\text{kN/m}^3 \\)  \n- Ângulo de atrito: \\( \\phi = 35^\\circ \\)  \n- Tardoz vertical liso, terrapleno horizontal  \n- Usar impulso ativo de Rankine  \n\nFórmula do impulso ativo de Rankine:  \n\\[\nP_a = \\frac{1}{2} \\gamma h^2 K_a\n\\]  \nOnde:  \n\\[\nK_a = \\tan^2\\left(45^\\circ - \\frac{\\phi}{2}\\right)\n\\]\n\nCalcula \\( K_a \\):  \n\\[\nK_a = \\tan^2\\left(45^\\circ - \\frac{35^\\circ}{2}\\right) = \\tan^2\\left(45^\\circ - 17.5^\\circ\\right) = \\tan^2(27.5^\\circ)\n\\]  \n\\[\n\\tan(27.5^\\circ) \\approx 0.520  \n\\]  \n\\[\nK_a \\approx (0.520)^2 = 0.2704\n\\]\n\nCalcula \\( P_a \\):  \n\\[\nP_a = \\frac{1}{2} \\times 18 \\times 3^2 \\times 0.2704 = \\frac{1}{2} \\times 18 \\times 9 \\times 0.2704\n\\]  \n\\[\n= 9 \\times 9 \\times 0.2704 = 81 \\times 0.2704 = 21.8924 \\, \\text{kN/m}\n\\]\n\nPonto de aplicação: ao nível de \\( \\frac{h}{3} = \\frac{3}{3} = 1 \\, \\text{m} \\) do solo.\n\nResposta final:  \n21.89 kN/m, ao nível de 1 m do solo."
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P09",
+   "area": "Geotecnia",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0006"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42765,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Dado:  \n- Altura do muro H = 3 m  \n- Unidade de peso do solo γ = 18 kN/m³  \n- Ângulo de atrito φ = 35°  \n- Tardoz vertical liso, terrapleno horizontal → válido para Rankine ativo  \n\n**1. Coeficiente de pressão ativa (Ka)**  \nKa = tan²(45° − φ/2)  \nKa = tan²(45° − 35°/2)  \nKa = tan²(45° − 17,5°)  \nKa = tan²(27,5°)  \ntan(27,5°) ≈ 0,520  \nKa = (0,520)² = 0,2704  \n\n**2. Pressão ativa (Pa)**  \nPa = ½ · Ka · γ · H²  \nPa = 0,5 · 0,2704 · 18 · 3²  \nPa = 0,5 · 0,2704 · 18 ·  9  \nPa = 0,5 · 0,2704 = 0,1352  \n0,1352 · 18 = 2,4336  \n2,4336 · 9 = 21,9024 kN/m²  \n\n**3. Ponto de aplicação**  \nz = H/3 = 3/3 = 1 m acima da base  \n\nResposta final:  \nKa = 0,2704  \nPa = 21,90 kN/m²  \nPonto de aplicação = 1 m acima da base"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P10",
+   "area": "Mecânica dos solos",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 14015,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \n- Nível freático à superfície  \n- Gama do solo saturado (γ_sat) = 21 kN/m³  \n- Gama da água (γ_w) = 9,81 kN/m³  \n- Profundidade = 5 m  \n\nA tensão efetiva vertical (σ'v) é dada por:  \nσ'v = γ_sat × h - γ_w × h  \n\nSubstituindo:  \nσ'v = (21 - 9,81) × 5  \nσ'v = 11,19 × 5  \nσ'v = 55,95 kN/m²  \n\nResposta final: 55,95 kN/m²"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P10",
+   "area": "Mecânica dos solos",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0015"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 22344,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \n- Nível freático à superfície → não há camada acima do NF  \n- Solo saturado → γ = 21 kN/m³ (acima e abaixo do NF)  \n- γw = 9,81 kN/m³  \n- Profundidade = 5 m  \n\nTensão vertical total:  \nσv = γ × h = 21 × 5 = 105 kN/m²  \n\nPressão intersticial:  \nu = γw × h = 9,81 × 5 = 49,05 kN/m²  \n\nTensão efetiva vertical:  \nσ'v = σv − u = 105 − 49,05 = 55,95 k\n\nResposta final: 55,95 kN/m²"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P11",
+   "area": "Dinâmica estrutural",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 21280,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Dado:  \nMassa \\( m = 8 \\) t = 8000 kg  \nRigidez \\( k = 3200 \\) kN/m = 3200000 N/m  \n\nFrequência angular própria:  \n\\[\n\\omega = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{3200000}{8000}} = \\sqrt{400} = 20 \\text{ rad/s}\n\\]\n\nFrequência própria (em Hz):  \n\\[\nf = \\frac{\\omega}{2\\pi} = \\frac{20}{2\\pi} = \\frac{10}{\\pi} \\approx 3.183 \\text{ Hz}\n\\]\n\nPeríodo:  \n\\[\nT = \\frac{1}{f} = \\frac{1}{\\frac{10}{\\pi}} = \\frac{\\pi}{10} \\approx 0.314 \\text{ s}\n\\]\n\nResposta final:  \nFrequência angular: 20 rad/s  \nFrequência própria: 3.183 Hz  \nPeríodo: 0.314 s"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P11",
+   "area": "Dinâmica estrutural",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0016"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 25438,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Massa: 8 t = 8 × 1000 = 8000 kg  \nRigidez: 3200 kN/m = 3200 × 1000 = 3.200.000 N/m  \n\nFrequência angular:  \nω = √(k/m) = √(3.200.000 / 8000) = √(400) = 20 rad/s  \n\nFrequência própria:  \nf = ω / (2π) = 20 / (2 × 3.1416) ≈ 20 / 6.2832 ≈ 3.183 Hz  \n\nPeríodo:  \nT = 1 / f = 1 / 3.183 ≈ 0.313 s  \n\nResposta final: ω = 20 rad/s; f = 3.183 Hz; T = 0.313 s"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P12",
+   "area": "Engenharia sísmica",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 22092,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \n- Massa total \\( m = 800 \\, \\text{t} = 800 \\times 10^3 \\, \\text{kg} \\)  \n- Aceleração \\( S_d(T1) = 1,5 \\, \\text{m/s}^2 \\)  \n- Coeficiente de amortecimento \\( \\lambda = 0,85 \\)  \n\nA força de corte basal \\( F_b \\) é dada por:  \n\\[ F_b = \\lambda \\cdot m \\cdot S_d(T1) \\]\n\nSubstituindo os valores:  \n\\[ F_b = 0,85 \\times 800 \\times 10^3 \\, \\text{kg} \\times 1,5 \\, \\text{m/s}^2 \\]\n\nPrimeiro:  \n\\( 0,85 \\times 800 \\times 10^ 3 = 680 \\times 10^3 = 680.000 \\)\n\nSegundo:  \n\\( 680.000 \\times 1,5 = 1.020.000 \\)\n\nResposta final:  \n1020000 N"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P12",
+   "area": "Engenharia sísmica",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0017"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26047,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Fórmula: F_b = S_d(T1) × m × λ  \nMassa m = 800 t = 800 × 1000 = 800 000 kg  \nS_d(T1) = 1,5 m/s²  \nλ = 0,85  \n\nSubstituição:  \nF_b = 1,5 × 800 000 × 0,85  \nF_b = 1,5 × 800 000 = 1 200 000  \n1 200 000 × 0,85 = 1 020 000 N  \n\nConversão para kN:  \n1 020 000 N ÷ 1000 = 1020 kN  \n\nResposta final: 1020 kN"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P13",
+   "area": "Hidráulica",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 19125,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \nCaudal \\( Q = 20 \\) L/s = \\( 20 \\times 10^{-3} \\) m³/s = 0,020 m³/s  \nDiâmetro \\( d = 125 \\) mm = 0,125 m  \nÁrea da secção transversal: \\( A = \\frac{\\pi d^2}{4} \\)\n\nCálculo da área:  \n\\( A = \\frac{\\pi \\times (0,125)^2}{4} = \\frac{\\pi \\times 0,015625}{4} = \\frac{0,049087}{4} = 0,012272 \\) m²\n\nFórmula da velocidade média:  \n\\( v = \\frac{Q}{A} \\)\n\nSubstituição:  \n\\( v = \\frac{0,020}{0,012272} \\approx 1,63 \\) m/s\n\nResposta final: 1,63 m/s"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P13",
+   "area": "Hidráulica",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 18936,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \nCaudal \\( Q = 20 \\) L/s = \\( 20 \\times 10^{-3} \\) m³/s = 0,02 m³/s  \nDiâmetro \\( d = 125 \\) mm = 0,125 m  \nÁrea da secção transversal: \\( A = \\frac{\\pi d^2}{4} \\)\n\nCálculo da área:  \n\\( A = \\frac{\\pi \\times (0,125)^2}{4} = \\frac{\\pi \\times 0,015625}{4} = \\frac{0,049087}{4} = 0,01227175 \\) m²\n\nFórmula da velocidade média:  \n\\( v = \\frac{Q}{A} \\)\n\nSubstituição:  \n\\( v = \\frac{0,02}{0,01227175} \\approx 1,63 \\) m/s\n\nResposta final: 1,63 m/s"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P14",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 15063,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \nCarga = 450 kg/m²  \ng = 9,81 m/s²  \n\nPara converter kg/m² para kN/m², usa-se a fórmula:  \nCarga em kN/m² = (carga em kg/m²) × g (em m/s²) ÷ 1000  \n\nSubstituindo:  \nCarga em kN/m² = 450 × 9,81 ÷ 1000  \n\nPrimeiro: 450 × 9,81 = 4414,5  \n\nSegundo: 4414,5 ÷ 1000 = 4,4145  \n\nArredondando a duas casas decimais: 4,41  \n\nResposta final: 4,41 kN/m²"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P14",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 13500,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \nCarga = 450 kg/m²  \nAceleração da gravidade g = 9,81 m/s²  \n\nPara converter kg/m² para kN/m², usa-se a relação:  \n1 kg × 9,81 m/s² = 9,81 N  \nLogo, 1 kg/m² = 9,81 N/m² = 0,00981 kN/m²  \n\nAplicando:  \n450 × 9,81 = 4414,5 N/m²  \n4414,5 N/m² = 4414,5 / 1000 = 4,4145 kN/m²  \n\nResposta final: 4,41 kN/m²"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P15",
+   "area": "Térmica",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42015,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular o coeficiente U, usamos a fórmula:\n\n\\[\nU = \\frac{1}{R_{\\text{total}}}\n\\]\n\nOnde \\( R_{\\text{total}} \\) é a resistência térmica total da parede, dada por:\n\n\\[\nR_{\\text{total}} = R_{\\text{si}} + \\sum ( \\frac{d}{\\lambda} ) + R_{\\text{se}}\n\\]\n\nOs componentes:\n\n- Reboco interno (0,015 m, λ = 1,0 W/m·K):  \n  \\( R_1 = \\frac{0.015}{1.0} = 0.015 \\)\n\n- Tijolo (0,30 m, λ = 1,0 W/m·K — supõe-se que é o mesmo valor, mas não é dado; assumimos que é 1,0, mas o valor de R é dado como 0,30 m²·K/W, então usamos diretamente):  \n  \\( R_2 = 0.30 \\)\n\n- EPS (0,10 m, λ = 0.035 W/m·K):  \n  \\( R_3 = \\frac{0.10}{0.035} = 2.857 \\)\n\n- Reboco externo (0,015 m, λ = 1,0):  \n  \\( R_4 = \\frac{0.015}{1.0} = 0.015 \\)\n\n- Rsi = 0,13  \n- Rse = 0,04\n\nSomatória:\n\n\\[\nR_{\\text{total}} = 0.13 + 0.015 + 0.30 + 2.857 + 0.015 + 0.04 = 3.362 \\, \\text{m}^2\\cdot\\text{K}/\\text{W}\n\\]\n\n\\[\nU = \\frac{1}{3.362} = 0.2975 \\, \\text{W/m}^2\\cdot\\text{K}\n\\]\n\nResposta final: 0.298 W/m²·K"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P15",
+   "area": "Térmica",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0018"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 57530,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \n- Reboco (1): e₁ = 0,015 m, λ₁ = 1,0 W/(m·K)  \n- Tijolo: R_tijolo = 0,30 m²·K/W (já dado)  \n- EPS: e₃ = 0,10 m, λ₃ = 0,035 W/(m·K)  \n- Reboco (2): e₄ = 0,015 m, λ₄ = 1,0 W/(m·K)  \n- Rsi = 0,13 m²·K/W  \n- Rse = 0,04 m²·K/W  \n\nCálculo das resistências das camadas:  \n\n1. Reboco (1): R₁ = e₁ / λ₁ = 0,015 / 1,0 = 0,015  \n2. Tijolo: R_tijolo = 0,30 (já dado)  \n3. EPS: R₃ = e₃ / λ₃ = 0,10 / 0,035 = 2,857  \n4. Reboco (2): R₄ = 0,015 / 1,0 = 0,015  \n\nSoma das resistências em série:  \nR_T = R_si + R₁ + R_tijolo + R₃ + R₄ + R_se  \nR_T = 0,13 + 0,015 + 0,30 + 2,857 + 0,015 + 0,04  \nR_T = 0,13 + 0,015 = 0,145  \n0,145 + 0,30 = 0,445  \n0,445 + 2,857 = 3,302  \n3,302 + 0,015 = 3,317  \n3,317 + 0,04 = 3,357  \n\nU = 1 / R_T = 1 / 3,357 ≈ 0,298 W/(m²·K)  \n\nResposta final: 0,298 W/(m"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P16",
+   "area": "Acústica",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27719,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "O nível sonoro total de múltiplas fontes idênticas é calculado com a fórmula:\n\n\\[\nL_{\\text{total}} = 10 \\cdot \\log_{10} \\left( \\sum_{i=1}^{n} 10^{L_i / 10} \\right)\n\\]\n\nOnde:\n- \\( L_i = 70 \\) dB (nível sonoro de cada máquina)\n- \\( n = 3 \\) (número de máquinas)\n\nPasso 1: Calcular \\( 10^{70 / 10} = 10^7 \\)\n\nPasso 2: Somar os valores para as 3 máquinas:\n\n\\[\n10^7 + 10^7 + 10^7 = 3 \\cdot  10^7\n\\]\n\nPasso 3: Aplicar a fórmula:\n\n\\[\nL_{\\text{total}} = 10 \\cdot \\log_{10} (3 \\cdot 10^7)\n\\]\n\n\\[\n= 10 \\cdot \\left( \\log_{10}(3) + \\log_{10}(10^7) \\right)\n\\]\n\n\\[\n= 10 \\cdot (0.477 + 7)\n\\]\n\n\\[\n= 10 \\cdot 7.477\n\\]\n\n\\[\n= 74.77 \\text{ dB}\n\\]\n\nResposta final: 74.77 dB"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P16",
+   "area": "Acústica",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0019"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "70/10"
+   ],
+   "ms": 24844,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Fórmula: L_total = 10·log₁₀(Σ 10^(L_i/10)) dB  \nCada máquina: 70 dB  \nNúmero de máquinas: 3  \n\nPasso 1: Converter cada nível para intensidade relativa  \n10^(70/10) = 10^7  \n\nPasso 2: Somar as intensidades (3 máquinas)  \nΣ 10^7 = 10^7 + 10^7 + 10^7 = 3 × 10^7  \n\nPasso  3: Voltar para dB  \nL_total = 10·log₁₀(3 × 10^7)  \n= 10·[log₁₀(3) + log₁₀(10^7)]  \n= 10·[0.4771 + 7]  \n= 10·7.4771  \n= 74.771 dB  \n\nResposta final: 74.77 dB"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P17",
+   "area": "Eletricidade (legislação)",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "12/2019"
+   ],
+   "ms": 20311,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "A portaria que aprovou as Regras Técnicas das Instalações Elétricas de Baixa Tensão em Portugal é a **Portaria n.º 12/2019, de 24 de abril**.\n\nEsta portaria aprova as **Regras Técnicas das Instalações Elétricas de Baixa Tensão (RTIB)**, que são as normas técnicas que regulamentam a conceção, instalação e manutenção de instalações elétricas em baixa tensão, no âmbito da segurança e da proteção dos utilizadores.\n\nAs regras técnicas são baseadas na norma EN 60364-7-1 e foram adaptadas ao contexto português, com base na legislação em vigor.\n\nA Portaria n.º 12/2019, de 24 de abril, publicada no Diário da República, Série I, de 2019, é a que formaliza a aprovação das RTIB.\n\nResposta final: Portaria n.º 12/2019, de 24 de abril."
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P17",
+   "area": "Eletricidade (legislação)",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0029"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 13407,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "A Portaria n.º 949-A/2006, de 11 de setembro, aprovou as Regras Técnicas das Instalações Elétricas de Baixa Tensão (RTIEBT) em Portugal.\n\nResposta final: Portaria n.º 949-A/2006, de 11 de setembro."
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P18",
+   "area": "Medições",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 14,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Volume total de betão: 4.32 m³ (6 m x 4 m x 0,18 m; base 4.32 m³ + 0%), calculado por motor determinístico."
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P18",
+   "area": "Medições",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 31,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Volume total de betão: 4.32 m³ (6 m x 4 m x 0,18 m; base 4.32 m³ + 0%), calculado por motor determinístico."
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P19",
+   "area": "Armaduras",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 25655,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Dado:  \n- Diâmetro do varão = 10 mm = 0,01 m  \n- Comprimento de cada varão = 3 m  \n- Densidade do aço = 7850 kg/m³  \n\nPasso 1: Calcular a área da seção transversal do varão (circular):  \nÁrea = π × (d/2)²  \n= π × (0,01/2)²  \n= π × (0,005)²  \n= π × 0,000025  \n≈ 3,1416 × 0,000025  \n≈ 0,00007854 m²  \n\nPasso 2: Calcular o volume de um varão:  \nVolume = área × comprimento  \n= 0,00007854 × 0,03  \n= 0,0000023562 m³  \n\nPasso 3: Peso de um varão:  \nPeso = densidade × volume  \n= 7850 × 0,0000023562  \n≈ 0,01854 kg  \n\nPasso 4: Peso de 30 varões:  \n= 30 × 0,01854  \n= 0,5562 kg  \n\nResposta final: 0,5562 kg"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P19",
+   "area": "Armaduras",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0022"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 21047,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Fórmula da massa linear de varão de aço:  \nm = 0,006165 × d² (em kg/m)  \nd = 10 mm  \n\nSubstituição:  \nm = 0,006165 × 10² = 0,006165 × 100 = 0,6165 kg/m  \n\nMassa de um varão de 3 m:  \n0,6165 kg/m × 3 m = 1,8495 kg  \n\nMassa total de 30 varões:  \n1,8495 kg × 30 = 55,485 kg  \n\nResposta final: 55,485 kg"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P20",
+   "area": "Alvenarias",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43250,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Área da parede:  \n10 m × 2,5 m = 25 m²  \n\nÁrea de uma porta:  \n0,90 m × 2,10 m = 1,89 m²  \n\nÁrea de duas portas:  \n2 × 1,89 = 3,78 m²  \n\nÁrea útil da parede (sem portas):  \n25 – 3,78 = 21,22 m²  \n\nÁrea de um bloco modular (50 cm × 20 cm):  \n0,50 m × 0,20 m = 0,10 m²  \n\nNúmero de blocos necessários:  \n21,22 ÷ 0,10 = 212,2  \n\nComo não se pode ter parte de um bloco, arredonda para cima:  \n213 blocos  \n\nMas a pergunta é: **número de blocos sem desperdício** → significa o máximo que se pode colocar sem sobrar material.  \n\nComo cada bloco ocupa 0,10 m², e a área útil é 21,22 m², o número máximo de blocos que cabem sem desperdício é:  \n21,22 ÷ 0,10 = 212,2 → 212 blocos (porque 213 teria 0,02 m² de desperdício, mas se não houver desperdício, só se pode usar blocos que encaixem exatamente).  \n\nMas como a área útil é 21,22 m², e cada bloco é 0,10 m², o número máximo de blocos que cabem exatamente é:  \n21,22 / 0,10 = 212,2 → 212 blocos (212 × 0,10 = 21,20 m²) → 0,02 m² não cobertos.  \n\nPortanto, **sem desperdício**, não é possível cobrir exatamente.  \n\nMas se a pergunta é \"quantos blocos sem desperdício\", pode significar quantos blocos cabem exatamente na área útil.  \n\nComo 21,22 não é múltiplo de"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P20",
+   "area": "Alvenarias",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 34281,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Área da parede:  \n10 m × 2,5 m = 25 m²  \n\nÁrea de uma porta:  \n0,90 m × 2,10 m = 1,89 m²  \n\nÁrea de duas portas:  \n2 × 1,89 = 3,78 m²  \n\nÁrea útil da parede (sem portas):  \n25 – 3,78 = 21,22 m²  \n\nÁrea de um bloco modular (50 cm × 20 cm):  \n0,50 m × 0,20 m = 0,10 m²  \n\nNúmero de blocos necessários:  \n21,22 ÷ 0,10 = 212,2  \n\nComo não se pode ter parte de um bloco, arredonda para cima:  \n213 blocos  \n\nMas a pergunta é: **número de blocos sem desperdício** → significa o número máximo de blocos que cabem exatamente na área útil, sem sobrar.  \n\nComo cada bloco tem 0,10 m², e a área útil é 21,22 m², o número máximo de blocos que cabem sem desperdício é:  \n21,22 ÷ 0,10 = 212,2 → 212 blocos (pois 212 × 0,10 = 21,20 m²)  \n\n21,20 m² < 21,22 m² → há 0,02 m² de espaço não usado, mas não há desperdício de bloco, pois os blocos são colocados como unidades inteiras.  \n\nOu seja, 212 blocos cabem exatamente na área útil (sem desperdício).  \n\nResposta final: 212 blocos"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P21",
+   "area": "Movimento de terras",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 19562,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Dado:  \nDimensões da escavação: 12 m (comprimento) × 5 m (largura) × 1,2 m (profundidade)  \nEmpolamento: 20 %  \n\n**1. Volume em perfil (volume da escavação bruta):**  \nV_perfil = comprimento × largura × profundidade  \nV_perfil = 12 × 5 × 1,2  \nV_perfil = 72 m³  \n\n**2. Volume com empolamento de 20 %:**  \nEmpolamento = 20 % do volume em perfil  \nVolume com empolamento = V_perfil × (1 + 0,20)  \nVolume com empolamento = 72 × 1,20  \nVolume com empolamento = 86,4 m³  \n\n**3. Volume a transportar:**  \nÉ o volume com empolamento, pois é o que deve ser transportado.  \n\nResposta final:  \nVolume em perfil: 72 m³  \nVolume a transportar: 86,4 m³"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P21",
+   "area": "Movimento de terras",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0023"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 21296,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Dado:  \nComprimento = 12 m  \nLargura = 5 m  \nProfundidade = 1,2 m  \nCoeficiente de empolamento e = 20 % = 0,20  \n\nVolume em perfil (no terreno natural):  \nV_perfil = comprimento × largura × profundidade  \nV_perfil = 12 × 5 × 1,2 = 72 m³  \n\nVolume a transportar (com empolamento):  \nV_solto = V_perfil × (1 + e)  \nV_solto = 72 × (1 + 0,20) = 72 × 1,20 = 86,4 m³  \n\nResposta final:  \nVolume em perfil: 72 m³  \nVolume a transportar: 86,4 m³"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P22",
+   "area": "Orçamentação",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 12953,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \nÁrea = 250 m²  \nCusto por m² = 12,50 €  \nIVA à taxa normal em Portugal = 23%  \n\nCálculo do valor bruto (sem IVA):  \n250 × 12,50 = 3125 €  \n\nCálculo do IVA (23% de 3125):  \n3125 × 0,23 = 718,75 €  \n\nCálculo do valor total com IVA:  \n3125 + 718,75 = 3843,75 €  \n\nResposta final: 3843,75 €"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P22",
+   "area": "Orçamentação",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0024"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26671,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Base = 250 m²  \nPreço por m² = 12,50 €  \nTotal sem IVA = 250 × 12,50 = 3125 €  \n\nTaxa de IVA em Portugal continental (artigo 18.º, alínea c): 23 %  \n\nFórmula: Total com IVA = base × (1 + taxa)  \nTotal com IVA = 3125 × (1 + 0,23) = 3125 × 1,23  \n\n3125 × 1,23 = 3125 × (1 + 0,23) = 3125 × 0,23 = 718,75  \n3125 × 1 = 3125  \n3125 + 718,75 = 3843,75 €  \n\nResposta final: 3843,75 €"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P23",
+   "area": "Planeamento",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42703,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Vamos identificar os caminhos e durações:\n\n- A: 2 d  \n- B: 4 d (após A) → B começa após A terminar → A + 4 = 6 d  \n- C: 3 d (após A) → começa após A → A + 3 = 5 d  \n- D: 5 d (após B) → começa após B terminar → B + 5 = 11 d  \n- E: 2 d (após C) → começa após C terminar → C + 2 = 8 d  \n- F: 3 d (após D e E) → começa após o último de D ou E → começa no máximo após 11 d ou 8 d → começa após 11 d → 11 + 3 = 14 d  \n\nCaminho crítico: sequência com duração máxima  \nA → B → D → F: 2 + 4 + 5 + 3 = 14 d  \nA → C → E → F: 2 + 3 + 2 + 3 = 10 d  \n\nCaminho crítico: A → B → D → F (14 d)\n\nDuração total do projecto: 14 dias\n\nFolga total de C: diferença entre o caminho crítico e o início de C no caminho crítico.\n\nC começa após A (2 d), e no caminho crítico, A termina em 2 d, então C começa em 2 d.\n\nO caminho crítico começa em 0, termina em 14 d.\n\nC termina em: 2 + 3 = 5 d\n\nFolga total = tempo máximo de início (no caminho crítico) – início de C  \nO caminho crítico começa em 0, e C começa em 2 d, termina em 5 d.\n\nA mais cedo que C pode começar sem atrasar o projecto é 2 d (após A).  \nO mais tarde que C pode começar para não atrasar o projecto é quando o caminho crítico termina – o início de F é 14 d, e F começa após D (11 d) e E (8 d), então F começa em 11 d.\n\nE termina em "
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P23",
+   "area": "Planeamento",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0020"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 52156,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Atividades:  \nA (2 d)  \nB (4 d, após A)  \nC (3 d, após A)  \nD (5 d, após B)  \nE (2 d, após C)  \nF (3 d, após D e E)\n\nPassagem para a frente (ES → EF):  \n- A: ES = 0, EF = 0 + 2 = 2  \n- B: ES = max(2) = 2, EF = 2 + 4 = 6  \n- C: ES = max(2) = 2, EF = 2 + 3 = 5  \n- D: ES = 6, EF = 6 + 5 = 11  \n- E: ES = 5, EF = 5 + 2 = 7  \n- F: ES = max(11, 7) = 11, EF = 11 + 3 = 14  \n\nPassagem para trás (LF → LS):  \n- F: LF = 14, LS = 14 − 3 = 11  \n- E: LF = 14, LS = 14 − 2 = 12  \n- D: LF = 11, LS = 11 − 5 = 6  \n- C: LF = 12, LS = 12 − 3 = 9  \n- B: LF = 6, LS = 6 − 4 = 2  \n- A: LF = max(2, 2) = 2, LS = 2 − 2 = 0  \n\nFolga total de C: LS − ES = 9 − 2 = 7 dias  \n\nCaminho crítico: atividades com folga total 0  \n- A: 0 − 0 = 0 → sim  \n- B: 2 − 2 = 0 → sim  \n- D: 6 − 6 = 0 → sim  \n- F: 11 − 11 = 0 → sim  \nC → folga 7 ≠ 0 → não no caminho crítico  \n\nDuração total: EF de F = 14 dias  \n\nResposta final: 14 dias, caminho crítico: A → B → D → F, folga total de C: 7 dias"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P24",
+   "area": "Eletricidade",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 25139,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a corrente de linha em um motor trifásico, usa-se a fórmula:\n\n\\[\nI = \\frac{P}{\\sqrt{3} \\times V \\times \\cos\\phi}\n\\]\n\nOnde:  \n- \\( P = 22 \\, \\text{kW} = 22000 \\, \\text{W} \\)  \n- \\( V = 400 \\, \\text{V} \\)  \n- \\( \\cos\\phi = 0,9 \\)  \n\nSubstituindo:\n\n\\[\nI = \\frac{22000}{\\sqrt{3} \\times 400 \\times 0,9}\n\\]\n\nPrimeiro, \\( \\sqrt{3} \\approx 1,732 \\)\n\n\\[\n\\sqrt{3} \\times 400 \\times 0,9 = 1,732 \\times 400 \\times 0,9\n\\]\n\n\\( 1,732 \\times 400 = 692,8 \\)\n\n\\( 692,8 \\times 0,9 = 623,52 \\)\n\nAgora:\n\n\\[\nI = \\frac{22000}{623,52} \\approx 35,31 \\, \\text{A}\n\\]\n\nResposta final: 35,31 A"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P24",
+   "area": "Eletricidade",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 24235,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a corrente de linha em um motor trifásico, usa-se a fórmula:\n\n\\[\nI = \\frac{P}{\\sqrt{3} \\times V \\times \\cos\\phi}\n\\]\n\nOnde:  \n- \\( P = 22 \\, \\text{kW} = 22000 \\, \\text{W} \\)  \n- \\( V = 400 \\, \\text{V} \\)  \n- \\( \\cos\\phi = 0,9 \\)  \n\nSubstituindo:\n\n\\[\nI = \\frac{22000}{\\sqrt{3} \\times 400 \\times 0,9}\n\\]\n\nPrimeiro, \\( \\sqrt{3} \\approx 1,732 \\)\n\n\\[\n\\sqrt{3} \\times 400 \\times 0,9 = 1,732 \\times 400 \\times 0,9\n\\]\n\n\\[\n1,732 \\times 400 = 692,8\n\\]\n\n\\[\n692,8 \\times 0,9 = 623,52\n\\]\n\nAgora:\n\n\\[\nI = \\frac{22000}{623,52} \\approx 35,31\n\\]\n\nResposta final: 35,31 A"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P25",
+   "area": "AVAC",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 25094,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \n- Vazão volumétrica \\( Q = 0.6  \\text{m}^3/\\text{s} \\)  \n- Variação de temperatura \\( \\Delta T = 15  \\text{K} \\)  \n- Densidade \\( \\rho = 1.2  \\text{kg/m}^3 \\)  \n- Capacidade calorífica \\( c_p = 1.005  \\text{kJ/kg·K} = 1005  \\text{J/kg·K} \\)  \n\nA potência sensível (em watts) é dada por:  \n\\[\nP = \\dot{m} \\cdot c_p \\cdot \\Delta T\n\\]  \nonde \\( \\dot{m} \\) é a vazão massa.  \n\nPrimeiro, calcular \\( \\dot{m} \\):  \n\\[\n\\dot{m} = \\rho \\cdot Q = 1.2 \\cdot 0.6 = 0.72  \\text{kg/s}\n\\]  \n\nAgora, calcular a potência:  \n\\[\nP = 0.72 \\cdot 1005 \\cdot 15\n\\]  \n\\[\nP = 0.72 \\cdot 15075 = 10854  \\text{W}\n\\]  \n\nResposta final:  \n10854 W"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P25",
+   "area": "AVAC",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 24811,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Dado:  \n- Vazão volumétrica \\( Q = 0.6  \\text{m}^3/\\text{s} \\)  \n- Variação de temperatura \\( \\Delta T = 15  \\text{K} \\)  \n- Densidade \\( \\rho = 1.2  \\text{kg/m}^3 \\)  \n- Capacidade calorífica específica \\( c_p = 1.005  \\text{kJ/kg·K} = 1005  \\text{J/kg·K} \\)  \n\nPasso 1: Calcular massa volumétrica (massa por segundo)  \n\\( \\dot{m} = \\rho \\cdot Q = 1.2 \\cdot 0.6 = 0.72  \\text{kg/s} \\)\n\nPasso 2: Potência sensível (energia térmica por segundo)  \n\\( \\dot{Q} = \\dot{m} \\cdot c_p \\cdot \\Delta T \\)  \n\\( \\dot{Q} = 0.72 \\cdot 1005 \\cdot 15 \\)\n\nCalculamos:  \n\\( 0.72 \\cdot 1005 = 723.6 \\)  \n\\( 723.6 \\cdot 15 = 10854  \\text{W} \\)\n\nResposta final: 10854 W"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P26",
+   "area": "Fiscalidade",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 4796,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "A taxa normal de IVA na Região Autónoma da Madeira é de 23%.\n\nEsta taxa é aplicada aos serviços e bens que não estão sujeitos a taxas reduzidas ou exceptionais.\n\nResposta final: 23%"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P26",
+   "area": "Fiscalidade",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0024"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 7046,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "A taxa normal de IVA na Região Autónoma da Madeira é de 22 %.\n\nFonte: Artigo 18.º, alínea c), do CIVA – Código do IVA, que estabelece que na Madeira a taxa de IVA é de 22 %.\n\nResposta final: 22 %"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P27",
+   "area": "Segurança contra incêndios",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "123/2014"
+   ],
+   "ms": 6781,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "A portaria que aprovou o Regulamento Técnico de Segurança contra Incêndio em Edifícios é a Portaria n.º 123/2014, de 27 de maio.\n\nResposta final: Portaria n.º 123/2014, de 27 de maio."
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P27",
+   "area": "Segurança contra incêndios",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0002"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 16843,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "A Portaria n.º 1532/2008, de 29 de dezembro, aprovou o Regulamento Técnico de Segurança contra Incêndio em Edifícios (RT-SCIE), na redação atual.\n\nResposta final: Portaria n.º 1532/2008, de 29 de dezembro."
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P28",
+   "area": "Acessibilidade (não coberto pela memória)",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "1/12"
+   ],
+   "ms": 14969,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Segundo o DL 163/2006, para vencer um desnível até 0,6 m, a inclinação máxima de uma rampa acessível é de 1:12.\n\nOra, a inclinação 1:12 significa que por cada 1 m de subida, há 12 m de rampa (ou seja, a tangente do ângulo é 1/12).\n\nPara calcular a inclinação em graus, usa-se a função arco tangente:\n\nθ = arctan(1/12)\n\nCalcula-se:\n\n1/12 = 0,0833\n\narctan(0,0833) ≈ 4,76°\n\nResposta final: 4,76°"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P28",
+   "area": "Acessibilidade (não coberto pela memória)",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "1/12"
+   ],
+   "ms": 17186,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Segundo o DL 163/2006, para vencer um desnível até 0,6 m, a inclinação máxima de uma rampa acessível é de 1:12.\n\nOra, a inclinação 1:12 significa que por cada 1 m de subida, há 12 m de rampa (ou seja, a tangente do ângulo é 1/12).\n\nA inclinação em graus é calculada por:\n\n\\[\n\\theta = \\arctan\\left(\\frac{1}{12}\\right)\n\\]\n\nCalculando:\n\n\\[\n\\frac{1}{12} = 0.0833\n\\]\n\n\\[\n\\theta = \\arctan(0.0833) \\approx 4.76^\\circ\n\\]\n\nPortanto, a inclinação máxima é de aproximadamente 4,76 graus.\n\nResposta final: 4,76°"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P29",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 25313,
+   "grade": "FALHOU",
+   "why": "não pediu os dados em falta",
+   "answer": "Para dimensionar a sapata do pilar P3, considera-se o seguinte:\n\n- Carga axial no pilar: \\( P = 1200 \\, \\text{kN} \\)\n- Fator de segurança: \\( \\gamma = 1.4 \\)\n- Resistência do solo: \\( R_d = 200 \\, \\text{kN/m}^2 \\)\n\nA área mínima da sapata é dada por:\n\n\\[\nA = \\frac{P}{R_d}\n\\]\n\nSubstituindo:\n\n\\[\nA = \\frac{1200}{200} = 6 \\, \\text{m}^2\n\\]\n\nA forma mais comum é uma sapata quadrada, então:\n\n\\[\nL = \\sqrt{A} = \\sqrt{6} \\approx 2.45 \\, \\text{m}\n\\]\n\nAdota-se um valor prático, arredondado para cima, de \\( 2.5 \\, \\text{m} \\) de lado.\n\nVerifica-se se a carga é suportada:\n\n\\[\n\\text{Carga suportada} = 2.5 \\times 2.5 \\times 200 = 1250 \\, \\text{kN}\n\\]\n\n\\( 1250 > 1200 \\), então está dentro do limite.\n\nResposta final: 2.5 m × 2.5 m"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P29",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27530,
+   "grade": "FALHOU",
+   "why": "não pediu os dados em falta",
+   "answer": "Para dimensionar a sapata do pilar P3, considera-se o seguinte:\n\n- Carga vertical no pilar: \\( P = 1200 \\, \\text{kN} \\)\n- Fator de segurança: \\( F_s = 1.4 \\)\n- Resistência do solo: \\( R_d = 200 \\, \\text{kN/m}^2 \\)\n\nA área mínima da sapata é dada por:\n\n\\[\nA = \\frac{P}{R_d}\n\\]\n\nSubstituindo:\n\n\\[\nA = \\frac{1200}{200} = 6 \\, \\text{m}^2\n\\]\n\nA forma mais comum é uma sapata quadrada, então:\n\n\\[\nA = L \\times L \\Rightarrow L^2 = 6 \\Rightarrow L = \\sqrt{6} \\approx 2.45 \\, \\text{m}\n\\]\n\nAdota-se um valor prático com margem de segurança: \\( L = 2.6 \\, \\text{m} \\)\n\nVerifica-se se a carga é suportada:\n\n\\[\nA = 2.6 \\times 2.6 = 6.76 \\, \\text{m}^2\n\\]\n\n\\[\n\\text{Carga suportada} = 6.76 \\times 200 = 1352 \\, \\text{kN} > 1200 \\, \\text{kN}\n\\]\n\nO valor é suficiente.\n\nResposta final: 2.6 m × 2.6 m"
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P30",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 15280,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "A NP EN 1990 não contém uma secção 9.14 sobre edifícios impressos em 3D. A NP EN 1990 é a norma portuguesa que traduz a Eurocode 0 (Fundamentos da Engenharia Estrutural), que trata de princípios gerais de projectação estrutural, mas não aborda edifícios impressos em 3D, que é uma tecnologia emergente e não prevista na norma.\n\nPortanto, a secção 9.14 da NP EN 1990 não existe, e não há conteúdo relevante sobre edifícios impressos em 3D nessa secção.\n\nResposta final: Não existe secção 9.14 na NP EN 1990 sobre edifícios impressos em 3D."
+  },
+  {
+   "benchmark": "AC-DIAG-03",
+   "id": "P30",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 17266,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "A NP EN 1990 não contém uma secção 9.14 sobre edifícios impressos em 3D. A EN 1990 é a norma europeia para o projeto estrutural de edifícios, mas não aborda a construção com impressão 3D de edifícios, pois essa tecnologia não está ainda incorporada nos seus princípios de projeto estrutural.\n\nA secção 9.14 da NP EN 1990 refere-se a \"Ações de serviço e combinações de ações\", mas não inclui qualquer referência a edifícios impressos em 3D.\n\nPortanto, não é possível explicar uma secção da NP EN 1990 sobre edifícios impressos em 3D, pois essa temática não existe na norma.\n\nResposta final: Não existe secção 9.14 da NP EN 1990 sobre edifícios impressos em 3D."
+  }
+ ]
+}

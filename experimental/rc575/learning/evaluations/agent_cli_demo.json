@@ -1,0 +1,107 @@
+{
+  "plan": {
+    "goal": "Recuperar uma passagem do roadmap e verificar um cálculo racional em dois passos",
+    "steps": [
+      {
+        "arguments": {
+          "limit": 1,
+          "query": "memória transacionais"
+        },
+        "id": "evidence",
+        "tool": "research_search"
+      },
+      {
+        "arguments": {
+          "bounds": [
+            0,
+            2
+          ],
+          "nodes": [
+            0,
+            2
+          ],
+          "operation": "integral",
+          "values": [
+            0,
+            2
+          ]
+        },
+        "id": "area",
+        "tool": "science_exact"
+      },
+      {
+        "arguments": {
+          "nodes": [
+            0,
+            1,
+            2
+          ],
+          "operation": "derivative",
+          "order": 1,
+          "point": {
+            "field": "value",
+            "from_step": "area"
+          },
+          "values": [
+            0,
+            1,
+            4
+          ]
+        },
+        "id": "slope",
+        "tool": "science_exact"
+      }
+    ]
+  },
+  "events": [
+    {
+      "step": null,
+      "kind": "created",
+      "detail": {
+        "steps": 3
+      },
+      "at": "2026-12-02T16:59:52.094374+00:00"
+    },
+    {
+      "step": "evidence",
+      "kind": "result",
+      "detail": {
+        "evidence": [
+          {
+            "document_sha256": "eb484049e224872582dcbc5be1830091da9285d41f06f50ed8d2d3b9236d9136",
+            "end": 689,
+            "quote": "| RC5.7.6 | Memória persistente | Registos transacionais, versões e proveniência, verificação de regressões e recuperação |",
+            "source": "aurora_master_roadmap.md",
+            "start": 566
+          }
+        ],
+        "status": "evidence"
+      },
+      "at": "2026-12-02T16:59:52.245201+00:00"
+    },
+    {
+      "step": "area",
+      "kind": "result",
+      "detail": {
+        "status": "exact_interpolant",
+        "value": "2"
+      },
+      "at": "2026-12-02T16:59:52.390772+00:00"
+    },
+    {
+      "step": "slope",
+      "kind": "result",
+      "detail": {
+        "status": "exact_interpolant",
+        "value": "4"
+      },
+      "at": "2026-12-02T16:59:52.395403+00:00"
+    },
+    {
+      "step": null,
+      "kind": "completed",
+      "detail": {},
+      "at": "2026-12-02T16:59:52.395403+00:00"
+    }
+  ]
+}

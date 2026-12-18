@@ -1,0 +1,138 @@
+/tmp/claude-0/s/148917314181/scratchpad/integ/aurora_unified/app.py:615: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+/usr/local/lib/python3.13/site-packages/fastapi/applications.py:5039: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  return self.router.on_event(event_type)  # ty: ignore[deprecated]
+.............................................................................................[
+ {
+  "id": "k_orch",
+  "label": "orq",
+  "status": "active",
+  "scopes": [
+   "orchestrate"
+  ],
+  "models": [
+   "aurora-fast"
+  ],
+  "engines": "all",
+  "observed": {
+   "paths": {
+    "/v1/aurora/run": 2
+   },
+   "steps": {
+    "chat": 1,
+    "document": 1,
+    "extract:concrete": 1,
+    "concrete": 1
+   },
+   "denied": {}
+  },
+  "verdict": "needs_review",
+  "missing_scopes": [
+   "calc",
+   "chat",
+   "documents"
+  ],
+  "missing_models": [],
+  "evidence": [
+   "chat step used 1× (needs scope chat)",
+   "document step used 1× (needs scope documents)",
+   "extract:concrete step used 1× (needs scope documents)",
+   "concrete step used 1× (needs scope calc)"
+  ],
+  "suggested_patch": {
+   "scopes": [
+    "calc",
+    "chat",
+    "documents",
+    "orchestrate"
+   ]
+  },
+  "note": "Grant only after confirming with the key owner that this use is intended."
+ },
+ {
+  "id": "k_ok",
+  "label": "ok",
+  "status": "active",
+  "scopes": [
+   "chat",
+   "orchestrate"
+  ],
+  "models": "all",
+  "engines": "all",
+  "observed": {
+   "paths": {
+    "/v1/aurora/run": 1
+   },
+   "steps": {
+    "chat": 1
+   },
+   "denied": {}
+  },
+  "verdict": "unaffected",
+  "evidence": []
+ },
+ {
+  "id": "k_idle",
+  "label": "idle",
+  "status": "active",
+  "scopes": [
+   "orchestrate"
+  ],
+  "models": "all",
+  "engines": "all",
+  "verdict": "unknown",
+  "reason": "no usage recorded for this key: nothing is suggested"
+ },
+ {
+  "id": "k_img",
+  "label": "img",
+  "status": "active",
+  "scopes": [
+   "vision"
+  ],
+  "models": [
+   "aurora-fast"
+  ],
+  "engines": "all",
+  "observed": {
+   "paths": {
+    "/v1/images/analyze": 1
+   },
+   "steps": {
+    "image": 1
+   },
+   "denied": {}
+  },
+  "verdict": "needs_review",
+  "missing_scopes": [],
+  "missing_models": [
+   "aurora-vision"
+  ],
+  "evidence": [
+   "image step used 1× with an explicit model list"
+  ],
+  "suggested_patch": {
+   "models": [
+    "aurora-fast",
+    "aurora-vision"
+   ]
+  },
+  "note": "Grant only after confirming with the key owner that this use is intended."
+ }
+]
+..........................
+----------------------------------------------------------------------
+Ran 119 tests in 8.306s
+
+OK
+rc=0

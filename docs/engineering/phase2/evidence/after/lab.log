@@ -1,0 +1,18 @@
+........................................................E............................................
+======================================================================
+ERROR: test_audio_rejects_invalid_timeline (test_rc_creative.CreativeTests.test_audio_rejects_invalid_timeline)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_creative.py", line 47, in test_audio_rejects_invalid_timeline
+    transcribe(silence())
+  File "/home/user/aurora-core/experimental/rc575/rc_audio.py", line 79, in transcribe
+    host = Path(os.environ["SystemRoot"]) / "System32/WindowsPowerShell/v1.0/powershell.exe"
+                ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'SystemRoot'
+
+----------------------------------------------------------------------
+Ran 101 tests in 9.006s
+
+FAILED (errors=1)
+rc=1

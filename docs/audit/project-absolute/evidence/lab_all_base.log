@@ -1,0 +1,609 @@
+EEEE......EEEEEEEEEE.EEEEEEE..............EE....E.....................E...EEEEEEE..........
+======================================================================
+ERROR: test_early_exit_cannot_satisfy_contract (test_rc575_contracts.ContractTests.test_early_exit_cannot_satisfy_contract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_contracts.py", line 18, in test_early_exit_cannot_satisfy_contract
+    self.assertIsNotNone(check("raise SystemExit(0)", "solve", Case("empty input", [], [])))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_guest_detects_mutation (test_rc575_contracts.ContractTests.test_guest_detects_mutation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_contracts.py", line 15, in test_guest_detects_mutation
+    self.assertIsNotNone(check("def solve(xs): xs.sort(); return xs", "solve", case))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_guest_distinguishes_tuple_from_list (test_rc575_contracts.ContractTests.test_guest_distinguishes_tuple_from_list)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_contracts.py", line 10, in test_guest_distinguishes_tuple_from_list
+    self.assertIsNone(check("def solve(xs): return [(x,) for x in xs]", "solve", case))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_guest_exception_text_stays_out_of_feedback (test_rc575_contracts.ContractTests.test_guest_exception_text_stays_out_of_feedback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_contracts.py", line 22, in test_guest_exception_text_stays_out_of_feedback
+    failure = check(source, "solve", Case("empty input", [], []))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_environment_empty (test_rc575_sandbox.SandboxTests.test_environment_empty)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_sandbox.py", line 26, in test_environment_empty
+    result = run_guest("import os; print(dict(os.environ))")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_guest_output (test_rc575_sandbox.SandboxTests.test_guest_output)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_sandbox.py", line 10, in test_guest_output
+    result = run_guest("print(sum(range(10)))")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_guest_state_is_fresh (test_rc575_sandbox.SandboxTests.test_guest_state_is_fresh)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_sandbox.py", line 14, in test_guest_state_is_fresh
+    first = run_guest("import builtins; builtins.aurora_marker = 42")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_host_files_denied (test_rc575_sandbox.SandboxTests.test_host_files_denied)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_sandbox.py", line 21, in test_host_files_denied
+    result = run_guest(f"open({path!r}, encoding='utf-8').read()")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_instruction_limit (test_rc575_sandbox.SandboxTests.test_instruction_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_sandbox.py", line 34, in test_instruction_limit
+    self.assertEqual(run_guest("while True: pass")["trap"], "OUT_OF_FUEL")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_memory_limit (test_rc575_sandbox.SandboxTests.test_memory_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_sandbox.py", line 37, in test_memory_limit
+    result = run_guest("bytearray(80 * 1024**2)")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_network_denied (test_rc575_sandbox.SandboxTests.test_network_denied)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_sandbox.py", line 30, in test_network_denied
+    result = run_guest("import socket; socket.socket()")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_output_limit (test_rc575_sandbox.SandboxTests.test_output_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_sandbox.py", line 41, in test_output_limit
+    result = run_guest("print('x' * 20000)")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_no_implicit_semantic_rewrite (test_rc575_symbolic.SymbolicRepairTests.test_no_implicit_semantic_rewrite)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_symbolic.py", line 50, in test_no_implicit_semantic_rewrite
+    fixed, attempts = repair("Remove adjacent duplicates", "consecutive", source, [case], ())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 94, in repair
+    if (failure := check(candidate, entry, case)) is not None]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_numeric_endpoint_summary_with_empty_iterator (test_rc575_symbolic.SymbolicRepairTests.test_numeric_endpoint_summary_with_empty_iterator)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_symbolic.py", line 14, in test_numeric_endpoint_summary_with_empty_iterator
+    candidate, attempts = repair(
+                          ^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 94, in repair
+    if (failure := check(candidate, entry, case)) is not None]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_unique_filter_avoids_name_collision (test_rc575_symbolic.SymbolicRepairTests.test_unique_filter_avoids_name_collision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc575_symbolic.py", line 38, in test_unique_filter_avoids_name_collision
+    self.assertIsNone(check(fixed, "labels", Case("nonadjacent duplicates", ["q", "r", "q"], ["q", "r"])))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_concurrent_duplicate_writes (test_rc576_memory.SkillMemoryTests.test_concurrent_duplicate_writes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 45, in test_concurrent_duplicate_writes
+    identifiers = list(pool.map(lambda _: self.admit(), range(2)))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 45, in <lambda>
+    identifiers = list(pool.map(lambda _: self.admit(), range(2)))
+                                          ^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 23, in admit
+    return self.store.admit(source, "aggregate", CHECKS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc576_memory.py", line 60, in admit
+    failure = check(source, entry, case)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_evidence_tampering_is_detected (test_rc576_memory.SkillMemoryTests.test_evidence_tampering_is_detected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 60, in test_evidence_tampering_is_detected
+    identifier = self.admit()
+                 ^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 23, in admit
+    return self.store.admit(source, "aggregate", CHECKS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc576_memory.py", line 60, in admit
+    failure = check(source, entry, case)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_failure_is_not_admitted (test_rc576_memory.SkillMemoryTests.test_failure_is_not_admitted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 40, in test_failure_is_not_admitted
+    self.admit("def aggregate(values): return 3")
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 23, in admit
+    return self.store.admit(source, "aggregate", CHECKS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc576_memory.py", line 60, in admit
+    failure = check(source, entry, case)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_rollback_on_write_error (test_rc576_memory.SkillMemoryTests.test_rollback_on_write_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 56, in test_rollback_on_write_error
+    self.admit()
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 23, in admit
+    return self.store.admit(source, "aggregate", CHECKS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc576_memory.py", line 60, in admit
+    failure = check(source, entry, case)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_roundtrip_revalidation_and_revocation (test_rc576_memory.SkillMemoryTests.test_roundtrip_revalidation_and_revocation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 27, in test_roundtrip_revalidation_and_revocation
+    identifier = self.admit()
+                 ^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/test_rc576_memory.py", line 23, in admit
+    return self.store.admit(source, "aggregate", CHECKS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc576_memory.py", line 60, in admit
+    failure = check(source, entry, case)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: setUpClass (test_rc58_api.LabAPITests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc58_api.py", line 21, in setUpClass
+    cls.identifier = cls.store.admit(
+                     ^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc576_memory.py", line 60, in admit
+    failure = check(source, entry, case)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_repair_keeps_original_and_never_prompts_with_test_values (test_rc_code_lab.CodeLabTests.test_repair_keeps_original_and_never_prompts_with_test_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_code_lab.py", line 25, in test_repair_keeps_original_and_never_prompts_with_test_values
+    original = self.lab.create("Sum the integers.", "total", CASES, lambda: True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_code_lab.py", line 113, in create
+    failure = check(source, entry, case) if has_entry else {"issue": "missing top-level function"}
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_revocation_during_generation_does_not_store_draft (test_rc_code_lab.CodeLabTests.test_revocation_during_generation_does_not_store_draft)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_code_lab.py", line 47, in test_revocation_during_generation_does_not_store_draft
+    self.lab.create("Sum the integers.", "total", CASES, lambda: False)
+  File "/home/user/aurora-core/experimental/rc575/rc_code_lab.py", line 113, in create
+    failure = check(source, entry, case) if has_entry else {"issue": "missing top-level function"}
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_contracts.py", line 47, in check
+    result = run_guest(program + HARNESS)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_rc_creative (unittest.loader._FailedTest.test_rc_creative)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_rc_creative
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/home/user/aurora-core/experimental/rc575/test_rc_creative.py", line 12, in <module>
+    from rc_video import frame_at
+  File "/home/user/aurora-core/experimental/rc575/rc_video.py", line 8, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'
+
+
+======================================================================
+ERROR: test_native_selection_with_partial_page_coverage (test_rc_pdf.PDFTests.test_native_selection_with_partial_page_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_pdf.py", line 16, in test_native_selection_with_partial_page_coverage
+    result = read_document(FIXTURE.read_bytes(), pages=(3, 1), mode="off")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_pdf.py", line 35, in read_document
+    raise ValueError("PDF worker rejected the document or exceeded its output limit")
+ValueError: PDF worker rejected the document or exceeded its output limit
+
+======================================================================
+ERROR: test_application_cannot_write_unrelated_loan (test_rc_project.ProjectTests.test_application_cannot_write_unrelated_loan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_project.py", line 67, in test_application_cannot_write_unrelated_loan
+    store.apply(0, {"op": "checkout", "id": "requested", "sku": "camera", "borrower": "test"})
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 102, in apply
+    output = self.project.run(state, action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 45, in run
+    execution = run_guest(arguments + HARNESS)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_competing_database_connections_only_commit_once (test_rc_project.ProjectTests.test_competing_database_connections_only_commit_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_project.py", line 74, in test_competing_database_connections_only_commit_once
+    outcomes = list(pool.map(lambda _: store.apply(0, {}), range(2)))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/test_rc_project.py", line 74, in <lambda>
+    outcomes = list(pool.map(lambda _: store.apply(0, {}), range(2)))
+                                       ^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 102, in apply
+    output = self.project.run(state, action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 45, in run
+    execution = run_guest(arguments + HARNESS)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_error_envelope_adapter_preserves_valid_results (test_rc_project.ProjectTests.test_error_envelope_adapter_preserves_valid_results)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_project.py", line 86, in test_error_envelope_adapter_preserves_valid_results
+    error = project.run({"count": 0}, {"fail": True})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 45, in run
+    execution = run_guest(arguments + HARNESS)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_guest_imports_sibling_and_commit_survives_reopen (test_rc_project.ProjectTests.test_guest_imports_sibling_and_commit_survives_reopen)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_project.py", line 32, in test_guest_imports_sibling_and_commit_survives_reopen
+    self.assertEqual(store.apply(0, {}), (201, {"revision": 1, "data": {}}))
+                     ^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 102, in apply
+    output = self.project.run(state, action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 45, in run
+    execution = run_guest(arguments + HARNESS)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_invalid_result_and_mutating_error_roll_back (test_rc_project.ProjectTests.test_invalid_result_and_mutating_error_roll_back) (status=201)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_project.py", line 44, in test_invalid_result_and_mutating_error_roll_back
+    store.apply(0, {})
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 102, in apply
+    output = self.project.run(state, action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 45, in run
+    execution = run_guest(arguments + HARNESS)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_invalid_result_and_mutating_error_roll_back (test_rc_project.ProjectTests.test_invalid_result_and_mutating_error_roll_back) (status=404)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_project.py", line 44, in test_invalid_result_and_mutating_error_roll_back
+    store.apply(0, {})
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 102, in apply
+    output = self.project.run(state, action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 45, in run
+    execution = run_guest(arguments + HARNESS)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+======================================================================
+ERROR: test_project_identity_is_pinned_and_invalid_json_remains_uncommitted (test_rc_project.ProjectTests.test_project_identity_is_pinned_and_invalid_json_remains_uncommitted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/aurora-core/experimental/rc575/test_rc_project.py", line 51, in test_project_identity_is_pinned_and_invalid_json_remains_uncommitted
+    store.apply(0, {})
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 102, in apply
+    output = self.project.run(state, action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc_project.py", line 45, in run
+    execution = run_guest(arguments + HARNESS)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 34, in run_guest
+    wasmtime, engine, module = _load_runtime()
+                               ^^^^^^^^^^^^^^^
+  File "/home/user/aurora-core/experimental/rc575/rc575_sandbox.py", line 17, in _load_runtime
+    import wasmtime
+ModuleNotFoundError: No module named 'wasmtime'
+
+----------------------------------------------------------------------
+Ran 89 tests in 1.969s
+
+FAILED (errors=32)

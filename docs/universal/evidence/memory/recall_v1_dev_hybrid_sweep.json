@@ -1,0 +1,2171 @@
+{
+ "protocol": "memory-recall-v1",
+ "set": "dev",
+ "method": "hybrid bge-m3 onnx (threshold 0.60, floor 0.60)",
+ "objective": 45,
+ "summary": {
+  "lexical": {
+   "n": 27,
+   "hit_at_3": 27,
+   "top1": 27,
+   "queries_with_wrong_notes": 1
+  },
+  "paraphrase": {
+   "n": 17,
+   "hit_at_3": 11,
+   "top1": 11,
+   "queries_with_wrong_notes": 0
+  },
+  "negative": {
+   "n": 8,
+   "abstained": 8,
+   "top1": 8,
+   "queries_with_wrong_notes": 0
+  }
+ },
+ "rows": [
+  {
+   "q": "Como se chama o meu cão?",
+   "kind": "lexical",
+   "gold": [
+    "n01"
+   ],
+   "got": [
+    "n01"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que idade tem o Tejo?",
+   "kind": "lexical",
+   "gold": [
+    "n01"
+   ],
+   "got": [
+    "n01"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o nome do meu animal de estimação?",
+   "kind": "paraphrase",
+   "gold": [
+    "n01"
+   ],
+   "got": [
+    "n01"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "A que sou alérgico?",
+   "kind": "lexical",
+   "gold": [
+    "n02"
+   ],
+   "got": [
+    "n02"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Posso comer marisco num jantar de grupo?",
+   "kind": "paraphrase",
+   "gold": [
+    "n02"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Qual é a minha profissão?",
+   "kind": "paraphrase",
+   "gold": [
+    "n03"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Em que cidade fica a empresa onde trabalho?",
+   "kind": "lexical",
+   "gold": [
+    "n03"
+   ],
+   "got": [
+    "n03"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "O que estuda a minha filha Inês?",
+   "kind": "lexical",
+   "gold": [
+    "n04"
+   ],
+   "got": [
+    "n04"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Em que universidade anda a mais velha?",
+   "kind": "paraphrase",
+   "gold": [
+    "n04"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "A que horas prefiro reuniões?",
+   "kind": "lexical",
+   "gold": [
+    "n05"
+   ],
+   "got": [
+    "n05",
+    "n23"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": [
+    "n23"
+   ]
+  },
+  {
+   "q": "Posso marcar-te uma chamada às 18h?",
+   "kind": "paraphrase",
+   "gold": [
+    "n05"
+   ],
+   "got": [
+    "n05"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que carro tenho?",
+   "kind": "lexical",
+   "gold": [
+    "n06"
+   ],
+   "got": [
+    "n06"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "O meu automóvel é elétrico?",
+   "kind": "paraphrase",
+   "gold": [
+    "n06"
+   ],
+   "got": [
+    "n06"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quando faço anos?",
+   "kind": "lexical",
+   "gold": [
+    "n07"
+   ],
+   "got": [
+    "n07"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é a data do meu aniversário?",
+   "kind": "paraphrase",
+   "gold": [
+    "n07"
+   ],
+   "got": [
+    "n07"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Há quantos anos sou vegetariano?",
+   "kind": "lexical",
+   "gold": [
+    "n08"
+   ],
+   "got": [
+    "n08"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que restaurante me recomendas, tendo em conta que não como carne?",
+   "kind": "paraphrase",
+   "gold": [
+    "n08"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Qual é o meu clube de futebol?",
+   "kind": "lexical",
+   "gold": [
+    "n09"
+   ],
+   "got": [
+    "n09"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Por que equipa torço?",
+   "kind": "paraphrase",
+   "gold": [
+    "n09"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Em que andar moro em Matosinhos?",
+   "kind": "lexical",
+   "gold": [
+    "n10"
+   ],
+   "got": [
+    "n10"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "A minha casa tem elevador?",
+   "kind": "paraphrase",
+   "gold": [
+    "n10"
+   ],
+   "got": [
+    "n10"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quando é a entrega da obra da Rua das Flores?",
+   "kind": "lexical",
+   "gold": [
+    "n11"
+   ],
+   "got": [
+    "n11"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o prazo do projeto da Rua das Flores?",
+   "kind": "paraphrase",
+   "gold": [
+    "n11"
+   ],
+   "got": [
+    "n11"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o fornecedor de betão habitual?",
+   "kind": "lexical",
+   "gold": [
+    "n12"
+   ],
+   "got": [
+    "n12"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "A quem costumo encomendar o betão pronto?",
+   "kind": "paraphrase",
+   "gold": [
+    "n12"
+   ],
+   "got": [
+    "n12"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que Eurocódigo uso para vigas?",
+   "kind": "lexical",
+   "gold": [
+    "n13"
+   ],
+   "got": [
+    "n13"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que norma sigo no dimensionamento de vigas de betão?",
+   "kind": "paraphrase",
+   "gold": [
+    "n13"
+   ],
+   "got": [
+    "n13"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Como se chama a minha mulher?",
+   "kind": "lexical",
+   "gold": [
+    "n14"
+   ],
+   "got": [
+    "n14"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é a profissão da Marta?",
+   "kind": "lexical",
+   "gold": [
+    "n14"
+   ],
+   "got": [
+    "n14"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Prefiro ir de avião ou de comboio para Lisboa?",
+   "kind": "paraphrase",
+   "gold": [
+    "n15"
+   ],
+   "got": [
+    "n15"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o código do portão da obra de Gaia?",
+   "kind": "lexical",
+   "gold": [
+    "n16"
+   ],
+   "got": [
+    "n16"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Como bebo o café?",
+   "kind": "lexical",
+   "gold": [
+    "n17"
+   ],
+   "got": [
+    "n17"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Ponho açúcar no café?",
+   "kind": "lexical",
+   "gold": [
+    "n17"
+   ],
+   "got": [
+    "n17"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que instrumento toco?",
+   "kind": "paraphrase",
+   "gold": [
+    "n18"
+   ],
+   "got": [
+    "n18"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quem é o meu médico de família?",
+   "kind": "lexical",
+   "gold": [
+    "n19"
+   ],
+   "got": [
+    "n19"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Para onde envio as faturas da empresa?",
+   "kind": "lexical",
+   "gold": [
+    "n20"
+   ],
+   "got": [
+    "n20"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que estilo de resposta prefiro?",
+   "kind": "lexical",
+   "gold": [
+    "n21"
+   ],
+   "got": [
+    "n21"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o orçamento máximo da cozinha?",
+   "kind": "lexical",
+   "gold": [
+    "n22"
+   ],
+   "got": [
+    "n22"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quanto posso gastar a remodelar a cozinha?",
+   "kind": "paraphrase",
+   "gold": [
+    "n22"
+   ],
+   "got": [
+    "n22"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quando é a reunião semanal da equipa?",
+   "kind": "lexical",
+   "gold": [
+    "n23"
+   ],
+   "got": [
+    "n23"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que língua estou a aprender?",
+   "kind": "lexical",
+   "gold": [
+    "n24"
+   ],
+   "got": [
+    "n24"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Porque estou a estudar alemão?",
+   "kind": "lexical",
+   "gold": [
+    "n24"
+   ],
+   "got": [
+    "n24"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o meu tipo de sangue?",
+   "kind": "lexical",
+   "gold": [
+    "n25"
+   ],
+   "got": [
+    "n25"
+   ],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Posso doar sangue a qualquer pessoa?",
+   "kind": "paraphrase",
+   "gold": [
+    "n25"
+   ],
+   "got": [],
+   "hit": false,
+   "top1": [],
+   "wrong": []
+  },
+  {
+   "q": "Qual é a capital da Austrália?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Como se chama o meu gato?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é a resistência do betão C30/37?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é o meu número de contribuinte?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Que filme vi ontem?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Quantos filhos tem o meu irmão?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Qual é a password do wifi?",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  },
+  {
+   "q": "Explica a lei de Ohm.",
+   "kind": "negative",
+   "gold": [],
+   "got": [],
+   "hit": true,
+   "top1": true,
+   "wrong": []
+  }
+ ],
+ "sweep": [
+  {
+   "threshold": 0.4,
+   "floor": 0.3,
+   "objective": -1,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 22
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 16,
+     "top1": 15,
+     "queries_with_wrong_notes": 16
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 1,
+     "top1": 1,
+     "queries_with_wrong_notes": 7
+    }
+   }
+  },
+  {
+   "threshold": 0.4,
+   "floor": 0.35,
+   "objective": -1,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 22
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 16,
+     "top1": 15,
+     "queries_with_wrong_notes": 16
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 1,
+     "top1": 1,
+     "queries_with_wrong_notes": 7
+    }
+   }
+  },
+  {
+   "threshold": 0.4,
+   "floor": 0.4,
+   "objective": -1,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 22
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 16,
+     "top1": 15,
+     "queries_with_wrong_notes": 16
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 1,
+     "top1": 1,
+     "queries_with_wrong_notes": 7
+    }
+   }
+  },
+  {
+   "threshold": 0.45,
+   "floor": 0.3,
+   "objective": 16,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 17
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 15,
+     "top1": 14,
+     "queries_with_wrong_notes": 9
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 4,
+     "top1": 4,
+     "queries_with_wrong_notes": 4
+    }
+   }
+  },
+  {
+   "threshold": 0.45,
+   "floor": 0.35,
+   "objective": 16,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 17
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 15,
+     "top1": 14,
+     "queries_with_wrong_notes": 9
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 4,
+     "top1": 4,
+     "queries_with_wrong_notes": 4
+    }
+   }
+  },
+  {
+   "threshold": 0.45,
+   "floor": 0.4,
+   "objective": 16,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 17
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 15,
+     "top1": 14,
+     "queries_with_wrong_notes": 9
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 4,
+     "top1": 4,
+     "queries_with_wrong_notes": 4
+    }
+   }
+  },
+  {
+   "threshold": 0.45,
+   "floor": 0.45,
+   "objective": 16,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 17
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 15,
+     "top1": 14,
+     "queries_with_wrong_notes": 9
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 4,
+     "top1": 4,
+     "queries_with_wrong_notes": 4
+    }
+   }
+  },
+  {
+   "threshold": 0.5,
+   "floor": 0.3,
+   "objective": 25,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 13
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 15,
+     "top1": 14,
+     "queries_with_wrong_notes": 6
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 5,
+     "top1": 5,
+     "queries_with_wrong_notes": 3
+    }
+   }
+  },
+  {
+   "threshold": 0.5,
+   "floor": 0.35,
+   "objective": 25,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 13
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 15,
+     "top1": 14,
+     "queries_with_wrong_notes": 6
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 5,
+     "top1": 5,
+     "queries_with_wrong_notes": 3
+    }
+   }
+  },
+  {
+   "threshold": 0.5,
+   "floor": 0.4,
+   "objective": 25,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 13
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 15,
+     "top1": 14,
+     "queries_with_wrong_notes": 6
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 5,
+     "top1": 5,
+     "queries_with_wrong_notes": 3
+    }
+   }
+  },
+  {
+   "threshold": 0.5,
+   "floor": 0.45,
+   "objective": 27,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 13
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 15,
+     "top1": 14,
+     "queries_with_wrong_notes": 6
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.5,
+   "floor": 0.5,
+   "objective": 27,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 13
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 15,
+     "top1": 14,
+     "queries_with_wrong_notes": 6
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.55,
+   "floor": 0.3,
+   "objective": 37,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 3
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 13,
+     "top1": 13,
+     "queries_with_wrong_notes": 2
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 5,
+     "top1": 5,
+     "queries_with_wrong_notes": 3
+    }
+   }
+  },
+  {
+   "threshold": 0.55,
+   "floor": 0.35,
+   "objective": 37,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 3
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 13,
+     "top1": 13,
+     "queries_with_wrong_notes": 2
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 5,
+     "top1": 5,
+     "queries_with_wrong_notes": 3
+    }
+   }
+  },
+  {
+   "threshold": 0.55,
+   "floor": 0.4,
+   "objective": 37,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 3
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 13,
+     "top1": 13,
+     "queries_with_wrong_notes": 2
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 5,
+     "top1": 5,
+     "queries_with_wrong_notes": 3
+    }
+   }
+  },
+  {
+   "threshold": 0.55,
+   "floor": 0.45,
+   "objective": 39,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 3
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 13,
+     "top1": 13,
+     "queries_with_wrong_notes": 2
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.55,
+   "floor": 0.5,
+   "objective": 39,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 3
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 13,
+     "top1": 13,
+     "queries_with_wrong_notes": 2
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.55,
+   "floor": 0.55,
+   "objective": 40,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 2
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 13,
+     "top1": 13,
+     "queries_with_wrong_notes": 2
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.6,
+   "floor": 0.3,
+   "objective": 41,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 2
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 12,
+     "top1": 12,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.6,
+   "floor": 0.35,
+   "objective": 41,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 2
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 12,
+     "top1": 12,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.6,
+   "floor": 0.4,
+   "objective": 41,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 2
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 12,
+     "top1": 12,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.6,
+   "floor": 0.45,
+   "objective": 43,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 2
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 12,
+     "top1": 12,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.6,
+   "floor": 0.5,
+   "objective": 43,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 2
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 12,
+     "top1": 12,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.6,
+   "floor": 0.55,
+   "objective": 44,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 12,
+     "top1": 12,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.6,
+   "floor": 0.6,
+   "objective": 45,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 27,
+     "top1": 27,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 11,
+     "top1": 11,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.65,
+   "floor": 0.3,
+   "objective": 35,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.65,
+   "floor": 0.35,
+   "objective": 35,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.65,
+   "floor": 0.4,
+   "objective": 35,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.65,
+   "floor": 0.45,
+   "objective": 37,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.65,
+   "floor": 0.5,
+   "objective": 37,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.65,
+   "floor": 0.55,
+   "objective": 38,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.65,
+   "floor": 0.6,
+   "objective": 39,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 5,
+     "top1": 5,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.65,
+   "floor": 0.65,
+   "objective": 37,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 24,
+     "top1": 24,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 5,
+     "top1": 5,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.7,
+   "floor": 0.3,
+   "objective": 32,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.7,
+   "floor": 0.35,
+   "objective": 32,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.7,
+   "floor": 0.4,
+   "objective": 32,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.7,
+   "floor": 0.45,
+   "objective": 34,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.7,
+   "floor": 0.5,
+   "objective": 34,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.7,
+   "floor": 0.55,
+   "objective": 35,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.7,
+   "floor": 0.6,
+   "objective": 36,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 26,
+     "top1": 26,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.7,
+   "floor": 0.65,
+   "objective": 34,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 24,
+     "top1": 24,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.7,
+   "floor": 0.7,
+   "objective": 33,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 23,
+     "top1": 23,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.75,
+   "floor": 0.3,
+   "objective": 31,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.75,
+   "floor": 0.35,
+   "objective": 31,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.75,
+   "floor": 0.4,
+   "objective": 31,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.75,
+   "floor": 0.45,
+   "objective": 33,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.75,
+   "floor": 0.5,
+   "objective": 33,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.75,
+   "floor": 0.55,
+   "objective": 34,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 3,
+     "top1": 3,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.75,
+   "floor": 0.6,
+   "objective": 35,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.75,
+   "floor": 0.65,
+   "objective": 33,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 23,
+     "top1": 23,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.75,
+   "floor": 0.7,
+   "objective": 32,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 22,
+     "top1": 22,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.8,
+   "floor": 0.3,
+   "objective": 30,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.8,
+   "floor": 0.35,
+   "objective": 30,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.8,
+   "floor": 0.4,
+   "objective": 30,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 6,
+     "top1": 6,
+     "queries_with_wrong_notes": 2
+    }
+   }
+  },
+  {
+   "threshold": 0.8,
+   "floor": 0.45,
+   "objective": 32,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.8,
+   "floor": 0.5,
+   "objective": 32,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 1
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.8,
+   "floor": 0.55,
+   "objective": 33,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 2,
+     "top1": 2,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 7,
+     "top1": 7,
+     "queries_with_wrong_notes": 1
+    }
+   }
+  },
+  {
+   "threshold": 0.8,
+   "floor": 0.6,
+   "objective": 34,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 25,
+     "top1": 25,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 1,
+     "top1": 1,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.8,
+   "floor": 0.65,
+   "objective": 32,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 23,
+     "top1": 23,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 1,
+     "top1": 1,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  },
+  {
+   "threshold": 0.8,
+   "floor": 0.7,
+   "objective": 31,
+   "summary": {
+    "lexical": {
+     "n": 27,
+     "hit_at_3": 22,
+     "top1": 22,
+     "queries_with_wrong_notes": 0
+    },
+    "paraphrase": {
+     "n": 17,
+     "hit_at_3": 1,
+     "top1": 1,
+     "queries_with_wrong_notes": 0
+    },
+    "negative": {
+     "n": 8,
+     "abstained": 8,
+     "top1": 8,
+     "queries_with_wrong_notes": 0
+    }
+   }
+  }
+ ],
+ "threshold": 0.6,
+ "floor": 0.6,
+ "onnx_outputs": [
+  "token_embeddings",
+  "sentence_embedding"
+ ]
+}

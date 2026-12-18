@@ -1,0 +1,182 @@
+{
+  "passed": 3,
+  "total": 15,
+  "project": "9b9fdacd7ed949de274455bea9d6940102d3ddfb8417cd6bb7be327328e78dad",
+  "seconds": 2.875,
+  "checks": {
+    "scope_required": {
+      "observed": 401,
+      "passed": true
+    },
+    "initial_state": {
+      "observed": {
+        "revision": 0,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {}
+        }
+      },
+      "passed": true
+    },
+    "unknown_action_rejected": {
+      "observed": [
+        400,
+        {
+          "revision": 0,
+          "data": {
+            "error": "Unknown operation: bad"
+          }
+        }
+      ],
+      "passed": true
+    },
+    "unknown_catalog_item": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "blank_borrower_rejected": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "extra_field_rejected": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "first_checkout": {
+      "observed": [
+        502,
+        {
+          "error": "generated application rejected"
+        }
+      ],
+      "passed": false
+    },
+    "duplicate_loan_id": {
+      "observed": [
+        409,
+        {
+          "revision": 0,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "capacity_enforced": {
+      "observed": [
+        409,
+        {
+          "revision": 0,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "stale_revision_rejected": {
+      "observed": [
+        404,
+        {
+          "revision": 0,
+          "data": {
+            "error": "loan not found"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "unknown_loan_return": {
+      "observed": [
+        409,
+        {
+          "revision": 0,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "state_survives_server_restart": {
+      "observed": {
+        "revision": 0,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {}
+        }
+      },
+      "passed": false
+    },
+    "return_releases_capacity": {
+      "observed": [
+        409,
+        {
+          "revision": 0,
+          "data": {
+            "error": "stale revision"
+          }
+        }
+      ],
+      "passed": false
+    },
+    "competing_checkouts_commit_once": {
+      "observed": [
+        [
+          409,
+          {
+            "revision": 0,
+            "data": {
+              "error": "stale revision"
+            }
+          }
+        ],
+        [
+          409,
+          {
+            "revision": 0,
+            "data": {
+              "error": "stale revision"
+            }
+          }
+        ]
+      ],
+      "passed": false
+    },
+    "final_state": {
+      "observed": {
+        "revision": 0,
+        "state": {
+          "items": {
+            "camera": 1,
+            "tripod": 2
+          },
+          "loans": {}
+        }
+      },
+      "passed": false
+    }
+  }
+}

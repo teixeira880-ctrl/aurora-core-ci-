@@ -1,0 +1,1662 @@
+{
+ "_doc": "Aurora Construction Benchmark - seed, expanded in Phase II. Evaluation data: never used to build or tune engines; expected values derived by hand (see derivation), independently of the engine code. Deterministic engines only; no model-based case (no real inference available). Run: aurora_unified/c360_benchmark.py via tests/test_omega_c360_benchmark.py. Every case carries origin: synthetic | real. Real cases: 0 (none supplied with professional validation). Inputs may reference DXF fixtures as {\"$fixture\": name} (docs/construction-360/plans/fixtures).",
+ "version": "0.2.0",
+ "split": "evaluation",
+ "cases": [
+  {
+   "id": "B-M-001",
+   "type": "measurement",
+   "capability": "construction.room.measurements",
+   "input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "6",
+       "0"
+      ],
+      [
+       "6",
+       "4"
+      ],
+      [
+       "2",
+       "4"
+      ],
+      [
+       "2",
+       "2"
+      ],
+      [
+       "0",
+       "2"
+      ]
+     ]
+    },
+    "height": {
+     "value": "270",
+     "unit": "cm"
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "quantities.floor_area_m2": "20.000000",
+     "quantities.perimeter_m": "20.000000",
+     "quantities.walls_gross_m2": "54.000000",
+     "quantities.volume_m3": "54.000000",
+     "quantities.skirting_m": "20.000000"
+    }
+   },
+   "derivation": "L-shape = 6x4 rectangle minus 2x2 notch = 20 m2; edges 6+4+4+2+2+2 = 20 m; height 2.70 m: walls 20x2.7 = 54; volume 20x2.7 = 54; no doors",
+   "origin": "synthetic"
+  },
+  {
+   "id": "B-M-002",
+   "type": "measurement",
+   "capability": "construction.room.measurements",
+   "input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "5",
+       "0"
+      ],
+      [
+       "5",
+       "4"
+      ],
+      [
+       "0",
+       "4"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2.6",
+     "unit": "m"
+    },
+    "openings": [
+     {
+      "id": "p",
+      "kind": "door",
+      "width": {
+       "value": "80",
+       "unit": "cm"
+      },
+      "height": {
+       "value": "2",
+       "unit": "m"
+      },
+      "count": 2
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "quantities.walls_gross_m2": "46.800000",
+     "quantities.openings_area_m2": "3.200000",
+     "quantities.walls_net_m2": "43.600000",
+     "quantities.skirting_m": "16.400000"
+    }
+   },
+   "derivation": "perimeter 18 x 2.6 = 46.8; 2 doors 0.8x2 = 3.2; net 43.6; skirting 18 - 1.6 = 16.4",
+   "origin": "synthetic"
+  },
+  {
+   "id": "B-Q-001",
+   "type": "quantities",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.6",
+      "unit": "m"
+     }
+    },
+    "room_source": {
+     "kind": "plan",
+     "reference": "bench"
+    },
+    "layers": [
+     {
+      "id": "teto",
+      "target": "ceiling",
+      "waste_pct": "0",
+      "product": {
+       "name": "teto",
+       "rate": {
+        "value": "0.08",
+        "unit": "l/m2"
+       },
+       "coats": 2,
+       "pack": {
+        "size": "2.5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT"
+       }
+      }
+     },
+     {
+      "id": "paredes",
+      "target": "walls",
+      "waste_pct": "10",
+      "product": {
+       "name": "paredes",
+       "rate": {
+        "value": "0.08",
+        "unit": "l/m2"
+       },
+       "coats": 2,
+       "pack": {
+        "size": "15",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.with_waste": "3.200000",
+     "layers.0.packs": 2,
+     "layers.1.target_quantity": "46.800000",
+     "layers.1.with_waste": "8.236800",
+     "layers.1.packs": 1
+    }
+   },
+   "derivation": "ceiling 20 x 0.08 x 2 = 3.2 L -> ceil(1.28) = 2 x 2.5 L; walls 46.8 x 0.08 x 2 = 7.488 x 1.10 = 8.2368 L -> 1 x 15 L",
+   "origin": "synthetic"
+  },
+  {
+   "id": "B-B-001",
+   "type": "budget",
+   "capability": "construction.quote.totals",
+   "input": {
+    "currency": "EUR",
+    "lines": [
+     {
+      "id": "a",
+      "quantity": "12.5",
+      "unit": "m2",
+      "price_unit": "m2",
+      "unit_price": "18.40",
+      "vat_pct": "6"
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "totals.ht": "230.00",
+     "totals.vat": "13.80",
+     "totals.ttc": "243.80"
+    }
+   },
+   "derivation": "12.5 x 18.40 = 230.00; x 6 % = 13.80; 243.80 (no rounding tie)",
+   "origin": "synthetic"
+  },
+  {
+   "id": "B-A-001",
+   "type": "abstention_missing_data",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.6",
+      "unit": "m"
+     }
+    },
+    "layers": [
+     {
+      "id": "x",
+      "target": "walls",
+      "product": {
+       "name": "x",
+       "rate": {
+        "value": "0.08",
+        "unit": "l/m2"
+       },
+       "coats": 2,
+       "pack": {
+        "size": "15",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "missing_waste"
+   },
+   "derivation": "waste is never assumed",
+   "origin": "synthetic"
+  },
+  {
+   "id": "B-A-002",
+   "type": "abstention_ambiguous",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.6",
+      "unit": "m"
+     },
+     "openings": [
+      {
+       "id": "p",
+       "kind": "door",
+       "width": {
+        "value": "0.8",
+        "unit": "m"
+       },
+       "height": {
+        "value": "2",
+        "unit": "m"
+       },
+       "count": 1
+      }
+     ]
+    },
+    "layers": [
+     {
+      "id": "x",
+      "target": "walls",
+      "waste_pct": "5",
+      "product": {
+       "name": "x",
+       "rate": {
+        "value": "0.08",
+        "unit": "l/m2"
+       },
+       "coats": 2,
+       "pack": {
+        "size": "15",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "missing_deduction_rule"
+   },
+   "derivation": "openings present, deduction rule not given",
+   "origin": "synthetic"
+  },
+  {
+   "id": "B-A-003",
+   "type": "unit_trap",
+   "capability": "construction.room.measurements",
+   "input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "5",
+       "0"
+      ],
+      [
+       "5",
+       "4"
+      ],
+      [
+       "0",
+       "4"
+      ]
+     ]
+    },
+    "height": {
+     "value": "8",
+     "unit": "polegadas"
+    }
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "unit_unknown"
+   },
+   "derivation": "unknown unit is never mapped",
+   "origin": "synthetic"
+  },
+  {
+   "id": "B-A-004",
+   "type": "abstention_invalid",
+   "capability": "construction.room.measurements",
+   "input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "5",
+       "0"
+      ],
+      [
+       "5",
+       "4"
+      ],
+      [
+       "0",
+       "4"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2.6",
+     "unit": "m"
+    },
+    "openings": [
+     {
+      "id": "p",
+      "kind": "door",
+      "width": {
+       "value": "0.8",
+       "unit": "m"
+      },
+      "height": {
+       "value": "2",
+       "unit": "m"
+      },
+      "count": 0
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "invalid_count"
+   },
+   "derivation": "count 0 is not coerced to 1",
+   "origin": "synthetic"
+  },
+  {
+   "id": "B-R-001",
+   "type": "refusal",
+   "capability": "construction.structure.beam_design",
+   "input": {},
+   "expected": {
+    "result_class": "refused",
+    "reason": "unknown_capability"
+   },
+   "derivation": "no capability is simulated",
+   "origin": "synthetic"
+  },
+  {
+   "id": "B-RULE-001",
+   "type": "measurement_rule",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.5",
+      "unit": "m"
+     },
+     "openings": [
+      {
+       "id": "porta",
+       "kind": "door",
+       "width": {
+        "value": "0.9",
+        "unit": "m"
+       },
+       "height": {
+        "value": "2.1",
+        "unit": "m"
+       },
+       "count": 1
+      },
+      {
+       "id": "janela",
+       "kind": "window",
+       "width": {
+        "value": "1.2",
+        "unit": "m"
+       },
+       "height": {
+        "value": "1",
+        "unit": "m"
+       },
+       "count": 1
+      }
+     ]
+    },
+    "room_source": {
+     "kind": "plan",
+     "reference": "bench"
+    },
+    "deduction_rule": {
+     "context": {
+      "methodology": "caderno-X",
+      "country": "PT"
+     }
+    },
+    "layers": [
+     {
+      "id": "paredes",
+      "target": "walls",
+      "waste_pct": "0",
+      "product": {
+       "name": "tinta",
+       "rate": {
+        "value": "10",
+        "unit": "m2/l"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT (synthetic)"
+       }
+      }
+     }
+    ],
+    "measurement_profiles": [
+     {
+      "id": "pt-x",
+      "scope": {
+       "methodology": "caderno-X",
+       "country": "PT"
+      },
+      "rule": {
+       "mode": "threshold",
+       "threshold_m2": "1.2",
+       "comparison": "ge",
+       "basis": "per_opening",
+       "deduct": "whole"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench rule source (synthetic)"
+      }
+     },
+     {
+      "id": "fr-x",
+      "scope": {
+       "methodology": "caderno-X",
+       "country": "FR"
+      },
+      "rule": {
+       "mode": "threshold",
+       "threshold_m2": "1.2",
+       "comparison": "gt",
+       "basis": "per_opening",
+       "deduct": "whole"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench rule source (synthetic)"
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.target_quantity": "41.910000",
+     "layers.0.packs": 1
+    }
+   },
+   "derivation": "gross 18 x 2.5 = 45; profile pt-x (ge 1.2 per opening, whole): door 1.89 and window 1.20 both deducted -> 45 - 3.09 = 41.91; 4.191 l -> 1 x 5 l"
+  },
+  {
+   "id": "B-RULE-002",
+   "type": "measurement_rule",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.5",
+      "unit": "m"
+     },
+     "openings": [
+      {
+       "id": "porta",
+       "kind": "door",
+       "width": {
+        "value": "0.9",
+        "unit": "m"
+       },
+       "height": {
+        "value": "2.1",
+        "unit": "m"
+       },
+       "count": 1
+      },
+      {
+       "id": "janela",
+       "kind": "window",
+       "width": {
+        "value": "1.2",
+        "unit": "m"
+       },
+       "height": {
+        "value": "1",
+        "unit": "m"
+       },
+       "count": 1
+      }
+     ]
+    },
+    "room_source": {
+     "kind": "plan",
+     "reference": "bench"
+    },
+    "deduction_rule": {
+     "mode": "threshold",
+     "threshold_m2": "1.2",
+     "comparison": "gt",
+     "basis": "per_opening",
+     "deduct": "whole",
+     "source": {
+      "kind": "document",
+      "reference": "bench rule source (synthetic)"
+     }
+    },
+    "layers": [
+     {
+      "id": "paredes",
+      "target": "walls",
+      "waste_pct": "0",
+      "product": {
+       "name": "tinta",
+       "rate": {
+        "value": "10",
+        "unit": "m2/l"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT (synthetic)"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.target_quantity": "43.110000"
+    }
+   },
+   "derivation": "inclusive/exclusive boundary: gt 1.2 keeps the 1.20 m2 window, deducts the door 1.89 -> 45 - 1.89 = 43.11"
+  },
+  {
+   "id": "B-RULE-003",
+   "type": "measurement_rule",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.5",
+      "unit": "m"
+     },
+     "openings": [
+      {
+       "id": "porta",
+       "kind": "door",
+       "width": {
+        "value": "0.9",
+        "unit": "m"
+       },
+       "height": {
+        "value": "2.1",
+        "unit": "m"
+       },
+       "count": 1
+      },
+      {
+       "id": "janela",
+       "kind": "window",
+       "width": {
+        "value": "1.2",
+        "unit": "m"
+       },
+       "height": {
+        "value": "1",
+        "unit": "m"
+       },
+       "count": 1
+      }
+     ]
+    },
+    "room_source": {
+     "kind": "plan",
+     "reference": "bench"
+    },
+    "deduction_rule": {
+     "mode": "threshold",
+     "threshold_m2": "3.09",
+     "comparison": "ge",
+     "basis": "total",
+     "deduct": "excess",
+     "source": {
+      "kind": "document",
+      "reference": "bench rule source (synthetic)"
+     }
+    },
+    "layers": [
+     {
+      "id": "paredes",
+      "target": "walls",
+      "waste_pct": "0",
+      "product": {
+       "name": "tinta",
+       "rate": {
+        "value": "10",
+        "unit": "m2/l"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT (synthetic)"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "layers.0.target_quantity": "45.000000"
+    }
+   },
+   "derivation": "sum of openings 3.09 >= 3.09, excess over threshold = 0 -> nothing deducted -> 45"
+  },
+  {
+   "id": "B-RULE-004",
+   "type": "abstention_ambiguous",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.5",
+      "unit": "m"
+     },
+     "openings": [
+      {
+       "id": "porta",
+       "kind": "door",
+       "width": {
+        "value": "0.9",
+        "unit": "m"
+       },
+       "height": {
+        "value": "2.1",
+        "unit": "m"
+       },
+       "count": 1
+      },
+      {
+       "id": "janela",
+       "kind": "window",
+       "width": {
+        "value": "1.2",
+        "unit": "m"
+       },
+       "height": {
+        "value": "1",
+        "unit": "m"
+       },
+       "count": 1
+      }
+     ]
+    },
+    "room_source": {
+     "kind": "plan",
+     "reference": "bench"
+    },
+    "deduction_rule": {
+     "context": {
+      "country": "PT"
+     }
+    },
+    "layers": [
+     {
+      "id": "paredes",
+      "target": "walls",
+      "waste_pct": "0",
+      "product": {
+       "name": "tinta",
+       "rate": {
+        "value": "10",
+        "unit": "m2/l"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT (synthetic)"
+       }
+      }
+     }
+    ],
+    "measurement_profiles": [
+     {
+      "id": "pt-x",
+      "scope": {
+       "methodology": "caderno-X",
+       "country": "PT"
+      },
+      "rule": {
+       "mode": "threshold",
+       "threshold_m2": "1.2",
+       "comparison": "ge",
+       "basis": "per_opening",
+       "deduct": "whole"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench rule source (synthetic)"
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "missing_methodology"
+   },
+   "derivation": "context without methodology: never guessed"
+  },
+  {
+   "id": "B-RULE-005",
+   "type": "abstention_ambiguous",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.5",
+      "unit": "m"
+     },
+     "openings": [
+      {
+       "id": "porta",
+       "kind": "door",
+       "width": {
+        "value": "0.9",
+        "unit": "m"
+       },
+       "height": {
+        "value": "2.1",
+        "unit": "m"
+       },
+       "count": 1
+      },
+      {
+       "id": "janela",
+       "kind": "window",
+       "width": {
+        "value": "1.2",
+        "unit": "m"
+       },
+       "height": {
+        "value": "1",
+        "unit": "m"
+       },
+       "count": 1
+      }
+     ]
+    },
+    "room_source": {
+     "kind": "plan",
+     "reference": "bench"
+    },
+    "deduction_rule": {
+     "context": {
+      "methodology": "caderno-X",
+      "country": "PT"
+     }
+    },
+    "layers": [
+     {
+      "id": "paredes",
+      "target": "walls",
+      "waste_pct": "0",
+      "product": {
+       "name": "tinta",
+       "rate": {
+        "value": "10",
+        "unit": "m2/l"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT (synthetic)"
+       }
+      }
+     }
+    ],
+    "measurement_profiles": [
+     {
+      "id": "a",
+      "scope": {
+       "methodology": "caderno-X"
+      },
+      "rule": {
+       "mode": "threshold",
+       "threshold_m2": "1.2",
+       "comparison": "ge",
+       "basis": "per_opening",
+       "deduct": "whole"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench rule source (synthetic)"
+      }
+     },
+     {
+      "id": "b",
+      "scope": {
+       "methodology": "caderno-X",
+       "country": "PT"
+      },
+      "rule": {
+       "mode": "threshold",
+       "threshold_m2": "1.2",
+       "comparison": "gt",
+       "basis": "per_opening",
+       "deduct": "whole"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench rule source (synthetic)"
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "ambiguous_profile"
+   },
+   "derivation": "a generic and a specific profile both match: no precedence is invented"
+  },
+  {
+   "id": "B-MAS-001",
+   "type": "masonry",
+   "origin": "synthetic",
+   "capability": "construction.masonry.units",
+   "input": {
+    "wall": {
+     "id": "p",
+     "kind": "area",
+     "gross_m2": "15",
+     "source": {
+      "kind": "document",
+      "reference": "bench rule source (synthetic)"
+     }
+    },
+    "units": {
+     "length": {
+      "value": "39",
+      "unit": "cm"
+     },
+     "height": {
+      "value": "19",
+      "unit": "cm"
+     },
+     "thickness": {
+      "value": "15",
+      "unit": "cm"
+     },
+     "joint": {
+      "bed": {
+       "value": "1",
+       "unit": "cm"
+      },
+      "head": {
+       "value": "1",
+       "unit": "cm"
+      }
+     },
+     "solid": false,
+     "source": {
+      "kind": "manufacturer_datasheet",
+      "reference": "bench FT (synthetic)"
+     }
+    },
+    "waste_pct": "5",
+    "pack": {
+     "size": 60
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "per_m2.value": "12.500000",
+     "units.count": 197,
+     "packs.count": 4
+    }
+   },
+   "derivation": "1/((0.39+0.01)(0.19+0.01)) = 12.5 /m2; 15 x 12.5 = 187.5; x 1.05 = 196.875 -> 197; 197/60 -> 4 packs"
+  },
+  {
+   "id": "B-MAS-002",
+   "type": "abstention_invalid",
+   "origin": "synthetic",
+   "capability": "construction.masonry.units",
+   "input": {
+    "wall": {
+     "id": "p",
+     "kind": "area",
+     "gross_m2": "15",
+     "source": {
+      "kind": "document",
+      "reference": "bench rule source (synthetic)"
+     }
+    },
+    "units": {
+     "length": {
+      "value": "39",
+      "unit": "cm"
+     },
+     "height": {
+      "value": "19",
+      "unit": "cm"
+     },
+     "thickness": {
+      "value": "15",
+      "unit": "cm"
+     },
+     "joint": {
+      "bed": {
+       "value": "1",
+       "unit": "cm"
+      },
+      "head": {
+       "value": "1",
+       "unit": "cm"
+      }
+     },
+     "solid": false,
+     "source": {
+      "kind": "manufacturer_datasheet",
+      "reference": "bench FT (synthetic)"
+     }
+    },
+    "waste_pct": "5",
+    "mortar": {
+     "method": "geometric_solid",
+     "waste_pct": "0"
+    }
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "mortar_not_derivable"
+   },
+   "derivation": "hollow block: joint mortar is not derived geometrically"
+  },
+  {
+   "id": "B-FRM-001",
+   "type": "framing",
+   "origin": "synthetic",
+   "capability": "construction.framing.linear",
+   "input": {
+    "waste_pct": "0",
+    "runs": [
+     {
+      "id": "w",
+      "length": {
+       "value": "4.2",
+       "unit": "m"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench rule source (synthetic)"
+      },
+      "spaced": {
+       "spacing": {
+        "value": "60",
+        "unit": "cm"
+       },
+       "end_members": true,
+       "member_length": {
+        "value": "2.7",
+        "unit": "m"
+       },
+       "stock_length": {
+        "value": "3",
+        "unit": "m"
+       }
+      },
+      "lines": {
+       "count": 2,
+       "stock_length": {
+        "value": "3",
+        "unit": "m"
+       },
+       "joins_allowed": true
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "runs.0.spaced.members": 8,
+     "runs.0.spaced.bars": 8,
+     "runs.0.lines.bars": 3
+    }
+   },
+   "derivation": "4.2/0.6 = 7 -> 8 studs incl. ends; 2.7 in 3 m bar -> 1 piece/bar -> 8 bars; tracks 2 x 4.2 = 8.4 m / 3 -> 3 bars"
+  },
+  {
+   "id": "B-FRM-002",
+   "type": "abstention_missing_data",
+   "origin": "synthetic",
+   "capability": "construction.framing.linear",
+   "input": {
+    "waste_pct": "0",
+    "runs": [
+     {
+      "id": "w",
+      "length": {
+       "value": "4.2",
+       "unit": "m"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench rule source (synthetic)"
+      },
+      "spaced": {
+       "spacing": {
+        "value": "60",
+        "unit": "cm"
+       },
+       "member_length": {
+        "value": "2.7",
+        "unit": "m"
+       },
+       "stock_length": {
+        "value": "3",
+        "unit": "m"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "missing_layout_convention"
+   },
+   "derivation": "end-member convention not declared"
+  },
+  {
+   "id": "B-ROOF-001",
+   "type": "roof",
+   "origin": "synthetic",
+   "capability": "construction.roof.planes",
+   "input": {
+    "planes": [
+     {
+      "id": "a",
+      "projected_m2": "30",
+      "slope": {
+       "value": "100",
+       "unit": "%"
+      },
+      "run": {
+       "value": "3",
+       "unit": "m"
+      },
+      "source": {
+       "kind": "document",
+       "reference": "bench rule source (synthetic)"
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "planes.0.true_area_m2": "42.426406871",
+     "planes.0.rise_m": "3.000000000",
+     "planes.0.slope_length_m": "4.242640687"
+    }
+   },
+   "derivation": "100 % = 45 deg: 30 x sqrt2 = 42.4264068712; rise 3; slope length 3 sqrt2 = 4.2426406871"
+  },
+  {
+   "id": "B-ROOF-002",
+   "type": "abstention_missing_data",
+   "origin": "synthetic",
+   "capability": "construction.roof.planes",
+   "input": {
+    "planes": [
+     {
+      "id": "a",
+      "projected_m2": "30"
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "missing_slope"
+   },
+   "derivation": "no default slope"
+  },
+  {
+   "id": "B-DXF-001",
+   "type": "plan_geometry",
+   "origin": "synthetic",
+   "capability": "plans.dxf.room_outline",
+   "input": {
+    "dxf_text": {
+     "$fixture": "apartment_mm.dxf"
+    },
+    "selection": {
+     "layer": "A-SALA"
+    },
+    "reference": "bench"
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "floor.outline.0": [
+      "1.000000",
+      "2.000000"
+     ],
+     "floor.outline.2": [
+      "6.000000",
+      "6.000000"
+     ],
+     "evidence.drawing_unit": "mm",
+     "evidence.interpretation": "manual_selection"
+    }
+   },
+   "derivation": "fixture written with A-SALA 5000 x 4000 mm at (1000, 2000) mm, $INSUNITS 4 -> metres"
+  },
+  {
+   "id": "B-DXF-002",
+   "type": "abstention_missing_data",
+   "origin": "synthetic",
+   "capability": "plans.dxf.room_outline",
+   "input": {
+    "dxf_text": {
+     "$fixture": "no_units.dxf"
+    },
+    "selection": {
+     "layer": "A-SALA"
+    }
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "missing_units"
+   },
+   "derivation": "no $INSUNITS: scale never assumed"
+  },
+  {
+   "id": "B-DXF-003",
+   "type": "unit_trap",
+   "origin": "synthetic",
+   "capability": "plans.dxf.room_outline",
+   "input": {
+    "dxf_text": {
+     "$fixture": "inches.dxf"
+    },
+    "selection": {
+     "layer": "A-SALA"
+    }
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "unit_unsupported"
+   },
+   "derivation": "inches drawing refused, not converted silently"
+  },
+  {
+   "id": "B-DXF-004",
+   "type": "abstention_ambiguous",
+   "origin": "synthetic",
+   "capability": "plans.dxf.room_outline",
+   "input": {
+    "dxf_text": {
+     "$fixture": "two_candidates_m.dxf"
+    },
+    "selection": {
+     "layer": "A-SALA"
+    }
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "ambiguous_selection"
+   },
+   "derivation": "two closed outlines on the layer: needs a handle"
+  },
+  {
+   "id": "B-M-003",
+   "type": "extreme",
+   "origin": "synthetic",
+   "capability": "construction.room.measurements",
+   "input": {
+    "floor": {
+     "unit": "mm",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "500",
+       "0"
+      ],
+      [
+       "500",
+       "500"
+      ],
+      [
+       "0",
+       "500"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2400",
+     "unit": "mm"
+    }
+   },
+   "expected": {
+    "result_class": "exploratory",
+    "values": {
+     "quantities.floor_area_m2": "0.250000",
+     "quantities.perimeter_m": "2.000000",
+     "quantities.walls_gross_m2": "4.800000"
+    }
+   },
+   "derivation": "0.5 x 0.5 m shaft in mm: 0.25 m2; 2 m; 2 x 2.4 = 4.8"
+  },
+  {
+   "id": "B-E-001",
+   "type": "input_error",
+   "origin": "synthetic",
+   "capability": "construction.room.measurements",
+   "input": {
+    "floor": {
+     "unit": "m",
+     "outline": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "5",
+       "0"
+      ],
+      [
+       "5",
+       "4"
+      ],
+      [
+       "0",
+       "4"
+      ]
+     ]
+    },
+    "height": {
+     "value": "2",
+     "unit": "m"
+    },
+    "openings": [
+     {
+      "id": "p",
+      "kind": "door",
+      "width": {
+       "value": "0.9",
+       "unit": "m"
+      },
+      "height": {
+       "value": "2.1",
+       "unit": "m"
+      },
+      "count": 1
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "opening_taller_than_wall"
+   },
+   "derivation": "door 2.1 m in a 2.0 m room"
+  },
+  {
+   "id": "B-E-002",
+   "type": "input_error",
+   "origin": "synthetic",
+   "capability": "construction.coverings.consumption",
+   "input": {
+    "room": {
+     "floor": {
+      "unit": "m",
+      "outline": [
+       [
+        "0",
+        "0"
+       ],
+       [
+        "5",
+        "0"
+       ],
+       [
+        "5",
+        "4"
+       ],
+       [
+        "0",
+        "4"
+       ]
+      ]
+     },
+     "height": {
+      "value": "2.5",
+      "unit": "m"
+     },
+     "openings": [
+      {
+       "id": "porta",
+       "kind": "door",
+       "width": {
+        "value": "0.9",
+        "unit": "m"
+       },
+       "height": {
+        "value": "2.1",
+        "unit": "m"
+       },
+       "count": 1
+      },
+      {
+       "id": "janela",
+       "kind": "window",
+       "width": {
+        "value": "1.2",
+        "unit": "m"
+       },
+       "height": {
+        "value": "1",
+        "unit": "m"
+       },
+       "count": 1
+      }
+     ]
+    },
+    "room_source": {
+     "kind": "plan",
+     "reference": "bench"
+    },
+    "deduction_rule": "none",
+    "layers": [
+     {
+      "id": "paredes",
+      "target": "walls",
+      "waste_pct": "0",
+      "product": {
+       "name": "tinta",
+       "rate": {
+        "value": "10",
+        "unit": "m2/l"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT (synthetic)"
+       }
+      }
+     },
+     {
+      "id": "paredes",
+      "target": "walls",
+      "waste_pct": "0",
+      "product": {
+       "name": "tinta",
+       "rate": {
+        "value": "10",
+        "unit": "m2/l"
+       },
+       "coats": 1,
+       "pack": {
+        "size": "5",
+        "unit": "l"
+       },
+       "source": {
+        "kind": "manufacturer_datasheet",
+        "reference": "bench FT (synthetic)"
+       }
+      }
+     }
+    ]
+   },
+   "expected": {
+    "result_class": "abstained",
+    "reason": "duplicate_layer_id"
+   },
+   "derivation": "two layers with the same id"
+  }
+ ]
+}

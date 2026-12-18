@@ -1,0 +1,511 @@
+{
+ "source": "EXPRESS schemas as compiled in IfcOpenShell 0.9.0.post1 (ifcopenshell_wrapper.schema_by_name(...).declaration_by_name(...).all_attributes()), extracted 2026-12-05 at development time; IfcOpenShell is not a product dependency",
+ "schemas": {
+  "IFC2X3": {
+   "IfcProject": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "ObjectType",
+    "LongName",
+    "Phase",
+    "RepresentationContexts",
+    "UnitsInContext"
+   ],
+   "IfcSpace": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "ObjectType",
+    "ObjectPlacement",
+    "Representation",
+    "LongName",
+    "CompositionType",
+    "InteriorOrExteriorSpace",
+    "ElevationWithFlooring"
+   ],
+   "IfcProductDefinitionShape": [
+    "Name",
+    "Description",
+    "Representations"
+   ],
+   "IfcShapeRepresentation": [
+    "ContextOfItems",
+    "RepresentationIdentifier",
+    "RepresentationType",
+    "Items"
+   ],
+   "IfcExtrudedAreaSolid": [
+    "SweptArea",
+    "Position",
+    "ExtrudedDirection",
+    "Depth"
+   ],
+   "IfcRectangleProfileDef": [
+    "ProfileType",
+    "ProfileName",
+    "Position",
+    "XDim",
+    "YDim"
+   ],
+   "IfcArbitraryClosedProfileDef": [
+    "ProfileType",
+    "ProfileName",
+    "OuterCurve"
+   ],
+   "IfcArbitraryProfileDefWithVoids": [
+    "ProfileType",
+    "ProfileName",
+    "OuterCurve",
+    "InnerCurves"
+   ],
+   "IfcPolyline": [
+    "Points"
+   ],
+   "IfcCartesianPoint": [
+    "Coordinates"
+   ],
+   "IfcDirection": [
+    "DirectionRatios"
+   ],
+   "IfcAxis2Placement3D": [
+    "Location",
+    "Axis",
+    "RefDirection"
+   ],
+   "IfcAxis2Placement2D": [
+    "Location",
+    "RefDirection"
+   ],
+   "IfcLocalPlacement": [
+    "PlacementRelTo",
+    "RelativePlacement"
+   ],
+   "IfcUnitAssignment": [
+    "Units"
+   ],
+   "IfcSIUnit": [
+    "Dimensions",
+    "UnitType",
+    "Prefix",
+    "Name"
+   ],
+   "IfcConversionBasedUnit": [
+    "Dimensions",
+    "UnitType",
+    "Name",
+    "ConversionFactor"
+   ],
+   "IfcRelDefinesByProperties": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "RelatedObjects",
+    "RelatingPropertyDefinition"
+   ],
+   "IfcElementQuantity": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "MethodOfMeasurement",
+    "Quantities"
+   ],
+   "IfcQuantityArea": [
+    "Name",
+    "Description",
+    "Unit",
+    "AreaValue"
+   ],
+   "IfcQuantityLength": [
+    "Name",
+    "Description",
+    "Unit",
+    "LengthValue"
+   ],
+   "IfcQuantityVolume": [
+    "Name",
+    "Description",
+    "Unit",
+    "VolumeValue"
+   ],
+   "IfcRelAggregates": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "RelatingObject",
+    "RelatedObjects"
+   ],
+   "IfcBuildingStorey": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "ObjectType",
+    "ObjectPlacement",
+    "Representation",
+    "LongName",
+    "CompositionType",
+    "Elevation"
+   ],
+   "IfcMappedItem": [
+    "MappingSource",
+    "MappingTarget"
+   ],
+   "IfcBooleanClippingResult": [
+    "Operator",
+    "FirstOperand",
+    "SecondOperand"
+   ]
+  },
+  "IFC4": {
+   "IfcProject": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "ObjectType",
+    "LongName",
+    "Phase",
+    "RepresentationContexts",
+    "UnitsInContext"
+   ],
+   "IfcSpace": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "ObjectType",
+    "ObjectPlacement",
+    "Representation",
+    "LongName",
+    "CompositionType",
+    "PredefinedType",
+    "ElevationWithFlooring"
+   ],
+   "IfcProductDefinitionShape": [
+    "Name",
+    "Description",
+    "Representations"
+   ],
+   "IfcShapeRepresentation": [
+    "ContextOfItems",
+    "RepresentationIdentifier",
+    "RepresentationType",
+    "Items"
+   ],
+   "IfcExtrudedAreaSolid": [
+    "SweptArea",
+    "Position",
+    "ExtrudedDirection",
+    "Depth"
+   ],
+   "IfcRectangleProfileDef": [
+    "ProfileType",
+    "ProfileName",
+    "Position",
+    "XDim",
+    "YDim"
+   ],
+   "IfcArbitraryClosedProfileDef": [
+    "ProfileType",
+    "ProfileName",
+    "OuterCurve"
+   ],
+   "IfcArbitraryProfileDefWithVoids": [
+    "ProfileType",
+    "ProfileName",
+    "OuterCurve",
+    "InnerCurves"
+   ],
+   "IfcPolyline": [
+    "Points"
+   ],
+   "IfcCartesianPoint": [
+    "Coordinates"
+   ],
+   "IfcDirection": [
+    "DirectionRatios"
+   ],
+   "IfcAxis2Placement3D": [
+    "Location",
+    "Axis",
+    "RefDirection"
+   ],
+   "IfcAxis2Placement2D": [
+    "Location",
+    "RefDirection"
+   ],
+   "IfcLocalPlacement": [
+    "PlacementRelTo",
+    "RelativePlacement"
+   ],
+   "IfcUnitAssignment": [
+    "Units"
+   ],
+   "IfcSIUnit": [
+    "Dimensions",
+    "UnitType",
+    "Prefix",
+    "Name"
+   ],
+   "IfcConversionBasedUnit": [
+    "Dimensions",
+    "UnitType",
+    "Name",
+    "ConversionFactor"
+   ],
+   "IfcRelDefinesByProperties": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "RelatedObjects",
+    "RelatingPropertyDefinition"
+   ],
+   "IfcElementQuantity": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "MethodOfMeasurement",
+    "Quantities"
+   ],
+   "IfcQuantityArea": [
+    "Name",
+    "Description",
+    "Unit",
+    "AreaValue",
+    "Formula"
+   ],
+   "IfcQuantityLength": [
+    "Name",
+    "Description",
+    "Unit",
+    "LengthValue",
+    "Formula"
+   ],
+   "IfcQuantityVolume": [
+    "Name",
+    "Description",
+    "Unit",
+    "VolumeValue",
+    "Formula"
+   ],
+   "IfcIndexedPolyCurve": [
+    "Points",
+    "Segments",
+    "SelfIntersect"
+   ],
+   "IfcCartesianPointList2D": [
+    "CoordList"
+   ],
+   "IfcRelAggregates": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "RelatingObject",
+    "RelatedObjects"
+   ],
+   "IfcBuildingStorey": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "ObjectType",
+    "ObjectPlacement",
+    "Representation",
+    "LongName",
+    "CompositionType",
+    "Elevation"
+   ],
+   "IfcMappedItem": [
+    "MappingSource",
+    "MappingTarget"
+   ],
+   "IfcBooleanClippingResult": [
+    "Operator",
+    "FirstOperand",
+    "SecondOperand"
+   ]
+  },
+  "IFC4X3_ADD2": {
+   "IfcProject": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "ObjectType",
+    "LongName",
+    "Phase",
+    "RepresentationContexts",
+    "UnitsInContext"
+   ],
+   "IfcSpace": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "ObjectType",
+    "ObjectPlacement",
+    "Representation",
+    "LongName",
+    "CompositionType",
+    "PredefinedType",
+    "ElevationWithFlooring"
+   ],
+   "IfcProductDefinitionShape": [
+    "Name",
+    "Description",
+    "Representations"
+   ],
+   "IfcShapeRepresentation": [
+    "ContextOfItems",
+    "RepresentationIdentifier",
+    "RepresentationType",
+    "Items"
+   ],
+   "IfcExtrudedAreaSolid": [
+    "SweptArea",
+    "Position",
+    "ExtrudedDirection",
+    "Depth"
+   ],
+   "IfcRectangleProfileDef": [
+    "ProfileType",
+    "ProfileName",
+    "Position",
+    "XDim",
+    "YDim"
+   ],
+   "IfcArbitraryClosedProfileDef": [
+    "ProfileType",
+    "ProfileName",
+    "OuterCurve"
+   ],
+   "IfcArbitraryProfileDefWithVoids": [
+    "ProfileType",
+    "ProfileName",
+    "OuterCurve",
+    "InnerCurves"
+   ],
+   "IfcPolyline": [
+    "Points"
+   ],
+   "IfcCartesianPoint": [
+    "Coordinates"
+   ],
+   "IfcDirection": [
+    "DirectionRatios"
+   ],
+   "IfcAxis2Placement3D": [
+    "Location",
+    "Axis",
+    "RefDirection"
+   ],
+   "IfcAxis2Placement2D": [
+    "Location",
+    "RefDirection"
+   ],
+   "IfcLocalPlacement": [
+    "PlacementRelTo",
+    "RelativePlacement"
+   ],
+   "IfcUnitAssignment": [
+    "Units"
+   ],
+   "IfcSIUnit": [
+    "Dimensions",
+    "UnitType",
+    "Prefix",
+    "Name"
+   ],
+   "IfcConversionBasedUnit": [
+    "Dimensions",
+    "UnitType",
+    "Name",
+    "ConversionFactor"
+   ],
+   "IfcRelDefinesByProperties": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "RelatedObjects",
+    "RelatingPropertyDefinition"
+   ],
+   "IfcElementQuantity": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "MethodOfMeasurement",
+    "Quantities"
+   ],
+   "IfcQuantityArea": [
+    "Name",
+    "Description",
+    "Unit",
+    "AreaValue",
+    "Formula"
+   ],
+   "IfcQuantityLength": [
+    "Name",
+    "Description",
+    "Unit",
+    "LengthValue",
+    "Formula"
+   ],
+   "IfcQuantityVolume": [
+    "Name",
+    "Description",
+    "Unit",
+    "VolumeValue",
+    "Formula"
+   ],
+   "IfcIndexedPolyCurve": [
+    "Points",
+    "Segments",
+    "SelfIntersect"
+   ],
+   "IfcCartesianPointList2D": [
+    "CoordList",
+    "TagList"
+   ],
+   "IfcRelAggregates": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "RelatingObject",
+    "RelatedObjects"
+   ],
+   "IfcBuildingStorey": [
+    "GlobalId",
+    "OwnerHistory",
+    "Name",
+    "Description",
+    "ObjectType",
+    "ObjectPlacement",
+    "Representation",
+    "LongName",
+    "CompositionType",
+    "Elevation"
+   ],
+   "IfcMappedItem": [
+    "MappingSource",
+    "MappingTarget"
+   ],
+   "IfcBooleanClippingResult": [
+    "Operator",
+    "FirstOperand",
+    "SecondOperand"
+   ]
+  }
+ }
+}

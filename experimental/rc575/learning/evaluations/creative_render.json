@@ -1,0 +1,80 @@
+{
+  "voice": "Microsoft David Desktop",
+  "duration_planned": 306,
+  "size": [
+    960,
+    540
+  ],
+  "fps": 15,
+  "render_seconds": 13.078,
+  "movie_sha256": "ab118e2002f0309738c8fafa9fd6c131b16f3d56586e17fd9867fb2b95e5e523",
+  "bytes": 4943161,
+  "scenes": [
+    {
+      "title": "Start with a traceable sample",
+      "start": 0,
+      "end": 51,
+      "image": "scene_01.png",
+      "image_sha256": "193071e8b3b4466332dca0fedca7aba61bafdb7e8674431c9e06bff3ffdbb728",
+      "narration_seconds": 31.8795,
+      "audio_sha256": "ecdcb666721a111078c084731ee8b83b729db7fe78156f90e31ea303aa51d6db",
+      "clip": "scene_01.mp4",
+      "audio": "scene_01.wav"
+    },
+    {
+      "title": "Separate readings from notes",
+      "start": 51,
+      "end": 102,
+      "image": "scene_02.png",
+      "image_sha256": "021a41a9a2d7d24f8a66b12a6ab3e46ca4612fbaad4911206a47ee2a540e57ff",
+      "narration_seconds": 32.9095,
+      "audio_sha256": "506df6f2a43bebd5e86ba4dbf784c00813eb0c2620efb9897f0040925b19d12b",
+      "clip": "scene_02.mp4",
+      "audio": "scene_02.wav"
+    },
+    {
+      "title": "Preserve the visible evidence",
+      "start": 102,
+      "end": 153,
+      "image": "scene_03.png",
+      "image_sha256": "8ec4c90bb499f57e4a663b49616d326c0e9f1a846af8a9d1be7929aa2c617a51",
+      "narration_seconds": 30.0295,
+      "audio_sha256": "8ae8e40d47403abafb1514191766b85a411602187ce1cb625430dd66ce50a77c",
+      "clip": "scene_03.mp4",
+      "audio": "scene_03.wav"
+    },
+    {
+      "title": "Calculate within the evidence",
+      "start": 153,
+      "end": 204,
+      "image": "scene_04.png",
+      "image_sha256": "4298aa8795f8c9a7910a8d16b579ab109524c3c2ccb03df5bcad359ffb034782",
+      "narration_seconds": 33.4245,
+      "audio_sha256": "96e2aca63f2268fb12668f8c809b307e2b4ed90dd8ce6483f66c17c2ca90594f",
+      "clip": "scene_04.mp4",
+      "audio": "scene_04.wav"
+    },
+    {
+      "title": "Review with a second reader",
+      "start": 204,
+      "end": 255,
+      "image": "scene_05.png",
+      "image_sha256": "38f8c94bd98d61cee7d75c5b010152cce72cc68bfcdd6b843e7728b7a12a7624",
+      "narration_seconds": 31.3795,
+      "audio_sha256": "f11fbef0876122715da9d63e2e163148ac1cefdbd85616139131f5f3ac227fd5",
+      "clip": "scene_05.mp4",
+      "audio": "scene_05.wav"
+    },
+    {
+      "title": "Archive a reproducible record",
+      "start": 255,
+      "end": 306,
+      "image": "scene_06.png",
+      "image_sha256": "e428f9ec64e538d320ab123c7987703e39b2f3301ce3cde1ac981b7df681eac6",
+      "narration_seconds": 31.7195,
+      "audio_sha256": "1c17fee60b8d016f1e0bd3e353d906f1ff09f06be7cd383b3309850841894ca1",
+      "clip": "scene_06.mp4",
+      "audio": "scene_06.wav"
+    }
+  ]
+}

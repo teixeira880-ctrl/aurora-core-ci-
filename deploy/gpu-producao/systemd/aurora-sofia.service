@@ -1,0 +1,11 @@
+[Unit]
+Description=Aurora voz Sofia (StyleTTS2) 127.0.0.1:8798
+After=network.target
+[Service]
+WorkingDirectory=/opt/aurora-sofia/StyleTTS2
+Environment=TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1 SOFIA_DIR=/opt/aurora-sofia/modelo PYTHONUNBUFFERED=1
+ExecStart=/opt/aurora-sofia/venv/bin/python /opt/aurora-sofia/servico_sofia.py
+Restart=always
+RestartSec=10
+[Install]
+WantedBy=multi-user.target

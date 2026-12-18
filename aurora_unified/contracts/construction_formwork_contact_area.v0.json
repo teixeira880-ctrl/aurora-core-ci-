@@ -1,0 +1,209 @@
+{
+ "status": "EXPERIMENTAL",
+ "wired": false,
+ "scopes": [
+  "calc"
+ ],
+ "engines": [],
+ "deterministic": true,
+ "licence": "proprietary (Aurora); stdlib only",
+ "tests": [
+  "aurora_unified/tests/test_omega_p3_engines.py"
+ ],
+ "contract_version": "0.1.0",
+ "capability": "construction.formwork.contact_area",
+ "label": "Formwork contact area of rectangular elements from dimensions and declared formed faces (no concrete volume, no design)",
+ "implementation": "aurora_unified/formwork.py:compute",
+ "validator": "aurora_unified/formwork.py:verify",
+ "input": {
+  "required": [
+   "elements"
+  ],
+  "properties": {
+   "elements": "[{id, a, b, h, count, formed {sides_along_a, sides_along_b, bottom, top}, side_height_reduction?, openings?, deduction_rule?, reveals?, source}]"
+  }
+ },
+ "output": {
+  "ok_true": [
+   "elements",
+   "total_contact_m2",
+   "evidence_basis",
+   "validation",
+   "limitations"
+  ]
+ },
+ "limitations": [
+  "rectangular elements only",
+  "contact area only"
+ ],
+ "family": "Aurora Engineering",
+ "node": "works.cofragens",
+ "risk_class": "measurement",
+ "input_schema": {
+  "type": "object",
+  "required": [
+   "elements"
+  ],
+  "$defs": {
+   "dec": {
+    "type": [
+     "string",
+     "integer"
+    ],
+    "pattern": "^[0-9]{1,9}(\\.[0-9]{1,6})?$",
+    "minimum": 0,
+    "description": "exact non-negative decimal written as a string with '.' as decimal mark, e.g. \"2.5\" (no comma, no unit inside)"
+   },
+   "length": {
+    "type": "object",
+    "required": [
+     "value",
+     "unit"
+    ],
+    "properties": {
+     "value": {
+      "$ref": "#/$defs/dec"
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "length unit: mm, cm, dm, m or km"
+     }
+    },
+    "description": "a length, e.g. {\"value\": \"2.6\", \"unit\": \"m\"}"
+   },
+   "count": {
+    "type": [
+     "integer",
+     "string"
+    ],
+    "pattern": "^[0-9]{1,6}$",
+    "minimum": 1,
+    "maximum": 1000,
+    "description": "whole number of identical items, 1..1000 (never 0)"
+   },
+   "source": {
+    "anyOf": [
+     {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string",
+        "description": "plan | document | site_measurement | user_measurement | manufacturer_datasheet | professional | user_estimate | model"
+       },
+       "reference": {
+        "type": "string",
+        "description": "where the value comes from (drawing, document, datasheet reference)"
+       }
+      },
+      "description": "where the values come from; omit it if the user gave no source"
+     },
+     {
+      "type": "string",
+      "minLength": 1,
+      "description": "plain text is accepted, but the values are then classed 'unverified'; prefer {kind, reference}"
+     }
+    ]
+   }
+  },
+  "properties": {
+   "elements": {
+    "type": "array",
+    "minItems": 1,
+    "maxItems": 500,
+    "items": {
+     "type": "object",
+     "required": [
+      "a",
+      "b",
+      "h",
+      "count",
+      "formed"
+     ],
+     "properties": {
+      "id": {
+       "type": [
+        "string",
+        "integer"
+       ],
+       "description": "your label for this item"
+      },
+      "a": {
+       "$ref": "#/$defs/length",
+       "description": "length a of the element (rectangular box a x b x h)"
+      },
+      "b": {
+       "$ref": "#/$defs/length"
+      },
+      "h": {
+       "$ref": "#/$defs/length"
+      },
+      "count": {
+       "$ref": "#/$defs/count"
+      },
+      "source": {
+       "$ref": "#/$defs/source"
+      },
+      "formed": {
+       "type": "object",
+       "required": [
+        "sides_along_a",
+        "sides_along_b",
+        "bottom",
+        "top"
+       ],
+       "description": "how many faces of each kind are formed (no face is assumed)",
+       "properties": {
+        "sides_along_a": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 2
+        },
+        "sides_along_b": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 2
+        },
+        "bottom": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1
+        },
+        "top": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1
+        }
+       }
+      },
+      "side_height_reduction": {
+       "type": "object",
+       "required": [
+        "value",
+        "unit"
+       ],
+       "properties": {
+        "value": {
+         "$ref": "#/$defs/dec"
+        },
+        "unit": {
+         "type": "string",
+         "minLength": 1
+        },
+        "source": {
+         "$ref": "#/$defs/source"
+        }
+       }
+      },
+      "openings": {
+       "type": "array"
+      },
+      "reveals": {
+       "type": "boolean"
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,352 @@
+{
+  "baseline_rc574e": {
+    "historical_report": "baseline/reports/rc574e_1796228447562284300.json",
+    "reproduction": "learning/evaluations/rc574e_1796228800900650100.json",
+    "unit_tests_reproduced": 10,
+    "replay_passed": 12,
+    "replay_total": 12,
+    "new_passed": 14,
+    "new_total": 14,
+    "archived_local_attempts_completed": 28,
+    "new_local_inference_calls_in_reproduction": 0,
+    "historical_307_unit_count_verified": false,
+    "ftcs_laboratory_passed": true
+  },
+  "rc575": {
+    "unit_tests_passed": 5,
+    "live_model": "qwen2.5-coder:7b",
+    "syntax_valid_drafts": 6,
+    "original_assertions": {
+      "passed": 4,
+      "total": 9
+    },
+    "reviewed_assertions": {
+      "passed": 4,
+      "total": 9
+    },
+    "functional_report": "learning/evaluations/rc575_functional.json"
+  },
+  "rc575a": {
+    "integration_tests_passed": 8,
+    "runtime": "Wasmtime 51.0.0, Python WASI 3.12.0",
+    "memory_limit_bytes": 67108864,
+    "fuel": 1000000000,
+    "output_limit_bytes_per_stream": 16384
+  },
+  "release_1_0_validated": false,
+  "rc575b": {
+    "status": "laboratory_gate_passed",
+    "public_diagnostic_retry": {
+      "passed": 0,
+      "total": 1
+    },
+    "repair": {
+      "passed": 0,
+      "total": 3
+    },
+    "fallback": {
+      "passed": 2,
+      "total": 3
+    },
+    "reports": [
+      "learning/evaluations/rc575b_repair.json",
+      "learning/evaluations/rc575b_regeneration.json",
+      "learning/evaluations/rc575b_fallback.json",
+      "learning/evaluations/rc575b_feedback.json",
+      "learning/evaluations/rc575b_new_contracts.json"
+    ],
+    "new_contracts": {
+      "passed": 0,
+      "total": 2
+    },
+    "regeneration": {
+      "passed": 0,
+      "total": 3
+    },
+    "structured_contracts": {
+      "variant": "both_retries_with_prior_source",
+      "total": 5,
+      "contract_tests_passed": 5,
+      "passed": 1,
+      "report": "learning/evaluations/rc575b_structured_contracts.json"
+    },
+    "fresh_retry": {
+      "total": 1,
+      "passed": 0,
+      "report": "learning/evaluations/rc575b_fresh_retry.json"
+    },
+    "symbolic_hybrid": {
+      "symbolic_regression_tests_passed": 4,
+      "scope": "curated benign finite-iterable contracts",
+      "passed": 5,
+      "total": 5,
+      "report": "learning/evaluations/rc575b_hybrid.json",
+      "symbolic_recoveries": 4,
+      "local_model_recoveries": 1
+    }
+  },
+  "rc576": {
+    "tests_passed": 5,
+    "skills_read_after_reopening": 5,
+    "status": "laboratory_gate_passed",
+    "assertions": 11,
+    "report": "learning/evaluations/rc576_skill_admission.json"
+  },
+  "rc577": {
+    "passed": 115,
+    "seed": 5772026,
+    "status": "exact_interpolant_validated",
+    "scope": "exact rational polynomial differentiation and integration, plus abstention",
+    "report": "learning/evaluations/rc577_exact_interpolant.json",
+    "total": 115,
+    "bounded": {
+      "total": 28,
+      "assumptions": "caller-provided upper bounds on absolute second derivative and measurement error",
+      "passed": 28,
+      "report": "learning/evaluations/rc577_bounded_science.json"
+    }
+  },
+  "rc58": {
+    "http_tests_passed": 8,
+    "bind": "IPv4 loopback",
+    "status": "local_laboratory_integration_passed",
+    "suite_total_passed": 39
+  },
+  "rc59": {
+    "status": "partial_local_api_benchmark",
+    "report": "learning/evaluations/rc59_api_smoke.json",
+    "seed": 5901,
+    "median_ms": 12.7622,
+    "passed": 43,
+    "p95_ms": 24.8781,
+    "total": 43,
+    "programming": {
+      "report": "learning/evaluations/rc59_programming/report.json",
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "cases_passed": 27,
+      "tasks_total": 3,
+      "scope": "standalone application functions",
+      "tasks_passed": 3,
+      "cases_total": 27,
+      "seed": 59111
+    },
+    "research": {
+      "report": "learning/evaluations/rc59_research.json",
+      "passed": 11,
+      "total": 11,
+      "scope": "local lexical retrieval, exact citations and abstention"
+    }
+  },
+  "agents": {
+    "demo": {
+      "report": "learning/evaluations/agent_cli_demo.json",
+      "restart_verified": true,
+      "committed_steps": 3
+    },
+    "suite_total_passed": 48,
+    "planner_initial": {
+      "report": "learning/evaluations/agent_planning_local.json",
+      "passed": 1,
+      "total": 3
+    },
+    "status": "local_read_only_executor",
+    "agent_tests_passed": 9,
+    "planner_typed": {
+      "report": "learning/evaluations/agent_planning_typed.json",
+      "passed": 3,
+      "total": 3
+    }
+  },
+  "multimodal": {
+    "csv": {
+      "report": "learning/evaluations/table_local.json",
+      "total": 15,
+      "passed": 15,
+      "exact": "rational arithmetic and physical row spans"
+    },
+    "total_unit_tests_passed": 70,
+    "ocr": {
+      "report": "learning/evaluations/ocr_local.json",
+      "total": 3,
+      "passed": 3,
+      "scope": "explicit text crops and blank abstention",
+      "engine": "tesseract v5.4.0.20240606"
+    },
+    "new_unit_tests_passed": 12,
+    "status": "local_synthetic_validation",
+    "vision_schema": {
+      "report": "learning/evaluations/vision_local/report.json",
+      "total": 5,
+      "passed": 1
+    },
+    "vision_text": {
+      "total": 5,
+      "passed": 5,
+      "report": "learning/evaluations/vision_local_text/report.json",
+      "model": "qwen3-vl:4b-instruct-q4_K_M",
+      "default": true
+    },
+    "pdf": {
+      "fixture": "learning/evaluations/pdf_fixture.pdf",
+      "scope": "native and scanned pages, page selection, citation provenance and abstention",
+      "total": 12,
+      "passed": 12,
+      "report": "learning/evaluations/pdf_with_citations.json"
+    },
+    "audio": {
+      "report": "learning/evaluations/audio_local.json",
+      "scope": "synthetic English PCM speech and silence",
+      "passed": 4,
+      "total": 4
+    },
+    "video_frame": {
+      "report": "learning/evaluations/video_frame_local.json",
+      "scope": "single selected timestamp in generated MP4",
+      "passed": 1,
+      "total": 1
+    }
+  },
+  "creative": {
+    "ffmpeg_gpl_enabled": true,
+    "audio_seconds": 306.005,
+    "video_seconds": 306.0,
+    "manifest": "learning/evaluations/creative_render.json",
+    "render_seconds": 13.078,
+    "spec": "learning/evaluations/creative_storyboard.json",
+    "decoded_checks_passed": 4,
+    "scenes": 6,
+    "status": "local_storyboard_render_validated",
+    "voice": "Microsoft David Desktop en-US",
+    "commercial_distribution_validated": false,
+    "report": "learning/evaluations/creative_video_aligned.json"
+  },
+  "advanced_programming": {
+    "guarded_initial": {
+      "total": 15,
+      "report": "learning/evaluations/lending_initial_guarded.json",
+      "passed": 8
+    },
+    "focused_structured_retry": {
+      "status": "syntax_rejected",
+      "report": "learning/evaluations/lending_focused/generation.json"
+    },
+    "coder_retry": {
+      "status": "timeout",
+      "report": "learning/evaluations/lending_repaired/generation.json"
+    },
+    "host_tests_passed": 6,
+    "suite_tests_passed": 76,
+    "initial": {
+      "total": 15,
+      "report": "learning/evaluations/lending_initial.json",
+      "passed": 4
+    },
+    "status": "http_sqlite_wasi_lab",
+    "initial_workload": {
+      "planned": 48,
+      "executed": 5,
+      "passed": 4,
+      "report": "learning/evaluations/lending_workload_initial.json"
+    },
+    "focused_plain_retry": {
+      "report": "learning/evaluations/lending_plain/generation.json",
+      "status": "syntax_rejected"
+    },
+    "hybrid_model_retry": {
+      "passed": 3,
+      "total": 15,
+      "report": "learning/evaluations/lending_hybrid.json",
+      "workload_report": "learning/evaluations/lending_workload_hybrid.json",
+      "workload_executed": 2,
+      "workload_passed": 1
+    },
+    "reviewed_reference": {
+      "passed": 15,
+      "total": 15,
+      "report": "learning/evaluations/lending_reviewed.json",
+      "workload_report": "learning/evaluations/lending_workload_reviewed.json",
+      "workload_total": 48,
+      "workload_passed": 48,
+      "autonomous_acceptance": false
+    }
+  },
+  "studio": {
+    "report": "learning/evaluations/studio_browser.json",
+    "suite_tests_passed": 76,
+    "status": "local_browser_prototype",
+    "surface": [
+      "equipment lending",
+      "exact science",
+      "local research",
+      "validated skill memory"
+    ],
+    "browser_checks_passed": 8,
+    "operators": {
+      "backup": {
+        "passed": 11,
+        "total": 11,
+        "report": "learning/evaluations/workspace_backup_operator.json"
+      },
+      "suite_tests_passed": 82,
+      "browser": {
+        "passed": 14,
+        "inference": "controlled fixture",
+        "report": "learning/evaluations/studio_operators_browser.json"
+      },
+      "live": {
+        "passed": 4,
+        "inference": "Ollama local",
+        "total": 4,
+        "report": "learning/evaluations/studio_tools_live.json"
+      }
+    }
+  },
+  "infrastructure": {
+    "studio_identity": {
+      "browser_checks_passed": 11,
+      "previous_mode_browser_checks_passed": 8,
+      "report": "learning/evaluations/studio_identity_browser.json",
+      "life_cycle_tests_passed": 3
+    },
+    "workspace_backup": {
+      "passed": 8,
+      "scope": "SQLite lending and skills, with credential registry excluded",
+      "report": "learning/evaluations/workspace_backup.json",
+      "total": 8
+    },
+    "status": "local_identity_and_workspace_recovery",
+    "suite_tests_passed": 79
+  },
+  "kaggle_lab": {
+    "status": "implemented_execution_blocked_by_provider_terms",
+    "date": "2026-12-04",
+    "base_commit": "ac6ce63eefdf0bcf00bd31aa73980d66454ba0aa",
+    "report": "../../research/kaggle_lab/validation.json",
+    "host_control_tests_passed": 15,
+    "host_control_tests_total": 15,
+    "concrete_engine_fraction_comparisons": 36,
+    "synthetic_examples": {"train": 200, "dev": 24, "test": 12},
+    "cuda_training_tested": false,
+    "baseline_model_score": null,
+    "trained_model_score": null,
+    "real_checkpoint_resume_tested": false,
+    "external_engineering_review": false,
+    "production_ready": false
+  },
+  "multiagent_v1": {
+    "status": "controlled_lab_pass_live_pending",
+    "new_tests": 15,
+    "regression_tests": 15,
+    "passed": 30,
+    "total": 30,
+    "controlled_harness": {
+      "passed": 4,
+      "total": 4,
+      "model_calls": 8
+    },
+    "report": "learning/evaluations/multiagent_controlled_v1.json",
+    "live_inference_tested": false,
+    "browser_status": "blocked_in_external_environment",
+    "production_ready": false
+  }
+}

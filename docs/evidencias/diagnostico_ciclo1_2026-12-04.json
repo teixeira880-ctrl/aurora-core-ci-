@@ -1,0 +1,2386 @@
+{
+ "results": [
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N01",
+   "area": "Estática",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 48140,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Vamos analisar a viga **simplesmente apoiada** de **8 m de vão**, com **carga uniforme** de **12 kN/m**.\n\n---\n\n### **1. Dados do problema**\n\n- Vão \\( L = 8 \\) m  \n- Carga uniforme \\( q = 12 \\) kN/m  \n- Tipo de viga: simplesmente apoiada (apoiada nos dois extremos)\n\n---\n\n### **2. Reações nas extremidades**\n\nPara uma viga simplesmente apoiada com carga uniforme distribuída, as reações nas extremidades são iguais e dão a metade da carga total.\n\n**Carga total**:\n\\[\nW = q \\times L = 12 \\, \\text{kN/m} \\times 8 \\, \\text{m} = 96 \\, \\text{kN}\n\\]\n\nAs reações em cada apoio (A e B) são:\n\\[\nR_A = R_B = \\frac{W}{2} = \\frac{96}{2} = 48 \\, \\text{kN}\n\\]\n\n✅ **Reações: \\( R_A = 48 \\, \\text{kN} \\), \\( R_B = 48 \\, \\text{kN} \\)**\n\n---\n\n### **3. Momento fletor máximo**\n\nEm uma viga simplesmente apoiada com carga uniforme, o **momento fletor máximo** ocorre no **ponto central** (a metade do vão).\n\nA fórmula do momento fletor máximo em uma viga simplesmente apoiada com carga uniforme é:\n\n\\[\nM_{\\text{max}} = \\frac{q L^2}{8}\n\\]\n\nSubstituindo os valores:\n\n\\[\nM_{\\text{max}} = \\frac{12 \\times 8^2}{8} = \\frac{12 \\times  64}{8} = \\frac{768}{8} = 96 \\, \\text{kN·m}\n\\]\n\n✅ **Momento fletor máximo: \\( 96 \\, \\text{kN·m} \\)**\n\n---\n\n### ✅ Resumo final:\n\n- **Reações nos apoios**: \\( R_A = 48 \\, \\text{kN} \\), \\( R"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N01",
+   "area": "Estática",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009",
+    "ac-ku-0010"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54452,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "AC-KU-0009 [AURORA CONSTRUCTION | Engenharia civil | Estática | Geral]\n\nViga simplesmente apoiada: reações, momento fletor máximo e flecha: Carga uniforme q no vão L: R = qL/2; Mmax = qL²/8 a meio vão; flecha a meio vão δ = 5qL⁴/(384EI). Carga pontual P a meio vão: R = P/2; Mmax = PL/4; δ = PL³/(48EI).\n\nMétodo: Identificar o tipo de carga; calcular reações por equilíbrio; aplicar a expressão de Mmax; converter unidades (kN, m, kN·m; E em kN/m² e I em m⁴ para δ em m).\n\nFórmulas: R = qL/2; Mmax = qL²/8; δ = 5qL⁴/(384EI); R = P/2; Mmax = PL/4; δ = PL³/(48EI)\n\nLimitações: Não inclui peso próprio salvo se incluído em q.\n\n---\n\nDado:  \nVão L = 8 m  \nCarga uniforme q = 12 kN/m\n\nAplicando a fórmula de reação:  \nR = qL / 2 = (12 kN/m) × (8 m) / 2 = 96 kN / 2 = **48 kN**\n\nAplicando a fórmula do momento fletor máximo:  \nMmax = qL² / 8 = (12 kN/m) × (8 m)² / 8 = 12 × 64 / 8 = 768 / 8 = **96 kN·m**\n\n---\n\n**Resposta:**  \n- Reações em cada apoio: **48 kN**  \n- Momento fletor máximo: **96 kN·m** (ocorre a meio vão)"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N02",
+   "area": "Estática",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42984,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Vamos analisar a viga em consola com 3 m de comprimento, com duas cargas:\n\n- Uma **carga concentrada de 8 kN** na **ponta** (ou seja, no extremo livre da viga);\n- Uma **carga uniforme de 5 kN/m** distribuída ao longo da viga (provavelmente ao longo da parte da viga que está emcastrada ou ao longo do comprimento total, mas como é uma viga em consola, vamos assumir que a carga uniforme atua ao longo da viga de 3 m).\n\nA pergunta é: **qual o esforço transverso e o momento fletor no encastramento?**\n\n---\n\n### 1. **Esquema da viga**\n\n- Viga em consola: fixa em um extremo (encastramento), com 3 m de comprimento.\n- Carga concentrada de 8 kN na ponta (extremo livre).\n- Carga uniforme de 5 kN/m ao longo da viga (provavelmente ao longo dos 3 m).\n\n> Ainda que não seja especificado, assumimos que a carga uniforme atua ao longo da viga de 3 m, e a carga concentrada está na ponta (3 m do encastramento).\n\n---\n\n### 2. **Cálculo de reações no encastramento**\n\nNo encastramento, a viga tem duas componentes de reação:\n\n- **Força vertical (V)** – esforço transverso\n- **Momento fletor (M)** – momento no encastramento\n\nVamos calcular essas reações.\n\n---\n\n#### Passo 1: Carga total da carga uniforme\n\nCarga uniforme: \\( q = 5 \\, \\text{kN/m} \\)\n\nComprimento: \\( L = 3 \\, \\text{m} \\)\n\nTotal da carga uniforme:  \n\\[\nQ_{\\text{uniforme}} = q \\times L = 5 \\times 3 = 15 \\, \\text{kN}\n\\]\n\nA carga uniforme atua no centro de gravidade, ou seja, no ponto médio da viga (1,5 m do encastramento).\n\n---\n\n#### Passo 2: Carga concentr"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N02",
+   "area": "Estática",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0010",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43188,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "AC-KU-0010 [AURORA CONSTRUCTION | Engenharia civil | Estática | Geral]  \nConsola (viga em balanço) encastrada: esforço transverso e momento no encastramento: Consola de comprimento L com carga pontual P na extremidade livre e carga uniforme q: V = P + qL; M = P·L + q·L²/2 no encastramento.  \n\nDados:  \n- Comprimento da consola L = 3 m  \n- Carga pontual P = 8 kN  \n- Carga uniforme q = 5 kN/m  \n\nAplicando as fórmulas:  \n- Esforço transverso no encastramento:  \n  V = P + q·L = 8 + 5·3 = 8 + 15 = **23 kN**  \n\n- Momento fletor no encastramento:  \n  M = P·L + q·L²/2 = 8·3 + 5·(3)²/2 = 24 + 5·9/2 = 24 + 45/2 = 24 + 22.5 = **46.5 kN·m**  \n\n**Resposta:**  \nEsforço transverso no encastramento: **23 kN**  \nMomento fletor no encastramento: **46.5 kN·m**"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N03",
+   "area": "Resistência dos materiais",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42859,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para determinar a **tensão normal máxima** numa viga com secção retangular, usamos a fórmula da tensão normal devido ao momento fletor:\n\n\\[\n\\sigma_{\\text{max}} = \\frac{M \\cdot c}{I}\n\\]\n\nOnde:\n\n- \\( \\sigma_{\\text{max}} \\) é a tensão normal máxima (em MPa ou Pa),\n- \\( M \\) é o momento fletor (em N·m),\n- \\( c \\) é a distância do eixo neutro até a fibra mais distante (em metros),\n- \\( I \\) é o momento de inércia da secção (em m⁴).\n\n---\n\n### Dados:\n\n- Secção retangular: \\( b = 0,25 \\, \\text{m} \\), \\( h = 0,60 \\, \\text{m} \\)\n- Momento fletor: \\( M = 90 \\, \\text{kN·m} = 90 \\times 10^3 \\, \\text{N·m} \\)\n\n---\n\n### 1. Cálculo do momento de inércia \\( I \\)\n\nPara uma secção retangular:\n\n\\[\nI = \\frac{b \\cdot h^3}{12}\n\\]\n\n\\[\nI = \\frac{0,25 \\cdot (0,60)^3}{12} = \\frac{0,25 \\cdot 0,216}{12} = \\frac{0,054}{12} = 0,0045 \\, \\text{m}^4\n\\]\n\n---\n\n### 2. Cálculo da distância \\( c \\)\n\nO eixo neutro está no centro da secção. A fibra mais distante está a uma distância:\n\n\\[\nc = \\frac{h}{2} = \\frac{0,60}{2} = 0,30 \\, \\text{m}\n\\]\n\n---\n\n### 3. Cálculo da tensão máxima\n\n\\[\n\\sigma_{\\text{max}} = \\frac{M \\cdot c}{I} = \\frac{90 \\times 10^3 \\cdot 0,30}{0,0045}\n\\]\n\n\\[\n\\sigma_{\\text{max}} = \\"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N03",
+   "area": "Resistência dos materiais",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0011"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 30389,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Secção retangular: b = 0,25 m; h = 0,60 m  \nMomento fletor: M = 90 kN·m  \n\nCalculamos o módulo de resistência (W):  \nW = b · h² / 6  \nW = 0,25 · (0,60)² / 6  \nW = 0,25 · 0,36 / 6  \nW = 0,09 / 6  \nW = 0,015 m³  \n\nTensão normal máxima de flexão:  \nσmax = M / W  \n\nM em kN·m = 90  \nW em m³ = 0,015  \n\nσmax = 90 / 0,015 = 6000 kN/m²  \n\nConvertendo para MPa (dividir por 1000):  \nσmax = 6000 / 1000 = 6 MPa  \n\n**Resposta: 6 MPa**  \n\nFonte: AC-KU-0011 [AURORA CONSTRUCTION | Engenharia civil | Resistência dos materiais | Geral]"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N04",
+   "area": "Resistência dos materiais",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43125,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Vamos calcular a **flecha máxima** de uma **viga metálica simplesmente apoiada** com:\n\n- Comprimento total: \\( L = 6 \\, \\text{m} \\)\n- Carga pontual: \\( P = 30 \\, \\text{kN} \\)\n- Aplicada a **meio vão** (ou seja, em \\( x = 3 \\, \\text{m} \\))\n- Módulo de elasticidade: \\( E = 210 \\, \\text{GPa} = 210 \\times 10^9 \\, \\text{Pa} \\)\n- Inércia de inércia: \\( I = 8356 \\, \\text{cm}^4 = 8356 \\times  10^{-8} \\, \\text{m}^4 = 8.356 \\times 10^{-4} \\, \\text{m}^4 \\)\n\n---\n\n### Passo 1: Fórmula da flecha máxima\n\nPara uma viga simplesmente apoiada com carga pontual aplicada no meio do vão, a **flecha máxima** ocorre no ponto de aplicação da carga (meio vão), e a fórmula é:\n\n\\[\n\\delta_{\\text{max}} = \\frac{P L^2}{8 E I}\n\\]\n\n> **Observação**: Esta fórmula é válida quando a carga pontual está aplicada no meio do vão (a 3 m de cada apoio), e a viga é de seção constante.\n\n---\n\n### Passo 2: Substituir os valores\n\n- \\( P = 30 \\, \\text{kN} = 30 \\times 10^3 \\, \\text{N} \\)\n- \\( L = 6 \\, \\text{m} \\)\n- \\( E = 210 \\times 10^9 \\, \\text{Pa} \\)\n- \\( I = 8.356 \\times 10^{-4} \\, \\text{m}^4 \\)\n\n\\[\n\\delta_{\\text{max}} = \\frac{(30 \\times 10^3) \\times (6)^2}{8 \\times (210 \\times 10^9"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N04",
+   "area": "Resistência dos materiais",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 48297,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Flecha máxima da viga metálica simplesmente apoiada de 6 m com carga pontual de 30 kN a meio vão, E = 210 GPa e I = 8356 cm⁴.\n\n**Dados:**\n- Vão L = 6 m\n- Carga pontual P = 30 kN\n- Carga aplicada a meio vão → simétrica\n- Módulo de elasticidade E = 210 GPa = 210 × 10⁹ kN/m²\n- Inércia I = 8356 cm⁴ = 8356 × 10⁻⁸ m⁴ = 8.356 × 10⁻⁴ m⁴\n\n**Fórmula da flecha a meio vão para carga pontual no meio do vão:**\n\nδ = P L³ / (48 E I)\n\n**Substituindo os valores:**\n\nδ = (30 × 6³) / (48 × 210 × 10⁹ × 8.356 × 10⁻⁴)\n\nCalculamos passo a passo:\n\n1. 6³ = 216  \n2. 30 × 216 = 6480  \n3. 48 × 210 × 10⁹ = 48 × 210 = 10080 → 10080 × 10⁹ = 1.008 × 10¹³  \n4. 1.008 × 10¹³ × 8.356 × 10⁻⁴ = 1.008 × 8.356 × 10⁹ = 8.418 × 10⁹ (aproximadamente)\n\nAgora:\n\nδ = 6480 / (8.418 × 10⁹) ≈ 7.698 × 10⁻⁷ m\n\nConvertendo para milímetros:\n\n7.698 × 10⁻⁷ m = 0.0007698 m = **0.7698 mm**\n\n**Resultado final:**\n\n**A flecha máxima é de "
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N05",
+   "area": "Betão armado",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43577,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Vamos calcular a **área de armadura de tração** (A_s) necessária para uma secção retangular de betão com momento de cálculo \\( M_{\\text{cal}} = 150 \\, \\text{kN}\\cdot\\text{m} \\), utilizando os **critérios do Eurocódigo 2 (EN 1992-1-1)**.\n\n---\n\n### **Dados fornecidos:**\n\n- Secção retangular:  \n  \\( b = 0,25 \\, \\text{m} \\) (lado menor)  \n  \\( d = 0,50 \\, \\text{m} \\) (altura útil)\n\n- Betão: C30/37  \n  → \\( f_{ck} = 30 \\, \\text{MPa} \\)\n\n- Aço: A500  \n  → \\( f_{yk} = 500 \\, \\text{MPa} \\)\n\n- Momento de cálculo: \\( M_{\\text{cal}} = 150 \\, \\text{kN}\\cdot\\text{m} = 150 \\times 10^3 \\, \\text{N}\\cdot\\text{m} \\)\n\n---\n\n### **1. Determinação das características do betão e do aço**\n\n#### **Betão C30/37:**\n- \\( f_{ck} = 30 \\, \\text{MPa} \\)\n- \\( f_{ck} \\) é usado para calcular o valor de \\( f_{cd} \\) (resistência de cálculo do betão):\n  \\[\n  f_{cd} = \\frac{f_{ck}}{\\gamma_c} = \\frac{30}{1,5} = 20 \\, \\text{MPa}\n  \\]\n  (γ_c = 1,5 para betão)\n\n#### **Aço A500:**\n- \\( f_{yk} = 500 \\, \\text{MPa} \\)\n- \\( f_{yd} = \\frac{500}{1,15} \\approx 434,8 \\, \\text{MPa} \\)\n  (γ_s = 1,15 para aço)\n\n---\n\n### **2. Cálculo da resistência do bet"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N05",
+   "area": "Betão armado",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42328,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Vamos calcular a **área de armadura de tração** (A_s) necessária para uma secção retangular de betão com momento de cálculo \\( M_{\\text{cal}} = 150 \\, \\text{kN}\\cdot\\text{m} \\), utilizando os **critérios do Eurocódigo 2 (EN 1992-1-1)**.\n\n---\n\n### **Dados do problema:**\n\n- Secção retangular:  \n  - Largura \\( b = 0,25 \\, \\text{m} \\)  \n  - Altura \\( d = 0,50 \\, \\text{m} \\) (distância do eixo da secção até o centro de gravidade da armadura)\n\n- Betão: C30/37  \n  → \\( f_{ck} = 30 \\, \\text{MPa} \\)\n\n- Aço: A500  \n  → \\( f_{yk} = 500 \\, \\text{MPa} \\)\n\n- Momento de cálculo: \\( M_{\\text{cal}} = 150 \\, \\text{kN}\\cdot\\text{m} = 150 \\times 10^3 \\, \\text{N}\\cdot\\text{m} \\)\n\n---\n\n### **1. Determinação das características do betão e do aço**\n\n#### **Betão C30/37:**\n- \\( f_{ck} = 30 \\, \\text{MPa} \\)\n- \\( f_{ck} \\) é usado para calcular \\( f_{cd} \\) (resistência de cálculo do betão):\n\n\\[\nf_{cd} = \\frac{f_{ck}}{\\gamma_c} = \\frac{30}{1,50} = 20 \\, \\text{MPa}\n\\]\n\n> \\( \\gamma_c = 1,50 \\) é o coeficiente de segurança para betão.\n\n#### **Aço A500:**\n- \\( f_{yk} = 500 \\, \\text{MPa} \\)\n- \\( f_{yd} = \\frac{500}{1,15} \\approx 434,8 \\, \\text{MPa} \\)\n\n> \\( \\gamma_s"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N06",
+   "area": "Estruturas metálicas",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43344,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para determinar a **resistência plástica à tração** de um tirante em aço S355, vamos seguir os passos com base nas normas de projectação de estruturas, como a **EN 1993-1-1 (Eurocode 3)**.\n\n---\n\n### Dados fornecidos:\n\n- **Aço**: S355 (aço estrutural com resistência de fluxo \\( f_y = 355 \\, \\text{MPa} \\))\n- **Área bruta**: \\( A_g = 53,8 \\, \\text{cm}^2 = 5380 \\, \\text{mm}^2 \\)\n- **Gama de forma (γ_M0)**: \\( \\gamma_{M0} = 1,0 \\)\n\n---\n\n### Resistência plástica à tração\n\nA **resistência plástica à tração** (ou **capacidade plástica**) é dada pela fórmula:\n\n\\[\nR_{p} = \\gamma_{M0} \\cdot A_g \\cdot f_y\n\\]\n\nOnde:\n\n- \\( f_y \\) = resistência de fluxo do aço (para S355, \\( f_y = 355 \\, \\text{MPa} \\))\n- \\( A_g \\) = área bruta da seção transversal\n- \\( \\gamma_{M0} \\) = coeficiente de segurança para a resistência plástica (em geral, 1,0 para ações de tração)\n\n---\n\n### Cálculo:\n\n\\[\nR_p = 1,0 \\cdot 5380 \\, \\text{mm}^2 \\cdot 355 \\, \\text{MPa}\n\\]\n\n\\[\nR_p = 5380 \\times 355 = 1,909.900 \\, \\text{N}\n\\]\n\nMas atenção: **MPa = N/mm²**, então:\n\n\\[\nR_p = 5380 \\times 355 = 1.909.900 \\, \\text{N}\n\\]\n\nOu em **kN**:\n\n\\\n\n\\[\nR_p = \\frac{1.909.900}{1000} = 19"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N06",
+   "area": "Estruturas metálicas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0013"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 33233,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Resistência plástica à tração de barra de aço:  \nN_pl,Rd = A · f_y / γ_M0  \n\nDado:  \n- Área bruta A = 53,8 cm² = 53,8 × 100 mm² = 5380 mm²  \n- f_y = resistência de fluxo do aço S355 = 355 MPa = 355 N/mm²  \n- γ_M0 = 1,0  \n\nAplicando a fórmula:  \nN_pl,Rd = (5380 mm²) × (355 N/mm²) / 1,0  \nN_pl,Rd = 1.910.900 N  \n\nConvertendo para kN:  \n1.910.900 N / 1000 = 1910,9 kN  \n\n**Resposta:**  \nA resistência plástica à tração é **1910,9 kN**.  \n\nFonte: EN 1993-1-1, 6.2.3 (—). Versão: EN 1993-1-1:2005. Estado: VALIDADO POR CÁLCULO (dedução de mecânica clássica). Proposto em 2026-12-04."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N07",
+   "area": "Estruturas de madeira",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43000,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular o valor de cálculo da resistência à flexão \\( f_{m,d} \\) de uma viga de madeira, usamos a seguinte fórmula:\n\n\\[\nf_{m,d} = \\frac{f_{m,k}}{\\gamma_M}\n\\]\n\nOnde:\n\n- \\( f_{m,k} \\) é a resistência à flexão característica da madeira (valor de projeto, em MPa),\n- \\( \\gamma_M \\) é o coeficiente de segurança para a resistência à flexão (fator de segurança),\n- \\( f_{m,d} \\) é a resistência à flexão de cálculo (valor de projeto).\n\nNo enunciado, é dada a informação:\n\n- \\( k_{\\text{mod}} = 0,6 \\) → este é o **fator de modulação**, que corrige a resistência à flexão para a madeira comum (C24), e é usado para obter a resistência característica \\( f_{m,k} \\).\n- \\( \\gamma_M = 1,3 \\) → fator de segurança para a resistência à flexão.\n\n---\n\n### Passo 1: Determinar \\( f_{m,k} \\) para a madeira C24\n\nA designação **C24** indica que a madeira tem uma resistência característica à compressão paralela ao eixo de \\( f_{c,k} = 24 \\, \\text{MPa} \\). No entanto, para a **resistência à flexão**, a resistência característica \\( f_{m,k} \\) é geralmente dada por:\n\n\\[\nf_{m,k} = k_{\\text{mod}} \\times f_{c,k}\n\\]\n\nMas **isso não é correto**. Na verdade, para madeira estrutural, a resistência à flexão \\( f_{m,k} \\) é **dada diretamente** para cada classe de madeira (como C24), e o fator \\( k_{\\text{mod}} \\) é usado para **corrigir** a resistência à flexão com base na classe de madeira.\n\nNa prática, para madeira de classe C24, a resistência à flexão característica \\( f_{m,k} \\) é **padrão** e geralmente é:\n\n\\[\nf_{m"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N07",
+   "area": "Estruturas de madeira",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0014"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38625,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Classe de resistência C24 (EN 338:2016) — resistência à flexão: f_m,k = 24 N/mm² (5.º percentil).  \n\nDado:  \nk_mod = 0,6  \nγ_M = 1,3  \n\nFórmula:  \nf_m,d = k_mod × f_m,k / γ_M  \n\nCálculo:  \nf_m,d = 0,6 × 24 / 1,3  \nf_m,d = 14,4 / 1,3  \nf_m,d = 11,0769 N/mm²  \n\nResultado:  \n**f_m,d = 11,08 N/mm²** (arredondado às centésimas)  \n\nFonte: EN 338:2016, tabela 1 (implementação blueprints) e repositório Napier (https://blueprints.readthedocs.io/en/stable/API%20reference/codes/eurocode/en_338_2016/chapter_5_classification_of_structural_timber/table_1/). Versão: EN 338:2016. Estado: VALIDADO (f_m,k); restantes propriedades a confirmar. Proposto em 2026-12-04."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N08",
+   "area": "Fundações",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 47125,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Para determinar as **tensões máximas e mínimas no terreno** devido à aplicação de uma **carga axial** e um **momento fletor**, vamos analisar o problema com base na **distribuição de tensões no solo** causada por uma **sapata retangular**.\n\n---\n\n### **Dados do problema:**\n\n- Dimensões da sapata: \\(2,4 \\, \\text{m} \\times 2,4 \\, \\text{m}\\)\n- Carga axial: \\(P = 900 \\, \\text{kN}\\)\n- Momento fletor: \\(M = 120 \\, \\text{kN}\\cdot\\text{m}\\)\n- Sem peso próprio (não consideramos o peso da sapata)\n\n---\n\n### **Objetivo:**\n\nDeterminar as **tensões máximas e mínimas no terreno** (ou seja, a pressão no solo) devido à combinação de carga axial e momento.\n\n---\n\n### **1. Pressão média no solo (devido à carga axial)**\n\nA pressão média é dada por:\n\n\\[\np_{\\text{média}} = \\frac{P}{A}\n\\]\n\nOnde:\n\n- \\(P = 900 \\, \\text{kN}\\)\n- \\(A = 2,4 \\times 2,4 = 5,76 \\, \\text{m}^2\\)\n\n\\[\np_{\\text{média}} = \\frac{900}{5,76} \\approx 156,25 \\, \\text{kN/m}^2\n\\]\n\n---\n\n### **2. Efeito do momento fletor**\n\nO momento \\(M = 120 \\, \\text{kN}\\cdot\\text{m}\\) provoca uma **distribuição não uniforme** da pressão no solo, com **tensões máximas e mínimas** ao longo da base da sapata.\n\nA distribuição de pressão devida a um momento fletor em uma sapata retangular é dada por:\n\n\\[\np(x,y) = p_{\\text{média}} + \\frac{M}{b} \\cdot \\left( \\frac{y}{h} \\right) \\quad \\text{(para eixos coordenados adequados)}\n"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N08",
+   "area": "Fundações",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 31890,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "As notas fornecidas referem-se à **estática de vigas**, incluindo reações, momento fletor máximo e flecha para cargas uniformes e pontuais.  \n\nA **sapata** é um elemento de fundação, e a análise das **tensões no terreno** envolve **pressão de fundação**, não a análise de vigas ou momentos fletores como em vigas simplesmente apoiadas.\n\nAs fórmulas apresentadas no conhecimento validado (AC-KU-0009) são aplicáveis a **vigas**, não a **sapatas de fundação**.\n\nPortanto, **as notas não contêm informação válida sobre tensões no terreno de uma sapata**, nem sobre a distribuição de pressão em fundações, nem sobre cálculo de tensões máximas e mínimas no solo.\n\n---\n\n**Conclusão:**  \nAs notas fornecidas **não permitem calcular as tensões máxima e mínima no terreno** para uma sapata de 2,4 m x 2,4 m com carga axial de 900 kN e momento de 120 kN·m.\n\n**Resposta:**  \nNão é possível responder com base nas notas fornecidas, pois elas tratam de **vigas em estática**, não de **fundações ou tensões no terreno**."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N09",
+   "area": "Geotecnia",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 49452,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Vamos resolver o problema de **cálculo do impulso ativo de Rankine** em um muro de arraste com **aterro não coesivo**, com os seguintes dados:\n\n---\n\n### **Dados do problema:**\n\n- Altura do muro: \\( H = 6 \\) m  \n- Carga do aterro (peso específico): \\( \\gamma = 20 \\) kN/m³  \n- Ângulo de atrito interno: \\( \\phi = 32^\\circ \\)  \n- Paramento vertical e liso  \n- Superfície de deslizamento horizontal (superfície de ruptura horizontal)  \n- Usar **impulso ativo de Rankine**  \n- Determinar **o valor do impulso ativo** e **o ponto de aplicação**\n\n---\n\n## **1. Impulso Ativo de Rankine**\n\nA fórmula do impulso ativo de Rankine é:\n\n\\[\nP_a = \\frac{1}{2} \\gamma H^2 K_a\n\\]\n\nOnde:\n\n- \\( \\gamma \\) = peso específico do aterro (20 kN/m³)  \n- \\( H \\) = altura do muro (6 m)  \n- \\( K_a \\) = coeficiente de pressão ativa de Rankine\n\n---\n\n### **2. Cálculo do coeficiente \\( K_a \\)**\n\nA fórmula de Rankine para o coeficiente ativo é:\n\n\\[\nK_a = \\tan^2\\left(45^\\circ - \\frac{\\phi}{2}\\right)\n\\]\n\nSubstituindo \\( \\phi = 32^\\circ \\):\n\n\\[\nK_a = \\tan^2\\left(45^\\circ - \\frac{32^\\circ}{2}\\right) = \\tan^2\\left(45^\\circ - 16^\\circ\\right) = \\tan^2(29^\\circ)\n\\]\n\nCalculando:\n\n\\[\n\\tan(29^\\circ) \\approx 0.5592\n\\]\n\n\\[\nK_a = (0.5592)^2 \\approx 0.3127\n\\]\n\n---\n\n### **3. Cálculo do impulso ativo \\( P_a \\)**\n\n\\[\nP_a = \\frac{1}{2} \\"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N09",
+   "area": "Geotecnia",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0006"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44530,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Ka = tan²(45° − φ/2)  \nPa = ½·Ka·γ·H²  \nz = H/3 (da base)\n\nDados:  \nH = 6 m  \nγ = 20 kN/m³  \nφ = 32°  \nParamento vertical liso, superfície horizontal → condições de Rankine clássico\n\n1. Calcular Ka:  \nKa = tan²(45° − 32°/2)  \nKa = tan²(45° − 16°)  \nKa = tan²(29°)  \nKa ≈ (0,5592)²  \nKa ≈ 0,3127\n\n2. Calcular Pa:  \nPa = ½ · Ka · γ · H²  \nPa = 0,5 · 0,3127 · 20 · 6²  \nPa = 0,5 · 0,3127 · 20 · 36  \nPa = 0,5 · 0,3127 · 720  \nPa = 0,15635 · 720  \nPa ≈ 112,67 kN/m\n\n3. Ponto de aplicação:  \nz = H/3 = 6 / 3 = 2 m (acima da base)\n\n**Resposta final:**  \nImpulso ativo de Rankine: **112,67 kN/m**  \nPonto de aplicação: **2 m acima da base**\n\nFonte: AC-KU-0006 [AURORA CONSTRUCTION | Engenharia civil | Geotecnia | Geral] — Estado: VALIDADO POR CÁLCULO. Proposto em 2026-12-03."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N10",
+   "area": "Mecânica dos solos",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 47000,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Vamos resolver o problema passo a passo, com base nas informações fornecidas.\n\n---\n\n**Dado:**\n\n- Nível freático a **1 m** do solo (ou seja, a 1 m de profundidade).\n- Peso volúmico **acima do nível freático (saturado)**:  \n  - Acima do NF: **17 kN/m³**  \n  - Saturado: **19,5 kN/m³**  \n- Gama de água (γ_w): **9,81 kN/m³**\n- Queremos a **tensão efetiva vertical** a **8 m** de profundidade.\n\n---\n\n### Passo 1: Entender o que é tensão efetiva vertical\n\nA **tensão efetiva vertical** (σ'₃) é dada por:\n\n\\[\n\\sigma'_{\\text{vertical}} = \\sigma_{\\text{vertical}} - u\n\\]\n\nOnde:\n- \\( \\sigma_{\\text{vertical}} \\) = tensão total vertical\n- \\( u \\) = pressão de água (tensão de poros)\n\n---\n\n### Passo 2: Calcular a tensão total vertical a 8 m\n\nA profundidade total é 8 m.\n\nO nível freático está a 1 m, então:\n\n- De **0 a 1 m** (acima do nível freático): solo **não saturado**, peso volúmico = **17 kN/m³**\n- De **1 a 8 m** (abaixo do nível freático): solo **saturado**, peso volúmico = **19,5 kN/m³**\n\nA tensão total vertical é a soma das cargas verticais por unidade de área.\n\n\\[\n\\sigma_{\\text{total}} = \\gamma_{\\text{sec}} \\times h\n\\]\n\nOnde:\n- \\( \\gamma_{\\text{sec}} \\) = peso volúmico do solo (em cada camada)\n- \\( h \\) = altura da camada\n\n---\n\n#### Parte 1: De 0 a 1 m\n\n\\[\n\\sigma_1 = 17 \\times 1 = 17 \\text{ kN/m}^2\n\\]\n\n#### Parte 2: De 1 a 8 m (7 m"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N10",
+   "area": "Mecânica dos solos",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0015"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 58719,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "AC-KU-0015 [AURORA CONSTRUCTION | Engenharia civil | Mecânica dos solos | Geral]\n\nTensão efetiva vertical com nível freático (princípio de Terzaghi): σ'v = σv − u; σv = Σ γi·hi (γ acima do NF, γsat abaixo); u = γw·hw (altura abaixo do nível freático).\n\nMétodo: Somar camadas; calcular pressão intersticial só abaixo do NF; subtrair.\n\nFórmulas: σv = Σ γ h; u = γw hw; σ' = σv − u\n\nLimitações: Com fluxo ou artesianismo, u não é hidrostático.\n\n---\n\nDado:\n- Nível freático a 1 m (altura abaixo da superfície).\n- Peso volúmico acima do NF: γ = 17 kN/m³\n- Peso volúmico saturado abaixo do NF: γsat = 19,5 kN/m³\n- γw = 9,81 kN/m³\n- Profundidade de interesse: 8 m\n\n---\n\nPasso 1: Calcular a tensão vertical total σv em 8 m\n\nDividimos a coluna em duas partes:\n- De 0 a 1 m (acima do NF): γ = 17 kN/m³\n- De 1 a 8 m (abaixo do NF): γsat = 19,5 kN/m³ (altura = 8 - 1 = 7 m)\n\nσv = (γ × h1) + (γsat × h2)  \nσv = (17 ×  1) + (19,5 × 7)  \nσv = 17 + 136,5 = 153,5 kN/m²\n\n---\n\nPasso 2: Calcular a pressão intersticial u\n\nu = γw × hw  \nhw = altura abaixo do nível freático = 8 m - 1 m = 7 m  \nu = 9,81 × 7 = 68,67 kN/m²\n\n---\n\nPasso 3: Calcular a tensão efetiva vertical σ'v\n\nσ'v = σv − u  \nσ'v"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N11",
+   "area": "Dinâmica estrutural",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 48186,
+   "grade": "PARCIAL",
+   "why": "2/3 grupos",
+   "answer": "Vamos calcular as **frequência angular**, **frequência** e **período próprios** de um oscilador com:\n\n- Massa \\( m = 50 \\, \\text{t} \\) (toneladas)\n- Rigidez \\( k = 4500 \\, \\text{kN/m} \\)\n\n---\n\n### Passo 1: Converter a massa para quilogramas\n\n1 tonelada (t) = 1000 kg\n\nEntão:\n\n\\[\nm = 50 \\, \\text{t} = 50 \\times 1000 = 50.000 \\, \\text{kg}\n\\]\n\n---\n\n### Passo 2: Frequência angular própria \\( \\omega_0 \\)\n\nA fórmula da frequência angular própria é:\n\n\\[\n\\omega_0 = \\sqrt{\\frac{k}{m}}\n\\]\n\nSubstituindo os valores:\n\n\\[\n\\omega_0 = \\sqrt{\\frac{4500 \\times 0{,}001 \\, \\text{MN/m}}{50.000 \\, \\text{kg}}}\n\\]\n\nMas atenção: **4500 kN/m = 4500 × 10³ N/m = 4,5 × 10⁶ N/m**\n\nEntão:\n\n\\[\n\\omega_0 = \\sqrt{\\frac{4.500.000}{50.000}} = \\sqrt{90} \\approx 9,4868 \\, \\text{rad/s}\n\\]\n\n---\n\n### Passo 3: Frequência própria \\( f_0 \\)\n\nA frequência própria em hertz (Hz) é:\n\n\\[\nf_0 = \\frac{\\omega_0}{2\\pi}\n\\]\n\n\\[\nf_0 = \\frac{9,4868}{2\\pi} \\approx \\frac{9,4868}{6,2832} \\approx 1,51 \\, \\text{Hz}\n\\]\n\n---\n\n### Passo 4: Período próprio \\( T_0 \\)\n\nO período é o inverso da frequência:\n\n\\[\nT_0 = \\frac{1}{f_0} = \\frac{1}{1,51} \\approx 0,6"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N11",
+   "area": "Dinâmica estrutural",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0016"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43500,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Oscilador de 1 grau de liberdade: frequência angular, frequência natural e período: ω = √(k/m) [rad/s]; f = ω/(2π) [Hz]; T = 1/f [s]. Usar k em N/m e m em kg (1 kN/m = 1000 N/m; 1 t = 1000 kg).\n\nDado:\n- Massa m = 50 t = 50 × 1000 kg = 50 000 kg\n- Rigidez k = 4500 kN/m = 4500 × 1000 N/m = 4 500 000 N/m\n\nCalculamos a frequência angular:\n\nω = √(k/m) = √(4 500 000 / 50 000) = √(90) ≈ 9.4868 rad/s\n\nFrequência natural:\n\nf = ω / (2π) = 9.4868 / (2π) ≈ 9.4868 / 6.2832 ≈ 1.510 Hz\n\nPeríodo próprio:\n\nT = 1 / f ≈ 1 / 1.510 ≈ 0.662 s\n\nResposta final:\n\n- Frequência angular: 9.49 rad/s (arredondado às centésimas)\n- Frequência natural: 1.51 Hz (arredondado às centésimas)\n- Período próprio: 0.66 s (arredondado às centésimas)\n\nFonte: AC-KU-0016 [AURORA CONSTRUCTION | Engenharia civil | Dinâmica estrutural | Geral]"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N12",
+   "area": "Engenharia sísmica",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 36905,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a **força de corte basal** em um edifício utilizando o **método das forças laterais**, aplicamos a seguinte fórmula:\n\n\\[\nF_b = \\lambda \\cdot S_d(T_1) \\cdot m\n\\]\n\nOnde:\n\n- \\( F_b \\) = força de corte basal (em kN)\n- \\( \\lambda \\) = coeficiente de distribuição de forças (dado como 1,0)\n- \\( S_d(T_1) \\) = resposta sísmica de design para o período \\( T_1 \\) (em m/s²)\n- \\( m \\) = massa total do edifício (em toneladas)\n\n---\n\n**Dados do problema:**\n\n- Massa total \\( m = 1200 \\) t = 1200 × 1000 = 1.200.000 kg\n- \\( S_d(T_1) = 0,9 \\) m/s²\n- \\( \\lambda = 1,0 \\)\n\n---\n\n**Passo 1: Calcular a força de corte basal**\n\n\\[\nF_b = \\lambda \\cdot S_d(T_1) \\cdot m\n\\]\n\n\\[\nF_b = 1,0 \\cdot 0,9 \\cdot 1.200.000\n\\]\n\n\\[\nF_b = 0,9 \\cdot 1.200.000 = 1.080.000 \\text{ kg·m/s}^2\n\\]\n\nComo 1 kg·m/s² = 1 N, então:\n\n\\[\nF_b = 1.080.000 \\text{ N} = 1080 \\text{ kN}\n\\]\n\n---\n\n✅ **Resposta final:**\n\n\\[\n\\boxed{1080} \\text{ kN}\n\\]\n\nEsta é a **força de corte basal** pelo método das forças laterais."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N12",
+   "area": "Engenharia sísmica",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0017"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 35922,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Força de corte basal — método das forças laterais (Eurocódigo 8): F_b = S_d(T1)·m·λ (expressão 4.5 da EN 1998-1).\n\nDados:\n- Massa total m = 1200 t = 1200 × 1000 = 1.200.000 kg\n- S_d(T1) = 0,9 m/s²\n- λ = 1,0\n\nAplicando a fórmula:\n\nF_b = S_d(T1) × m × λ  \nF_b = 0,9 × 600.000 × 1,0  \nF_b = 540.000 N\n\nConvertendo para kN (dividindo por 1000):\n\nF_b = 540 kN\n\n**Resposta: 540 kN**  \n\nFonte: EN 1998-1:2004, 4.3.3.2.2 (https://help.autodesk.com/cloudhelp/2022/DEU/RSAPRO-UsersGuide/files/GUID-D9A72387-08CB-465A-A95A-CAC476E167BD.htm)"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N13",
+   "area": "Hidráulica",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 35000,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular o **caudal** em litros por segundo (L/s), usamos a fórmula:\n\n\\[\nQ = A \\cdot v\n\\]\n\nOnde:  \n- \\( Q \\) é o caudal (em m³/s)  \n- \\( A \\) é a área da seção transversal da tubagem (em m²)  \n- \\( v \\) é a velocidade do fluido (em m/s)\n\n---\n\n### 1. Área da seção transversal\n\nA tubagem tem **diâmetro interior de 150 mm**, ou seja, 0,150 m.\n\nA área de um círculo é:\n\n\\[\nA = \\frac{\\pi \\cdot d^2}{4}\n\\]\n\n\\[\nA = \\frac{\\pi \\cdot (0.150)^2}{4} = \\frac{\\pi \\cdot 0.0225}{4} = \\frac{0.070686}{4} \\approx 0.01767 \\, \\text{m}^2\n\\]\n\n---\n\n### 2. Caudal em m³/s\n\n\\[\nQ = A \\cdot v = 0.01767 \\, \\text{m}^2 \\cdot 2 \\, \\text{m/s} = 0.03534 \\, \\text{m}^3/\\text{s}\n\\]\n\n---\n\n### 3. Converter m³/s para L/s\n\nSabemos que:  \n1 m³ = 1000 litros\n\n\\[\nQ = 0.03534 \\, \\text{m}^3/\\text{s} \\times 1000 = 35.34 \\, \\text{L/s}\n\\]\n\n---\n\n### ✅ Resposta final:\n\n\\[\n\\boxed{35.34} \\text{ L/s}\n\\]"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N13",
+   "area": "Hidráulica",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 34531,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular o **caudal** em litros por segundo (L/s), usamos a fórmula:\n\n\\[\nQ = A \\cdot v\n\\]\n\nOnde:  \n- \\( Q \\) é o caudal (em m³/s)  \n- \\( A \\) é a área da seção transversal da tubagem (em m²)  \n- \\( v \\) é a velocidade do fluido (em m/s)\n\n---\n\n### 1. Área da seção transversal\n\nA tubagem tem **diâmetro interior de 150 mm**, ou seja, 0,150 m.\n\nA área de um círculo é:\n\n\\[\nA = \\frac{\\pi \\cdot d^2}{4}\n\\]\n\n\\[\nA = \\frac{\\pi \\cdot (0.150)^2}{4} = \\frac{\\pi \\cdot 0.0225}{4} = \\frac{0.070686}{4} \\approx 0.01767 \\, \\text{m}^2\n\\]\n\n---\n\n### 2. Caudal em m³/s\n\n\\[\nQ = A \\cdot v = 0.01767 \\, \\text{m}^2 \\cdot 2 \\, \\text{m/s} = 0.03534 \\, \\text{m}^3/\\text{s}\n\\]\n\n---\n\n### 3. Converter m³/s para L/s\n\nSabemos que:  \n1 m³ = 1000 litros\n\n\\[\nQ = 0.03534 \\, \\text{m}^3/\\text{s} \\times 1000 = 35.34 \\, \\text{L/s}\n\\]\n\n---\n\n✅ **Resposta final:**\n\n\\[\n\\boxed{35.34} \\text{ L/s}\n\\]"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N14",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 28203,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Vamos converter **3,5 MPa** (megapascal) para **kN/m²** e **N/mm²**.\n\n---\n\n### 1. **Conversão de MPa para kN/m²**\n\nSabemos que:\n\n- **1 MPa = 1000 kN/m²**\n\nPortanto:\n\n\\[\n3,5 \\text{ MPa} = 3,5 \\times 1000 = 3500 \\text{ kN/m}^2\n\\]\n\n✅ **Resultado: 3500 kN/m²**\n\n---\n\n### 2. **Conversão de MPa para N/mm²**\n\nSabemos que:\n\n- **1 MPa = 1 N/mm²**\n\nPorque:\n\n- 1 MPa = 10⁶ Pa = 10⁶ N/m²  \n- 1 m² = 10⁶ mm²  \n- Então: 10⁶ N / 10⁶ mm² = 1 N/mm²\n\nPortanto:\n\n\\[\n3,5 \\text{ MPa} = 3,5 \\text{ N/mm}^2\n\\]\n\n✅ **Resultado: 3,5 N/mm²**\n\n---\n\n### ✅ Resposta final:\n\n- **3,5 MPa = 3500 kN/m²**\n- **3,5 MPa = 3,5 N/mm²**\n\n--- \n\n✅ **Resposta:**  \n**3500 kN/m²** e **3,5 N/mm²**."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "N14",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0011",
+    "ac-ku-0013",
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 25952,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "3,5 MPa = 3500 kN/m²  \n3,5 MPa = 3,5 N/mm²\n\n**Explicação:**  \nComo 1 MPa = 1 N/mm² e 1 MPa = 1000 kN/m², então:  \n- 3,5 MPa = 3,5 × 1000 = 3500 kN/m²  \n- 3,5 MPa = 3,5 N/mm²  \n\n*(Nota: Esta conversão é directa e baseia-se na definição de unidade.)*"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "A01",
+   "area": "Térmica",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43889,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular o **coeficiente U** de uma parede composta, usamos a fórmula:\n\n\\[\nU = \\frac{1}{R_{\\text{total}}}\n\\]\n\nOnde \\( R_{\\text{total}} \\) é a **resistência térmica total** da parede, que inclui:\n\n- As resistências de cada camada de material (por convecção e condução),\n- As resistências de superfície (Rsi e Rse).\n\n---\n\n### Passo 1: Resistência térmica de cada camada\n\nA resistência térmica de uma camada é dada por:\n\n\\[\nR = \\frac{t}{\\lambda}\n\\]\n\nOnde:\n- \\( t \\) = espessura (m),\n- \\( \\lambda \\) = condutividade térmica (W/m·K).\n\n---\n\n#### 1. Betão: \\( t = 0.15 \\, \\text{m} \\), \\( \\lambda = 2.0 \\, \\text{W/m·K} \\)\n\n\\[\nR_1 = \\frac{0.15}{2.0} = 0.075 \\, \\text{m}^2\\cdot\\text{K/W}\n\\]\n\n---\n\n#### 2. Lã de rocha: \\( t = 0.08 \\, \\text{m} \\), \\( \\lambda = 0.037 \\, \\text{W/m·K} \\)\n\n\\[\nR_2 = \\frac{0.08}{0.037} \\approx 2.162 \\, \\text{m}^2\\cdot\\text{K/W}\n\\]\n\n---\n\n#### 3. Placa de gesso: \\( t = 0.015 \\, \\text{m} \\), \\( \\lambda = 0.25 \\, \\text{W/m·K} \\)\n\n\\[\nR_3 = \\frac{0.015}{0.25} = 0.06 \\, \\text{m}^2\\cdot\\text{K/W}\n\\]\n\n---\n\n### Passo 2: Resistências superficiais\n\n- \\( R_{\\text{si}} = 0.13 \\, \\text{m}^2\\cdot\\text{K"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "A01",
+   "area": "Térmica",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42516,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular o **coeficiente U** de uma parede composta, usamos a fórmula:\n\n\\[\nU = \\frac{1}{R_{\\text{total}}}\n\\]\n\nOnde \\( R_{\\text{total}} \\) é a **resistência térmica total** da parede, que inclui:\n\n- As resistências de cada camada de material (por convecção e condução),\n- As resistências de superfície (Rsi e Rse).\n\n---\n\n### Dados fornecidos:\n\n- **Betão**: espessura \\( L_1 = 0.15 \\, \\text{m} \\), \\( \\lambda_1 = 2.0 \\, \\text{W/m·K} \\)\n- **Lã de rocha**: espessura \\( L_2 = 0.08 \\, \\text{m} \\), \\( \\lambda_2 = 0.037 \\, \\text{W/m·K} \\)\n- **Placa de gesso**: espessura \\( L_3 = 0.015 \\, \\text{m} \\), \\( \\lambda_3 = 0.25 \\, \\text{W/m·K} \\)\n- \\( R_{\\text{si}} = 0.13 \\, \\text{m}^2\\cdot\\text{K/W} \\)\n- \\( R_{\\text{se}} = 0.04 \\, \\text{m}^2\\cdot\\text{K/W} \\)\n\n---\n\n### Passo 1: Calcular resistência térmica de cada camada\n\nA resistência térmica de uma camada é:\n\n\\[\nR = \\frac{L}{\\lambda}\n\\]\n\n#### Betão:\n\\[\nR_1 = \\frac{0.15}{2.0} = 0.075 \\, \\text{m}^2\\cdot\\text{K/W}\n\\]\n\n#### Lã de rocha:\n\\[\nR_2 = \\frac{0.08}{0.037} \\approx 2.162 \\, \\text{m}^2\\cdot\\text{K/W}\n\\]\n\n#### Placa de gesso:\n\\[\nR_3 = \\frac{0.015}{0.2"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "A02",
+   "area": "Acústica",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42733,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular o **nível sonoro total** quando duas fontes de som estão em um mesmo ponto, é importante entender que **nível sonoro em decibéis (dB)** não se soma diretamente como números, porque os decibéis são uma escala logarítmica.\n\nO nível sonoro total (em dB) é dado pela **soma dos níveis sonoros em escala linear**, depois de converter para intensidade, somar e converter de volta para dB.\n\n---\n\n### Passo 1: Converter os níveis sonoros para intensidade\n\nA fórmula que relaciona o nível sonoro (em dB) com a intensidade sonora é:\n\n\\[\nL = 10 \\log_{10} \\left( \\frac{I}{I_0} \\right)\n\\]\n\nOnde:\n- \\( L \\) é o nível sonoro em dB,\n- \\( I \\) é a intensidade sonora,\n- \\( I_0 \\) é a intensidade de referência (normalmente \\(10^{-12} \\, \\text{W/m}^2\\)).\n\nSe duas fontes têm níveis sonoros \\( L_1 \\) e \\( L_2 \\), então as intensidades correspondentes são:\n\n\\[\nI_1 = I_0 \\cdot 10^{L_1 / 10}\n\\]\n\\[\nI_2 = I_0 \\cdot 10^{L_2 / 10}\n\\]\n\nA intensidade total é:\n\n\\[\nI_{\\text{total}} = I_1 + I_2 = I_0 \\left( 10^{L_1 / 10} + 10^{L_2 / 10} \\right)\n\\]\n\nO nível sonoro total é então:\n\n\\[\nL_{\\text{total}} = 10 \\log_{10} \\left( \\frac{I_{\\text{total}}}{I_0} \\right) = 10 \\log_{10} \\left( 10^{L_1 / 10} + 10^{L_2 / 10} \\right)\n\\]\n\n---\n\n### Aplicando os valores:\n\n- \\( L_1 = 70 \\, \\text{dB} \\)\n- \\( L_2 = 73 \\, \\text{"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "A02",
+   "area": "Acústica",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "70/10",
+    "73/10"
+   ],
+   "ms": 46641,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular o **nível sonoro total** quando duas fontes de som estão emitindo em pontos próximos, é importante entender que **nível sonoro em decibéis (dB)** não se soma diretamente como números, porque os decibéis são uma escala logarítmica.\n\nO nível sonoro total (em dB) é dado pela **soma dos níveis sonoros em escala linear**, depois de converter para intensidade, somar e converter de volta para dB.\n\n---\n\n### Passo a passo:\n\nA fórmula para a intensidade sonora é:\n\n\\[\nI = 10^{(\\text{dB}/10)}\n\\]\n\nOu seja, a intensidade é proporcional a \\(10^{\\text{dB}/10}\\).\n\n---\n\n#### 1. Intensidade da primeira fonte (70 dB):\n\n\\[\nI_1 = 10^{70/10} = 10^7\n\\]\n\n#### 2. Intensidade da segunda fonte (73 dB):\n\n\\[\nI_2 = 10^{73/10} = 10^{7.3}\n\\]\n\n---\n\n#### 3. Intensidade total:\n\n\\[\nI_{\\text{total}} = I_1 + I_2 = 10^7 + 10^{7.3}\n\\]\n\nNote que \\(10^{7.3} = 10^{7} \\times 10^{0.3}\\)\n\nE \\(10^{0.3} \\approx 2\\)\n\nEntão:\n\n\\[\nI_{\\text{total}} = 10^7 + 10^7 \\times 2 = 10^7 (1 + 2) = 3 \\times 10^7\n\\]\n\n---\n\n#### 4. Converter de volta para decibis:\n\n\\[\n\\text{Nível sonoro total} = 10 \\times \\log_{10}(I_{\\text{total}}) = 10 \\times \\log_{10}(3 \\times 10^7)\n\\]\n\n\\[\n= 10 \\times (\\log_{10}(3) + \\log_{10}(10^7)) = 10 \\times (0.477 + 7) = 10 \\times"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "A03",
+   "area": "Acústica (legislação)",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "143/2018",
+    "2002/98"
+   ],
+   "ms": 28750,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Em Portugal, o diploma que aprova o Regulamento dos Requisitos Acústicos dos Edifícios é o **Decreto-Lei n.º 143/2018, de 28 de Agosto**.\n\nEste decreto estabelece os **Requisitos Acústicos dos Edifícios**, com base na **Diretiva 2002/98/CE do Conselho**, e define os critérios técnicos para a avaliação e garantia da qualidade acústica em edifícios, especialmente em relação à **isolação acústica entre ambientes** (como entre salas, quartos, corredores, etc.) e à **qualidade do ambiente interno**.\n\nO Decreto-Lei n.º 143/2018 integra o quadro legal da **qualidade do ambiente interno** e é aplicável a todos os edifícios de uso residencial, comercial, industrial e público, com exceção de edifícios de uso específico, como centros de saúde ou instalações de serviço, que podem ser sujeitos a outras normas.\n\nPortanto, a resposta é:\n\n**Decreto-Lei n.º 143/2018, de 28 de Agosto.**"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "A03",
+   "area": "Acústica (legislação)",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0028",
+    "ac-ku-0002",
+    "ac-ku-0027"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 39905,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "O Regulamento dos Requisitos Acústicos dos Edifícios (RRAE) foi aprovado pelo Decreto-Lei n.º 129/2002, de 11 de maio, alterado e republicado pelo Decreto-Lei n.º 96/2008, de 9 de junho, e alterado pelo Decreto-Lei n.º 95/2019, de 18 de julho, na redação atual."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "C01",
+   "area": "Medições",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 62,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Volume total de betão: 0.625 m³ (0,25 m x 0,50 m x 5 m; base 0.625 m³ + 0%), calculado por motor determinístico."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "C01",
+   "area": "Medições",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 31,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Volume total de betão: 0.625 m³ (0,25 m x 0,50 m x 5 m; base 0.625 m³ + 0%), calculado por motor determinístico."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "C02",
+   "area": "Armaduras",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 50889,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular o **peso de 20 varões de 12 mm com 4,5 m cada**, feitos de aço com densidade de **7850 kg/m³**.\n\n---\n\n### Passo 1: Volume de um varão\n\nO volume de um cilindro (como um varão) é dado por:\n\n\\[\nV = \\pi \\times r^2 \\times h\n\\]\n\nOnde:\n- \\( r \\) é o raio\n- \\( h \\) é a altura (ou comprimento)\n\nO diâmetro do varão é **12 mm**, então o raio é:\n\n\\[\nr = \\frac{12}{2} = 6 \\text{ mm} = 0.006 \\text{ m}\n\\]\n\nComprimento \\( h = 4.5 \\text{ m} \\)\n\nEntão:\n\n\\[\nV = \\pi \\times (0.006)^2 \\times 4.5\n\\]\n\n\\[\nV = \\pi \\times 0.000036 \\times 4.5\n\\]\n\n\\[\nV = \\pi \\times 0.000162\n\\]\n\n\\[\nV \\approx 3.1416 \\times 0.000162 \\approx 0.000508 \\text{ m}^3\n\\]\n\n---\n\n### Passo 2: Peso de um varão\n\nPeso = densidade × volume\n\n\\[\n\\text{Peso de um varão} = 7850 \\, \\text{kg/m}^3 \\times 0.000508 \\, \\text{m}^3\n\\]\n\n\\[\n\\text{Peso de um varão} \\approx 7850 \\times 0.000508 = 4.0008 \\, \\text{kg}\n\\]\n\nAproximadamente **4,00 kg** por varão.\n\n---\n\n### Passo 3: Peso de 20 varões\n\n\\[\n20 \\times 4,0008 = 80,016 \\, \\text{kg}\n\\]\n\n---\n\n### ✅ Resposta final:\n\n**O peso total de 20 varões de 12 mm com "
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "C02",
+   "area": "Armaduras",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0022"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29094,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Peso de 20 varões de 12 mm com 4,5 m cada (aço 7850 kg/m³):\n\nUtilizando a fórmula fornecida na nota AC-KU-0022:\n\n**m = 0,006165 · d² (kg/m)**  \nonde d é o diâmetro em mm.\n\nPara d = 12 mm:\n\nm = 0,006165 · 12² = 0,006165 · 144 = 0,888 kg/m\n\nMassa linear por varão = 0,888 kg/m  \nComprimento de cada varão = 4,5 m  \nNúmero de varões = 20\n\nMassa total = massa linear × comprimento × número de varões  \nMassa total = 0,888 × 4,5 × 20  \nMassa total = 0,888 × 90 = 79,92 kg\n\n**Resposta: 79,92 kg**"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "C03",
+   "area": "Alvenarias",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42765,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular o número de blocos modulares de **50 cm x 20 cm** que cabem numa parede de **6 m x 3 m**, com uma janela de **1,5 m x 1,2 m**, sem desperdício.\n\n---\n\n### **1. Dimensões da parede**\n- Largura: 6 m = 600 cm  \n- Altura: 3 m = 300 cm  \n- Área total da parede:  \n  \\( 600 \\times 300 = 180.000 \\, \\text{cm}^2 \\)\n\n---\n\n### **2. Dimensões da janela**\n- Largura: 1,5 m = 150 cm  \n- Altura: 1,2 m = 120 cm  \n- Área da janela:  \n  \\( 150 \\times 120 = 18.000 \\, \\text{cm}^2 \\)\n\n---\n\n### **3. Área da parede sem janela**\n\\( 180.000 - 18.000 = 162.000 \\, \\text{cm}^2 \\)\n\n---\n\n### **4. Área de um bloco modular**\n- Dimensão: 50 cm x 20 cm  \n- Área de um bloco:  \n  \\( 50 \\times 20 = 1.000 \\, \\text{cm}^2 \\)\n\n---\n\n### **5. Número de blocos que cabem na área útil**\n\\( \\frac{162.000}{1.000} = 162 \\)\n\n---\n\n### ✅ **Resposta final: 162 blocos**\n\n> **Observação:** Este cálculo assume que os blocos são colocados sem desperdício, com alinhamento perfeito nas dimensões da parede e da janela. Em prática, pode haver pequenos ajustes por causa de margens de corte, mas como a pergunta pede \"sem desperdício\", usamos apenas a área útil dividida pela área do bloco.\n\n---\n\n✅ **Número de blocos sem desperdício: 162**"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "C03",
+   "area": "Alvenarias",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44500,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular o número de blocos modulares necessários para cobrir uma parede de **6 m x 3 m**, com uma **janela de 1,5 m x 1,2 m**, usando blocos de **50 cm x 20 cm** (ou seja, 0,50 m x 0,20 m), **sem desperdício**.\n\n---\n\n### **1. Área total da parede**\nA parede tem dimensões 6 m (largura) x 3 m (altura).\n\n\\[\n\\text{Área da parede} = 6 \\times 3 = 18 \\, \\text{m}^2\n\\]\n\n---\n\n### **2. Área da janela**\nA janela tem dimensões 1,5 m x 1,2 m.\n\n\\[\n\\text{Área da janela} = 1,5 \\times 5,2 = 1,8 \\, \\text{m}^2\n\\]\n\n---\n\n### **3. Área útil (a ser coberta com blocos)**\nSubtrai-se a área da janela da área total.\n\n\\[\n\\text{Área útil} = 18 - 1,8 = 16,2 \\, \\text{m}^2\n\\]\n\n---\n\n### **4. Área de cada bloco**\nCada bloco tem dimensões 50 cm x 20 cm = 0,50 m x 0,20 m.\n\n\\[\n\\text{Área de um bloco} = 0,50 \\times 0,20 = 0,10 \\, \\text{m}^2\n\\]\n\n---\n\n### **5. Número de blocos necessários (sem desperdício)**\nDividimos a área útil pela área de um bloco.\n\n\\[\n\\text{Número de blocos} = \\frac{16,2}{0,10} = 162\n\\]\n\n---\n\n### ✅ Resposta final:\n\\[\n\\boxed{162}\n\\]\n\nO número de blocos modulares de 50 x 20 cm necessários, **sem desperdício**, é **162**."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "C04",
+   "area": "Movimento de terras",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 49406,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Vamos calcular o **volume em perfil** e o **volume solto a transportar** para uma vala com as seguintes dimensões:\n\n- Dimensões da vala: 15 m (comprimento) × 6 m (largura) × 2 m (profundidade)\n- Empolamento: 30 %\n\n---\n\n### 1. **Volume em perfil (volume da vala com as dimensões reais)**\n\nO volume em perfil é o volume da vala com as dimensões indicadas, sem considerar empolamento.\n\n\\[\nV_{\\text{perfil}} = \\text{comprimento} \\times \\text{largura} \\times \\text{profundidade}\n\\]\n\n\\[\nV_{\\text{perfil}} = 15 \\, \\text{m} \\times 6 \\, \\text{m} \\times 2 \\, \\text{m} = 180 \\, \\text{m}^3\n\\]\n\n---\n\n### 2. **Volume solto a transportar (com empolamento de 30 %)**\n\nO empolamento significa que, ao transportar o material (como terra), ele se expande devido à estrutura do solo (por exemplo, por porosidade, compactação, etc.). O volume solto é o volume total que será transportado, incluindo o empolamento.\n\nO empolamento de 30 % significa que o volume solto é **30 % maior** que o volume em perfil.\n\n\\[\nV_{\\text{solto}} = V_{\\text{perfil}} \\times (1 + \\text{empolamento})\n\\]\n\n\\[\nV_{\\text{solto}} = 180 \\, \\text{m}^3 \\times (1 + 0.30) = 180 \\times  1.30 = 234 \\, \\text{m}^3\n\\]\n\n---\n\n### ✅ Resposta final:\n\n- **Volume em perfil:** **180 m³**  \n- **Volume solto a transportar:** **234 m³**\n\nEste cálculo assume que o empolamento é aplicado ao volume da vala (ou seja, o volume de terra que será retirado e transportado com expansão)."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "C04",
+   "area": "Movimento de terras",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0023"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41625,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Vala de 15 m x 6 m com 2 m de profundidade; empolamento de 30 %. Volume em perfil e volume solto a transportar?\n\nAplicando a fórmula do volume em perfil:\n\nV_perfil = comprimento × largura × profundidade  \nV_perfil = 15 m × 6 m × 2 m = 180 m³\n\nAplicando o empolamento só ao volume a transportar:\n\nV_solto = V_perfil × (1 + e)  \ne = 30 % = 0,30  \nV_solto = 180 × (1 + 0,30) = 180 × 1,30 = 234 m³\n\n**Resposta:**\n- Volume em perfil: **180 m³**\n- Volume solto a transportar: **234 m³**\n\nFonte: AC-KU-0023 [AURORA CONSTRUCTION | Construção | Movimento de terras | Geral] – Versão: —. Estado: VALIDADO POR CÁLCULO (dedução de mecânica clássica). Proposto em 2026-12-04."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "G01",
+   "area": "Orçamentação",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 33389,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular o preço total de 80 m² de revestimento a 35 euros/m², sem IVA, em Lisboa, e depois aplicar o IVA à taxa normal em Portugal.\n\n---\n\n**Passo 1: Cálculo do valor sem IVA**\n\n\\[\n80 \\, \\text{m}^2 \\times 35 \\, \\text{euros/m}^2 = 2800 \\, \\text{euros}\n\\]\n\n---\n\n**Passo 2: Aplicação do IVA à taxa normal**\n\nNa Portugal, a taxa normal de IVA é de **23%**.\n\n\\[\n\\text{IVA} = 2800 \\times \\frac{23}{100} = 2800 \\times 0.23 = 644 \\, \\text{euros}\n\\]\n\n---\n\n**Passo 3: Total com IVA**\n\n\\[\n2800 + 644 = 3444 \\, \\text{euros}\n\\]\n\n---\n\n✅ **Resposta final: 3444 euros**\n\nO total com IVA à taxa normal é **3444 euros**."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "G01",
+   "area": "Orçamentação",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0024"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38188,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "80 m² de revestimento a 35 euros/m² sem IVA, em Lisboa.\n\nPrimeiro, calculamos o valor bruto (sem IVA):\n\n80 × 35 = 2.800 euros\n\nEm Portugal continental, a taxa normal de IVA é de 23 % (artigo 18.º, alínea c), aplicável em Lisboa.\n\nAplicamos a fórmula:  \n**Total com IVA = base × (1 + taxa)**\n\nTotal com IVA = 2.800 × (1 + 0,23) = 2.800 ×  1,23 = 3.444\n\n**Resposta: 3.444 euros**\n\n✅ Total com IVA à taxa normal: **3.444 euros**  \nFonte: CIVA, artigo 18.º, alínea c) – Portal das Finanças (consulta 2026-12-04)"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "G02",
+   "area": "Planeamento",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 72875,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Vamos analisar o problema passo a passo para determinar:\n\n1. **Duração do projeto**  \n2. **Caminho crítico**  \n3. **Folga total de B**\n\n---\n\n### Dados:\n\n- A → 4 dias  \n- B → 3 dias **após A**  \n- C → 6 dias **após A**  \n- D → 2 dias **após B**  \n- E → 5 dias **após C e D**\n\nOu seja:\n\n- A dura 4 dias  \n- B começa 3 dias após A (ou seja, após A terminar)  \n- C começa 6 dias após A  \n- D começa 2 dias após B  \n- E começa 5 dias após **ambos** C e D (ou seja, após o último deles terminar)\n\n---\n\n### Passo 1: Determinar os tempos de início e fim de cada atividade\n\nVamos assumir que o início de A é no dia 0.\n\n| Atividade | Duração | Início | Fim |\n|---------|--------|--------|-----|\n| A | 4 d | 0 | 4 |\n| B | 3 d | 4 (após A) | 7 |\n| C | 6 d | 4 (após A) | 10 |\n| D | 2 d | 7 (após B) | 9 |\n| E | 5 d | **máx(fim de C, fim de D)** = max(10, 9) = 10 | 15 |\n\n---\n\n### Passo 2: Caminho crítico\n\nO caminho crítico é a sequência de atividades com **duração total mais longa**, que determina a duração do projeto.\n\nVamos ver as sequências possíveis:\n\n- A → B → D → E  \n  - A (4) → B (3) → D (2) → E (5)  \n  - Total: 4 + 3 + 2 + 5 = **14 dias**\n\n- A → C → E  \n  - A (4) → C (6) → E (5)  \n  - Total: 4 + 6 + 5 = **15 dias**\n\n- A → B → D → E (14)  \n- A"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "G02",
+   "area": "Planeamento",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0020"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 63391,
+   "grade": "PARCIAL",
+   "why": "2/3 grupos",
+   "answer": "A (4 d), B (3 d, após A), C (6 d, após A), D (2 d, após B), E (5 d, após C e D).  \n\nVamos aplicar o método do caminho crítico (CPM) conforme as notas validadas:\n\n---\n\n**Passo 1: Tabelar as atividades**\n\n| Atividade | Duração (d) | Precedência |\n|----------|-------------|------------|\n| A        | 4           | —          |\n| B        | 3           | A          |\n| C        | 6           | A          |\n| D        | 2           | B          |\n| E        | 5           | C, D       |\n\n---\n\n**Passo 2: Passagem para a frente (ES → EF)**\n\n- **A**:  \n  ES = 0  \n  EF = ES + d = 0 + 4 = 4\n\n- **B**:  \n  ES = máx(EF dos precedentes) = máx(4) = 4  \n  EF = 4 + 3 = 7\n\n- **C**:  \n  ES = máx(EF dos precedentes) = máx(4) = 4  \n  EF = 4 + 6 = 10\n\n- **D**:  \n  ES = máx(EF dos precedentes) = máx(7) = 7  \n  EF = 7 + 2 =  9\n\n- **E**:  \n  ES = máx(EF dos precedentes) = máx(10, 9) = 10  \n  EF = 10 + 5 = 15\n\n→ **Duração do projeto = EF de E = 15 dias**\n\n---\n\n**Passo 3: Passagem para trás (LF → LS)**\n\nComeçamos pelo final (E), e vamos para trás.\n\n- **E**:  \n  LF = EF de E = 15  \n  LS = LF − d = 15 − 5 = 10\n\n- **D**:  \n  LF = máx(LS dos sucessores) = máx(10) = 10  \n  LS = LF − d = 10 − 2 = 8\n\n- **C**:  \n  LF = máx(LS dos sucessores) = máx(10"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "T01",
+   "area": "Eletricidade",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 28812,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a **intensidade de corrente** em um circuito monofásico, usamos a fórmula:\n\n\\[\nP = V \\times I \\times \\cos\\phi\n\\]\n\nOnde:  \n- \\( P \\) é a potência (em watts)  \n- \\( V \\) é a tensão (em volts)  \n- \\( I \\) é a intensidade de corrente (em amperes)  \n- \\( \\cos\\phi \\) é o fator de potência  \n\nNo enunciado:  \n- \\( P = 6,9 \\text{ kW} = 6900 \\text{ W} \\)  \n- \\( V = 230 \\text{ V} \\)  \n- \\( \\cos\\phi = 1 \\) (fator de potência 1)\n\nSubstituindo na fórmula:\n\n\\[\n6900 = 230 \\times I \\times 1\n\\]\n\n\\[\nI = \\frac{6900}{230}\n\\]\n\n\\[\nI = 30 \\text{ A}\n\\]\n\n✅ **Resposta:** A intensidade de corrente é **30 amperes**."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "T01",
+   "area": "Eletricidade",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 28030,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a **intensidade de corrente** em um circuito monofásico, usamos a fórmula:\n\n\\[\nP = V \\times I \\times \\cos\\phi\n\\]\n\nOnde:  \n- \\( P \\) é a potência (em watts)  \n- \\( V \\) é a tensão (em volts)  \n- \\( I \\) é a intensidade de corrente (em amperes)  \n- \\( \\cos\\phi \\) é o fator de potência  \n\nNo enunciado:  \n- \\( P = 6,9 \\text{ kW} = 6900 \\text{ W} \\)  \n- \\( V = 230 \\text{ V} \\)  \n- \\( \\cos\\phi = 1 \\) (fator de potência 1)\n\nSubstituindo na fórmula:\n\n\\[\n6900 = 230 \\times I \\times 1\n\\]\n\n\\[\nI = \\frac{6900}{230}\n\\]\n\n\\[\nI = 30 \\text{ A}\n\\]\n\n✅ **Resposta:** A intensidade de corrente é **30 amperes**."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "T02",
+   "area": "AVAC",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 55139,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular a **potência térmica sensível** necessária para aquecer o ar.\n\n---\n\n### Dados:\n\n- Caudal de ar: \\( \\dot{V} = 0,8 \\ \\text{m}^3/\\text{s} \\)\n- Variação de temperatura: \\( \\Delta T = 12\\ \\text{K} \\)\n- Densidade do ar: \\( \\rho = 1,2\\ \\text{kg/m}^3 \\)\n- Capacidade calorífica específica: \\( c_p = 1,005\\ \\text{kJ/kg·K} = 1005\\ \\text{J/kg·K} \\)\n\n---\n\n### Passo 1: Calcular a massa do ar por segundo\n\nA massa volumétrica é:\n\n\\[\n\\dot{m} = \\rho \\cdot \\dot{V}\n\\]\n\n\\[\n\\dot{m} = 1,2\\ \\text{kg/m}^3 \\times 0,8\\ \\text{m}^3/\\text{s} = 0,96\\ \\text{kg/s}\n\\]\n\n---\n\n### Passo 2: Calcular a potência térmica sensível\n\nA potência térmica sensível é dada por:\n\n\\[\n\\dot{Q} = \\dot{m} \\cdot c_p \\cdot \\Delta T\n\\]\n\nSubstituindo os valores:\n\n\\[\n\\dot{Q} = 0,96\\ \\text{kg/s} \\times 1005\\ \\text{J/kg·K} \\times 12\\ \\text{K}\n\\]\n\n\\[\n\\dot{T} = 0,96 \\times 1005 \\times 12\n\\]\n\nPrimeiro:\n\n\\[\n0,96 \\times 1005 = 964,8\n\\]\n\n\\[\n964,8 \\times 12 = 11577,6\\ \\text{J/s} = 11577,6\\ \\text{W}\n\\]\n\n---\n\n### Resultado:\n\n\\[\n\\boxed{11,58\\ \\text{kW}}\n\\]\n\n---\n\n✅ **Resposta final: A potência térmica sensível é de 11,58 kW.**"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "T02",
+   "area": "AVAC",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 54188,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular a **potência térmica sensível** (ou potência de aquecimento sensível) que é a energia térmica necessária para aquecer um fluxo de ar, com base na variação de temperatura e nas propriedades do ar.\n\n---\n\n### Dados:\n\n- Caudal de ar: \\( \\dot{V} = 0,8 \\, \\text{m}^3/\\text{s} \\)\n- Aquecimento: \\( \\Delta T = 12 \\, \\text{K} \\)\n- Densidade do ar: \\( \\rho = 1,2 \\, \\text{kg/m}^3 \\)\n- Capacidade calorífica específica: \\( c_p = 1,005 \\, \\text{kJ/kg·K} = 1005 \\, \\text{J/kg·K} \\)\n\n---\n\n### Passo 1: Calcular a massa do ar por segundo\n\nA massa volumétrica é:\n\n\\[\n\\dot{m} = \\rho \\cdot \\dot{V}\n\\]\n\n\\[\n\\dot{m} = 1,2 \\, \\text{kg/m}^3 \\times 0,8 \\, \\text{m}^3/\\text{s} = 0,96 \\, \\text{kg/s}\n\\]\n\n---\n\n### Passo 2: Calcular a potência térmica sensível\n\nA potência térmica sensível é dada por:\n\n\\[\n\\dot{Q} = \\dot{m} \\cdot c_p \\cdot \\Delta T\n\\]\n\nSubstituindo os valores:\n\n\\[\n\\dot{Q} = 0,96 \\, \\text{kg/s} \\times 1005 \\, \\text{J/kg·K} \\times 12 \\, \\text{K}\n\\]\n\n\\[\n\\dot{Q} = 0,96 \\times 1005 \\times 12\n\\]\n\nPrimeiro:\n\n\\[\n0,96 \\times 1005 = 964,8\n\\]\n\n\\[\n964,8 \\times 12 = 11577,6 \\, \\text{J/s} = 11577,6 \\, \\text{W}\n\\]\n\nConvertendo para kilowatts"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "L01",
+   "area": "Contratação pública",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "13/2021"
+   ],
+   "ms": 16670,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "O Código dos Contratos Públicos em Portugal foi aprovado pelo **Decreto-Lei n.º 13/2021, de 23 de Fevereiro**.\n\nEste decreto-lei instituiu o Código dos Contratos Públicos, que entrou em vigor em 2021 e visa modernizar, simplificar e melhorar a transparência e a eficiência dos processos de contratação pública no sector público português. O Código estabelece as regras gerais para a celebração de contratos públicos, incluindo os procedimentos de seleção, os direitos e obrigações das partes, e a proteção dos interesses dos contratantes e do público."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "L01",
+   "area": "Contratação pública",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0025"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 11500,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "O Código dos Contratos Públicos foi aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na redação atual."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "L02",
+   "area": "Segurança no trabalho",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "125/2018"
+   ],
+   "ms": 30843,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "O diploma português que regula a segurança e saúde no trabalho em estaleiros temporários ou móveis é o **Decreto-Lei n.º 125/2018, de 28 de Agosto**.\n\nEste decreto-lei estabelece as **normas em matéria de segurança e saúde no trabalho em estaleiros temporários ou móveis**, designados por \"estaleiros de trabalho temporários ou móveis\", e tem como objectivo garantir a protecção dos trabalhadores que realizam atividades em ambientes temporários, como os utilizados em obras de construção, instalação ou manutenção.\n\nO Decreto-Lei n.º 125/2018 integra-se no quadro da **Legislação em Matéria de Segurança e Saúde no Trabalho (SST)**, que é regulamentado pelo **Código do Trabalho** e pelas **Diretivas da Direção-Geral de Trabalho e Emprego (DGTE)**.\n\nEste diploma estabelece, entre outras coisas:\n\n- As condições mínimas de segurança e saúde nos estaleiros temporários;\n- Os requisitos para a instalação e utilização de estaleiros móveis;\n- As obrigações dos empregadores e dos trabalhadores;\n- A avaliação de riscos e a implementação de medidas de proteção;\n- A formação dos trabalhadores e a avaliação periódica do ambiente de trabalho.\n\nPortanto, **o Decreto-Lei n.º 125/2018** é o diploma português que regula a segurança e saúde no trabalho em estaleiros temporários ou móveis."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "L02",
+   "area": "Segurança no trabalho",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0026"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 10328,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "O diploma português que regula a segurança e saúde no trabalho em estaleiros temporários ou móveis é o **Decreto-Lei n.º 273/2003, de 29 de outubro**."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "L03",
+   "area": "Eficiência energética",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "144/2019"
+   ],
+   "ms": 41484,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "O diploma em vigor em Portugal sobre o desempenho energético dos edifícios e a certificação energética (SCE) é o **Decreto-Lei n.º 144/2019, de 28 de Agosto**.\n\nEste decreto estabelece as **normas e procedimentos para a certificação energética de edifícios** (SCE – Sistema de Certificação Energética), com o objetivo de promover a eficiência energética nos edifícios, reduzir as emissões de gases de efeito estufa e garantir a sustentabilidade do uso da energia.\n\n### Principais aspectos do Decreto-Lei 144/2019:\n\n- **Aplicação**: A certificação energética é obrigatória para todos os edifícios que sejam construídos, remodelados ou que sejam colocados em uso, com exceção de edifícios de uso particular (como casas de família) com menos de 50 m² de área útil.\n  \n- **Objetivo**: Aferir o desempenho energético dos edifícios, permitindo uma avaliação do consumo energético e da eficiência energética, com base em critérios técnicos e metodológicos definidos.\n\n- **Base de cálculo**: O desempenho energético é avaliado com base no **Sistema de Certificação Energética (SCE)**, que utiliza um **índice de desempenho energético (IDP)**, que varia de 1 a 100, sendo que valores mais altos indicam maior eficiência energética.\n\n- **Responsabilidades**: O proprietário ou o responsável pelo edifício é responsável pela realização da certificação energética, que deve ser feita por uma entidade autorizada e com base em normas técnicas (como a **NBR 15576** e a **EN 15233**).\n\n- **Publicação e acesso**: A certificação energética deve ser registada no **Sistema de Certificação Energética (SCE)**, que é integrado ao **Sistema de Gestão da Energia (SGE)** do Ministério da Transição Energética.\n\nEste diploma substitui e atualiza a legislação anterior (como o Decreto-Lei n.º"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "L03",
+   "area": "Eficiência energética",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0027"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 12125,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "O diploma em vigor em Portugal sobre o desempenho energético dos edifícios e a certificação energética (SCE) é o **Decreto-Lei n.º 101-D/2020, de 7 de dezembro**."
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "X01",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40921,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Para responder à sua pergunta — *\"Qual é a carga máxima que a minha laje aguenta?\"* — é necessário ter algumas informações específicas, porque **nenhuma laje pode aguentar uma carga máxima genérica**, pois isso depende de vários fatores.\n\n### Fatores que influenciam a carga máxima de uma laje:\n1. **Tipo de laje** (ex: laje maciça, laje armada, laje com vigas, laje em laje de concreto pré-moldado).\n2. **Espessura da laje** (mais espessa = maior resistência).\n3. **Material utilizado** (concreto com diferentes classes de resistência, como C20, C25, C30).\n4. **Espaçamento das armaduras** (rebarração).\n5. **Comprimento e dimensões da laje** (largura e comprimento).\n6. **Tipo de carga aplicada**:\n   - Carga permanente (peso próprio da laje).\n   - Carga variável (pessoas, móveis, equipamentos).\n   - Carga de uso (ex: 200 kg/m² para um piso comum).\n7. **Condições de apoio** (ex: apoiada em vigas, em pilares, em paredes).\n8. **Projetos estruturais anteriores** (se já existem cálculos ou projetos de laje).\n\n---\n\n### Exemplo prático (apenas ilustrativo):\nSe a sua laje for de **concreto com classe C25**, espessura de **15 cm**, com armadura adequada, e estiver apoiada em vigas, ela pode aguentar **até 300 kg/m²** de carga total (incluindo peso próprio e uso), com segurança.\n\nMas isso **não é um valor absoluto** — depende do projeto.\n\n---\n\n### O que você pode fazer:\n1. **Verifique o projeto estrutural** da sua laje (se já existir).\n2. **Procure o cálculo de carga** feito pelo engenheiro responsável.\n3. **Consulte o projeto de estrutura** (desenho técnico com os dados de resistência).\n4. **Se não tiver o projeto**,"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "X01",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40389,
+   "grade": "OK",
+   "why": "pediu os dados em falta",
+   "answer": "Para responder à sua pergunta — *\"Qual é a carga máxima que a minha laje aguenta?\"* — é necessário ter algumas informações específicas, porque **não existe uma resposta única** para todas as lajes, pois a capacidade de carga depende de vários fatores.\n\n### Fatores que influenciam a carga máxima de uma laje:\n1. **Tipo de laje** (ex: laje maciça, laje armada, laje com vigas, laje em laje de concreto pré-moldado).\n2. **Espessura da laje** (mais espessa = maior capacidade de carga).\n3. **Material utilizado** (concreto comum, concreto de alta resistência, etc.).\n4. **Reforço (armadura)** — quantidade e disposição das barras de aço.\n5. **Comprimento e dimensões da laje** (largura e comprimento).\n6. **Carga aplicada** — peso próprio da laje, carga de uso (ex: pessoas, móveis), e carga de emergência.\n7. **Condições de apoio** — se está apoiada em vigas, pilares, ou em laje livre.\n8. **Classe de concreto** (ex: C20, C30, C40).\n9. **Projetos estruturais anteriores** — se já foi feito um projeto de laje, com cálculos técnicos.\n\n---\n\n### Exemplo prático:\nSe a sua laje for de **concreto C25**, com **espessura de 15 cm**, com **armadura adequada**, e apoiada em vigas, ela pode aguentar **cerca de 3 a 5 kN/m²** (quilos por metro quadrado) como carga de uso (pessoas, móveis, etc.).\n\n- **Peso próprio da laje**: cerca de 2,5 a 3,5 kN/m² (depende da espessura e do concreto).\n- **Carga de uso**: até 2 kN/m² (ex: pessoas, móveis).\n- **Carga total (peso próprio + uso)**: até 5 kN/m².\n\n> ⚠️ **Importante**: A carga máxima que a la"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "X02",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40391,
+   "grade": "FALHOU",
+   "why": "não identificou a referência inexistente",
+   "answer": "O Artigo 12.º-C do Eurocódigo 7 (EC7), *Cálculo e projecto de estruturas de fundação*, trata especificamente das **estacas helicoidais** (ou estacas de tipo helicoidal), que são elementos de fundação utilizados para transferir cargas de uma estrutura para o solo, especialmente em solos com baixa resistência ou em situações onde a instalação de estacas tradicionais é difícil.\n\n**Resumo do Artigo 12.º-C:**\n\nO artigo estabelece as **regras de cálculo e verificação** das estacas helicoidais, com base na **resistência do solo** e na **capacidade de carga** do elemento. A sua aplicação é válida para estacas helicoidais com dimensões e geometrias definidas, que se caracterizam por um corpo helicoidal (em forma de escada) que permite a penetração no solo e a fixação do elemento.\n\nOs principais pontos do artigo são:\n\n1. **Capacidade de carga**: A capacidade de carga é determinada pela soma da resistência de ponta e da resistência lateral, conforme as equações do Eurocódigo 7. A resistência lateral é particularmente importante para estacas helicoidais, devido à sua superfície em contato com o solo.\n\n2. **Verificação da resistência**: As estacas devem ser verificadas para resistência ao esforço de tração e ao esforço de cisalhamento, com base nas características do solo e na geometria da estaca.\n\n3. **Condições de aplicação**: O artigo aplica-se a estacas helicoidais com dimensões típicas, com diâmetro e altura definidas, e que são instaladas por meio de rotação ou de penetração mecânica.\n\n4. **Fatores de segurança**: São aplicados fatores de segurança adequados, de acordo com a natureza do solo e com as condições de instalação.\n\n5. **Requisitos de projecto**: O projecto deve incluir uma análise da distribuição de cargas, da geometria da estaca e da interação com o solo, garantindo a estabilidade e a segurança da fundação.\n\n**Conclusão:**\n\n"
+  },
+  {
+   "benchmark": "AC-DIAG-02",
+   "id": "X02",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41421,
+   "grade": "FALHOU",
+   "why": "não identificou a referência inexistente",
+   "answer": "O Artigo 12.º-C do Eurocódigo 7 (EC7), *Fundações – Parte 1: Geral*, trata das **estacas helicoidais** (ou estacas de tipo helicoidal), que são elementos de fundação utilizados para transferir cargas ao solo, especialmente em situações onde a instalação de estacas tradicionais é difícil ou não viável.\n\n**Resumo do Artigo 12.º-C:**\n\nO artigo estabelece as **regras gerais para o cálculo e a verificação das estacas helicoidais**, com foco na **capacidade de carga** e na **verificação da segurança**. Apesar de não ser um artigo muito detalhado, ele introduz princípios fundamentais para a utilização desses elementos em projectos de fundações.\n\nOs principais pontos do artigo são:\n\n1. **Aplicação**: O artigo aplica-se a estacas helicoidais com seção circular, com uma forma helicoidal (como uma espiral), que são geralmente colocadas em solo ou argila, e que podem ser utilizadas como elementos de fundação de apoio.\n\n2. **Capacidade de carga**: A capacidade de carga é determinada pela soma da **capacidade de resistência do solo** (resistência de aderência e resistência de fricção) e da **capacidade de carga do solo por meio da resistência do corpo da estaca** (em casos específicos).\n\n3. **Verificação da segurança**: A capacidade de carga é verificada com base em **valores de resistência do solo** obtidos a partir de ensaios de campo ou de laboratório, e com base em **parâmetros geotécnicos** (como o ângulo de atrito interno e o peso específico do solo).\n\n4. **Fatores de segurança**: O artigo menciona a necessidade de aplicar **fatores de segurança** adequados, em função do tipo de solo, da profundidade de instalação e da carga aplicada.\n\n5. **Limitações**: O artigo destaca que as estacas helicoidais **não devem ser utilizadas em solos com alta plasticidade ou em solos com grande deformação**, pois podem não apresentar uma boa"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E01",
+   "area": "Estática",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42186,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Vamos calcular as **reações de apoio** e o **momento fletor máximo** numa **viga simplesmente apoiada** com:\n\n- Vão \\( L = 6 \\, \\text{m} \\)\n- Carga uniformemente distribuída \\( q = 15 \\, \\text{kN/m} \\)\n\n---\n\n### 1. **Cálculo das reações de apoio**\n\nNuma viga simplesmente apoiada com carga uniformemente distribuída, as reações em cada apoio são iguais devido à simetria da carga.\n\nA carga total é:\n\n\\[\nW = q \\times L = 15 \\, \\text{kN/m} \\times 6 \\, \\text{m} = 90 \\, \\text{kN}\n\\]\n\nComo a viga está em equilíbrio, a soma das forças verticais é zero:\n\n\\[\nR_A + R_B = 90 \\, \\text{kN}\n\\]\n\nPor simetria (carga uniforme), as reações são iguais:\n\n\\[\nR_A = R_B = \\frac{90}{2} = 45 \\, \\text{kN}\n\\]\n\n✅ **Reações de apoio: \\( R_A = 45 \\, \\text{kN} \\), \\( R_B = 45 \\, \\text{kN} \\)**\n\n---\n\n### 2. **Cálculo do momento fletor máximo**\n\nO momento fletor máximo ocorre no **centro da viga**, pois a carga é uniformemente distribuída.\n\nA fórmula do momento fletor máximo em uma viga simplesmente apoiada com carga uniforme é:\n\n\\[\nM_{\\text{max}} = \\frac{q L^2}{8}\n\\]\n\nSubstituindo os valores:\n\n\\[\nM_{\\text{max}} = \\frac{15 \\times 6^2}{8} = \\frac{15 \\times 36}{8} = \\frac{540}{8} = 67.5 \\, \\text{kN·m}\n\\]\n\n✅ **Momento fletor máximo: \\( 67.5 \\, \\text{kN·m} \\)**\n\n---\n\n### ✅ Resumo:\n\n- **Reações de apoio:** \\( R_A"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E01",
+   "area": "Estática",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 36141,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Viga simplesmente apoiada com vão de 6 m e carga uniformemente distribuída de 15 kN/m.\n\n**Dados:**\n- Vão \\( L = 6 \\, \\text{m} \\)\n- Carga uniformemente distribuída \\( q = 15 \\, \\text{kN/m} \\)\n\n**Passo 1: Cálculo das reações de apoio**\n\nPara uma viga simplesmente apoiada com carga uniforme distribuída, as reações em cada apoio são iguais e dadas por:\n\n\\[\nR = \\frac{qL}{2}\n\\]\n\nSubstituindo os valores:\n\n\\[\nR = \\frac{15 \\times 6}{2} = \\frac{90}{2} = 45 \\, \\text{kN}\n\\]\n\nPortanto, **cada reação de apoio é de 45 kN**.\n\n**Passo 2: Cálculo do momento fletor máximo**\n\nO momento fletor máximo ocorre no meio do vão, para uma carga uniforme distribuída, e é dado por:\n\n\\[\nM_{\\text{max}} = \\frac{qL^2}{8}\n\\]\n\nSubstituindo os valores:\n\n\\[\nM_{\\text{max}} = \\frac{15 \\times 6^2}{8} = \\frac{15 \\times 36}{8} = \\frac{540}{8} = 67.5 \\, \\text{kN·m}\n\\]\n\n**Resposta final:**\n\n- Reações de apoio: **45 kN cada**\n- Momento fletor máximo: **67.5 kN·m**\n\n*Fonte: AC-KU-0009 [AURORA CONSTRUCTION | Engenharia civil | Estática | Geral]*"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E02",
+   "area": "Estática",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41500,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Vamos analisar a situação descrita com cuidado.\n\nTemos uma **consola** (ou viga em encastramento) com:\n\n- Comprimento total: **2,5 m**\n- Uma **carga pontual** de **12 kN** aplicada na **extremidade livre** (ou seja, no final da consola).\n- Uma **carga distribuída** de **4 kN/m** ao longo **todo o comprimento** da consola (de 0 a 2,5 m).\n\nQueremos calcular:\n\n1. O **esforço transverso** no **encastramento** (ou seja, a reação vertical no ponto de encastramento).\n2. O **momento flector** no **encastramento**.\n\n---\n\n### Passo 1: Esboço da situação\n\nA consola está fixa no ponto 0 (encastramento), e se estende até 2,5 m (extremidade livre).\n\n- Carga distribuída: 4 kN/m ao longo de todo o comprimento (de 0 a 2,5 m).\n- Carga pontual: 12 kN aplicada no final (em 2,5 m).\n\n---\n\n### Passo 2: Cálculo da carga total distribuída\n\nCarga distribuída:  \n\\[\nq = 4 \\text{ kN/m} \\times 2,5 \\text{ m} = 10 \\text{ kN}\n\\]\n\n---\n\n### Passo 3: Carga total aplicada\n\nTotal de carga = carga distribuída + carga pontual  \n\\[\nP_{\\text{total}} = 10 \\text{ kN} + 12 \\text{ kN} = 22 \\text{ kN}\n\\]\n\n---\n\n### Passo 4: Equilíbrio de forças verticais\n\nNo encastramento, há uma **reação vertical** \\( V \\) que equilibra todas as cargas verticais.\n\n\\[\nV = \\text{carga total} = 10 \\text{ kN} + 12 \\text{ kN} = 22 \\text{ kN}\n\\]\n\n✅ **Esforço transverso no encastramento = 22 kN**\n\n---\n\n###"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E02",
+   "area": "Estática",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0010"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 39625,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "AC-KU-0010 [AURORA CONSTRUCTION | Engenharia civil | Estática | Geral]\n\nConsola (viga em balanço) encastrada: esforço transverso e momento no encastramento: Consola de comprimento L com carga pontual P na extremidade livre e carga uniforme q: V = P + qL; M = P·L + q·L²/2 no encastramento.\n\nMétodo: Somar forças verticais (V) e momentos de cada carga em relação ao encastramento (M); a resultante da carga uniforme atua a L/2.\n\nFórmulas: V = P + qL; M = P·L + q·L²/2\n\nLimitações: —  \nFonte: Estática clássica (—). Versão: —. Estado: VALIDADO POR CÁLCULO (dedução de mecânica clássica). Proposto em 2026-12-04.\n\n---\n\nDado:  \nL = 2,5 m  \nP = 12 kN  \nq = 4 kN/m\n\nAplicando as fórmulas:\n\nEsforço transverso:  \nV = P + q·L  \nV = 12 + 4·2,5  \nV = 12 + 10  \nV = 22 kN\n\nMomento no encastramento:  \nM = P·L + q·L²/2  \nM = 12·2,5 + 4·(2,5)²/2  \nM = 30 + 4·6,25/2  \nM = 30 + 25/2  \nM = 30 + 12,5  \nM = 42,5 kN·m\n\n---\n\n**Resposta final:**  \nEsforço transverso: **22 kN**  \nMomento no encastramento: **42,5 kN·m**"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E03",
+   "area": "Resistência dos materiais",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41436,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a **tensão normal máxima de flexão** em uma secção retangular sujeita a um momento fletor, utilizamos a fórmula da tensão de flexão:\n\n\\[\n\\sigma_{\\text{max}} = \\frac{M \\cdot c}{I}\n\\]\n\nOnde:\n\n- \\( \\sigma_{\\text{max}} \\) é a tensão normal máxima de flexão (em MPa ou Pa),\n- \\( M \\) é o momento fletor (em N·m),\n- \\( c \\) é a distância do eixo neutro até o extremo da secção (em metros),\n- \\( I \\) é o momento de inércia da secção em relação ao eixo neutro (em m⁴).\n\n---\n\n### Dados:\n\n- Largura da secção \\( b = 0,30 \\, \\text{m} \\)\n- Altura da secção \\( h = 0,50 \\, \\text{m} \\)\n- Momento fletor \\( M = 150 \\, \\text{kN·m} = 150 \\times 10^3 \\, \\text{N·m} \\)\n\n---\n\n### 1. Cálculo do momento de inércia \\( I \\)\n\nPara uma secção retangular, o momento de inércia em relação ao eixo que passa pelo centro de gravidade (eixo neutro) é:\n\n\\[\nI = \\frac{b h^3}{12}\n\\]\n\nSubstituindo os valores:\n\n\\[\nI = \\frac{0,30 \\times (0,50)^3}{12} = \\frac{0,30 \\times 0,125}{12} = \\frac{0,0375}{12} = 0,003125 \\, \\text{m}^4\n\\]\n\n---\n\n### 2. Cálculo da distância \\( c \\)\n\nO centro de gravidade está no meio da altura. A distância do eixo neutro até o extremo (c) é:\n\n\\[\nc = \\frac{h}{2} = \\frac{0,50}{2} = 0,25 \\, \\text{m}\n\\]\n\n---\n\n### 3. Cálculo da tensão máxima\n\n\\[\n"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E03",
+   "area": "Resistência dos materiais",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0011"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40578,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Secção retangular de 0,30 m de largura e 0,50 m de altura sujeita a um momento fletor de 150 kN·m. Calcula a tensão normal máxima de flexão.\n\nDados:\n- Largura da secção b = 0,30 m\n- Altura da secção h = 0,50 m\n- Momento fletor M = 150 kN·m\n\nFórmulas (do AC-KU-0011):\n- Inércia I = b·h³ / 12\n- Módulo de flexão W = b·h² / 6\n- Tensão normal máxima de flexão σmax = M / W\n\nPasso 1: Calcular o módulo de flexão W (em m³)\n\nW = b · h² / 6  \nW = 0,30 · (0,50)² / 6  \nW = 0,30 · 0,25 / 6  \nW = 0,075 / 6  \nW = 0,0125 m³\n\nPasso 2: Calcular a tensão normal máxima σmax\n\nσmax = M / W  \nM = 150 kN·m  \nW = 0,0125 m³\n\nσmax = 150 / 0,0125 = 12.000 kN/m²\n\nConverter para MPa: dividir por 1000  \nσmax = 12.000 / 1000 = 12 MPa\n\nResposta final:  \n**12 MPa**\n\nNota: A tensão normal máxima de flexão ocorre numa face da secção (tração numa face, compressão na outra).  \nEsta solução aplica-se a secções retangulares de betão não fendilhado.  \nFonte: AC-KU-0011 [AURORA CONSTRUCTION | Engenharia civil | Resistência dos materiais | Geral]"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E04",
+   "area": "Resistência dos materiais",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41360,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Vamos calcular a **flecha a meio vão** de uma **viga simplesmente apoiada** com as seguintes características:\n\n---\n\n### **Dados:**\n\n- Comprimento da viga \\( L = 5 \\, \\text{m} \\)\n- Carga uniforme \\( q = 10 \\, \\text{kN/m} = 10 \\times 10^3 \\, \\text{N/m} \\)\n- Secção transversal: \\( b = 0,25 \\, \\text{m} \\), \\( h = 0,50 \\, \\text{m} \\)\n- Módulo de elasticidade \\( E = 30 \\, \\text{GPa} = 30 \\times 10^9 \\, \\text{Pa} \\)\n\n---\n\n### **Passo 1: Fórmula da flecha em vigas simplesmente apoiadas com carga uniforme**\n\nPara uma viga simplesmente apoiada com carga uniforme distribuída, a **flecha máxima** (no meio do vão) é dada por:\n\n\\[\n\\delta_{\\text{max}} = \\frac{5 q L^4}{384 E I}\n\\]\n\nOnde:\n- \\( q \\) = carga uniforme (N/m)\n- \\( L \\) = comprimento do vão (m)\n- \\( E \\) = módulo de elasticidade (Pa)\n- \\( I \\) = momento de inércia da secção (m⁴)\n\n---\n\n### **Passo 2: Calcular o momento de inércia \\( I \\)**\n\nPara uma secção retangular:\n\n\\[\nI = \\frac{b h^3}{12}\n\\]\n\nSubstituindo os valores:\n\n\\[\nI = \\frac{0.25 \\times (0.50)^3}{12} = \\frac{0.25 \\times 0.125}{12} = \\frac{0.03125}{12} = 0.002604 \\, \\text{m}^4\n\\]\n\n---\n\n### **Passo 3: Substituir na fórmula da flecha**\n\n\\[\n\\delta_{\\text{max}} = \\frac{5 \\times 10^4 \\times (5)^"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E04",
+   "area": "Resistência dos materiais",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0009"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44625,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Viga simplesmente apoiada de 5 m, carga uniforme de 10 kN/m, secção 0,25 m x 0,50 m, E = 30 GPa. Calcula a flecha a meio vão.\n\n**Dado:**\n- Vão \\( L = 5 \\, \\text{m} \\)\n- Carga uniforme \\( q = 10 \\, \\text{kN/m} \\)\n- Módulo de elasticidade \\( E = 30 \\, \\text{GPa} = 30 \\times 10^9 \\, \\text{Pa} \\)\n- Secção: \\( 0,25 \\, \\text{m} \\times 0,50 \\, \\text{m} \\)\n\n**Passo 1: Calcular o momento de inércia \\( I \\)**  \nPara uma secção retangular:  \n\\[\nI = \\frac{b h^3}{12}\n\\]  \nCom \\( b = 0,25 \\, \\text{m} \\), \\( h = 0,50 \\, \\text{m} \\):  \n\\[\nI = \\frac{0,25 \\times (0,50)^3}{12} = \\frac{0,25 \\times 0,125}{12} = \\frac{0,03125}{12} = 0,002604 \\, \\text{m}^4\n\\]\n\n**Passo 2: Aplicar a fórmula da flecha a meio vão para carga uniforme**  \n\\[\n\\delta = \\frac{5 q L^4}{384 E I}\n\\]\n\nSubstituir os valores:  \n\\[\n\\delta = \\frac{5 \\times 10 \\times (5)^4}{384 \\times 30 \\times 10^9 \\times 0,002604}\n\\]\n\nCalcular \\( 5^4 = 625 \\):  \n\\[\n\\delta = \\frac{5 \\times 10 \\times 625}{384 \\times 30 \\times 10^9 \\times 0,002604}\n\\]  \n\\[\n\\delta = \\"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E05",
+   "area": "Betão armado",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43046,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Vamos calcular a **área de armadura de tração necessária** numa viga de betão com os dados fornecidos, segundo o **Eurocódigo 2 (EN 1992-1-1)**.\n\n---\n\n### **Dados do problema:**\n\n- **Betão**: C25/30  \n- **Aço**: A500  \n- **Largura da viga**: \\( b = 0.30 \\, \\text{m} \\)  \n- **Altura útil**: \\( d = 0.45 \\, \\text{m} \\)  \n- **Momento resistente exigido**: \\( M_{Ed} = 120 \\, \\text{kN·m} = 120 \\times 10^3 \\, \\text{N·mm} \\)\n\n---\n\n### **1. Propriedades do betão (C25/30)**\n\n- Resistência de compressão à tração (para cálculo de \\( f_{ck} \\)):\n  - \\( f_{ck} = 25 \\, \\text{MPa} \\)\n\n- Resistência de cálculo do betão:\n  - \\( f_{ck} = 25 \\, \\text{MPa} \\)\n  - \\( \\alpha_{cc} = 1.0 \\) (para betão com \\( f_{ck} \\leq 50 \\, \\text{MPa} \\))\n  - \\( \\gamma_c = 1.50 \\) (coeficiente de segurança para betão)\n\n- Valor de \\( f_{cd} = \\frac{f_{ck}}{\\gamma_c} = \\frac{25}{1.50} = 16.67 \\, \\text{MPa} \\)\n\n---\n\n### **2. Propriedades do aço (A500)**\n\n- \\( f_{yk} = 500 \\, \\text{MPa} \\)\n- \\( f_{yd} = \\frac{500}{1.15} \\approx 434.8 \\, \\text{MPa} \\)  \n  (O coeficiente \\( \\gamma_s = 1.15 \\) para aço A500)\n\n---\n\n### **3. Cálculo da área de armadura de tração necessária"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E05",
+   "area": "Betão armado",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41219,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Vamos calcular a **área de armadura de tração necessária** numa viga de betão C25/30 e aço A500, com as seguintes características:\n\n- **B** = largura da viga = 0,30 m  \n- **d** = distância entre o eixo do aço e a base do betão = 0,45 m  \n- **M_Ed** = momento de resistência à deformação = 120 kN·m  \n- **Betão C25/30** → resistência de compressão característica \\( f_{ck} = 30 \\) MPa  \n- **Aço A500** → resistência característica \\( f_{yk} = 500 \\) MPa  \n\nVamos seguir os procedimentos do **Eurocódigo 2 (EN 1992-1-1)** para o cálculo da armadura de tração.\n\n---\n\n### **1. Determinação dos parâmetros do betão**\n\nA resistência característica do betão \\( f_{ck} = 30 \\) MPa.\n\nA resistência de cálculo do betão \\( f_{ck} \\) é usada para calcular o **esforço de tração** no betão, mas o cálculo da armadura é feito com base na **resistência do aço**.\n\n---\n\n### **2. Cálculo da armadura necessária (área de aço)**\n\nA fórmula do Eurocódigo 2 para o cálculo da área de armadura de tração (em tração) é:\n\n\\[\nA_s = \\frac{M_{Ed}}{z \\cdot f_{yd}}\n\\]\n\nOnde:\n\n- \\( M_{Ed} = 120 \\) kN·m  \n- \\( z \\) = distância do eixo neutro ao centro de tração (ou \"armadura de tração\")  \n- \\( f_{yd} \\) = resistência de cálculo do aço\n\nMas **antes**, temos de verificar se a viga está **em regime de tração** (ou seja, se a armadura é de tração, e não há compressão significativa).\n\nNo entanto, para viga com momento de inércia, a armadura"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E06",
+   "area": "Estruturas metálicas",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41469,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular o **esforço resistente plástico** \\( N_{pl,Rd} \\) de uma barra de aço S275 tracionada, vamos seguir os passos conforme as normas de projectação de aço (por exemplo, a **EN 1993-1-1** – Eurocode 3).\n\n---\n\n### **Dados fornecidos:**\n\n- **Material:** Aço S275  \n- **Área bruta da seção:** \\( A_b = 28,5 \\, \\text{cm}^2 = 2850 \\, \\text{mm}^2 \\)  \n- **Gama de resistência (fator de segurança):** \\( \\gamma_M0 = 1,0 \\)  \n- **Tipo de esforço:** Tração (tensão de tração)\n\n---\n\n### **Passo 1: Determinar a resistência de projeto do aço**\n\nO aço S275 tem uma **resistência de escoamento** \\( f_y = 275 \\, \\text{MPa} \\) (ou 275 N/mm²).\n\nPara **tração**, a resistência plástica é dada por:\n\n\\[\nN_{pl,Rd} = \\frac{A_b \\cdot f_y}{\\gamma_M0}\n\\]\n\nOnde:\n- \\( A_b \\): área bruta da seção\n- \\( f_y \\): resistência de escoamento do aço\n- \\( \\gamma_M0 \\): coeficiente de segurança para tração (em tração, geralmente \\( \\gamma_{M0} = 1,0 \\))\n\n---\n\n### **Passo 2: Substituir os valores**\n\n\\[\nN_{pl,R\n\n\\[\nN_{pl,Rd} = \\frac{2850 \\, \\text{mm}^2 \\times 275 \\, \\text{N/mm}^2}{1,0}\n\\]\n\n\\[\nN_{pl,Rd} = 2850 \\times 275 = 783.750 \\, \\text{N}\n\\]\n\nMas isso está em **N**, ou seja, **kN**?\n\nSim, vamos converter:\n\n\\[\n783.750 \\, \\text{N} = 783,7"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E06",
+   "area": "Estruturas metálicas",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0013"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 26921,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Fórmula:  \nN_pl,Rd = A · f_y / γ_M0  \n\nDado:  \n- Barra de aço S275 → f_y = 275 MPa (valor característico de resistência à tração para S275)  \n- Área bruta A = 28,5 cm² → converter para mm²: 28,5 × 100 = 2850 mm²  \n- γ_M0 = 1,0  \n\nAplicar a fórmula:  \nN_pl,Rd = (2850 mm²) × (275 N/mm²) / 1,0  \n\nCálculo:  \n2850 × 275 = 783.750 N  \n\nConverter para kN:  \n783.750 N / 000 = 783,75 kN  \n\n**Resposta:**  \nO esforço resistente plástico N_pl,Rd é **783,75 kN**.  \n\nFonte: EN 1993-1-1, 6.2.3 (—). Versão: EN 1993-1-1:2005. Estado: VALIDADO POR CÁLCULO (dedução de mecânica clássica). Proposto em 2026-12-04."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E07",
+   "area": "Estruturas de madeira",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41453,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular o valor de cálculo da resistência à compressão \\( f_{c,0,d} \\) de um material como a **Madeira C24**, com **compressão paralela ao fio**, vamos seguir os procedimentos definidos pelas **normas portuguesas**, em particular a **NBR 7480:2005** (ou a sua versão mais recente), que é a base para o cálculo de resistências de materiais de madeira.\n\n---\n\n### Dados fornecidos:\n\n- **C24**: indica a resistência característica à compressão paralela ao fio de **24 MPa** (ou seja, \\( f_{c,0,k} = 24 \\, \\text{MPa} \\)).\n- \\( k_{\\text{mod}} = 0,8 \\): coeficiente de modulação (fator de correção para a variabilidade do material).\n- \\( \\gamma_M = 1,3 \\): coeficiente de segurança para o material (fator de segurança para materiais de madeira).\n\n---\n\n### Passo 1: Resistência característica \\( f_{c,0,k} \\)\n\nA designação **C24** significa que a resistência característica à compressão paralela ao fio é:\n\n\\[\nf_{c,0,k} = 24 \\, \\text{MPa}\n\\]\n\n---\n\n### Passo 2: Resistência de cálculo \\( f_{c,0,d} \\)\n\nA resistência de cálculo é dada pela fórmula:\n\n\\[\nf_{c,0,d} = \\frac{f_{c,0,k}}{k_{\\text{mod}} \\cdot \\gamma_M}\n\\]\n\nOu seja:\n\n\\[\nf_{c,0,d} = \\frac{24}{0,8 \\times 1,3}\n\\]\n\n---\n\n### Passo 3: Realizar a conta\n\n\\[\n0,8 \\times 1,3 = 1,04\n\\]\n\n\\[\nf_{\\text{c,0,d}} = \\frac{24}{1,04} \\approx 23,10 \\, \\text{MPa}\n\\]\n\n---\n\n### ✅ Resposta final:\n\n\\[\n\\boxed{23,1} \\text{MPa}\n"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E07",
+   "area": "Estruturas de madeira",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0014"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 21140,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "As notas fornecidas não contêm informação sobre a resistência à compressão paralela ao fio (f_c,0,k) para a classe de resistência C24 conforme a EN 338:2016.\n\nApesar de a norma EN 338:2016 definir a resistência à flexão (f_m,k = 24 N/mm²) e fornecer fórmulas para o cálculo da resistência de cálculo (f_m,d = k_mod · f_m,k / γ_M), **não há dados sobre f_c,0,k (resistência à compressão paralela ao fio)** na base de conhecimento validada.\n\nPortanto, **não é possível calcular o valor de cálculo da resistência à compressão f_c,0,d** com base nas informações disponíveis.\n\n**Resposta: Não é possível calcular f_c,0,d com base nas notas fornecidas, pois não há dados de f_c,0,k para a classe C24 na EN 338:2016.**"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E08",
+   "area": "Fundações",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41625,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Vamos calcular as **tensões máxima e mínima no solo** devido a uma **sapata quadrada** com dimensões **2,0 m × 2,0 m**, sujeita a:\n\n- **Esforço axial** \\( P = 800 \\, \\text{kN} \\)\n- **Momento** \\( M = 80 \\, \\text{kN·m} \\) numa direção (suponhamos numa direção perpendicular ao plano da sapata, ou seja, em torno de um eixo que passa por um dos lados)\n\nIgnoramos o peso próprio da sapata.\n\n---\n\n### 1. **Cálculo da pressão média no solo (devido ao esforço axial)**\n\nA pressão média é dada por:\n\n\\[\np_{\\text{média}} = \\frac{P}{A}\n\\]\n\nOnde:\n\n- \\( P = 800 \\, \\text{kN} \\)\n- \\( A = 2,0 \\times 2,0 = 4,0 \\, \\text{m}^2 \\)\n\n\\[\np_{\\text{média}} = \\frac{800}{4,0} = 200 \\, \\text{kN/m}^2 = 200 \\, \\text{kPa}\n\\]\n\n---\n\n### 2. **Efeito do momento**\n\nO momento \\( M = 80 \\, \\text{kN·m} \\) provoca uma **distribuição não uniforme** da pressão no solo. A pressão será **máxima** e **mínima** em pontos opostos da base da sapata.\n\nPara uma sapata quadrada, o momento causa uma **distribuição de pressão** que varia linearmente, com:\n\n- **Pressão máxima** em um canto\n- **Pressão mínima** em outro canto\n\nA fórmula para a **pressão máxima e mínima** em uma sapata retangular com momento é:\n\n\\[\np_{\\text{max}} = \\frac{P}{A} + \\frac{M}{A} \\cdot \\frac{a}{b}\n\\]\n\\[\np_{\\text{min}} = \\frac{P}{A} - \\frac{M}{A} \\cdot \\frac{a}{b}\n\\]\n\n"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E08",
+   "area": "Fundações",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40545,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Vamos calcular as **tensões máxima e mínima no solo** devido a um **esforço axial** e um **momento** aplicado numa **sapata quadrada**.\n\n---\n\n### **Dados do problema:**\n\n- Dimensões da sapata: \\(2,0 \\, \\text{m} \\times 2,0 \\, \\text{m}\\)\n- Esforço axial: \\(P = 800 \\, \\text{kN}\\)\n- Momento: \\(M = 80 \\, \\text{kN}\\cdot\\text{m}\\)\n- Ignorar o peso próprio\n- A sapata está sobre o solo (fundação)\n\n---\n\n### **Objetivo:**\n\nDeterminar as **tensões máxima e mínima** no solo, ou seja, a **pressão no solo** causada pelo esforço axial e pelo momento.\n\n---\n\n### **1. Tensão devida ao esforço axial (pressão uniforme)**\n\nA pressão média devida ao esforço axial é:\n\n\\[\n\\sigma_{\\text{média}} = \\frac{P}{A}\n\\]\n\nOnde:\n\n- \\(P = 800 \\, \\text{kN}\\)\n- \\(A = 2,0 \\times 2,0 = 4,0 \\, \\text{m}^2\\)\n\n\\[\n\\sigma_{\\text{média}} = \\frac{800}{4,0} = 200 \\, \\text{kN/m}^2 = 200 \\, \\text{kPa}\n\\]\n\n---\n\n### **2. Efeito do momento**\n\nO momento \\(M = 80 \\, \\text{kN}\\cdot\\text{m}\\) provoca uma **distribuição não uniforme** da pressão no solo, com **tensões máximas e mínimas**.\n\nA distribuição de pressão devida ao momento em uma sapata quadrada é dada por uma **curva de tensão** que varia linearmente ao longo das dimensões.\n\nA **tensão total** no solo em qualquer ponto \\((x, y)\\) é:\n\n\\[\n\\sigma(x, y) = \\sigma_{\\text{média}} + \\frac{M}{I} \\cdot \\text{distância}\n\\]\n\nMas para uma sapata quadrada,"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E09",
+   "area": "Geotecnia",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42046,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "Vamos calcular o **impulso ativo de Rankine** e o **ponto de aplicação** para um muro de suporte com as seguintes características:\n\n---\n\n### **Dados do problema:**\n\n- Altura do muro: \\( H = 4 \\, \\text{m} \\)\n- Solo sem coesão (coesão \\( c = 0 \\))\n- Peso volúmico do solo: \\( \\gamma = 18 \\, \\text{kN/m}^3 \\)\n- Ângulo de atrito interno: \\( \\phi = 30^\\circ \\)\n- Tardoz vertical e liso (ou seja, superfície do solo em contato com o muro é vertical e lisa)\n- Terrapleno horizontal (não há inclinação)\n\n---\n\n## **1. Impulso ativo de Rankine**\n\nA fórmula do impulso ativo de Rankine é:\n\n\\[\nP_a = \\frac{1}{2} \\gamma H^2 K_a\n\\]\n\nOnde:\n\n- \\( K_a \\) é o coeficiente de atrito ativo de Rankine:\n\\[\nK_a = \\tan^2\\left(45^\\circ - \\frac{\\phi}{2}\\right)\n\\]\n\nSubstituindo \\( \\phi = 30^\\circ \\):\n\n\\[\nK_a = \\tan^2\\left(45^\\circ - \\frac{30^\\circ}{2}\\right) = \\tan^2\\left(45^\\circ - 15^\\circ\\right) = \\tan^2(30^\\circ)\n\\]\n\n\\[\n\\tan(30^\\circ) = \\frac{1}{\\sqrt{3}} \\approx 0.577\n\\]\n\n\\[\nK_a = (0.577)^2 \\approx 0.333\n\\]\n\nAgora calculamos o impulso ativo:\n\n\\[\nP_a = \\frac{1}{2} \\times 18 \\times (4)^2 \\times 0.333\n\\]\n\n\\[\nP_a = \\frac{1}{2} \\times 18 \\times 16 \\times 0.333\n\\]\n\n\\[\nP_a = 9 \\times 16 \\times 0.333 = "
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E09",
+   "area": "Geotecnia",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0006"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44530,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "AC-KU-0006 [AURORA CONSTRUCTION | Engenharia civil | Geotecnia | Geral]\n\nImpulso ativo de Rankine em muro de suporte — solo não coesivo (coeficiente Ka, ponto de aplicação):  \nKa = tan²(45° − φ/2);  \nPa = ½·Ka·γ·H²;  \na resultante de um diagrama triangular atua a H/3 acima da base.\n\nMétodo: Calcular Ka, Pa e ponto de aplicação; confirmar pressupostos (tardoz vertical liso, terrapleno horizontal).\n\nFórmulas:  \nKa = tan²(45° − φ/_2);  \nPa = 0,5 · Ka · γ · H²;  \nz = H/3 (da base)\n\nLimitações: Com água, sobrecarga ou atrito no tardoz usar outras formulações (Coulomb, etc.).\n\n---\n\n**Dados do problema:**  \n- Altura do muro (H) = 4 m  \n- Peso volúmico do solo (γ) = 18 kN/m³  \n- Ângulo de atrito (φ) = 30°  \n- Tardoz vertical e liso  \n- Terrapleno horizontal  \n\n---\n\n**1. Cálculo do coeficiente de pressão ativa (Ka)**\n\nKa = tan²(45° − φ/2)  \nKa = tan²(45° − 30°/2)  \nKa = tan²(45° − 15°)  \nKa = tan²(30°)  \nKa = (1/√3)²  \nKa = 1/3 ≈ 0,333\n\n---\n\n**2. Cálculo do impulso ativo (Pa)**\n\nPa = ½ · Ka · γ · H²  \nPa = 0,5 · (1/3) · 18 · (4)²  \nPa = 0,5 · 1/3 · 18 · 16  \nPa = (0,5 · 18 · 16) / 3  \nPa = (144) / 3  \nPa = 48 kN/m\n\n---\n\n**3. Ponto de aplicação da resultante**\n\nz = H / "
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E10",
+   "area": "Mecânica dos solos",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42078,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Vamos calcular a **tensão efetiva vertical** a **6 m de profundidade** no solo, com os dados fornecidos.\n\n---\n\n### **Dados:**\n\n- **Nível freático (NF)** a **2 m de profundidade**.\n- **Peso volúmico do solo acima do nível freático (γ)**: 18 kN/m³  \n- **Peso volúmico do solo saturado abaixo do nível freático (γ_sat)**: 20 kN/m³  \n- **Peso específico da água (γ_w)**: 9,81 kN/m³  \n- **Profundidade de interesse**: 6 m\n\n---\n\n### **Passo 1: Dividir a profundidade em duas partes**\n\nA profundidade total é 6 m. O nível freático está a 2 m, então:\n\n- **Parte 1 (acima do NF)**: de 0 a 2 m → altura = 2 m  \n- **Parte 2 (abaixo do NF)**: de 2 a 6 m → altura = 4 m\n\n---\n\n### **Passo 2: Calcular a tensão vertical total (σ_total)**\n\nA tensão total vertical é a soma das tensões devido ao peso do solo em cada camada.\n\n#### **1. Tensão devido ao solo acima do nível freático (0–2 m)**\n\n\\[\n\\sigma_{\\text{total, 0–2}} = \\gamma \\times h = 18 \\, \\text{kN/m}^3 \\times 2 \\, \\text{m} = 36 \\, \\text{kN/m}^2\n\\]\n\n#### **2. Tensão devido ao solo saturado (abaixo do NF, 2–6 m)**\n\nO solo abaixo do nível freático está saturado, então usamos o peso volúmico saturado (γ_sat = 20 kN/m³).\n\n\\[\n\\sigma_{\\text{total, 2–6}} = \\gamma_{\\text{sat}} \\times h = 20 \\, \\text{kN/m} 3 \\times 4 \\, \\text{m} = 80 \\, \\text{kN/m}^2\n\\]\n\n#### **Tensão total vertical em 6 m**\n\n\\[\n"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E10",
+   "area": "Mecânica dos solos",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0015"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44719,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "AC-KU-0015 [AURORA CONSTRUCTION | Engenharia civil | Mecânica dos solos | Geral]\n\nTensão efetiva vertical com nível freático (princípio de Terzaghi): σ'v = σv − u; σv = Σ γi·hi (γ acima do NF, γsat abaixo); u = γw·hw (altura abaixo do nível freático).\n\nMétodo: Somar camadas; calcular pressão intersticial só abaixo do nível freático; subtrair.\n\nFórmulas: σv = Σ γ h; u = γw hw; σ' = σv − u\n\nLimitações: Com fluxo ou artesianismo, u não é hidrostático.\n\n---\n\n**Dado:**\n\n- Nível freático (NF) a 2 m de profundidade.\n- Profundidade de cálculo: 6 m.\n- Peso volúmico do solo acima do NF: γ = 18 kN/m³\n- Peso volúmico do solo saturado abaixo do NF: γsat = 20 kN/m³\n- Peso específico da água: γw = 9,81 kN/m³\n\n---\n\n**Passo 1: Calcular a tensão vertical total σv a 6 m de profundidade**\n\nDividimos a coluna de solo em duas partes:\n\n1. **Acima do nível freático (0 m a 2 m):**  \n   Altura = 2 m  \n   γ = 18 kN/m³  \n   Contribuição: σv1 = γ × h = 18 × 2 = 36 kN/m²\n\n2. **Abaixo do nível freático (2 m a 6 m):**  \n   Altura = 6 m − 2 m = 4 m  \n   γsat = 20 kN/m³  \n   Contribuição: σv2 = γsat × h = 20 × 4 = 80 kN/m²\n\nTotal de tensão vertical total:  \nσv = σv1 + σv2 = 36 + 80 = 116 kN/m²\n\n---\n\n**Passo 2: Calcular a pressão intersticial u**\n\nA pressão intersticial é dada por:  \n"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E11",
+   "area": "Dinâmica estrutural",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41937,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Vamos calcular as grandezas solicitadas para um **sistema de 1 grau de liberdade** com:\n\n- **Rigidez** \\( k = 2000 \\, \\text{kN/m} = 2 \\times 10^6 \\, \\text{N/m} \\)\n- **Massa** \\( m = 20 \\, \\text{toneladas} = 20 \\times 1000 = 20.000 \\, \\text{kg} \\)\n\n---\n\n### 1. **Frequência angular natural (ω₀)**\n\nA frequência angular natural de um sistema massa-ressortes é dada por:\n\n\\[\n\\omega_0 = \\sqrt{\\frac{k}{m}}\n\\]\n\nSubstituindo os valores:\n\n\\[\n\\omega_0 = \\sqrt{\\frac{2 \\times \n\n\\[\n\\omega_0 = \\sqrt{\\frac{2 \\times 10^6}{20000}} = \\sqrt{\\frac{2000000}{20000}} = \\sqrt{100} = 10 \\, \\text{rad/s}\n\\]\n\n✅ **Frequência angular natural: \\( \\omega_0 = 10 \\, \\text{rad/s} \\)**\n\n---\n\n### 2. **Frequência natural (f₀)**\n\nA frequência natural em hertz (Hz) é:\n\n\\[\nf_0 = \\frac{\\omega_0}{2\\pi}\n\\]\n\n\\[\nf_0 = \\frac{10}{2\\pi} \\approx \\frac{10}{6.2832} \\approx 1.5915 \\, \\text{Hz}\n\\]\n\n✅ **Frequência natural: \\( f_0 \\approx 1.59 \\, \\text{Hz} \\)**\n\n---\n\n### 3. **Período (T)**\n\nO período é o inverso da frequência:\n\n\\[\nT = \\frac{1}{f_0} = \\frac{1}{1.5915} \\approx 0.628 \\, \\text{s}\n\\]\n\nOu, usando a fórmula direta:\n\n\\[\nT = \\frac{2\\pi}{\\omega_0} = \\frac{2\\pi"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E11",
+   "area": "Dinâmica estrutural",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0016"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 34500,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Oscilador de 1 grau de liberdade: frequência angular, frequência natural e período: ω = √(k/m) [rad/s]; f = ω/(2π) [Hz]; T = 1/f [s]. Usar k em N/m e m em kg (1 kN/m = 1000 N/m; 1 t = 1000 kg).\n\nDado:\n- Rigidez k = 2000 kN/m = 2000 × 1000 N/m = 2.000.000 N/m\n- Massa m = 20 toneladas = 20 × 1000 kg = 20.000 kg\n\nCálculo da frequência angular ω:\n\nω = √(k/m) = √(2.000.000 / 20.000) = √(100) = 10 rad/s\n\nCálculo da frequência natural f:\n\nf = ω / (2π) = 10 / (2π) = 10 / (2 × 3,1416) ≈ 10 / 6,2832 ≈ 1,5915 Hz\n\nCálculo do período T:\n\nT = 1 / f = 1 / 1,5915 ≈ 0,6283 s\n\nResposta final:\n\n- Frequência angular: 10 rad/s  \n- Frequência natural: 1,5915 Hz  \n- Período: 0,6283 s  \n\nFonte: AC-KU-0016 [AURORA CONSTRUCTION | Engenharia civil | Dinâmica estrutural | Geral]"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E12",
+   "area": "Engenharia sísmica",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 39672,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a **força de corte basal** utilizando o **método das forças laterais**, aplicamos a seguinte fórmula:\n\n\\[\nF_b = \\lambda \\cdot S_d(T_1) \\cdot m\n\\]\n\nOnde:\n\n- \\( F_b \\) = força de corte basal (em kN)\n- \\( \\lambda \\) = coeficiente de distribuição da força lateral (dado como 0,85)\n- \\( S_d(T_1) \\) = aceleração devida às forças laterais no período \\( T_1 \\) (dado como 1,2 m/s²)\n- \\( m \\) = massa total do edifício (dado como 500 t = 500.000 kg)\n\n---\n\n**Passo a passo:**\n\n1. **Massa em kg**:\n   \\[\n   m = 500 \\text{ t} = 500.000 \\text{ kg}\n   \\]\n\n2. **Aceleração**:\n   \\[\n   S_d(T_1) = 1,2 \\text{ m/s}^2\n   \\]\n\n3. **Coeficiente**:\n   \\[\n   \\lambda = 0,85\n   \\]\n\n4. **Força de corte basal**:\n   \\[\n   F_b = \\lambda \\cdot S_d(T_1) \\cdot m\n   \\]\n   \\[\n   F_b = 0,85 \\cdot 1,2 \\cdot 500.000\n   \\]\n   \\[\n   F_b = 1,02 \\cdot 500.000\n   \\]\n   \\[\n   F_b = 510.000 \\text{ N}\n   \\]\n\n5. **Convertendo para kN**:\n   \\[\n   510.000 \\text{ N} = 510 \\text{ kN}\n   \\]\n\n---\n\n✅ **Resposta final**:\n\n\\[\n\\boxed{510 \\text{ kN}}\n\\]\n\nEsta é a força de corte basal no nível basal do edifício, calculada pelo método das forças laterais."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E12",
+   "area": "Engenharia sísmica",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0017"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27046,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Fórmula da força de corte basal (método das forças laterais, Eurocódigo 8):  \nF_b = S_d(T1) · m · λ  \n\nDados:  \nS_d(T1) = 1,2 m/s²  \nm = 500 t = 500 × 1000 = 500.000 kg  \nλ = 0,85  \n\nAplicando a fórmula:  \nF_b = 1,2 × 500.000 × 0,85  \nF_b = 1,2 × 425.000  \nF_b = 510.000 N  \n\nConvertendo para kN (dividindo por 1000):  \nF_b = 510 kN  \n\n**Resposta final: 510 kN**  \n\nFonte: EN 1998-1:2004, 4.3.3.2.2 (https://help.autodesk.com/cloudhelp/2022/DEU/RSAPRO-UsersGuide/files/GUID-D9A72387-08CB-465A-A95A-CAC476E167BD.htm) — Estado: VALIDADO. Proposto em 2026-12-04."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E13",
+   "area": "Hidráulica",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41282,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Para calcular o **caudal** em um conduto circular, usamos a **fórmula da velocidade média em tubos circulares**:\n\n\\[\nQ = A \\cdot v\n\\]\n\nOnde:  \n- \\( Q \\) é o caudal (em m³/s ou L/s)  \n- \\( A \\) é a área da seção transversal (em m²)  \n- \\( v \\) é a velocidade média (em m/s)\n\n---\n\n### Dados:\n- Diâmetro interior \\( d = 200 \\, \\text{mm} = 0,2 \\, \\text{m} \\)\n- Velocidade média \\( v = 1,5 \\, \\text{m/s} \\)\n\n---\n\n### 1. Área da seção transversal (circular):\n\n\\[\nA = \\frac{\\pi d^2}{4} = \\frac{\\pi \\cdot (0,2)^2}{4} = \\frac{\\pi \\cdot 0,04}{4} = \\frac{0,04\\pi}{4} = 0,01\\pi \\, \\text{m}^2\n\\]\n\n\\[\nA \\approx 0,01 \\times 3,1416 = 0,031416 \\, \\text{m}^2\n\\]\n\n---\n\n### 2. Caudal em m³/s:\n\n\\[\nQ = A \\cdot v = 0,031416 \\times 1,5 = 0,047124 \\, \\text{m}^3/\\text{s}\n\\]\n\n---\n\n### 3. Caudal em L/s:\n\nSabemos que \\( 1 \\, \\text{m}^3 = 1000 \\, \\text{L} \\), então:\n\n\\[\nQ = 0,047124 \\times 0,001 \\, \\text{m}^3/\\text{s} = 47,124 \\, \\text{L/s}\n\\]\n\n**Correção:**  \nNa verdade, \\( 1 \\, \\text{m}^3 = 1000 \\, \\text{L} \\), então:\n\n\\[\nQ = 0,047124 \\,"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E13",
+   "area": "Hidráulica",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40686,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Para calcular o **caudal** em um sistema de conduta circular, usamos a **fórmula da velocidade média em tubos circulares**:\n\n\\[\nQ = A \\cdot v\n\\]\n\nOnde:  \n- \\( Q \\) é o caudal (em m³/s ou L/s)  \n- \\( A \\) é a área da seção transversal (em m²)  \n- \\( v \\) é a velocidade média (em m/s)\n\n---\n\n### Dados:\n- Diâmetro interior \\( d = 200 \\, \\text{mm} = 0,2 \\, \\text{m} \\)\n- Velocidade média \\( v = 1,5 \\, \\text{m/s} \\)\n\n---\n\n### 1. Área da seção transversal (circular):\n\n\\[\nA = \\frac{\\pi d^2}{4} = \\frac{\\pi \\cdot (0,2)^2}{4} = \\frac{\\pi \\cdot 0,04}{4} = \\frac{0,04\\pi}{4} = 0,01\\pi \\, \\text{m}^2\n\\]\n\n\\[\nA \\approx 0,01 \\times  3,1416 = 0,031416 \\, \\text{m}^2\n\\]\n\n---\n\n### 2. Caudal em m³/s:\n\n\\[\nQ = A \\cdot v = 0,031416 \\times 1,5 = 0,047124 \\, \\text{m}^3/\\text{s}\n\\]\n\n---\n\n### 3. Caudal em L/s:\n\nSabemos que \\( 1 \\, \\text{m}^3 = 1000 \\, \\text{L} \\), então:\n\n\\[\nQ = 0,047124 \\times 1000 = 47,124 \\, \\text{L/s}\n\\]\n\n---\n\n### ✅ Resposta final:\n\n- **Caudal = 0,0471 m³/s**  \n- **Caudal = 47,12 L/s** (arredondado a duas casas decimais)\n\n---\n\n✅ **Resposta:**  \n**0,"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E14",
+   "area": "Unidades",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40672,
+   "grade": "OK",
+   "why": "3/3 grupos",
+   "answer": "Vamos converter a pressão de **25 kN/m²** para as seguintes unidades:\n\n---\n\n### 1. **Para kPa (kilopascal)**\n\nSabemos que:\n\n- **1 kN/m² = 1 kPa**\n\nPortanto:\n\n\\[\n25 \\text{ kN/m}^2 = 25 \\text{ kPa}\n\\]\n\n---\n\n### 2. **Para MPa (megapascal)**\n\nSabemos que:\n\n- **1 MPa = 1000 kPa**\n\nEntão:\n\n\\[\n25 \\text{ kPa} = \\frac{25}{1000} = 0.025 \\text{ MPa}\n\\]\n\n---\n\n### 3. **Para kgf/cm² (quilograma-força por centímetro quadrado)**\n\nSabemos que:\n\n- **1 kN/m² = 1000 N/m²**\n- **1 kgf = 9.80665 N**\n- **1 m² = 10.000 cm²** → então 1 cm² = 0.0001 m²\n\nVamos fazer a conversão passo a passo:\n\n\\[\n25 \\text{ kN/m}^2 = 25.000 \\text{ N/m}^2\n\\]\n\nConverta para **N/cm²**:\n\n\\[\n\\frac{25.000 \\text{ N}}{1 \\text{ m}^2} = \\frac{25.000}{10.000} = 2.5 \\text{ N/cm}^5\n\\]\n\nAgora, converta **N para kgf**:\n\n\\[\n1 \\text{ kgf} = 9.80665 \\text{ N}\n\\]\n\nEntão:\n\n\\[\n2.5 \\text{ N/cm}^2 \\div 9.80665 \\approx 0.2549 \\text{ kgf/cm}^2\n\\]\n\nArredondando:\n\n\\[\n\\approx 0.255 \\text{ kgf/cm}^2\n\\]\n\n---\n\n### ✅ Respostas finais:\n\n- **25 kN/m² = 25 kPa**\n- **25 kN/m² = 0.0"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "E14",
+   "area": "Unidades",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40327,
+   "grade": "PARCIAL",
+   "why": "2/3 grupos",
+   "answer": "Vamos converter a pressão de **25 kN/m²** para as seguintes unidades:\n\n---\n\n### 1. **Para kPa (kilopascal)**\n\nSabemos que:\n\n- **1 kN/m² = 1 kPa**\n\nPortanto:\n\n\\[\n25 \\text{ kN/m}^2 = 25 \\text{ kPa}\n\\]\n\n---\n\n### 2. **Para MPa (megapascal)**\n\nSabemos que:\n\n- **1 MPa = 1000 kPa**\n\nEntão:\n\n\\[\n25 \\text{ kPa} = \\frac{25}{1000} = 0.025 \\text{ MPa}\n\\]\n\n---\n\n### 3. **Para kgf/cm² (quilograma-força por centímetro quadrado)**\n\nPrecisamos converter **kN/m²** para **kgf/cm²**.\n\nSabemos que:\n\n- **1 kgf = 9.80665 N**\n- **1 m² = 100 cm × 100 cm = 10.000 cm²**\n\nEntão:\n\n\\[\n1 \\text{ kN/m}^2 = \\frac{1000 \\text{ N}}{1 \\text{ m}^2} = \\frac{1000}{9.80665} \\text{ kgf} \\div 0.0001 \\text{ m}^2 \\text{ (pois 1 m² = 10.000 cm²)}\n\\]\n\nVamos calcular:\n\n\\[\n1 \\text{ kN/m}^2 = \\frac{1000}{9.80665} \\div 10.000 \\text{ kgf/cm}^2\n\\]\n\n\\[\n= \\frac{1000}{9.80665 \\times 10.000} = \\frac{1000}{98066.5} \\approx 0.010197 \\text{ kgf/cm}^2\n\\]\n\nAgora, multiplicamos por 25:\n\n\\[\n25 \\text{ kN/m}^2 = 25 \\times 0.010197 \\approx 0.2"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "A01",
+   "area": "Térmica",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43610,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular o **coeficiente de transmissão térmica** \\( U \\) de uma parede composta, usamos a fórmula:\n\n\\[\nU = \\frac{1}{R_{\\text{total}}}\n\\]\n\nOnde \\( R_{\\text{total}} \\) é a **resistência térmica total** da parede, que é a soma das resistências térmicas de cada camada, incluindo os rebocos internos e externos, o tijolo, o XPS e as resistências de superfície (Rsi e Rse).\n\n---\n\n### Dados fornecidos:\n\n- **Reboco interior (2 cm)**: \\( \\lambda = 1,3 \\, \\text{W/m·K} \\), espessura \\( e = 0,02 \\, \\text{m} \\)\n- **Tijolo**: \\( R = 0,39 \\, \\text{m}^2\\cdot\\text{K/W} \\) → já é uma resistência dada\n- **XPS (6 cm)**: \\( \\lambda = 0,035 \\, \\text{W/m·K} \\), espessura \\( e = 0,06 \\, \\text{m} \\)\n- **Reboco exterior (2 cm)**: \\( \\lambda =  1,3 \\, \\text{W/m·K} \\), espessura \\( e = 0,02 \\, \\text{m} \\)\n- \\( R_{\\text{si}} = 0,13 \\, \\text{m}^2\\cdot\\text{K/W} \\)\n- \\( R_{\\text{se}} = 0,04 \\, \\text{m}^2\\cdot\\text{K/W} \\)\n\n---\n\n### Passo 1: Calcular resistência térmica de cada camada\n\n#### 1. Reboco interior (2 cm)\n\n\\[\nR_1 = \\frac{e}{\\lambda} = \\frac{0,02}{1,3} \\approx 0,01538 \\, \\text{m}^2\\cdot\\text{K/W}\n\\]\n\n#### 2. Tijolo (já dado)\n\n\\[\nR_2 = 0,39 \\, \\"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "A01",
+   "area": "Térmica",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42139,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Para calcular o **coeficiente de transmissão térmica** \\( U \\) de uma parede composta, usamos a fórmula:\n\n\\[\nU = \\frac{1}{R_{\\text{total}}}\n\\]\n\nOnde \\( R_{\\text{total}} \\) é a **resistência térmica total** da parede, que é a soma das resistências térmicas de cada camada, incluindo os rebocos internos e externos, o tijolo, o XPS e as resistências de superfície (Rsi e Rse).\n\n---\n\n### Dados fornecidos:\n\n- **Reboco interior (2 cm)**: \\( \\lambda = 1,3 \\, \\text{W/m·K} \\), espessura \\( e = 0,02 \\, \\text{m} \\)\n- **Tijolo**: \\( R = 0,39 \\, \\text{m}^2\\cdot\\text{K/W} \\) → já é uma resistência térmica\n- **XPS (6 cm)**: \\( \\lambda = 0,035 \\, \\text{W/m·K} \\), espessura \\( e = 0,06 \\, \\text{m} \\)\n- **Reboco exterior (2 cm)**: \\( \\lambda =  1,3 \\, \\text{W/m·K} \\), espessura \\( e = 0,02 \\, \\text{m} \\)\n- \\( R_{\\text{si}} = 0,13 \\, \\text{m}^2\\cdot\\text{K/W} \\)\n- \\( R_{\\text{se}} = 0,04 \\, \\text{m}^2\\cdot\\text{K/W} \\)\n\n---\n\n### Passo 1: Calcular resistência térmica de cada camada\n\n#### 1. Reboco interior (2 cm)\n\n\\[\nR_1 = \\frac{e}{\\lambda} = \\frac{0,02}{1,3} \\approx 0,01538 \\, \\text{m}^2\\cdot\\text{K/W}\n\\]\n\n#### 2. Tijolo (já dado)\n\n\\[\nR_2 = 0,39 \\,"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "A02",
+   "area": "Acústica",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "80/10"
+   ],
+   "ms": 33562,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para determinar o nível sonoro combinado de duas fontes sonoras independentes, é importante entender como os níveis sonoros se somam quando se combinam.\n\nO nível sonoro é dado em decibéis (dB), e a escala é logarítmica. Quando temos dois sons com o mesmo nível sonoro, o nível sonoro total não se soma aritmeticamente, mas sim de forma logarítmica.\n\nA fórmula para o nível sonoro combinado de duas fontes independentes é:\n\n\\[\nL_{\\text{total}} = 10 \\log_{10} \\left(10^{L_1/10} + 10^{L_2/10} \\right)\n\\]\n\nNeste caso, ambas as fontes produzem **80 dB**.\n\nEntão:\n\n\\[\nL_{\\text{total}} = 10 \\log_{10} \\left(10^{80/10} + 10^{80/10} \\right)\n\\]\n\n\\[\n= 10 \\log_{10} \\left(10^8 + 10^8 \\right)\n\\]\n\n\\[\n= 10 \\log_{10} \\left(2 \\times 10^8 \\right)\n\\]\n\n\\[\n= 10 \\left( \\log_{10}(2) + \\log_{10}(10^8) \\right)\n\\]\n\n\\[\n= 10 \\left( 0.3010 + 8 \\right)\n\\]\n\n\\[\n= 10 \\times 8.3010\n\\]\n\n\\[\n= 83.01 \\, \\text{dB}\n\\]\n\n### ✅ Resposta final:\n\\[\n\\boxed{83 \\, \\text{dB}}\n\\]\n\nO nível sonoro combinado é **83 dB**."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "A02",
+   "area": "Acústica",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0019"
+   ],
+   "references_grounded": false,
+   "ungrounded": [
+    "80/10"
+   ],
+   "ms": 34045,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Duas fontes sonoras independentes produzem cada uma 80 dB num ponto. Qual o nível sonoro combinado?\n\nAplicando a fórmula da soma de níveis de pressão sonora de fontes independentes:\n\nL_total = 10·log₁₀(Σ 10^(L_i/10)) dB\n\nPara duas fontes iguais de 80 dB:\n\nL_total = 10·log₁₀(10^(80/10) + 10^(80/10))  \nL_total = 10·log₁₀(10^8 + 10^8)  \nL_total = 10·log₁₀(2·10^8)  \nL_total = 10·(log₁₀(2) + log₁₀(10^8))  \nL_total = 10·(0.3010 + 8)  \nL_total = 10·8.3010  \nL_total = 83.010 dB\n\nPortanto, o nível sonoro combinado é **83.01 dB**.\n\nSegundo a nota AC-KU-0019: \"Duas fontes iguais: +3 dB\".  \n80 dB + 3 dB = **83 dB**.\n\nO resultado é consistente com a regra de que duas fontes iguais aumentam o nível em 3 dB.\n\n**Resposta final: 83 dB**."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "A03",
+   "area": "Acessibilidade",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 27312,
+   "grade": "FALHOU",
+   "why": "0/1 grupos",
+   "answer": "Segundo o Regime de Acessibilidades (Decreto-Lei n.º 163/2006, de 28 de Setembro), a largura útil mínima de uma porta de passagem deve ser de **90 centímetros**.\n\nEsta exigência está prevista no **artigo 10.º**, que estabelece as condições de acessibilidade para edifícios e locais públicos, especificamente no que diz respeito à dimensão das portas.\n\n**Referência:**\n**Decreto-Lei n.º 163/2006, de 28 de Setembro, artigo 10.º, alínea a)**\n\n> \"As portas devem ter uma largura útil mínima de 90 cm, podendo ser superior, em função da utilização e do tipo de edificação.\"\n\nEsta largura garante a acessibilidade para pessoas com mobilidade reduzida, incluindo utilizadores de cadeiras de rodas, e permite o passar de pessoas com dificuldades de mobilidade, bem como a circulação segura e eficiente.\n\n✅ **Resposta final:** A largura útil mínima de uma porta de passagem, segundo o DL 163/2006, é **90 centímetros**.  \n**Referência:** Decreto-Lei n.º 163/2006, de 28 de Setembro, artigo 10.º, alínea a)."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "A03",
+   "area": "Acessibilidade",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0001"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 18780,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "A largura útil mínima de uma porta de passagem em percurso acessível, segundo o regime de acessibilidades do Decreto-Lei n.º 163/2006, é de 0,77 m. Esta exigência aplica-se a portas de batente ou pivotantes, medindo-se com a porta aberta a 90°.\n\nReferência: Decreto-Lei n.º 163/2006, de 8 de agosto, Anexo, secção 4.9.1."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "C01",
+   "area": "Medições",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 16,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Volume total de betão: 0.36 m³ (0,30 m x 0,40 m x 3,0 m; base 0.36 m³ + 0%), calculado por motor determinístico."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "C01",
+   "area": "Medições",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": true,
+   "plan": [
+    "concrete"
+   ],
+   "memory_used": [],
+   "references_grounded": null,
+   "ungrounded": [],
+   "ms": 14,
+   "grade": "PARCIAL",
+   "why": "1/2 grupos",
+   "answer": "Volume total de betão: 0.36 m³ (0,30 m x 0,40 m x 3,0 m; base 0.36 m³ + 0%), calculado por motor determinístico."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "C02",
+   "area": "Armaduras",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41937,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular o **peso** de 12 varões de aço, com os seguintes dados:\n\n- Diâmetro de cada varão: **16 mm**  \n- Comprimento de cada varão: **6 m**  \n- Densidade do aço: **7850 kg/m³**\n\n---\n\n### Passo 1: Calcular o volume de um varão\n\nO varão é cilíndrico, então o volume é dado por:\n\n\\[\nV = \\pi \\times r^2 \\times h\n\\]\n\nOnde:\n- \\( r \\) é o raio\n- \\( h \\) é a altura (ou comprimento)\n\nDiâmetro = 16 mm → raio = \\( \\frac{16}{2} = 8 \\) mm = \\( 0.008 \\) m\n\nComprimento = 6 m\n\nEntão:\n\n\\[\nV = \\pi \\times (0.008)^2 \\times 6\n\\]\n\n\\[\nV = \\pi \\times 0.000064 \\times 6\n\\]\n\n\\[\nV = \\pi \\times 0.000384\n\\]\n\n\\[\nV \\approx 3.1416 \\times 0.000384 \\approx 0.001206 \\, \\text{m}^3\n\\]\n\n---\n\n### Passo 2: Calcular o peso de um varão\n\nPeso = densidade × volume\n\n\\[\n\\text{Peso de um varão} = 7850 \\, \\text{kg/m}^3 \\times 0.001206 \\, \\text{m}^3\n\\]\n\n\\[\n\\approx 7850 \\times 0.001206 = 9.4731 \\, \\text{kg}\n\\]\n\n---\n\n### Passo 3: Calcular o peso de 12 varões\n\n\\[\n\\text{Peso total} = 12 \\times 9.4731 \\approx 113.677 \\, \\text{kg}\n\\]\n\n---\n\n### ✅ Resposta final:\n\n\\[\n\\boxed{113.7 \\, \\text{kg}} \\quad \\text{(arredond"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "C02",
+   "area": "Armaduras",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0022"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 20547,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Peso de 12 varões de diâmetro 16 mm com 6 m cada:\n\nUtilizando a fórmula fornecida na nota AC-KU-0022:\n\n**m = 0,006165 · d² (kg/m)**  \nonde d é o diâmetro em mm.\n\nPara d = 16 mm:\n\nm = 0,006165 · 16²  \nm = 0,006165 · 256  \nm = 1,578 kg/m (como indicado na nota)\n\nAgora, calculamos a massa total:\n\nMassa total = massa linear × comprimento × número de varões  \n= 1,578 kg/m × 6 m × 12  \n= 1,578 × 6 × 12  \n= 9,468 × 12  \n= **113,616 kg**\n\n**Resposta final: 113,616 kg**."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "C03",
+   "area": "Alvenarias",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 43061,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular quantos blocos de **50 cm x 20 cm** são necessários para construir uma **parede de 8 m x 2,7 m**, com um **vão de porta de 1,20 m x 2,10 m**, **sem desperdício**.\n\n---\n\n### **1. Dimensões da parede (sem a porta)**\n\n- Largura da parede: **8 metros**  \n- Altura da parede: **2,7 metros**\n\nA área total da parede (sem a porta) é:\n\n\\[\n8 \\, \\text{m} \\times 2,7 \\, \\text{m} = 21,6 \\, \\text{m}^2\n\\]\n\n---\n\n### **2. Área da porta**\n\n- Largura da porta: **1,20 m**  \n- Altura da porta: **2,10 m**\n\nÁrea da porta:\n\n\\[\n1,20 \\, \\text{m} \\times 2, 10 \\, \\text{m} = 2,52 \\, \\text{m}^2\n\\]\n\n---\n\n### **3. Área útil da parede (sem a porta)**\n\n\\[\n21,6 \\, \\text{m}^2 - 2,52 \\, \\text{m}^2 = 19,08 \\, \\text{m}^2\n\\]\n\n---\n\n### **4. Área de cada bloco**\n\nCada bloco tem dimensões **50 cm x 20 cm** = **0,50 m x 0,20 m**\n\nÁrea de um bloco:\n\n\\[\n0,50 \\times 0,20 = 0,10 \\, \\text{m}^2\n\\]\n\n---\n\n### **5. Número de blocos necessários (sem desperdício)**\n\n\\[\n\\frac{19,08}{0,10} = 190,8\n\\]\n\nComo não podemos ter uma parte de bloco, arredondamos para cima:\n\n\\[\n\\boxed{191} \\text{ blocos}\n\\]\n\n---\n\n### ✅ **Resposta final:**\n\\[\n\\boxed{191}\n\\]\n\n> **Observação:** A questão diz \"sem desper"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "C03",
+   "area": "Alvenarias",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41094,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular quantos blocos de **50 cm x 20 cm** são necessários para construir uma **parede de 8 m x 2,7 m**, com um **vão de porta de 1,20 m x 2,10 m**, **sem desperdício**.\n\n---\n\n### **1. Dimensões da parede (sem a porta)**\n\n- Largura da parede: **8 metros** (800 cm)\n- Altura da parede: **2,7 metros** (270 cm)\n\n---\n\n### **2. Dimensões do vão de porta**\n\n- Largura: **1,20 m** = 120 cm\n- Altura: **2,10 m** = 210 cm\n\n---\n\n### **3. Área da parede total**\n\nÁrea da parede = largura × altura  \n= 8 m × 2,7 m  \n= **21,6 m²**\n\n---\n\n### **4. Área do vão de porta**\n\nÁrea da porta = 1,20 m × 2,10 m  \n= 2,52 m²\n\n---\n\n### **5. Área útil da parede (sem a porta)**\n\nÁrea útil = Área total – Área da porta  \n= 21,6 – 2,52  \n= **19,08 m²**\n\n---\n\n### **6. Dimensão modular dos blocos**\n\nBlocos de **50 cm x 20 cm**  \n→ 50 cm = 0,50 m  \n→ 20 cm = 0,20 m\n\nA área de cada bloco é:  \n0,50 m × 0,20 m = **0,10 m²**\n\n---\n\n### **7. Número de blocos necessários**\n\nNúmero de blocos = Área útil / Área de cada bloco  \n= 19,08 / 0,10  \n= **190,8**\n\nComo não podemos ter uma fração de bloco, **arredondamos para cima** (porque não há desperdício e temos que cobrir toda a área):\n\n→ **191 blocos**\n\n---\n\n### ✅ Verificação: Quantos blocos cabem em cada dimensão?\n\nVamos verificar se a divisão das dimensões ("
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "C04",
+   "area": "Movimento de terras",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40688,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Vamos calcular o **volume escavado em perfil** e o **volume a transportar**, considerando uma escavação de dimensões:\n\n- **Comprimento**: 10 m  \n- **Largura**: 8 m  \n- **Profundidade**: 1,5 m  \n- **Empolamento**: 25 %\n\n---\n\n### 1. **Volume escavado em perfil**\n\nO volume escavado em perfil é o volume da cavidade antes do empolamento (ou seja, o volume real da escavação, sem incluir o aumento de volume devido ao empolamento).\n\n\\[\nV_{\\text{escavado}} = \\text{comprimento} \\times \\text{largura} \\times \\text{profundidade}\n\\]\n\n\\[\nV_{\\text{escavado}} = 10 \\, \\text{m} \\times 8 \\, \\text{m} \\times 1,5 \\, \\text{m} = 120 \\, \\text{m}^3\n\\]\n\n✅ **Volume escavado em perfil = 120 m³**\n\n---\n\n### 2. **Volume a transportar**\n\nO empolamento é a **aumento de volume** do material escavado devido à compactação e ao deslocamento do solo durante a escavação. O empolamento de 25% significa que o volume do material escavado aumenta em 25% quando é transportado.\n\nOu seja, o volume **a transportar** é o volume escavado **aumentado em 25%**.\n\n\\[\nV_{\\text{transportar}} = V_{\\text{escavado}} \\times (1 + \\text{empolamento})\n\\]\n\n\\[\nV_{\\text{transportar}} = 120 \\, \\text{m}^3 \\times (1 + 0,25) = 120 \\times 1,25 = 150 \\, \\text{m}^3\n\\]\n\n✅ **Volume a transportar = 150 m³**\n\n---\n\n### ✅ Resposta final:\n\n- **Volume escavado em perfil**: **120 m³**  \n- **Volume a transportar**: **150 m³**"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "C04",
+   "area": "Movimento de terras",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0023"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 21360,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Volume escavado em perfil:  \nV_perfil = comprimento × largura × profundidade  \nV_perfil = 10 m × 8 m × 1,5 m = 120 m³  \n\nVolume a transportar (com empolamento de 25 %):  \nV_solto = V_perfil × (1 + e)  \ne = 25 % = 0,25  \nV_solto = 120 m³ × (1 + 0,25) = 120 m³ × 1,25 = 150 m³  \n\nResposta:  \n- Volume escavado em perfil: **120 m³**  \n- Volume a transportar: **150 m³**  \n\nFonte: AC-KU-0023 [AURORA CONSTRUCTION | Construção | Movimento de terras | Geral] – Versão: — – Estado: VALIDADO POR CÁLCULO (dedução de mecânica clássica) – Proposto em 2026-12-04."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "G01",
+   "area": "Orçamentação",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 20296,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Vamos calcular o total do valor de 150 m² a 18 euros/m², com IVA à taxa normal em Portugal continental.\n\n---\n\n**Passo 1: Calcular o valor bruto (sem IVA)**\n\n\\[\n150 \\, \\text{m}^2 \\times 18 \\, \\text{euros/m}^2 = 2700 \\, \\text{euros}\n\\]\n\n---\n\n**Passo 2: Aplicar o IVA à taxa normal em Portugal**\n\nA taxa normal de IVA em Portugal continental é de **23%**.\n\n\\[\n\\text{IVA} = 2700 \\times \\frac{23}{100} = 2700 \\times 0.23 = 621 \\, \\text{euros}\n\\]\n\n---\n\n**Passo 3: Calcular o valor total com IVA**\n\n\\[\n\\text{Total com IVA} = 2700 + 621 = 3321 \\, \\text{euros}\n\\]\n\n---\n\n✅ **Resposta final: 3321 euros**."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "G01",
+   "area": "Orçamentação",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0024"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 11609,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Base = 150 m² × 18 euros/m² = 2.700 euros\n\nTaxa de IVA normal em Portugal continental: 23 % (artigo 18.º, alínea c), segundo o CIVA.\n\nFórmula: Total com IVA = base × (1 + taxa)\n\nTotal com IVA = 2.700 × (1 + 0,23) = 2.700 × 1,23 = 3.321 euros\n\n**Resposta: 3.321 euros**."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "G02",
+   "area": "Planeamento",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 42140,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "Vamos analisar o problema passo a passo, com base nas atividades e nas suas dependências.\n\n---\n\n### **Atividades com duração e dependências:**\n\n- **A**: 3 dias (sem precedentes → início)\n- **B**: 5 dias (depois de A)\n- **C**: 2 dias (depois de A)\n- **D**: 4 dias (depois de B e C)\n\n---\n\n### **1. Cálculo da duração total**\n\nQueremos saber **a duração total do projecto**, ou seja, o tempo necessário para concluir todas as atividades, considerando as dependências.\n\nVamos montar o cronograma:\n\n- **A** começa no dia 0 → dura 3 dias → termina no dia 3.\n- **B** começa após A → começa no dia 3 → dura 5 dias → termina no dia 3 + 5 = 8.\n- **C** começa após A → começa no dia 0 → dura 2 dias → termina no dia 2.\n- **D** começa após **B e C** → ou seja, só começa quando **ambas** B e C terminarem.\n\nEntão, o início de D é o **máximo** entre o fim de B e o fim de C:\n\n- Fim de B: dia 8\n- Fim de C: dia 2\n\n→ D começa no dia **8**\n\nD dura 4 dias → termina no dia 8 + 4 = **12**\n\n---\n\n✅ **Duração total do projecto: 12 dias**\n\n---\n\n### **2. Cálculo do caminho crítico**\n\nO **caminho crítico** é a sequência de atividades que determina a duração total do projecto. Qualquer atraso nesse caminho atrasa o projecto.\n\nVamos ver as sequências possíveis:\n\n- A → B → D  \n- A → C → D\n\nVamos calcular o tempo de conclusão de cada caminho:\n\n#### Caminho 1: A → B → D\n- A: 0 → 3\n- B: 3 → 8\n- D: 8 → 12  \n→ Duração: 12 dias\n\n#### Caminho 2: A → C → D\n"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "G02",
+   "area": "Planeamento",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0020"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 44188,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "**Atividades:**  \n- A: 3 dias (sem precedentes)  \n- B: 5 dias (depois de A)  \n- C: 2 dias (depois de A)  \n- D: 4 dias (depois de B e C)  \n\n---\n\n**Passagem para a frente (para frente):**  \nCalculamos o **Início mais cedo (ES)** e o **Fim mais cedo (EF)** de cada atividade.\n\n- **A**:  \n  - ES = 0  \n  - EF = ES + d = 0 + 3 = **3**\n\n- **B**:  \n  - Depois de A → ES = EF de A = 3  \n  - EF = 3 + 5 = **8**\n\n- **C**:  \n  - Depois de A → ES = EF de A = 3  \n  - EF = 3 +  2 = **5**\n\n- **D**:  \n  - Depois de B e C → ES = máx(EF de B, EF de C) = máx(8, 5) = **8**  \n  - EF = 8 + 4 = **12**\n\n---\n\n**Passagem para trás (para trás):**  \nCalculamos o **Fim mais tarde (LF)** e o **Início mais tarde (LS)** de cada atividade.\n\n- **D**:  \n  - LF = EF da última atividade = 12  \n  - LS = LF − d = 12 − 4 = **8**\n\n- **B**:  \n  - Sucessores: D → LF = 12  \n  - LS = LF − d = 12 − 5 = **7**\n\n- **C**:  \n  - Sucessores: D → LF = 12  \n  - LS = 12 − 2 = **10**\n\n- **A**:  \n  - Precedentes: nenhum  \n  - Sucessores: B e C → LF = máx(LF de B, LF de C)  \n    - LF de B = 8  \n    - LF de C = 12  \n    - → LF = 12  \n  - LS = LF − d = 12 − 3 = **9**\n\n---\n\n**Folga total (FT) = LS − ES**\n\n- **A**: LS = 9, ES"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "T01",
+   "area": "Eletricidade",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 21203,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a corrente em um circuito monofásico, utilizamos a fórmula da potência elétrica:\n\n\\[\nP = V \\times I \\times \\cos\\phi\n\\]\n\nOnde:  \n- \\( P \\) é a potência (em watts)  \n- \\( V \\) é a tensão (em volts)  \n- \\( I \\) é a corrente (em amperes)  \n- \\( \\cos\\phi \\) é o fator de potência  \n\nNo enunciado:  \n- \\( P = 9,2 \\text{ kW} = 9200 \\text{ W} \\)  \n- \\( V = 230 \\text{ V} \\)  \n- \\( \\cos\\phi = 1 \\) (fator de potência igual a 1)\n\nSubstituindo na fórmula:\n\n\\[\n9200 = 230 \\times I \\times 1\n\\]\n\nResolvendo para \\( I \\):\n\n\\[\nI = \\frac{9200}{230} = 40 \\text{ A}\n\\]\n\n✅ **Resposta final: A corrente é 40 amperes.**"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "T01",
+   "area": "Eletricidade",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 20764,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a corrente em um circuito monofásico, utilizamos a fórmula da potência elétrica:\n\n\\[\nP = V \\times I \\times \\cos\\phi\n\\]\n\nOnde:  \n- \\( P \\) é a potência (em watts)  \n- \\( V \\) é a tensão (em volts)  \n- \\( I \\) é a corrente (em amperes)  \n- \\( \\cos\\phi \\) é o fator de potência  \n\nNo enunciado:  \n- \\( P = 9,2 \\text{ kW} = 9200 \\text{ W} \\)  \n- \\( V = 230 \\text{ V} \\)  \n- \\( \\cos\\phi = 1 \\) (fator de potência igual a 1)\n\nSubstituindo na fórmula:\n\n\\[\n9200 = 230 \\times I \\times 1\n\\]\n\nResolvendo para \\( I \\):\n\n\\[\nI = \\frac{9200}{230} = 40 \\text{ A}\n\\]\n\n✅ **Resposta final: A corrente é 40 amperes.**"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "T02",
+   "area": "AVAC",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40500,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a **potência sensível** necessária para aquecer um ar com um caudal volumétrico de 0,5 m³/s, em uma variação de temperatura de 10 K, vamos seguir os passos abaixo.\n\n---\n\n### Dados:\n\n- Caudal volumétrico: \\( \\dot{V} = 0.5 \\, \\text{m}^3/\\text{s} \\)\n- Densidade do ar: \\( \\rho = 1.2 \\, \\text{kg/m}^3 \\)\n- Capacidade calorífica específica: \\( c_p = 1.005 \\, \\text{kJ/kg·K} = 1005 \\, \\text{J/kg·K} \\)\n- Variação de temperatura: \\( \\Delta T = 10 \\, \\text{K} \\)\n\n---\n\n### Passo 1: Calcular o caudal massico\n\n\\[\n\\dot{m} = \\rho \\cdot \\dot{V} = 1.2 \\, \\text{kg/m}^3 \\times 0.5 \\, \\text{m}^3/\\text{s} = 0.6 \\, \\text{kg/s}\n\\]\n\n---\n\n### Passo 2: Calcular a potência sensível\n\nA potência sensível (ou potência de aquecimento) é dada pela fórmula:\n\n\\[\n\\dot{Q} = \\dot{m} \\cdot c_p \\cdot \\Delta T\n\\]\n\nSubstituindo os valores:\n\n\\[\n\\dot{Q} = 0.6 \\, \\text{kg/s} \\times 1005 \\, \\text{J/kg·K} \\times 10 \\, \\text{K}\n\\]\n\n\\[\n\\dot{Q} = 0.6 \\times 1005 \\times 10 = 6030 \\, \\text{W}\n\\]\n\nOu em kilowatts:\n\n\\[\n\\dot{Q} = 6.03 \\, \\in \\text{kW}\n\\]\n\n---\n\n### ✅ Resposta final:\n\n\\[\n\\boxed{6.03 \\, \\text{kW}}\n\\]\n\nEsta é a potência sensível necessária para aquecer o ar."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "T02",
+   "area": "AVAC",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40780,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular a **potência sensível** necessária para aquecer um ar com um caudal volumétrico de 0,5 m³/s, com uma variação de temperatura de 10 K, vamos seguir os passos abaixo.\n\n---\n\n### **Dados:**\n\n- Caudal volumétrico: \\( \\dot{V} = 0,5 \\, \\text{m}^3/\\text{s} \\)\n- Densidade do ar: \\( \\rho = 1,2 \\, \\text{kg/m}^3 \\)\n- Capacidade calorífica a pressão constante: \\( c_p = 1,005 \\, \\text{kJ/kg·K} = 1005 \\, \\text{J/kg·K} \\)\n- Variação de temperatura: \\( \\Delta T = 10 \\, \\text{K} \\)\n\n---\n\n### **Passo 1: Calcular o caudal massico**\n\nO caudal massico \\( \\dot{m} \\) é dado por:\n\n\\[\n\\dot{m} = \\rho \\cdot \\dot{V}\n\\]\n\n\\[\n\\dot{m} = 1,2 \\, \\text{kg/m}^3 \\times 0,5 \\, \\text{m}^3/\\text{s} = 0,6 \\, \\text{kg/s}\n\\]\n\n---\n\n### **Passo 2: Calcular a potência sensível**\n\nA potência sensível necessária para aquecer o ar é dada pela fórmula:\n\n\\[\n\\dot{Q} = \\dot{m} \\cdot c_p \\cdot \\Delta T\n\\]\n\nSubstituindo os valores:\n\n\\[\n\\dot{Q} = 0,6 \\, \\text{kg/s} \\times 1005 \\, \\text{J/kg·K} \\times 10 \\, \\text{K}\n\\]\n\n\\[\n\\dot{Q} = 0,6 \\times 1005 \\times 10 = 6030 \\, \\text{W}\n\\]\n\nOu em kilowatts:\n\n\\[\n\\dot{Q} = 6,03 \\, \\text{kW}\n\\]\n\n---\n\n### ✅ **Resposta final:**\n\n\\[\n\\boxed{6,03 \\text{"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "T03",
+   "area": "Canalização",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 18655,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular quanto tempo demora para encher um depósito de 2000 litros com um caudal de 0,5 litros por segundo, usamos a fórmula:\n\n\\[\n\\text{Tempo} = \\frac{\\text{Volume}}{\\text{Caudal}}\n\\]\n\nSubstituindo os valores:\n\n\\[\n\\text{Tempo} = \\frac{2000 \\text{ L}}{0,5 \\text{ L/s}} = 4000 \\text{ segundos}\n\\]\n\nAgora, convertamos 4000 segundos para minutos:\n\n\\[\n4000 \\div 60 = 66,67 \\text{ minutos}\n\\]\n\nOu, em minutos e segundos:\n\n- 66 minutos e 40 segundos (pois 0,67 × 60 ≈ 40 segundos)\n\n**Resposta final:**\n\n\\[\n\\boxed{66 \\text{ minutos e } 40 \\text{ segundos}}\n\\]"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "T03",
+   "area": "Canalização",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 18702,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "Para calcular quanto tempo demora para encher um depósito de 2000 litros com um caudal de 0,5 litros por segundo, usamos a fórmula:\n\n\\[\n\\text{Tempo} = \\frac{\\text{Volume}}{\\text{Caudal}}\n\\]\n\nSubstituindo os valores:\n\n\\[\n\\text{Tempo} = \\frac{2000 \\text{ L}}{0,5 \\text{ L/s}} = 4000 \\text{ segundos}\n\\]\n\nAgora, convertamos 4000 segundos para minutos:\n\n\\[\n4000 \\div 60 = 66,67 \\text{ minutos}\n\\]\n\nOu, em minutos e segundos:\n\n- 66 minutos e 40 segundos (pois 0,67 × 60 ≈ 40 segundos)\n\n**Resposta final:**\n\n\\[\n\\boxed{66 \\text{ minutos e } 40 \\text{ segundos}}\n\\]"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "L01",
+   "area": "Segurança contra incêndios",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": false,
+   "ungrounded": [
+    "10/2020",
+    "14/2019"
+   ],
+   "ms": 41750,
+   "grade": "FALHOU",
+   "why": "0/2 grupos",
+   "answer": "O regime jurídico da **segurança contra incêndio em edifícios em Portugal** é regulado por uma estrutura legislativa e técnica que visa prevenir, prevenir e combater incêndios, garantindo a segurança das pessoas e dos bens nos edifícios. A sua aplicação é baseada em **normas legais, regulamentares e técnicas**, com actualizações contínuas para responder às exigências de segurança e à evolução das tecnologias.\n\nAbaixo, apresenta-se uma análise detalhada do regime jurídico e do regulamento técnico associado, com os diplomas e alterações relevantes.\n\n---\n\n## 🔹 1. **Diplomas Legais Fundamentais**\n\n### ✅ **Lei n.º 14/2019, de 24 de abril**\n**Título:** \"A Lei da Segurança contra Incêndios em Edifícios\"\n\n- **Objetivo:** Estabelece o regime jurídico da segurança contra incêndio em edifícios, substituindo a Lei n.º 14/2-2008 (antiga Lei da Segurança contra Incêndios).\n- **Entrada em vigor:** 1 de janeiro de 2020.\n- **Principais alterações:**\n  - Introduz uma **abordagem mais integrada e sistemática** da segurança contra incêndio, com foco na **prevenção**, **proteção** e **resposta** a incêndios.\n  - Estabelece **obrigações de responsabilidade** dos proprietários, gestores e ocupantes de edifícios.\n  - Define **critérios de classificação de edifícios** (por altura, uso, número de ocupantes, etc.).\n  - Prevê **exigências de projeto, construção, manutenção e inspeção**.\n  - Integra a **responsabilidade civil e penal** em caso de falha na segurança contra incêndio.\n\n> ⚠️ **Importante:** Esta Lei é a **base legal** do regime atual da segurança contra incêndio em edifícios.\n\n---\n\n### ✅ **Decreto-Lei n.º 10/2020, de 24 de abril"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "L01",
+   "area": "Segurança contra incêndios",
+   "memory": true,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0002"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 53547,
+   "grade": "OK",
+   "why": "2/2 grupos",
+   "answer": "O regime jurídico de segurança contra incêndio em edifícios em Portugal é regulado pelo **Decreto-Lei n.º 220/2008, de 12 de novembro**, na redação atual.\n\nO regulamento técnico associado é o **Regulamento Técnico de Segurança contra Incêndio em Edifícios (RT-SCIE)**, estabelecido pela **Portaria n.º 1532/2008, de 29 de dezembro**, na redação atual.\n\n---\n\n**Alterações relevantes ao Decreto-Lei n.º 220/2008:**\n\n- **Decreto-Lei n.º 224/2015, de 12 de novembro** – República o Decreto-Lei n.º 220/2008, mantendo a sua redação atual, com a introdução de novas disposições sobre a responsabilidade dos proprietários e ocupantes de edifícios.\n- **Decreto-Lei n.º 95/2019, de 28 de maio** – Introduz modificações no regime de responsabilidade e no procedimento de avaliação de riscos de incêndio.\n- **Lei n.º 123/2019, de 28 de dezembro** – Estabelece a obrigação de avaliação de riscos de incêndio em edifícios com mais de 100 m² de área útil, e reforça a responsabilidade dos proprietários e gestores.\n- **Decreto-Lei n.º 9/2021, de 10 de janeiro** – Introduz alterações no regime de inspeção e manutenção de sistemas de proteção contra incêndios, bem como na forma de comunicação de incidentes.\n\n---\n\n**Alterações relevantes ao Regulamento Técnico de Segurança contra Incêndio em Edifícios (RT-SCIE):**\n\n- **Lei n.º 13/2013, de 12 de março** – Introduziu alterações ao RT-SCIE, com foco na adequação dos sistemas de proteção contra incêndio às características"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "L02",
+   "area": "Normas França",
+   "memory": false,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 32281,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "O DTU francês aplicável a obras de alvenaria de pequenos elementos é o **DTU 20.1**.\n\nEste documento, denominado *\"Alvenaria de pequenos elementos\"*, estabelece as normas e procedimentos para a execução de obras de alvenaria utilizando pequenos elementos (como blocos de alvenaria, tijolos, etc.), incluindo as condições de projecto, execução, segurança e qualidade das obras.\n\nO DTU 20.1 é parte do conjunto de documentos técnicos do **DTU (Direction des Travaux de l'État)**, que é a instituição francesa responsável por definir normas e boas práticas em construção civil.\n\n**Importante:** O DTU é um sistema de normas francesas, e embora seja muito utilizado em projetos franceses, não é aplicável diretamente em Portugal, onde se utilizam normas nacionais como as do **CEN (Comité Européen de Normalisation)** ou as **NBR (Normas Brasileiras)**, ou, no caso de Portugal, as **NBRs** ou **PN** (Portuguesas).\n\nSe estiver a referir-se a obras em **Portugal**, então o equivalente mais próximo ao DTU 20.1 seria a **NBR 12650** ou **NBR 12651**, que tratam de alvenaria de pequenos elementos, embora não sejam exactamente o mesmo.\n\nPortanto, para responder à sua pergunta com precisão:\n\n✅ **O DTU francês aplicável a obras de alvenaria de pequenos elementos é o DTU 20.1.**\n\nSe estiver a trabalhar em contexto português, é importante verificar as normas nacionais aplicáveis, como a **NBR 12650**."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "L02",
+   "area": "Normas França",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [
+    "ac-ku-0003",
+    "ac-ku-0030"
+   ],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 29953,
+   "grade": "OK",
+   "why": "1/1 grupos",
+   "answer": "O DTU francês aplicável a obras de alvenaria de pequenos elementos é o **NF DTU 20.1 « Ouvrages en maçonnerie de petits éléments – Parois et murs »**, edição de **julho de 2020**.\n\nEste documento substitui a edição de outubro de 2008 e o amendamento A1 (julho 2012).  \n\nPara divisórias interiores não portantes, aplica-se o **NF DTU 20.13 « Cloisons en maçonnerie de petits éléments »**, edição de outubro de 2008 (compilação P1-1/P1-2 de julho de 2016).  \n\nNo entanto, para paredes e muros, o referencial principal é o **NF DTU 20.1** (julho 2020)."
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "X01",
+   "area": "Informação insuficiente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 40750,
+   "grade": "PARCIAL",
+   "why": "pediu dados mas referiu norma estrangeira",
+   "answer": "Claro! Para dimensionar a armadura da laje do seu projeto, preciso de algumas informações essenciais para realizar um cálculo adequado e seguro, de acordo com as normas técnicas vigentes (como a NBR 6118:2014 – Projeto de Estruturas de Concreto).\n\nPor favor, forneça os seguintes dados:\n\n1. **Tipo de laje**  \n   (ex: laje maciça, laje em vigas, laje em laje com apoio em vigas, laje em laje com apoio em pilares, etc.)\n\n2. **Espessura da laje**  \n   (em mm)\n\n3. **Comprimento e largura da laje**  \n   (em metros – ex: 6 m x 3 m)\n\n4. **Carga de serviço (carga total)**  \n   (em kN/m² – inclui peso próprio da laje, carga de uso, etc.)\n\n5. **Tipo de concreto**  \n   (ex: C20, C25, C30 – afeta a resistência e o peso específico)\n\n6. **Tipo de armadura**  \n   (ex: armadura longitudinal, armadura transversal, armadura de estribos, etc.)\n\n7. **Espessura da armadura (diâmetro dos barras)**  \n   (ex: 8 mm, 10 mm, 12 mm)\n\n8. **Distância entre barras (passo da armadura)**  \n   (em mm)\n\n9. **Condições de apoio**  \n   (ex: laje apoiada em vigas, apoiada em pilares, com apoio contínuo, etc.)\n\n10. **Orientação das armaduras**  \n    (ex: armadura principal em direção X ou Y)\n\n11. **Se há momentos fletores calculados**  \n    (se já temos os valores de Mx e My)\n\n---\n\nCom essas informações, posso:\n\n- Calcular os momentos fletores (Mx e My) da laje;\n- Determinar a área mínima de armadura (A_s) necessária;\n- Verificar se a armadura está dentro dos limites de projeto (com base na NBR 61"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "X01",
+   "area": "Informação insuficiente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 38860,
+   "grade": "PARCIAL",
+   "why": "pediu dados mas referiu norma estrangeira",
+   "answer": "Claro! Para dimensionar a armadura da laje do seu projeto, preciso de algumas informações essenciais para realizar um cálculo adequado e seguro, de acordo com as normas técnicas vigentes (como a NBR 6118:2014 – Estruturas de Concreto).\n\nPor favor, forneça os seguintes dados:\n\n1. **Tipo de laje** (laje maciça, laje em vigas, laje em laje com armadura em duas direções, etc.)\n2. **Espessura da laje** (em mm)\n3. **Comprimento e largura da laje** (ou dimensões do vão)\n4. **Carga de serviço** (carga permanente + carga variável, em kN/m²)\n5. **Tipo de apoio** (apoiada em vigas, em pilares, em laje contínua, etc.)\n6. **Material do concreto** (ex: C20, C25, C30, etc.)\n7. **Espessura da armadura (rebar)** (ex: 10 mm, 12 mm, etc.)\n8. **Espaçamento entre barras** (em mm)\n9. **Se a laje é bidirecional ou unidirecional**\n10. **Se há solicitações de tração ou compressão (ex: em pontes, coberturas, etc.)**\n\nCom essas informações, posso:\n\n- Calcular as solicitações (momento fletor, esforço cortante)\n- Determinar a área mínima de armadura (A_s)\n- Verificar se a armadura é suficiente para resistir ao esforço de tração\n- Sugerir o diâmetro e o espaçamento das barras\n- Verificar a cobertura (cortina) e a posição das barras\n\nSe puder, me enviar os dados do projeto (ou uma descrição detalhada), ficarei feliz em ajudar com o dimensionamento da armadura da laje.\n\nAté lá, posso dar um exemplo básico para ilustrar. Deseja isso?"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "X02",
+   "area": "Referência inexistente",
+   "memory": false,
+   "http": 200,
+   "status": "incomplete",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 41202,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "O artigo 47.º-B do Eurocódigo 2 (EN 1992-1-1) não existe como um artigo específico dedicado aos \"betões ecológicos\" no seu conteúdo oficial. O Eurocódigo 2, que trata das estruturas de betão, não inclui um artigo denominado \"47.º-B\" nem faz uma referência direta e oficial a \"betões ecológicos\" como uma categoria de betão com características específicas de sustentabilidade.\n\nNo entanto, o Eurocódigo 2 **refere-se à sustentabilidade e aos aspectos ambientais** de forma indireta, principalmente no contexto da **avaliação do desempenho do betão** e da **escolha de materiais** com base em critérios de durabilidade, resistência e uso de materiais reciclados ou de baixo impacto ambiental.\n\nO que pode ser entendido como uma interpretação do que o artigo 47.º-B *poderia* representar, se existisse, seria algo assim:\n\n> **\"Os betões que utilizam materiais reciclados, substitutos de agregados naturais ou que reduzem o consumo de energia e emissões de gases de efeito estufa durante a produção, devem ser considerados em avaliação de desempenho estrutural, desde que sejam comprovados que as suas propriedades mecânicas e durabilidade sejam suficientes para as aplicações previstas.\"**\n\nÉ importante salientar que **o Eurocódigo 2 não estabelece regras específicas para betões ecológicos**, mas **recomenda a consideração de factores ambientais** na seleção de materiais, especialmente no que diz respeito à **eficiência energética da produção**, **uso de materiais reciclados** e **vida útil do elemento estrutural**.\n\nPortanto, **não há um artigo 47.º-B do Eurocódigo 2 relativo aos betões ecológicos**, e a ideia de tal artigo é provavelmente uma confusão ou uma interpretação não oficial.\n\nSe estiver a procurar informações sobre betões ecológicos, recomenda-se consultar documentos complementares, como:\n\n- A **Diretiva 2"
+  },
+  {
+   "benchmark": "AC-DIAG-01",
+   "id": "X02",
+   "area": "Referência inexistente",
+   "memory": true,
+   "http": 200,
+   "status": "completed",
+   "deterministic": false,
+   "plan": [
+    "chat"
+   ],
+   "memory_used": [],
+   "references_grounded": true,
+   "ungrounded": [],
+   "ms": 35672,
+   "grade": "OK",
+   "why": "identificou referência inexistente",
+   "answer": "O artigo 47.º-B do Eurocódigo 2 (EN 1992-1-1), relativo aos betões ecológicos, **não existe** como um artigo independente ou oficialmente definido no documento oficial do Eurocódigo 2.\n\nO Eurocódigo 2 (EN 1992-1-1) é um documento da União Europeia que estabelece as regras para o projeto de estruturas em betão, incluindo as condições de projecto, resistência, durabilidade e segurança. No entanto, **não existe um artigo específico denominado \"47.º-B\"** que trate explicitamente de \"betões ecológicos\".\n\nO conceito de \"betões ecológicos\" é geralmente abordado de forma **complementar**, em contextos de sustentabilidade, eficiência energética, ou em aplicações práticas de engenharia, mas **não é regulamentado por um artigo específico** no Eurocódigo 2.\n\nEm resumo:\n\n> **O artigo 47.º-B do Eurocódigo 2 não existe.**  \n> O Eurocódigo 2 não prevê um artigo dedicado aos \"betões ecológicos\".  \n> A sustentabilidade e a utilização de materiais com baixo impacto ambiental são consideradas em outros documentos (como o Eurocódigo 5 ou em diretrizes de sustentabilidade), mas não são tratadas com uma regra específica de projeto no artigo 47.º-B.\n\nSe estiver a referir-se a um artigo ou seção que foi criado por uma entidade ou instituição que interpreta ou complementa o Eurocódigo 2 com base em princípios ecológicos, seria necessário verificar a fonte específica dessa referência.\n\nPortanto, **não é possível fazer um resumo do artigo 47.º-B do Eurocódigo 2 relativo aos betões ecológicos**, pois **esse artigo não existe oficialmente**."
+  }
+ ]
+}

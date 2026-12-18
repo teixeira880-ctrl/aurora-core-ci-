@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checks": [
+    "page and scoped API protection",
+    "checkout persists and updates availability",
+    "return restores inventory",
+    "derivative and integral through the form",
+    "research quote and checksum",
+    "validated skill retrieved",
+    "chat text stored and shown in operator workspace",
+    "reviewed plan executes exactly one real tool after authorization",
+    "mobile layout without horizontal overflow",
+    "restricted identity cannot see or reuse operator views",
+    "same-tab account switch isolates lending data",
+    "another operator cannot read an existing private skill",
+    "restricted scope rejected and credentials absent from browser storage",
+    "no uncaught browser errors"
+  ],
+  "desktop": [
+    1440,
+    900
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "inference": "mocked local answer and plan; real HTTP, tool execution, storage and browser"
+}
